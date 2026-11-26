@@ -1,8 +1,8 @@
-# USERSNAP
 # AI-Native Engineering Management & Operating Framework
 
 **Master Strategy, Organizational Model, Technical Framework, AI Agent Strategy, Operational Governance, Implementation Roadmap and Complete Glossary**
 
+**Author:** Michael Wybraniec  
 **Document status:** Comprehensive working framework  
 **Version:** 2.0  
 **Scope:** Engineering organization, human–AI collaboration, AI-assisted and agentic software development, technical architecture, delivery, operational reliability and organizational transformation.
@@ -11,59 +11,60 @@
 
 ## Table of Contents
 
-> Jump links use Obsidian heading anchors (`[[#Heading]]`).
+> Jump links use GitHub-style heading anchors.
 
-- [[#PART I — STRATEGIC FOUNDATION|PART I — STRATEGIC FOUNDATION]]
-  - [[#1. Executive Summary|1. Executive Summary]]
-  - [[#2. Strategic Vision: Transition to AI-Native Engineering|2. Strategic Vision: Transition to AI-Native Engineering]]
-  - [[#3. Foundational Operating Principles|3. Foundational Operating Principles]]
-- [[#PART II — ORGANIZATIONAL AND MANAGEMENT FRAMEWORK|PART II — ORGANIZATIONAL AND MANAGEMENT FRAMEWORK]]
-  - [[#4. The Twelve Framework Dimensions|4. The Twelve Framework Dimensions]]
-    - [[#Principle index (Dimensions 1–12)|Principle index (Dimensions 1–12)]]
-    - [[#DIMENSION 1 — People, Growth and Performance|DIMENSION 1 — People, Growth and Performance]]
-    - [[#DIMENSION 2 — Roles, Responsibilities and Collaboration|DIMENSION 2 — Roles, Responsibilities and Collaboration]]
-    - [[#DIMENSION 3 — Change Management and Organizational Evolution|DIMENSION 3 — Change Management and Organizational Evolution]]
-    - [[#DIMENSION 4 — AI Enablement and Adoption|DIMENSION 4 — AI Enablement and Adoption]]
-    - [[#DIMENSION 5 — Workflow Transformation and Agentic Engineering|DIMENSION 5 — Workflow Transformation and Agentic Engineering]]
-    - [[#DIMENSION 6 — Agent Strategy and Governance|DIMENSION 6 — Agent Strategy and Governance]]
-    - [[#DIMENSION 7 — Architecture and Engineering Platform|DIMENSION 7 — Architecture and Engineering Platform]]
-    - [[#DIMENSION 8 — Engineering Excellence and Delivery|DIMENSION 8 — Engineering Excellence and Delivery]]
-    - [[#DIMENSION 9 — Business Alignment and Strategic Direction|DIMENSION 9 — Business Alignment and Strategic Direction]]
-    - [[#DIMENSION 10 — AI Investment and Cost Management|DIMENSION 10 — AI Investment and Cost Management]]
-    - [[#DIMENSION 11 — Security, Privacy and Responsible AI|DIMENSION 11 — Security, Privacy and Responsible AI]]
-    - [[#DIMENSION 12 — Technical Operations and Service Ownership|DIMENSION 12 — Technical Operations and Service Ownership]]
-- [[#PART III — ENGINEERING OPERATING MODEL|PART III — ENGINEERING OPERATING MODEL]]
-  - [[#5. Technical Alignment and Coding Framework|5. Technical Alignment and Coding Framework]]
-  - [[#6. Human–AI Collaboration Model|6. Human–AI Collaboration Model]]
-- [[#PART IV — AI AGENT STRATEGY|PART IV — AI AGENT STRATEGY]]
-  - [[#7. Agent Strategy and Organizational Structure|7. Agent Strategy and Organizational Structure]]
-  - [[#8. Standard Agent Definition and Responsibility Model|8. Standard Agent Definition and Responsibility Model]]
-- [[#PART V — INCIDENT AND CRISIS MANAGEMENT|PART V — INCIDENT AND CRISIS MANAGEMENT]]
-  - [[#9. Human–AI Hybrid Incident Management|9. Human–AI Hybrid Incident Management]]
-- [[#PART VI — AI ECONOMICS AND PRODUCTIVITY|PART VI — AI ECONOMICS AND PRODUCTIVITY]]
-  - [[#10. Measuring the AI Productivity Transformation|10. Measuring the AI Productivity Transformation]]
-  - [[#11. AI Economics, Token Consumption and Budget Ownership|11. AI Economics, Token Consumption and Budget Ownership]]
-- [[#PART VII — IMPLEMENTATION AND ROADMAP|PART VII — IMPLEMENTATION AND ROADMAP]]
-  - [[#12. Progressive Implementation Strategy|12. Progressive Implementation Strategy]]
-    - [[#Phase 1 — Understand the current state|Phase 1 — Understand the current state]]
-    - [[#Phase 2 — Establish strategic alignment|Phase 2 — Establish strategic alignment]]
-    - [[#Phase 3 — Define engineering standards|Phase 3 — Define engineering standards]]
-    - [[#Phase 4 — Establish agent strategy|Phase 4 — Establish agent strategy]]
-    - [[#Phase 5 — Introduce operational readiness|Phase 5 — Introduce operational readiness]]
-    - [[#Phase 6 — Measure and improve|Phase 6 — Measure and improve]]
-    - [[#Phase 7 — Continuous evolution|Phase 7 — Continuous evolution]]
-  - [[#13. Implementation Governance Without Excessive Meetings|13. Implementation Governance Without Excessive Meetings]]
-- [[#PART VIII — MANAGEMENT AND GOVERNANCE|PART VIII — MANAGEMENT AND GOVERNANCE]]
-  - [[#14. Role of the AI Engineering Manager|14. Role of the AI Engineering Manager]]
-  - [[#15. Governance and Decision Framework|15. Governance and Decision Framework]]
-- [[#PART IX — EXTERNAL FRAMEWORKS AND INDUSTRY REFERENCES|PART IX — EXTERNAL FRAMEWORKS AND INDUSTRY REFERENCES]]
-  - [[#16. Existing Frameworks Relevant to the Usersnap Model|16. Existing Frameworks Relevant to the Usersnap Model]]
-- [[#PART X — SUCCESS CRITERIA|PART X — SUCCESS CRITERIA]]
-  - [[#17. What the Framework Must Ultimately Achieve|17. What the Framework Must Ultimately Achieve]]
-- [[#PART XI — COMPLETE GLOSSARY AND DEFINITIONS|PART XI — COMPLETE GLOSSARY AND DEFINITIONS]]
-- [[#PART XII — FRAMEWORK MAINTENANCE AND EVOLUTION|PART XII — FRAMEWORK MAINTENANCE AND EVOLUTION]]
-  - [[#18. Maintaining the Framework|18. Maintaining the Framework]]
-- [[#FINAL STRATEGIC STATEMENT|FINAL STRATEGIC STATEMENT]]
+- [PART I — STRATEGIC FOUNDATION](#part-i-strategic-foundation)
+  - [1. Executive Summary](#1-executive-summary)
+  - [2. Strategic Vision: Transition to AI-Native Engineering](#2-strategic-vision-transition-to-ai-native-engineering)
+  - [3. Foundational Operating Principles](#3-foundational-operating-principles)
+- [PART II — ORGANIZATIONAL AND MANAGEMENT FRAMEWORK](#part-ii-organizational-and-management-framework)
+  - [4. The Twelve Framework Dimensions](#4-the-twelve-framework-dimensions)
+    - [Principle index (Dimensions 1–12)](#principle-index-dimensions-1-12)
+    - [DIMENSION 1 — People, Growth and Performance](#dimension-1-people-growth-and-performance)
+    - [DIMENSION 2 — Roles, Responsibilities and Collaboration](#dimension-2-roles-responsibilities-and-collaboration)
+    - [DIMENSION 3 — Change Management and Organizational Evolution](#dimension-3-change-management-and-organizational-evolution)
+    - [DIMENSION 4 — AI Enablement and Adoption](#dimension-4-ai-enablement-and-adoption)
+    - [DIMENSION 5 — Workflow Transformation and Agentic Engineering](#dimension-5-workflow-transformation-and-agentic-engineering)
+    - [DIMENSION 6 — Agent Strategy and Governance](#dimension-6-agent-strategy-and-governance)
+    - [DIMENSION 7 — Architecture and Engineering Platform](#dimension-7-architecture-and-engineering-platform)
+    - [DIMENSION 8 — Engineering Excellence and Delivery](#dimension-8-engineering-excellence-and-delivery)
+    - [DIMENSION 9 — Business Alignment and Strategic Direction](#dimension-9-business-alignment-and-strategic-direction)
+    - [DIMENSION 10 — AI Investment and Cost Management](#dimension-10-ai-investment-and-cost-management)
+    - [DIMENSION 11 — Security, Privacy and Responsible AI](#dimension-11-security-privacy-and-responsible-ai)
+    - [DIMENSION 12 — Technical Operations and Service Ownership](#dimension-12-technical-operations-and-service-ownership)
+- [PART III — ENGINEERING OPERATING MODEL](#part-iii-engineering-operating-model)
+  - [5. Technical Alignment and Coding Framework](#5-technical-alignment-and-coding-framework)
+  - [6. Human–AI Collaboration Model](#6-human-ai-collaboration-model)
+  - [7. Agentic Software Development Life Cycle](#7-agentic-software-development-life-cycle)
+- [PART IV — AI AGENT STRATEGY](#part-iv-ai-agent-strategy)
+  - [8. Agent Strategy and Organizational Structure](#8-agent-strategy-and-organizational-structure)
+  - [9. Standard Agent Definition and Responsibility Model](#9-standard-agent-definition-and-responsibility-model)
+- [PART V — INCIDENT AND CRISIS MANAGEMENT](#part-v-incident-and-crisis-management)
+  - [10. Human–AI Hybrid Incident Management](#10-human-ai-hybrid-incident-management)
+- [PART VI — AI ECONOMICS AND PRODUCTIVITY](#part-vi-ai-economics-and-productivity)
+  - [11. Measuring the AI Productivity Transformation](#11-measuring-the-ai-productivity-transformation)
+  - [12. AI Economics, Token Consumption and Budget Ownership](#12-ai-economics-token-consumption-and-budget-ownership)
+- [PART VII — IMPLEMENTATION AND ROADMAP](#part-vii-implementation-and-roadmap)
+  - [13. Progressive Implementation Strategy](#13-progressive-implementation-strategy)
+    - [Phase 1 — Understand the current state](#phase-1-understand-the-current-state)
+    - [Phase 2 — Establish strategic alignment](#phase-2-establish-strategic-alignment)
+    - [Phase 3 — Define engineering standards](#phase-3-define-engineering-standards)
+    - [Phase 4 — Establish agent strategy](#phase-4-establish-agent-strategy)
+    - [Phase 5 — Introduce operational readiness](#phase-5-introduce-operational-readiness)
+    - [Phase 6 — Measure and improve](#phase-6-measure-and-improve)
+    - [Phase 7 — Continuous evolution](#phase-7-continuous-evolution)
+  - [14. Implementation Governance Without Excessive Meetings](#14-implementation-governance-without-excessive-meetings)
+- [PART VIII — MANAGEMENT AND GOVERNANCE](#part-viii-management-and-governance)
+  - [15. Role of the AI Engineering Manager](#15-role-of-the-ai-engineering-manager)
+  - [16. Governance and Decision Framework](#16-governance-and-decision-framework)
+- [PART IX — EXTERNAL FRAMEWORKS AND INDUSTRY REFERENCES](#part-ix-external-frameworks-and-industry-references)
+  - [17. Existing Frameworks Relevant to This Framework](#17-existing-frameworks-relevant-to-this-framework)
+- [PART X — SUCCESS CRITERIA](#part-x-success-criteria)
+  - [18. What the Framework Must Ultimately Achieve](#18-what-the-framework-must-ultimately-achieve)
+- [PART XI — COMPLETE GLOSSARY AND DEFINITIONS](#part-xi-complete-glossary-and-definitions)
+- [PART XII — FRAMEWORK MAINTENANCE AND EVOLUTION](#part-xii-framework-maintenance-and-evolution)
+  - [19. Maintaining the Framework](#19-maintaining-the-framework)
+- [FINAL STRATEGIC STATEMENT](#final-strategic-statement)
 
 ## Framework map
 
@@ -171,10 +172,11 @@ flowchart LR
 For CEOs and product managers: use this list when you need a concrete entry point into the framework instead of reading it end to end.
 
 - **Launching a new product** — Start with Phase 1 (understand the current state) and Dimension 9 (Business Alignment and Strategic Direction) so the build is tied to a named customer job before engineering expands capacity.
-- **A team is stalled and delivery slowed** — Go to Dimension 8 (Engineering Excellence and Delivery) and Phase 5 (operational readiness); if the bottleneck is ownership or handoffs, also check Dimension 2 (Roles, Responsibilities and Collaboration).
-- **Choosing between two competing initiatives** — Use Dimension 9 (Business Alignment and Strategic Direction) with Part VI measurement (sections 10–11) so the choice is evidence-backed, not tool- or activity-driven.
+- **A team is stalled and delivery slowed** — Go to Dimension 8 (Engineering Excellence and Delivery), Part III §7 (Agentic SDLC), and Phase 5 (operational readiness); if the bottleneck is ownership or handoffs, also check Dimension 2 (Roles, Responsibilities and Collaboration).
+- **Defining how agents ship work day to day** — Use Part III §7 (Agentic SDLC): User Spec → test-first slices → merge request → promote gate → observe; Dimensions 5 and 8 set the bar; Part IV defines the agents and skills.
+- **Choosing between two competing initiatives** — Use Dimension 9 (Business Alignment and Strategic Direction) with Part VI measurement (sections 11–12) so the choice is evidence-backed, not tool- or activity-driven.
 - **Onboarding a new product leader** — Point them at Part I (Strategic Foundation) plus Dimension 9 and Dimension 1 (People, Growth and Performance); defer agent and incident detail until they need Part IV or Part V.
-- **Deciding whether to sunset a feature** — Apply Dimension 9 and the usage-audit thinking in section 10.8; if the feature has production risk or shared ownership, also review Dimension 12 (Technical Operations and Service Ownership).
+- **Deciding whether to sunset a feature** — Apply Dimension 9 and the usage-audit thinking in section 11.8; if the feature has production risk or shared ownership, also review Dimension 12 (Technical Operations and Service Ownership).
 - **Buying or expanding AI tooling** — Enter via Dimension 4 (AI Enablement and Adoption) and Dimension 10 (AI Investment and Cost Management); only move into Part IV (AI Agent Strategy) once the job, permissions, and verification bar are clear.
 
 ## The Framework at a Glance
@@ -263,11 +265,11 @@ This phase turns AI-native engineering into an ongoing capability rather than a 
 
 ## 1. Executive Summary
 
-Usersnap is entering a new phase of software engineering in which artificial intelligence fundamentally changes how software is designed, developed, tested, delivered and maintained.
+Engineering organizations are entering a new phase of software engineering in which artificial intelligence fundamentally changes how software is designed, developed, tested, delivered and maintained.
 
 The opportunity is not simply to introduce AI coding assistants to developers. It is to rethink the engineering operating model around human expertise, AI capabilities and specialized agents.
 
-AI creates the possibility of a significant increase in engineering capacity and delivery speed. A 10x improvement in development productivity is an ambitious strategic opportunity that should be explored and measured rather than assumed to apply equally to every activity. That speed must serve named jobs users and engineers value — not AI for its own sake (Ravi Mehta; see §2.2 and Part IV §8.7).
+AI creates the possibility of a significant increase in engineering capacity and delivery speed. A 10x improvement in development productivity is an ambitious strategic opportunity that should be explored and measured rather than assumed to apply equally to every activity. That speed must serve named jobs users and engineers value — not AI for its own sake (Ravi Mehta; see §2.2 and Part IV §9.7).
 
 Achieving this requires more than purchasing AI tools.
 
@@ -279,6 +281,7 @@ It requires a coherent framework covering:
 - Appropriate flexibility between teams.
 - AI adoption and developer enablement.
 - Human–AI collaboration.
+- **Agentic software development life cycle** — how changes move from User Spec through build, test, merge, promote and observe under human gates (Part III §7).
 - Specialized AI agents and their responsibilities.
 - Quality assurance and verification.
 - Technical ownership and accountability.
@@ -368,7 +371,7 @@ Productivity improvements will vary according to:
 
 The objective is to identify where AI provides the greatest leverage and systematically expand those capabilities.
 
-10x capacity only matters when it is applied to the **right jobs**. Speed without a valued user or engineering job is not strategic success — package AI as jobs, not as tech (Ravi Mehta; Shannon: avoid bells-and-whistles AI users ask to turn off). See Part IV §8.7.
+10x capacity only matters when it is applied to the **right jobs**. Speed without a valued user or engineering job is not strategic success — package AI as jobs, not as tech (Ravi Mehta); avoid bells-and-whistles AI users ask to turn off. See Part IV §9.7.
 
 ### 2.3 Strategic consequences
 
@@ -492,26 +495,26 @@ Each dimension represents an important area of engineering management and organi
 
 ### Principle index (Dimensions 1–12)
 
-Named principles only, in dimension order. Pointers use current numbering after the Dimension 9 split (**9A / 9B / 9C**) and Part IV §8 split (skill packaging §8.3a · agent ops §8.4–§8.8 · discovery §8.9–§8.10). Part IV practices are not dimensions; see cross-links where noted.
+Named principles only, in dimension order. Pointers use current numbering after the Dimension 9 split (**9A / 9B / 9C**) and Part IV §9 split (skill packaging §9.3a · agent ops §9.4–§9.8 · discovery §9.9–§9.10). Part IV practices are not dimensions; see cross-links where noted.
 
 | # | Principle | One-line description | Where |
 |---|---|---|---|
-| 1 | SBI with Next Steps (David D) | Situation–Behavior–Impact + Next Steps for human coaching and agent closed-loop logs | Dimension 1 · SBI with Next Steps principle · ↔ Part IV §8.4 |
-| 2 | Product Competency Wheel (Shannon; Ravi Mehta) | Shared career-path / competency ladder; Shannon used it for Usersnap’s career framework | Dimension 1 · Product Competency Wheel principle |
+| 1 | SBI with Next Steps (David D) | Situation–Behavior–Impact + Next Steps for human coaching and agent closed-loop logs | Dimension 1 · SBI with Next Steps principle · ↔ Part IV §9.4 |
+| 2 | Product Competency Wheel (Ravi Mehta) | Shared career-path / competency ladder for product and engineering growth | Dimension 1 · Product Competency Wheel principle |
 | 3 | Architectural principles (shared) | Shared rules for structure, domains, ports/adapters, dependencies, and safe evolution | Dimension 7 · Architectural principles |
 | 4 | Decision principle (CEO) | CEO retains final business prioritization; engineering contributes feasibility and risk | Dimension 9 · Decision principle |
-| 5 | Product-equals-impact (Shannon) | Judge work by impact, not throughput; product ≠ project management | Dimension 9A · Product-equals-impact principle |
-| 6 | Competitive anti-copy (Shannon endorsing David Pereira) | Study the market, then diverge; never be a better shadow | Dimension 9A · Competitive anti-copy principle |
+| 5 | Product-equals-impact | Judge work by impact, not throughput; product ≠ project management | Dimension 9A · Product-equals-impact principle |
+| 6 | Competitive anti-copy (David Pereira) | Study the market, then diverge; never be a better shadow | Dimension 9A · Competitive anti-copy principle |
 | 7 | Top-down define / bottom-up evaluate (Ravi Mehta) | Product Strategy Stack: define mission→goals top-down; when goals miss, trace up | Dimension 9B · Top-down define / bottom-up evaluate principle |
-| 8 | Platform ambition (Shannon) | Prefer platform surface area over adjacent AI bolt-ons | Dimension 9B · Platform-ambition principle · ↔ Part IV §8.8 |
-| 9 | Deepen-the-product, don’t-recreate-the-model (Shannon) | Bind unique data and product actions to off-the-shelf models | Dimension 9B · Deepen-the-product principle · ↔ Part IV §8.8 |
-| 10 | AI Maker Matrix (Shannon; Ravi Mehta) | Taste × craft → empower / amplify / declare primary AI archetype before build | Dimension 9B · AI Maker Matrix principle |
-| 11 | Dual-track (Ant Murphy) | Run discovery and delivery in parallel; V1 is also learning | Dimension 9C · Dual-track principle · ↔ Part IV §8.9–§8.10 |
-| 12 | Skip-full-discovery-when-small (Shannon endorsing Ant) | High confidence + small change → skip full discovery; record the reason | Dimension 9C · Skip-full-discovery-when-small principle |
+| 8 | Platform ambition | Prefer platform surface area over adjacent AI bolt-ons | Dimension 9B · Platform-ambition principle · ↔ Part IV §9.8 |
+| 9 | Deepen-the-product, don’t-recreate-the-model | Bind unique data and product actions to off-the-shelf models | Dimension 9B · Deepen-the-product principle · ↔ Part IV §9.8 |
+| 10 | AI Maker Matrix (Ravi Mehta) | Taste × craft → empower / amplify / declare primary AI archetype before build | Dimension 9B · AI Maker Matrix principle |
+| 11 | Dual-track (Ant Murphy) | Run discovery and delivery in parallel; V1 is also learning | Dimension 9C · Dual-track principle · ↔ Part IV §9.9–§9.10 |
+| 12 | Skip-full-discovery-when-small (Ant Murphy) | High confidence + small change → skip full discovery; record the reason | Dimension 9C · Skip-full-discovery-when-small principle |
 | 13 | Don’t-ask-permission (Pawel Huryn) | Problem-first; take initiative on customer evidence without waiting for a mandate | Dimension 9C · Don’t-ask-permission principle |
-| 14 | Enterprise IP / proprietary controllable AI (Shannon) | Enterprise IP/exploitability fears need controllable / with-and-without AI paths | Dimension 11 · Enterprise IP / proprietary controllable AI principle · ↔ Part IV §8.7–§8.8 |
+| 14 | Enterprise IP / proprietary controllable AI | Enterprise IP/exploitability fears need controllable / with-and-without AI paths | Dimension 11 · Enterprise IP / proprietary controllable AI principle · ↔ Part IV §9.7–§9.8 |
 
-Dimensions **2–6**, **8**, **10**, and **12** currently have purpose/scope/responsibilities and definitions, but no additional *named* principles beyond the rows above. Related Part IV agent-ops and discovery practices: §8.3a–§8.10.
+Dimensions **2–6**, **8**, **10**, and **12** currently have purpose/scope/responsibilities and definitions, but no additional *named* principles beyond the rows above. Related Part IV agent-ops and discovery practices: §9.3a–§9.10.
 
 ### DIMENSION 1 — People, Growth and Performance
 
@@ -558,24 +561,22 @@ Developers need to evolve from being primarily implementation-focused toward bec
 
 **SBI with Next Steps principle (David D)**
 
-Source: David D — SBI / SBIN feedback. Agent operating instructions: Part IV §8.4.
+Source: David D — SBI / SBIN feedback. Agent operating instructions: Part IV §9.4.
 
 Use **SBI** (Situation–Behavior–Impact) plus **N** for **Next Steps** (**SBIN**) as the default feedback format for people growth and AI-assisted work reviews.
 
 **Human–AI hybrid application**
 
-- **For AI agents:** SBIN becomes a measurable closed loop. For every agent action that mattered — good or bad — log situation, behavior, impact, and next step. That log is training data for better prompts, guardrails, evaluation cases, and role definitions. See **§8.4** for how to instruct agents to produce these logs.
+- **For AI agents:** SBIN becomes a measurable closed loop. For every agent action that mattered — good or bad — log situation, behavior, impact, and next step. That log is training data for better prompts, guardrails, evaluation cases, and role definitions. See **§9.4** for how to instruct agents to produce these logs.
 - **For humans:** SBI still provides emotional care and fairness: concrete observation instead of vague judgment, impact made clear, and a forward next step owned by a person.
 
 Do not reduce human coaching to metrics alone. Do not skip structured logs for agents that affect quality, cost, or production risk.
 
-**Product Competency Wheel principle (Shannon; Ravi Mehta)**
+**Product Competency Wheel principle (Ravi Mehta)**
 
-Source: Shannon; Ravi Mehta — Product Competency Wheel.
+Source: Ravi Mehta — Product Competency Wheel.
 
-> “And he is the creator of two of my favorite tools, the Product Strategy Stack and the Product Competency Wheel, which I recommend to any product people who are trying to figure out what competencies they should have in this job. And it's one thing that I actually used at Usersnap in building our own framework for the career path.” — Shannon
-
-Use the **Product Competency Wheel** (Ravi Mehta) as the shared ladder for career path and competency conversations — including AI-native bands such as context engineering, verification judgment, agent supervision, and architecture ownership. Tie people growth to competencies, not only coding output or tenure. Cross-link: Part VIII player–coach–manager expectations; Dimension 9 Product Strategy Stack (Shannon’s other favorite Ravi tool).
+Use the **Product Competency Wheel** (Ravi Mehta) as the shared ladder for career path and competency conversations — including AI-native bands such as context engineering, verification judgment, agent supervision, and architecture ownership. Tie people growth to competencies, not only coding output or tenure. Cross-link: Part VIII player–coach–manager expectations; Dimension 9 Product Strategy Stack (Ravi Mehta).
 
 **Definition: AI literacy**
 
@@ -591,7 +592,7 @@ Situation–Behavior–Impact feedback, extended with Next Steps (David D). For 
 
 **Definition: Product Competency Wheel**
 
-Ravi Mehta’s competency framework for product (and adaptable engineering) career paths. Shannon used it to build Usersnap’s career-path framework.
+Ravi Mehta’s competency framework for product (and adaptable engineering) career paths.
 
 ---
 
@@ -820,7 +821,11 @@ Coordinating the sequence and interaction of tasks, people, tools and agents.
 
 **Skill packaging (pointer)**
 
-Reusable workflows may be packaged as skills (`SKILL.md` + optional scripts / refs) with progressive loading and a numbered-step quality bar. See Part IV §8.3a.
+Reusable workflows may be packaged as skills (`SKILL.md` + optional scripts / refs) with progressive loading and a numbered-step quality bar. See Part IV §9.3a.
+
+**Delivery spine (pointer)**
+
+Day-to-day change flow — User Spec, test-first delivery, merge request, and promote gate — lives in Part III §7 (Agentic Software Development Life Cycle). Dimension 5 redesigns workflows; §7 is how those workflows ship.
 
 ---
 
@@ -862,7 +867,7 @@ Every agent should solve a clearly identified problem or improve an existing wor
 10. Remove or redesign agents that do not provide sufficient value.
 11. Graduate skills / agents through Domain → Core → Always-on only after eval + proportional review.
 
-A detailed agent strategy appears in Part IV (§8.1–§8.3a).
+A detailed agent strategy appears in Part IV (§8–§9.3a).
 
 ---
 
@@ -984,6 +989,10 @@ AI can increase development speed, but quality must remain a fundamental enginee
 9. Ensure AI-generated code is verified.
 10. Monitor quality and delivery outcomes.
 
+**Delivery spine (pointer)**
+
+The shared expectations in this dimension are applied on every change through Part III §7 (Agentic Software Development Life Cycle): User Spec done bar, test-driven slices, mandatory human merge review, and promote gates for AI quality and cost.
+
 **Coding framework**
 
 The coding framework should define mandatory standards and flexible implementation preferences.
@@ -1064,23 +1073,21 @@ The CEO retains final business prioritization and strategic authority.
 
 Engineering contributes technical insight, feasibility, risks, cost estimates and opportunities.
 
-Principles below are grouped by theme. Related agent and measurement practices live in Part IV §8.x, Part VI §10.x, and Dimension 11 — cross-linked where relevant.
+Principles below are grouped by theme. Related agent and measurement practices live in Part IV §9.x, Part VI §11.x, and Dimension 11 — cross-linked where relevant.
 
 ---
 
 #### 9A — Impact and differentiation
 
-**Product-equals-impact principle (Shannon)**
-
-Source: Shannon (Usersnap CEO).
+**Product-equals-impact principle**
 
 It is a false understanding that the product (or AI engineering) job is to make sure things get done — that is project management. The job is ensuring the **impact** of what the team works on. Prefer collaboration and shared understanding of what we are trying to do and what we are trying to get over perfect docs, handovers, or throughput alone. Agent and feature volume without named impact is not success. Cross-link: Part IV agent definitions must state the outcome they exist to improve.
 
-**Competitive anti-copy principle (Shannon endorsing David Pereira)**
+**Competitive anti-copy principle (David Pereira)**
 
-Source: David Pereira coined **“you can never be a better shadow.”** Shannon endorses it as company guidance — not her original phrase.
+Source: David Pereira — **“you can never be a better shadow.”**
 
-Study competitors to understand what the market expects, then deliberately diverge. Differentiation comes from Usersnap’s own users, data, and constraints — not from cloning rival feature lists. Blind copying makes the organization a late follower. Competitive awareness informs positioning; customer evidence and product strategy decide what to build.
+Study competitors to understand what the market expects, then deliberately diverge. Differentiation comes from the organization’s own users, data, and constraints — not from cloning rival feature lists. Blind copying makes the organization a late follower. Competitive awareness informs positioning; customer evidence and product strategy decide what to build.
 
 ---
 
@@ -1088,7 +1095,7 @@ Study competitors to understand what the market expects, then deliberately diver
 
 **Top-down define / bottom-up evaluate principle (Ravi Mehta)**
 
-Source: Ravi Mehta — [Product Strategy Stack](https://www.ravi-mehta.com/product-strategy-stack/) (with Zainab Ghadiyali / Reforge). Shannon uses the Product Strategy Stack and Competency Wheel as core product tools at Usersnap.
+Source: Ravi Mehta — [Product Strategy Stack](https://www.ravi-mehta.com/product-strategy-stack/) (with Zainab Ghadiyali / Reforge).
 
 **Define top-down.** Align work through the Product Strategy Stack before committing engineering effort:
 
@@ -1102,27 +1109,17 @@ Source: Ravi Mehta — [Product Strategy Stack](https://www.ravi-mehta.com/produ
 
 Difficulty prioritizing AI features or agent work is often a strategy-stack gap, not an execution gap. Do not set product goals in isolation from roadmap and strategy, and do not treat hitting a metric as proof that strategy advanced.
 
-**Platform-ambition principle (Shannon)**
+**Platform-ambition principle**
 
-Source: Shannon.
+Prefer expanding the surface of solvable customer problems inside the organization’s product (platform) over shipping AI as an adjacent bolt-on that platforms will absorb. Cross-link: Ravi’s platform-vs-adjacent disruption framing; unique data + product actions (Part IV §9.8).
 
-> “It sounds to me like being a platform is the place to be in the AI strategy space.”
+**Deepen-the-product, don't-recreate-the-model principle**
 
-Prefer expanding the surface of solvable customer problems inside Usersnap’s product (platform) over shipping AI as an adjacent bolt-on that platforms will absorb. Cross-link: Ravi’s platform-vs-adjacent disruption framing; unique data + product actions (Part IV §8.8).
+Win with deep understanding of the organization’s own capabilities, systems, proprietary data, and product actions bound to off-the-shelf models — not by building or fine-tuning a proprietary foundation model. Cross-link: Part IV §9.8.
 
-**Deepen-the-product, don't-recreate-the-model principle (Shannon)**
+**AI Maker Matrix principle (Ravi Mehta)**
 
-Source: Shannon.
-
-> “…take your product to the next level. Don't just try to recreate a model.”
-
-Win with deep understanding of Usersnap’s own capabilities, systems, proprietary data, and product actions bound to off-the-shelf models — not by building or fine-tuning a Usersnap foundation model. Cross-link: Part IV §8.8.
-
-**AI Maker Matrix principle (Shannon; Ravi Mehta)**
-
-Source: Shannon; Ravi Mehta — AI Maker Matrix.
-
-> “That part of your course really stuck with me, and it's something I use even when we're thinking about the end users of our product and the AI solutions that we're building: which archetype are we building for? Is it sometimes a combination? Understanding that maker matrix has been a really good way for us to think about the targeting.” — Shannon
+Source: Ravi Mehta — AI Maker Matrix.
 
 **Structure (taste × craft):**
 
@@ -1137,9 +1134,9 @@ Source: Shannon; Ravi Mehta — AI Maker Matrix.
 
 **Related (not relocated — kept in home sections):**
 
-- **AI with and without** (Shannon) — Part IV §8.7 Package AI as jobs / turn-it-off cluster.
-- **Enterprise IP / proprietary controllable AI** (Shannon) — Dimension 11.
-- **Package AI as jobs, not tech** (Ravi Mehta) — Part IV §8.7.
+- **AI with and without** — Part IV §9.7 Package AI as jobs / turn-it-off cluster.
+- **Enterprise IP / proprietary controllable AI** — Dimension 11.
+- **Package AI as jobs, not tech** (Ravi Mehta) — Part IV §9.7.
 
 ---
 
@@ -1153,11 +1150,11 @@ Run discovery and delivery as continuous, parallel tracks so learning pace and s
 
 Practical discovery menu (80/20): interview, prototype, survey, and existing data. Plan what the team will discover and what it will deliver in the same cadence. Do not skip problem validation because AI agents can ship faster — speed without the right problem is not business alignment.
 
-Related product-discovery practices: **ten-by-ten interviews** and **solution-as-discovery** (Part IV §8.9–§8.10).
+Related product-discovery practices: **ten-by-ten interviews** and **solution-as-discovery** (Part IV §9.9–§9.10).
 
-**Skip-full-discovery-when-small principle (Shannon endorsing Ant Murphy)**
+**Skip-full-discovery-when-small principle (Ant Murphy)**
 
-Source: Shannon (endorsing Ant Murphy).
+Source: Ant Murphy — Dual Track (Discovery + Delivery).
 
 > “If you don't need to put something through a full discovery process, don't. If your internal indicators are leaning towards go-do and it's small, then it's worth doing rather than investing in the de-risking, because you've already sort of got a gut sense that it's good to go.”
 
@@ -1193,23 +1190,23 @@ Taking initiative to gather customer evidence or run a lightweight test without 
 
 **Definition: Competitive anti-copy**
 
-Using competitor study for market awareness while refusing feature cloning; differentiation is grounded in own users, data, and constraints. Phrase origin: David Pereira (“never a better shadow”); company endorsement: Shannon.
+Using competitor study for market awareness while refusing feature cloning; differentiation is grounded in own users, data, and constraints. Phrase origin: David Pereira (“never a better shadow”).
 
 **Definition: Product equals impact**
 
-Product and AI-engineering work judged by outcome and value created, not by volume of delivery or task completion (Shannon). Distinct from project management’s “get it done” focus.
+Product and AI-engineering work judged by outcome and value created, not by volume of delivery or task completion. Distinct from project management’s “get it done” focus.
 
 **Definition: Skip full discovery (when small)**
 
-Shannon’s endorsement of Ant Murphy: when confidence is high and the change is small, do not run a full discovery process — record the skip and ship to learn.
+When confidence is high and the change is small, do not run a full discovery process — record the skip and ship to learn (Ant Murphy).
 
 **Definition: Platform ambition (AI)**
 
-Prefer becoming the primary work surface for a wider set of customer jobs over adjacent AI features that platforms can absorb (Shannon; Ravi Mehta).
+Prefer becoming the primary work surface for a wider set of customer jobs over adjacent AI features that platforms can absorb (Ravi Mehta platform-vs-adjacent framing).
 
 **Definition: AI Maker Matrix**
 
-Ravi Mehta’s taste × craft 2×2 (empower / amplify / delegate). Shannon uses it at Usersnap to choose which AI archetype a feature or agent is built for. Distinct from disruption assessment and vendor abstractability.
+Ravi Mehta’s taste × craft 2×2 (empower / amplify / delegate). Use it to choose which AI archetype a feature or agent is built for. Distinct from disruption assessment and vendor abstractability.
 
 **Definition: Product Strategy Stack**
 
@@ -1318,13 +1315,9 @@ An attempt to manipulate an AI system through instructions embedded in its input
 
 The development and use of AI in ways that address safety, privacy, fairness, transparency, accountability and appropriate human oversight.
 
-**Enterprise IP / proprietary controllable AI principle (Shannon)**
+**Enterprise IP / proprietary controllable AI principle**
 
-Source: Shannon.
-
-> “…enterprise spaces where they're concerned about IP or exploitability — those in my experience are the ones who are more wary. And there are ways of using AI in a more proprietary way that we're looking at. But I do think that it's like a second wave of AI that's coming.”
-
-Enterprise customers may refuse or limit AI over IP and exploitability fears. Design controllable paths: clear data boundaries, approved tools, optional AI, and proprietary or tightly governed AI options where needed — not only consumer-style open-model defaults. Cross-link: Part IV §8.7 (AI with and without) · §8.8 (don’t recreate the model).
+Enterprise customers may refuse or limit AI over IP and exploitability fears. Design controllable paths: clear data boundaries, approved tools, optional AI, and proprietary or tightly governed AI options where needed — not only consumer-style open-model defaults. Cross-link: Part IV §9.7 (AI with and without) · §9.8 (don’t recreate the model).
 
 ---
 
@@ -1520,9 +1513,211 @@ For example:
 
 ---
 
+## 7. Agentic Software Development Life Cycle
+
+**Agentic SDLC** is the **delivery element** of this framework: the life cycle every change follows when humans and AI agents share the work.
+
+Dimensions 5 and 8 set *why* workflows and quality matter. Part IV defines *which* agents and skills exist. **§7 defines *how* a change ships** — from written done bar through build, test, merge, promote and observe — without skipping classic engineering phases.
+
+**Agentic Workflow Protocol (AWP)** = the operating habit inside this life cycle: specs · skills · checkpoints · release gates · human approval. Agents accelerate; humans decide.
+
+### 7.1 Classic software development life cycle
+
+```mermaid
+flowchart LR
+  R["Requirements"] --> D["Design"]
+  D --> B["Build"]
+  B --> T["Test"]
+  T --> P["Promote / release"]
+  P --> O["Operate · observe · improve"]
+  O -.->|"next change"| R
+```
+
+| Phase | Plain meaning |
+|-------|----------------|
+| Requirements | What must be true when done |
+| Design | How we will build it |
+| Build | Implement |
+| Test | Prove it works |
+| Promote | Ship to production |
+| Operate | Watch cost, failures, quality — feed the next change |
+
+Agentic work **does not skip** these phases. It runs them with AI under human gates.
+
+**Emphasis:** **Test** is not a late phase — it starts with the User Spec (done bar + eval) and continues through test-driven development, automated checks, merge-request review, and the promote gate. Architecture stays **hexagonal** (Dimension 7) so providers and channels are swappable without rewriting the product core.
+
+### 7.2 Agentic software development life cycle
+
+```mermaid
+flowchart TB
+  subgraph Human["Human governance — Product · Engineering"]
+    H1["Outcome + clock"]
+    H2["Approve scope"]
+    H3["Approve promote"]
+  end
+
+  subgraph Agent["AI agents — under protocol"]
+    A1["Draft · code · tests · docs"]
+    A2["Propose next step"]
+  end
+
+  subgraph Gates["Release gates — must pass"]
+    G1["Acceptance criteria"]
+    G2["Eval · schema · quality"]
+    G3["Cost · lag · security"]
+    G4["Human sign-off"]
+  end
+
+  H1 --> A1
+  A1 --> G1
+  G1 --> G2
+  G2 --> G3
+  G3 --> H3
+  H3 --> Ship["Production"]
+  Ship --> Observe["Observe behaviour · cost · failures"]
+  Observe --> H1
+  A2 -.->|"only after gate / ask"| H2
+```
+
+| Classic phase | Agentic twist |
+|---------------|---------------|
+| Requirements | **User Spec** + product backlog — written done bar before agents code |
+| Design | Specs / skills / architecture notes agents must follow |
+| Build | Agents + engineers implement **one task** at a time |
+| Test | **Test-driven development** + automated suite + **AI output eval** |
+| Promote | **Manual merge request** + promote gate (eval / cost / security) |
+| Operate | Dashboards: cost, lag, failure, quality — next bet from evidence |
+
+**Rules that keep agentic work shippable**
+
+- One PRIMARY outcome at a time.
+- Update → commit → next — no “build everything, one commit at the end.”
+- Agents never override Product or Engineering on product bets or promote decisions.
+- Unclear scope → ask; never assume.
+- Exploration stays timeboxed; kill or widen with a written rule.
+- **No merge without human review** — agents open the request; humans approve.
+
+### 7.3 User Spec
+
+**User Spec** = the short contract before coding: problem, done bar, non-goals, clock, eval checks. Product owns the bet; engineering turns it into an executable slice. Skills / agents that implement slices are defined and graduated in Part IV §9.1–§9.3a.
+
+| Field | What it covers |
+|-------|----------------|
+| **Problem** | User pain / job to be done |
+| **In scope / out of scope** | Explicit boundaries |
+| **Done** | Production + checks (tests, eval, observability) |
+| **Clock** | Hard timebox; stop exploring when it ends |
+| **Eval / tests** | What must pass before promote |
+| **Owner** | Delivery · Product · named engineer per slice |
+| **Parked** | Explicitly deferred work |
+
+**One User Spec = one PRIMARY**, not a laundry list of every AI surface.
+
+### 7.4 Testing (first-class)
+
+Testing is how delivery stays honest when agents write a lot of code.
+
+| Kind | What it protects |
+|------|------------------|
+| **Unit** | Domain rules without network |
+| **Integration** | Adapters + pipeline wiring |
+| **Eval (AI contract)** | Model output quality against frozen cases |
+| **Smoke / exploratory** | Gaps automation misses |
+
+**Agentic rule:** agents may draft tests; **failing tests block the merge request**. Green tests + green eval are required before promote — “looks good in chat” is not a test.
+
+**Test-driven development:** Red (failing test / eval from User Spec) → Green (minimal code) → Refactor (keep tests green). For AI surfaces, “test first” often means **eval case + schema fixture first**, then prompt / worker code.
+
+### 7.5 Hexagonal boundaries on the delivery path
+
+Keep the **product core** independent of vendors and model providers. New vendor glue stays in adapters; eval tests target core rules (schema, fidelity, refuse-to-ship). See Dimension 7 for the architecture principle; §7 requires agents to respect it on every change.
+
+### 7.6 Branch management · merge requests · promote
+
+```mermaid
+flowchart LR
+  main["main<br/>always releasable"] --> br["short-lived branch<br/>one task / slice"]
+  br --> local["Commit often<br/>tests green locally"]
+  local --> mr["Merge request<br/>HUMAN review required"]
+  mr --> ci["Automated checks<br/>unit · integration · eval"]
+  ci --> merge["Merge to main"]
+  merge --> promo["Promote gate<br/>staging → production"]
+```
+
+| Practice | Default |
+|----------|---------|
+| **Branch** | Short-lived from `main`; one task or thin slice; delete after merge |
+| **Commits** | Small, frequent; agents do not batch a whole programme into one commit |
+| **Merge request** | **Mandatory human review** — even if an agent opened it |
+| **Checks** | Lint/typecheck · unit · integration · eval subset · security defaults |
+| **Merge** | **No merge on red** |
+| **Promote** | Separate from merge: production needs eval + cost + security green |
+
+**Manual merge request = the human gate for code.**  
+**Promote gate = the human + automated gate for AI quality and cost.**  
+Agents accelerate both; they skip neither.
+
+### 7.7 Lightweight delivery bar
+
+Beyond testing, hexagonal design, and merge requests — keep the bar light unless risk demands more:
+
+| Practice | Why |
+|----------|-----|
+| **Definition of done** | User Spec checklist on every card |
+| **Observability** | Cost, lag, failure, quality visible |
+| **Feature flags / gradual rollout** | Ship dark; open when eval green |
+| **Rollback story** | Prompt + model version recoverable |
+| **Secrets & access defaults** | No keys in repo; least privilege |
+| **Incident / lights-on cap** | Protect PRIMARY capacity |
+| **Docs as you ship** | Short playbook, not a wiki novel |
+
+**Deliberately light by default:** long-lived release trains, multi-environment ceremony, separate QA department, git-flow sprawl.
+
+### 7.8 Full picture · one change through the life cycle
+
+```mermaid
+flowchart TB
+  subgraph Delivery["Agentic delivery"]
+    US["User Spec + clock"]
+    EB["Engineering board<br/>PRIMARY + capped lights-on"]
+    AWP["Agentic loop<br/>TDD → build → checks → MR → next"]
+    PG["Promote gate<br/>eval · cost · access"]
+  end
+
+  Product["Product bets · backlog"] --> US
+  US --> EB
+  EB --> AWP
+  AWP --> PG
+  PG --> Live["Production"]
+  Live --> Observe["Observe · cost · quality"]
+  Observe --> Product
+```
+
+| Layer | What |
+|-------|------|
+| **Bets** | What customers get; what parks |
+| **User Spec** | Done bar, clock, eval, non-goals |
+| **Agentic delivery** | Test-driven slices · hexagonal core · short branches |
+| **Merge request** | Human review; tests + eval green; no agent self-merge |
+| **Promote gate** | Eval, cost, security |
+| **Observe** | Numbers feed the next User Spec |
+
+Cross-links: Dimension 5 (workflow) · Dimension 7 (architecture) · Dimension 8 (excellence) · Part IV §9 (agents / skills) · Part V (incidents when promote fails in production).
+
+### 7.9 Non-goals
+
+- Agents shipping without a promote gate or human merge review.
+- User Spec that lists every AI surface at once.
+- Agentic “lab” beside product delivery.
+- Skipping eval because an agent “looked good.”
+- Vendor logic in the domain core.
+- Long-lived branches / git-flow sprawl on a small team.
+
+---
+
 # PART IV — AI AGENT STRATEGY
 
-## 7. Agent Strategy and Organizational Structure
+## 8. Agent Strategy and Organizational Structure
 
 ### 7.1 Why specialized agents?
 
@@ -1736,7 +1931,7 @@ Responsibilities:
 
 ---
 
-## 8. Standard Agent Definition and Responsibility Model
+## 9. Standard Agent Definition and Responsibility Model
 
 Every agent should be described using the same structure.
 
@@ -1770,9 +1965,9 @@ This prevents the organization from introducing agents with unclear responsibili
 
 **Human review:** Which outputs or actions require review or approval.
 
-**Success criteria:** How its performance is evaluated — both **outcome** (correct result) and **trajectory** (right tools / order / recovery). See §8.3a.
+**Success criteria:** How its performance is evaluated — both **outcome** (correct result) and **trajectory** (right tools / order / recovery). See §9.3a.
 
-**Impact / outcome (Dimension 9):** The named business or user impact the agent exists to improve — not task completion alone. See Dimension 9 product-equals-impact principle (Shannon).
+**Impact / outcome (Dimension 9):** The named business or user impact the agent exists to improve — not task completion alone. See Dimension 9 product-equals-impact principle.
 
 **Failure handling:** What happens when the agent cannot complete its task. Prefer an explicit error-recovery table (failure → fix); “try again” alone does not count.
 
@@ -1784,7 +1979,7 @@ This prevents the organization from introducing agents with unclear responsibili
 
 **Stable spec (intent):** Goal, required / forbidden tool actions, success criteria, target agents / models. The spec is the durable contract; regenerate agent instructions when models or harnesses change. Do not treat a prompt file as the source of truth.
 
-**Skill package (on disk):** Optional packaging of the workflow as a skill directory: `SKILL.md` (name, description, body) plus optional scripts and reference files. Progressive load: name + description always (~decision tokens); body when the skill runs; scripts / refs only when a step needs them. See §8.3a.
+**Skill package (on disk):** Optional packaging of the workflow as a skill directory: `SKILL.md` (name, description, body) plus optional scripts and reference files. Progressive load: name + description always (~decision tokens); body when the skill runs; scripts / refs only when a step needs them. See §9.3a.
 
 ### 8.2 Agent responsibility principles
 
@@ -1830,11 +2025,11 @@ Promote only after eval + peer review (proportional to blast radius):
 | **Core** | Recommended across teams; platform review | Trajectory + outcome evals pass; monitoring live |
 | **Always-on** | Default for everyone on first run | Highest quality / cost / safety bar; small curated set |
 
-Limited deploy (§8.3 step 9) ≈ Domain. Expand autonomy (§8.3 step 12) ≈ move toward Core / Always-on only when justified. Retire when a better model or workflow makes it unnecessary.
+Limited deploy (§9.3 step 9) ≈ Domain. Expand autonomy (§9.3 step 12) ≈ move toward Core / Always-on only when justified. Retire when a better model or workflow makes it unnecessary.
 
 ### 8.3a Skill packaging, graduation, and eval shape (enterprise pattern)
 
-Source pattern: Uber Engineering — agent skills marketplace / eval practice (2026). Adapted to Usersnap scale: adopt packaging and eval discipline; do **not** assume a 5,000-skill marketplace or a custom multi-agent CLI is required.
+Source pattern: Uber Engineering — agent skills marketplace / eval practice (2026). Adapted to typical product-engineering scale: adopt packaging and eval discipline; do **not** assume a 5,000-skill marketplace or a custom multi-agent CLI is required.
 
 **Why it belongs here**
 
@@ -1845,7 +2040,7 @@ Dimensions 5–6 already treat workflows and specialized agents as first-class. 
 - One skill = one workflow (runbook, team process, or expert task).
 - On disk: directory with `SKILL.md` + optional scripts / references.
 - Progressive loading keeps thousands of descriptions cheap: always load name + description; load body when selected; load scripts / refs on demand.
-- Keep a **stable spec** separate from generated instructions (§8.1). When the model or agent harness changes, recompile `SKILL.md` from the spec — do not rewrite intent ad hoc in chat.
+- Keep a **stable spec** separate from generated instructions (§9.1). When the model or agent harness changes, recompile `SKILL.md` from the spec — do not rewrite intent ad hoc in chat.
 
 **Skill quality bar (minimum)**
 
@@ -1865,23 +2060,23 @@ Aim for a practical suite, not theatre:
 | ~80% | Real prompts | Graded on **trajectory** (right skills / tools / order / recovery) |
 | ~15% | Author-judged | Nuance and domain judgment the suite cannot fully encode |
 
-A 70–90% pass rate on non-deterministic runs is often more useful than a brittle 100%. Prefer imperfect early signal over slow, heavy measurement loops — same honesty bar as §10.6 thumbs signals.
+A 70–90% pass rate on non-deterministic runs is often more useful than a brittle 100%. Prefer imperfect early signal over slow, heavy measurement loops — same honesty bar as §11.6 thumbs signals.
 
 **Telemetry (proportional)**
 
-Record skill / agent identity, version, whether user or agent selected it, cost, latency, and errors. Prefer hooks that avoid shipping raw prompt text or file contents unless a higher-risk path requires it. Feed SBI-N logs (§8.4) and usage stats back to the skill owner.
+Record skill / agent identity, version, whether user or agent selected it, cost, latency, and errors. Prefer hooks that avoid shipping raw prompt text or file contents unless a higher-risk path requires it. Feed SBI-N logs (§9.4) and usage stats back to the skill owner.
 
-**Usersnap fit**
+**Framework fit**
 
-- Product / delivery contracts still start from a **User Spec** (done bar, clock, eval) in the Agentic SDLC — see [[interviews/second interview/agentic-sdlc-usersnap]].
+- Product / delivery contracts still start from a **User Spec** (done bar, clock, eval) in the Agentic SDLC — see Part III §7.
 - Skills implement slices of that User Spec; they do not replace it.
-- Start with a small Domain set on the Connect → Understand spine; graduate to Core only when eval + cost justify it.
+- Start with a small Domain skill set on the primary product spine; graduate to Core only when eval + cost justify it.
 
-Section 8 practices are split into two pure clusters: **agent operations** (§8.4–§8.8) and **product discovery** (§8.9–§8.10). Discovery methods remain in Part IV so agent-enabled teams can apply them; Dimension 9C owns the dual-track framing and points here. Skill packaging / graduation (§8.3a) sits with agent operations.
+Section 9 practices are split into two pure clusters: **agent operations** (§9.4–§9.8) and **product discovery** (§9.9–§9.10). Discovery methods remain in Part IV so agent-enabled teams can apply them; Dimension 9C owns the dual-track framing and points here. Skill packaging / graduation (§9.3a) sits with agent operations.
 
 ---
 
-#### Agent operations practices (§8.4–§8.8)
+#### Agent operations practices (§9.4–§9.8)
 
 How agents are instructed, bounded, verified, packaged, and differentiated technically.
 
@@ -1932,7 +2127,7 @@ Agents do not change this rule. Do not move an entire process into the AI layer.
 - Prefer deterministic orchestration for routing, triage, approvals, and integrations with a known correct answer.
 - Place agents only where non-deterministic intelligence is required.
 - Reject agent proposals that replace rules engines or workflow tools without a named generation or interpretation need.
-- Keep human-owned boundaries and SBI-N logging (§8.4) for the intelligence slots that remain.
+- Keep human-owned boundaries and SBI-N logging (§9.4) for the intelligence slots that remain.
 
 ### 8.6 Sample ten to twenty before trusting AI summaries (Pawel Huryn)
 
@@ -1947,7 +2142,7 @@ Do not fully delegate discovery to AI — listen → summarize → ideate → ex
 3. Then scale AI over a larger set (for example ~200) only when the AI summary and your manual sample **match**.
 4. Keep AI as support for summarization and ideation after human sense-making, not as the discoverer.
 
-**Shannon / ICP rule**
+**ICP rule**
 
 Before trusting volume summaries, ask: are these the right people talking? Pawel agrees: if you never look at the raw comments, you miss anonymous users and off-ICP sources. Evidence needs source and identity context, not topics alone.
 
@@ -1955,7 +2150,7 @@ Before trusting volume summaries, ask: are these the right people talking? Pawel
 
 - Require a human sample gate before agent-generated taxonomies, sentiment, opportunity lists, or experiment backlogs are treated as decision-grade.
 - Reject pipelines that hand AI full listen→ideate authority without sampling and ICP/source checks.
-- Pair with §8.5: intelligence slots still need human verification before scale.
+- Pair with §9.5: intelligence slots still need human verification before scale.
 
 ### 8.7 Package AI as jobs, not tech (Ravi Mehta)
 
@@ -1967,13 +2162,11 @@ Package capabilities as **jobs**, not as “AI.” Users care about the problem 
 
 **Example (Descript):** Magical model work under the hood is named as user jobs — **fix eye contact**, **studio sound** — not as AI features.
 
-**Shannon / turn-it-off rule**
+**Turn-it-off rule**
 
 Bells-and-whistles AI that is not core to the problem can create new user pain. When users ask to turn AI off, treat that as an MVP red flag: the capability was not packaged as a valued job, or non-AI would have been better.
 
-**Shannon / AI with and without**
-
-> “Now we've got to go in and figure out how our product can work with it and without it.” — Shannon
+**AI with and without**
 
 Design so core workflows remain usable if AI is disabled, refused, or failing. Optional AI surface area is a feature of product quality, not a failure of ambition.
 
@@ -1985,13 +2178,11 @@ Design so core workflows remain usable if AI is disabled, refused, or failing. O
 - Ensure non-AI paths exist for critical user and engineering flows (with-and-without).
 - Cross-link Dimension 9 (problem-first / dual-track) and Part I §2.2: 10x speed without the right job is not strategic success.
 
-### 8.8 Deepen the product, don't recreate the model (Shannon + Ravi Mehta)
+### 8.8 Deepen the product, don't recreate the model (Ravi Mehta)
 
-Source: Shannon; Ravi Mehta. Cross-link: Dimension 9 deepen-the-product principle.
+Source: Ravi Mehta. Cross-link: Dimension 9 deepen-the-product principle.
 
-> “…take your product to the next level. Don't just try to recreate a model.” — Shannon
-
-Agent and AI strategy win condition: **off-the-shelf models** + **unique customer/domain data** + **unique product functionality** (agents using the product like a super-user). Do not invent a Usersnap foundation model to “win AI.” Do not ship shallow chat plug-ins without deep product integration.
+Agent and AI strategy win condition: **off-the-shelf models** + **unique customer/domain data** + **unique product functionality** (agents using the product like a super-user). Do not invent a proprietary foundation model to “win AI.” Do not ship shallow chat plug-ins without deep product integration.
 
 **Operating rules for agent design**
 
@@ -2001,7 +2192,7 @@ Agent and AI strategy win condition: **off-the-shelf models** + **unique custome
 
 ---
 
-#### Product discovery practices (§8.9–§8.10)
+#### Product discovery practices (§9.9–§9.10)
 
 How teams learn what to build before and while agents ship. Owned thematically by **Dimension 9C (Discovery and dual-track)**; kept here so agent-enabled delivery can apply the methods without mixing them into agent-ops specs.
 
@@ -2021,23 +2212,23 @@ First ship is rarely the home run — usually the **third to fifth** iteration. 
 
 ### 8.10 Solution-as-discovery (Ant Murphy)
 
-Source: Ant Murphy — Dual Track (Discovery + Delivery). Also: the solution can be as big a discovery tool as the discovery phase — do not fear building to learn. Cross-link: Dimension 9 dual-track principle (9C) · §8.9.
+Source: Ant Murphy — Dual Track (Discovery + Delivery). Also: the solution can be as big a discovery tool as the discovery phase — do not fear building to learn. Cross-link: Dimension 9 dual-track principle (9C) · §9.9.
 
 Problem and solution are **intertwined**. Doing V1 is a way to learn: going deep on a solution can show your opportunity ranking was wrong. There is nothing wrong with learning more about the problem via the solution — avoid a false clean cut of “problem done, then solution.”
 
-**Shannon:** Shipping and doing can teach more than research alone in some cases; build when learning requires it, then refine (V2/V3) under dual track.
+**Practice:** Shipping and doing can teach more than research alone in some cases; build when learning requires it, then refine (V2/V3) under dual track.
 
 **Operating rules for agent-enabled discovery**
 
 - Allow agent-assisted V1s that are explicitly labeled learning vehicles, with review and kill criteria.
 - Feed what shipping reveals back into opportunity ranking, prompts, and agent scope — do not treat the first agent output as final truth.
-- Pair with §8.7 (jobs not tech) and §10.8 (usage audits): solution-as-discovery still requires evidence that the job mattered.
+- Pair with §9.7 (jobs not tech) and §11.8 (usage audits): solution-as-discovery still requires evidence that the job mattered.
 
 ---
 
 # PART V — INCIDENT AND CRISIS MANAGEMENT
 
-## 9. Human–AI Hybrid Incident Management
+## 10. Human–AI Hybrid Incident Management
 
 This is a critical part of the framework.
 
@@ -2083,7 +2274,7 @@ A practical starting model:
 | SEV 3 — Medium | Limited functionality or localized service disruption. | Normal engineering incident process with clear ownership. |
 | SEV 4 — Low | Minor issue with limited impact and an available workaround. | Track and resolve through normal engineering work. |
 
-The actual severity definitions should be calibrated to Usersnap's services and customer commitments.
+The actual severity definitions should be calibrated to the organization’s services and customer commitments.
 
 ### 9.3 Human responsibilities during incidents
 
@@ -2240,7 +2431,7 @@ The purpose is to improve systems and processes rather than assign blame.
 
 # PART VI — AI ECONOMICS AND PRODUCTIVITY
 
-## 10. Measuring the AI Productivity Transformation
+## 11. Measuring the AI Productivity Transformation
 
 The organization needs to understand whether AI actually improves engineering effectiveness.
 
@@ -2355,9 +2546,7 @@ Capture a lightweight thumbs-up or thumbs-down (or equivalent one-question pulse
 
 These product value signals complement engineering measures (delivery, quality, AI effectiveness). They do not replace them.
 
-### 10.7 Weekly market-plus-user pulse (Shannon)
-
-Source: Shannon (Usersnap CEO).
+### 10.7 Weekly market-plus-user pulse
 
 Vibe coding makes copying or shipping without grounding easier than ever. That raises disruption risk unless market and user awareness become a **reflex**.
 
@@ -2369,12 +2558,12 @@ Every week:
 2. Talk to **users** about what is going on with them.
 3. Ask two questions: Are their needs changing with the market? What is the market doing?
 
-Shannon notes that those two things take a lot of her time as a product leader. Do not expand this into ceremony — keep it a short, recurring pulse that informs prioritization and competitive anti-copy (Dimension 9).
+Do not expand this into ceremony — keep it a short, recurring pulse that informs prioritization and competitive anti-copy (Dimension 9).
 
 **How this fits measurement**
 
-- Weekly counterpart to thumbs (§10.6): thumbs sense value at the moment of use; this pulse senses whether the problem space and market are shifting.
-- Complements feature usage audits (§10.8): usage truth on what shipped; weekly pulse on whether to keep shipping in that direction.
+- Weekly counterpart to thumbs (§11.6): thumbs sense value at the moment of use; this pulse senses whether the problem space and market are shifting.
+- Complements feature usage audits (§11.8): usage truth on what shipped; weekly pulse on whether to keep shipping in that direction.
 - Pairs with David Pereira’s “never a better shadow”: awareness of the market without panic-copying features.
 
 ### 10.8 Feature usage audits (David Pereira)
@@ -2391,19 +2580,19 @@ Leaders reward velocity; more features do not guarantee more value. To break out
 4. Reflect: keep shipping the same way, or change? Run experiments from what the audit shows.
 5. Start small; use the audit as truth-seeking, not as blame.
 
-**Shannon / activation lens**
+**Activation lens**
 
 Activation awareness moves the team from churning features to judging value. Apply the same audit to AI features and agent-shipped surface area before expanding more AI capability.
 
 **How this fits measurement**
 
-- Complements thumbs (§10.6), weekly market-plus-user pulse (§10.7), and AI productivity categories (§10.3): usage truth after ship, not only delivery speed.
-- Ties to Part IV §8.7 (package AI as jobs) and Dimension 9 outcomes: unused AI is not 10x success.
+- Complements thumbs (§11.6), weekly market-plus-user pulse (§11.7), and AI productivity categories (§11.3): usage truth after ship, not only delivery speed.
+- Ties to Part IV §9.7 (package AI as jobs) and Dimension 9 outcomes: unused AI is not 10x success.
 - Revisit at least on a regular cadence when AI shipping speed increases feature volume.
 
 ---
 
-## 11. AI Economics, Token Consumption and Budget Ownership
+## 12. AI Economics, Token Consumption and Budget Ownership
 
 AI introduces a new category of variable engineering expenditure.
 
@@ -2458,7 +2647,7 @@ Potential measures include:
 
 # PART VII — IMPLEMENTATION AND ROADMAP
 
-## 12. Progressive Implementation Strategy
+## 13. Progressive Implementation Strategy
 
 The framework should not be introduced as one large organizational transformation requiring every developer to change their working practices simultaneously.
 
@@ -2594,7 +2783,7 @@ Deliverable: Continuously evolving engineering operating model.
 
 ---
 
-## 13. Implementation Governance Without Excessive Meetings
+## 14. Implementation Governance Without Excessive Meetings
 
 A key implementation principle is that the framework should not create a significant coordination burden.
 
@@ -2646,7 +2835,7 @@ The documentation should be accessible to both humans and relevant AI agents.
 
 # PART VIII — MANAGEMENT AND GOVERNANCE
 
-## 14. Role of the AI Engineering Manager
+## 15. Role of the AI Engineering Manager
 
 The AI Engineering Manager is responsible for developing and maintaining the engineering operating model.
 
@@ -2713,7 +2902,7 @@ The balance may change over time, but the role should retain enough technical in
 
 ---
 
-## 15. Governance and Decision Framework
+## 16. Governance and Decision Framework
 
 Governance should establish boundaries without centralizing every decision.
 
@@ -2755,9 +2944,9 @@ An issue should be escalated when:
 
 # PART IX — EXTERNAL FRAMEWORKS AND INDUSTRY REFERENCES
 
-## 16. Existing Frameworks Relevant to the Usersnap Model
+## 17. Existing Frameworks Relevant to This Framework
 
-The Usersnap framework does not need to invent every management or engineering concept from scratch.
+This framework does not need to invent every management or engineering concept from scratch.
 
 Several established industry frameworks provide useful foundations.
 
@@ -2776,7 +2965,7 @@ Its established delivery metrics include:
 - Change failure rate.
 - Time to restore service.
 
-**Relevance to Usersnap**
+**Relevance to this framework**
 
 Useful for understanding whether AI is improving delivery speed without degrading stability.
 
@@ -2792,7 +2981,7 @@ Its dimensions are:
 - Communication and collaboration.
 - Efficiency and flow.
 
-**Relevance to Usersnap**
+**Relevance to this framework**
 
 Useful because AI productivity cannot be understood solely through code output or task counts.
 
@@ -2810,7 +2999,7 @@ Important concepts include:
 - Postmortems.
 - Reliability engineering.
 
-**Relevance to Usersnap**
+**Relevance to this framework**
 
 Particularly useful for developing incident response, service ownership and recovery capabilities.
 
@@ -2825,7 +3014,7 @@ Important team types include:
 - Enabling teams.
 - Complicated-subsystem teams.
 
-**Relevance to Usersnap**
+**Relevance to this framework**
 
 Useful when defining ownership boundaries and reducing unnecessary coordination between teams.
 
@@ -2840,7 +3029,7 @@ It organizes AI risk management around:
 - Measure.
 - Manage.
 
-**Relevance to Usersnap**
+**Relevance to this framework**
 
 Useful for defining agent governance, AI permissions, risk evaluation and monitoring.
 
@@ -2863,7 +3052,7 @@ An international standard for establishing and improving an AI management system
 
 It addresses organizational governance, policies, responsibilities, controls and continuous improvement.
 
-**Relevance to Usersnap**
+**Relevance to this framework**
 
 Useful as a reference for structured AI governance, even if formal certification is not an immediate objective.
 
@@ -2879,13 +3068,13 @@ Useful as a reference for structured AI governance, even if formal certification
 | NIST Generative AI Profile | Generative AI risk guidance |
 | ISO/IEC 42001 | AI management governance |
 
-The Usersnap framework combines these foundations with an explicit human–AI engineering operating model and a specialized agent strategy.
+This framework combines these foundations with an explicit human–AI engineering operating model and a specialized agent strategy.
 
 ---
 
 # PART X — SUCCESS CRITERIA
 
-## 17. What the Framework Must Ultimately Achieve
+## 18. What the Framework Must Ultimately Achieve
 
 The framework should be evaluated through actual organizational improvements.
 
@@ -2948,6 +3137,10 @@ This glossary is the reference vocabulary for the entire framework. It consolida
 **Adapter:** An implementation that connects an external technology or service to a port in hexagonal architecture.
 
 **Agent:** An AI-powered system that interprets instructions, uses tools and performs delegated tasks toward a defined objective.
+
+**Agentic Software Development Life Cycle (Agentic SDLC):** The delivery element of this framework — classic SDLC phases (requirements → design → build → test → promote → operate) executed with AI agents under human gates, starting from a User Spec. See Part III §7.
+
+**Agentic Workflow Protocol (AWP):** Operating habit inside the Agentic SDLC: specs · skills · checkpoints · release gates · human approval. Agents accelerate; humans decide.
 
 **Agent autonomy:** The degree to which an agent can act independently within its assigned permissions.
 
@@ -3307,6 +3500,8 @@ This glossary is the reference vocabulary for the entire framework. It consolida
 
 **Prompt injection:** An attempt to manipulate an AI system through embedded instructions.
 
+**Promote gate:** Human + automated checkpoint before production: eval, cost, security, and access must pass. Distinct from merge to `main`. See Part III §7.6.
+
 **Production:** The live environment in which customers use the software.
 
 **Production readiness:** The degree to which software is prepared for safe operation in production.
@@ -3453,6 +3648,8 @@ This glossary is the reference vocabulary for the entire framework. It consolida
 
 **Unit testing:** Testing a small, isolated part of a software system.
 
+**User Spec:** The short delivery contract before coding: problem, in/out of scope, done bar, clock, eval checks, owner, and parked items. One User Spec = one PRIMARY. See Part III §7.3.
+
 **User story:** A short description of a desired capability from a user's perspective.
 
 ## V
@@ -3485,7 +3682,7 @@ This glossary is the reference vocabulary for the entire framework. It consolida
 
 # PART XII — FRAMEWORK MAINTENANCE AND EVOLUTION
 
-## 18. Maintaining the Framework
+## 19. Maintaining the Framework
 
 This framework should be treated as a living organizational reference.
 
@@ -3550,7 +3747,7 @@ It requires a combination of:
 - Sustainable AI economics.
 - Continuous organizational learning.
 
-The objective for Usersnap is to build an engineering organization capable of taking advantage of the substantial productivity opportunities offered by AI while maintaining ownership, quality, security and operational reliability.
+The objective is to build an engineering organization capable of taking advantage of the substantial productivity opportunities offered by AI while maintaining ownership, quality, security and operational reliability.
 
 **Humans define direction, exercise judgment and own outcomes. AI amplifies execution, analysis and operational capabilities. The engineering framework connects both into one coherent operating model.**
 
