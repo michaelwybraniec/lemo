@@ -2,7 +2,7 @@
   "meta": {
     "name": "lemo",
     "type": "pro",
-    "generatedAt": "2026-11-27T16:50:03.656Z",
+    "generatedAt": "2026-11-27T16:50:26.757Z",
     "sourcePath": "backlog-lemo/pro"
   },
   "config": {
@@ -56,54 +56,6 @@
   "columns": {
     "unplanned": [],
     "planned": [
-      {
-        "id": "5.0",
-        "title": "Phase 4: Knowledge catalogue and skills discovery",
-        "status": "pending",
-        "column": "planned",
-        "priority": "high",
-        "owner": "Dev Team",
-        "description": "Parent for Speckit `005-catalogue-skills`. Complete when 5.1–5.4 done.\nClarify: curated skills; JSON+optional SQLite; MANIFEST/`002` rebuild; `type`+`manifest_kind`; Workflow deferred.",
-        "descriptionPeek": "Parent for Speckit `005-catalogue-skills`. Complete when 5.1–5.4 done. Clarify:…",
-        "dependencies": [
-          "4.0"
-        ],
-        "dependencyCount": 1,
-        "acceptanceCriteria": [
-          "Subtasks 5.1–5.4 complete",
-          "browse/related + skills discover demonstrable",
-          "inferred labelled; skills curated with framework_refs",
-          "no framework/presentation diffs"
-        ],
-        "notes": "Parent · Phase 4",
-        "risk": "Scope creep into other phases; inventing framework content — refuse both.",
-        "activity": [
-          {
-            "at": "",
-            "message": "2026-11-27 16:13 — Task started (backlog_sync)",
-            "kind": "updated"
-          },
-          {
-            "at": "",
-            "message": "2026-11-27 — Aligned to Speckit tasks refresh (post-clarify plan/tasks)",
-            "kind": "updated"
-          },
-          {
-            "at": "",
-            "message": "2026-11-27 — Task created / prior refine",
-            "kind": "updated"
-          }
-        ],
-        "activityPeek": "2026-11-27 — Task created / prior refine",
-        "lastUpdated": "2026-11-27T16:13:48.532Z",
-        "sourcePath": "backlog-lemo/pro/tasks/planned/task-5.0.md",
-        "timeSpent": {
-          "agentMs": 14054,
-          "humanMs": 0,
-          "combinedMs": 14054,
-          "isActive": false
-        }
-      },
       {
         "id": "6.0",
         "title": "Phase 5: Application capabilities and deliverables",
@@ -578,48 +530,52 @@
     ],
     "inProgress": [
       {
-        "id": "5.4",
-        "title": "Skills docs §4.4 + OQ + verify/handoff",
+        "id": "5.0",
+        "title": "Phase 4: Knowledge catalogue and skills discovery",
         "status": "in_progress",
         "column": "inProgress",
         "priority": "high",
         "owner": "Dev Team",
-        "description": "Speckit T040–T046. `docs/skills-catalogue.md` + §4.4 v1; MCP docs align; OPEN-QUESTIONS 4.x/7.x; SC checklist; RO attest; ADR if needed; handoff to `006`.",
-        "descriptionPeek": "Speckit T040–T046. `docs/skills-catalogue.md` + §4.4 v1; MCP docs align; OPEN-Q…",
+        "description": "Parent for Speckit `005-catalogue-skills`. Complete when 5.1–5.4 done.\nClarify: curated skills; JSON+optional SQLite; MANIFEST/`002` rebuild; `type`+`manifest_kind`; Workflow deferred.",
+        "descriptionPeek": "Parent for Speckit `005-catalogue-skills`. Complete when 5.1–5.4 done. Clarify:…",
         "dependencies": [
-          "5.3"
+          "4.0"
         ],
         "dependencyCount": 1,
         "acceptanceCriteria": [
-          "skills-catalogue.md published with §4.4 v1",
-          "OPEN-QUESTIONS 4.x/7.x updated",
-          "SC-001–SC-005 evidenced",
-          "no framework/presentation diffs",
-          "handoff to 006; feature.json advance when Phase 4 closed"
+          "Subtasks 5.1–5.4 complete",
+          "browse/related + skills discover demonstrable",
+          "inferred labelled; skills curated with framework_refs",
+          "no framework/presentation diffs"
         ],
-        "notes": "Subtask · US3 + polish",
+        "notes": "Parent · Phase 4",
         "risk": "Scope creep into other phases; inventing framework content — refuse both.",
         "activity": [
           {
-            "at": "2026-11-27T16:50:03.850Z",
-            "message": "Updated — Skills docs §4.4 + OQ + verify/handoff",
+            "at": "2026-11-27T16:50:26.937Z",
+            "message": "Updated — Phase 4: Knowledge catalogue and skills discovery",
             "kind": "updated",
-            "taskId": "5.4",
-            "title": "Skills docs §4.4 + OQ + verify/handoff"
+            "taskId": "5.0",
+            "title": "Phase 4: Knowledge catalogue and skills discovery"
           },
           {
             "at": "",
-            "message": "2026-11-27 17:55 — Docs §4.4 + ADR-0004 + OQ/SC/handoff to 006; feature.json → 006",
+            "message": "2026-11-27 17:56 — Phase 4 parent complete; children 5.1–5.4 shipped (9ed4121, dbeecfb, 12736f9, 72141ab)",
             "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 16:47 — 5.3 committed 12736f9; start docs §4.4 + OQ + handoff T040–T046",
+            "message": "2026-11-27 16:50 — 5.4 committed 72141ab; start Phase 4 parent rollup 5.0",
             "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T040–T046)",
+            "message": "2026-11-27 16:13 — Task started (backlog_sync)",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (post-clarify plan/tasks)",
             "kind": "updated"
           },
           {
@@ -628,13 +584,13 @@
             "kind": "updated"
           }
         ],
-        "activityPeek": "Updated — Skills docs §4.4 + OQ + verify/handoff",
-        "lastUpdated": "2026-11-27T16:50:03.325Z",
-        "sourcePath": "backlog-lemo/pro/tasks/planned/task-5.4.md",
+        "activityPeek": "Updated — Phase 4: Knowledge catalogue and skills discovery",
+        "lastUpdated": "2026-11-27T16:50:26.530Z",
+        "sourcePath": "backlog-lemo/pro/tasks/planned/task-5.0.md",
         "timeSpent": {
-          "agentMs": 0,
-          "humanMs": 128118,
-          "combinedMs": 128118,
+          "agentMs": 24942,
+          "humanMs": 0,
+          "combinedMs": 24942,
           "isActive": true
         }
       }
@@ -2278,58 +2234,69 @@
           "combinedMs": 146297,
           "isActive": false
         }
+      },
+      {
+        "id": "5.4",
+        "title": "Skills docs §4.4 + OQ + verify/handoff",
+        "status": "completed",
+        "column": "completed",
+        "priority": "high",
+        "owner": "Dev Team",
+        "description": "Speckit T040–T046. `docs/skills-catalogue.md` + §4.4 v1; MCP docs align; OPEN-QUESTIONS 4.x/7.x; SC checklist; RO attest; ADR if needed; handoff to `006`.",
+        "descriptionPeek": "Speckit T040–T046. `docs/skills-catalogue.md` + §4.4 v1; MCP docs align; OPEN-Q…",
+        "dependencies": [
+          "5.3"
+        ],
+        "dependencyCount": 1,
+        "acceptanceCriteria": [
+          "skills-catalogue.md published with §4.4 v1",
+          "OPEN-QUESTIONS 4.x/7.x updated",
+          "SC-001–SC-005 evidenced",
+          "no framework/presentation diffs",
+          "handoff to 006; feature.json advance when Phase 4 closed"
+        ],
+        "notes": "Subtask · US3 + polish",
+        "risk": "Scope creep into other phases; inventing framework content — refuse both.",
+        "activity": [
+          {
+            "at": "",
+            "message": "2026-11-27 16:50 — Status reset — task 5.0 started",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 17:55 — Docs §4.4 + ADR-0004 + OQ/SC/handoff to 006; feature.json → 006",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 16:47 — 5.3 committed 12736f9; start docs §4.4 + OQ + handoff T040–T046",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T040–T046)",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 — Task created / prior refine",
+            "kind": "updated"
+          }
+        ],
+        "activityPeek": "2026-11-27 — Task created / prior refine",
+        "lastUpdated": "2026-11-27T16:50:15.897Z",
+        "sourcePath": "backlog-lemo/pro/tasks/completed/task-5.4.md",
+        "timeSpent": {
+          "agentMs": 0,
+          "humanMs": 140315,
+          "combinedMs": 140315,
+          "isActive": false
+        }
       }
     ]
   },
   "tasks": {
-    "5.0": {
-      "id": "5.0",
-      "title": "Phase 4: Knowledge catalogue and skills discovery",
-      "status": "pending",
-      "column": "planned",
-      "priority": "high",
-      "owner": "Dev Team",
-      "description": "Parent for Speckit `005-catalogue-skills`. Complete when 5.1–5.4 done.\nClarify: curated skills; JSON+optional SQLite; MANIFEST/`002` rebuild; `type`+`manifest_kind`; Workflow deferred.",
-      "descriptionPeek": "Parent for Speckit `005-catalogue-skills`. Complete when 5.1–5.4 done. Clarify:…",
-      "dependencies": [
-        "4.0"
-      ],
-      "dependencyCount": 1,
-      "acceptanceCriteria": [
-        "Subtasks 5.1–5.4 complete",
-        "browse/related + skills discover demonstrable",
-        "inferred labelled; skills curated with framework_refs",
-        "no framework/presentation diffs"
-      ],
-      "notes": "Parent · Phase 4",
-      "risk": "Scope creep into other phases; inventing framework content — refuse both.",
-      "activity": [
-        {
-          "at": "",
-          "message": "2026-11-27 16:13 — Task started (backlog_sync)",
-          "kind": "updated"
-        },
-        {
-          "at": "",
-          "message": "2026-11-27 — Aligned to Speckit tasks refresh (post-clarify plan/tasks)",
-          "kind": "updated"
-        },
-        {
-          "at": "",
-          "message": "2026-11-27 — Task created / prior refine",
-          "kind": "updated"
-        }
-      ],
-      "activityPeek": "2026-11-27 — Task created / prior refine",
-      "lastUpdated": "2026-11-27T16:13:48.532Z",
-      "sourcePath": "backlog-lemo/pro/tasks/planned/task-5.0.md",
-      "timeSpent": {
-        "agentMs": 14054,
-        "humanMs": 0,
-        "combinedMs": 14054,
-        "isActive": false
-      }
-    },
     "6.0": {
       "id": "6.0",
       "title": "Phase 5: Application capabilities and deliverables",
@@ -2801,49 +2768,53 @@
         "isActive": false
       }
     },
-    "5.4": {
-      "id": "5.4",
-      "title": "Skills docs §4.4 + OQ + verify/handoff",
+    "5.0": {
+      "id": "5.0",
+      "title": "Phase 4: Knowledge catalogue and skills discovery",
       "status": "in_progress",
       "column": "inProgress",
       "priority": "high",
       "owner": "Dev Team",
-      "description": "Speckit T040–T046. `docs/skills-catalogue.md` + §4.4 v1; MCP docs align; OPEN-QUESTIONS 4.x/7.x; SC checklist; RO attest; ADR if needed; handoff to `006`.",
-      "descriptionPeek": "Speckit T040–T046. `docs/skills-catalogue.md` + §4.4 v1; MCP docs align; OPEN-Q…",
+      "description": "Parent for Speckit `005-catalogue-skills`. Complete when 5.1–5.4 done.\nClarify: curated skills; JSON+optional SQLite; MANIFEST/`002` rebuild; `type`+`manifest_kind`; Workflow deferred.",
+      "descriptionPeek": "Parent for Speckit `005-catalogue-skills`. Complete when 5.1–5.4 done. Clarify:…",
       "dependencies": [
-        "5.3"
+        "4.0"
       ],
       "dependencyCount": 1,
       "acceptanceCriteria": [
-        "skills-catalogue.md published with §4.4 v1",
-        "OPEN-QUESTIONS 4.x/7.x updated",
-        "SC-001–SC-005 evidenced",
-        "no framework/presentation diffs",
-        "handoff to 006; feature.json advance when Phase 4 closed"
+        "Subtasks 5.1–5.4 complete",
+        "browse/related + skills discover demonstrable",
+        "inferred labelled; skills curated with framework_refs",
+        "no framework/presentation diffs"
       ],
-      "notes": "Subtask · US3 + polish",
+      "notes": "Parent · Phase 4",
       "risk": "Scope creep into other phases; inventing framework content — refuse both.",
       "activity": [
         {
-          "at": "2026-11-27T16:50:03.850Z",
-          "message": "Updated — Skills docs §4.4 + OQ + verify/handoff",
+          "at": "2026-11-27T16:50:26.937Z",
+          "message": "Updated — Phase 4: Knowledge catalogue and skills discovery",
           "kind": "updated",
-          "taskId": "5.4",
-          "title": "Skills docs §4.4 + OQ + verify/handoff"
+          "taskId": "5.0",
+          "title": "Phase 4: Knowledge catalogue and skills discovery"
         },
         {
           "at": "",
-          "message": "2026-11-27 17:55 — Docs §4.4 + ADR-0004 + OQ/SC/handoff to 006; feature.json → 006",
+          "message": "2026-11-27 17:56 — Phase 4 parent complete; children 5.1–5.4 shipped (9ed4121, dbeecfb, 12736f9, 72141ab)",
           "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 16:47 — 5.3 committed 12736f9; start docs §4.4 + OQ + handoff T040–T046",
+          "message": "2026-11-27 16:50 — 5.4 committed 72141ab; start Phase 4 parent rollup 5.0",
           "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T040–T046)",
+          "message": "2026-11-27 16:13 — Task started (backlog_sync)",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (post-clarify plan/tasks)",
           "kind": "updated"
         },
         {
@@ -2852,13 +2823,13 @@
           "kind": "updated"
         }
       ],
-      "activityPeek": "Updated — Skills docs §4.4 + OQ + verify/handoff",
-      "lastUpdated": "2026-11-27T16:50:03.325Z",
-      "sourcePath": "backlog-lemo/pro/tasks/planned/task-5.4.md",
+      "activityPeek": "Updated — Phase 4: Knowledge catalogue and skills discovery",
+      "lastUpdated": "2026-11-27T16:50:26.530Z",
+      "sourcePath": "backlog-lemo/pro/tasks/planned/task-5.0.md",
       "timeSpent": {
-        "agentMs": 0,
-        "humanMs": 128118,
-        "combinedMs": 128118,
+        "agentMs": 24942,
+        "humanMs": 0,
+        "combinedMs": 24942,
         "isActive": true
       }
     },
@@ -4500,9 +4471,104 @@
         "combinedMs": 146297,
         "isActive": false
       }
+    },
+    "5.4": {
+      "id": "5.4",
+      "title": "Skills docs §4.4 + OQ + verify/handoff",
+      "status": "completed",
+      "column": "completed",
+      "priority": "high",
+      "owner": "Dev Team",
+      "description": "Speckit T040–T046. `docs/skills-catalogue.md` + §4.4 v1; MCP docs align; OPEN-QUESTIONS 4.x/7.x; SC checklist; RO attest; ADR if needed; handoff to `006`.",
+      "descriptionPeek": "Speckit T040–T046. `docs/skills-catalogue.md` + §4.4 v1; MCP docs align; OPEN-Q…",
+      "dependencies": [
+        "5.3"
+      ],
+      "dependencyCount": 1,
+      "acceptanceCriteria": [
+        "skills-catalogue.md published with §4.4 v1",
+        "OPEN-QUESTIONS 4.x/7.x updated",
+        "SC-001–SC-005 evidenced",
+        "no framework/presentation diffs",
+        "handoff to 006; feature.json advance when Phase 4 closed"
+      ],
+      "notes": "Subtask · US3 + polish",
+      "risk": "Scope creep into other phases; inventing framework content — refuse both.",
+      "activity": [
+        {
+          "at": "",
+          "message": "2026-11-27 16:50 — Status reset — task 5.0 started",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 17:55 — Docs §4.4 + ADR-0004 + OQ/SC/handoff to 006; feature.json → 006",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 16:47 — 5.3 committed 12736f9; start docs §4.4 + OQ + handoff T040–T046",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T040–T046)",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 — Task created / prior refine",
+          "kind": "updated"
+        }
+      ],
+      "activityPeek": "2026-11-27 — Task created / prior refine",
+      "lastUpdated": "2026-11-27T16:50:15.897Z",
+      "sourcePath": "backlog-lemo/pro/tasks/completed/task-5.4.md",
+      "timeSpent": {
+        "agentMs": 0,
+        "humanMs": 140315,
+        "combinedMs": 140315,
+        "isActive": false
+      }
     }
   },
   "recentEvents": [
+    {
+      "at": "2026-11-27T16:50:26.937Z",
+      "taskId": "5.0",
+      "path": "task-5.0.md",
+      "type": "updated",
+      "kind": "updated",
+      "title": "Phase 4: Knowledge catalogue and skills discovery",
+      "message": "Updated — Phase 4: Knowledge catalogue and skills discovery"
+    },
+    {
+      "at": "2026-11-27T16:50:16.258Z",
+      "taskId": "5.4",
+      "path": "task-5.4.md",
+      "type": "updated",
+      "kind": "updated",
+      "title": "Skills docs §4.4 + OQ + verify/handoff",
+      "message": "Updated — Skills docs §4.4 + OQ + verify/handoff"
+    },
+    {
+      "at": "2026-11-27T16:50:16.049Z",
+      "taskId": "5.0",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "Phase 4: Knowledge catalogue and skills discovery",
+      "message": "Moved to In Progress · Status → In Progress — Phase 4: Knowledge catalogue and skills discovery"
+    },
+    {
+      "at": "2026-11-27T16:50:16.049Z",
+      "taskId": "5.4",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "Skills docs §4.4 + OQ + verify/handoff",
+      "message": "Moved to Completed · Status → Completed — Skills docs §4.4 + OQ + verify/handoff"
+    },
     {
       "at": "2026-11-27T16:50:03.850Z",
       "taskId": "5.4",
@@ -5365,50 +5431,13 @@
       "kind": "updated",
       "title": "MCP generate/validate + refuse unsupported + no framework writes",
       "message": "Updated — MCP generate/validate + refuse unsupported + no framework writes"
-    },
-    {
-      "at": "2026-11-27T12:42:34.036Z",
-      "taskId": "4.3",
-      "path": "task-4.3.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Capability catalogue stub + no-MCP lint + OQ",
-      "message": "Updated — Capability catalogue stub + no-MCP lint + OQ"
-    },
-    {
-      "at": "2026-11-27T12:42:32.494Z",
-      "taskId": "4.3",
-      "path": "task-4.3.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Capability catalogue stub + no-MCP lint + OQ",
-      "message": "Updated — Capability catalogue stub + no-MCP lint + OQ"
-    },
-    {
-      "at": "2026-11-27T12:42:21.991Z",
-      "taskId": "7.3",
-      "path": "task-7.3.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Security defaults + diagnostics + local-mod update flow",
-      "message": "Updated — Security defaults + diagnostics + local-mod update flow"
-    },
-    {
-      "at": "2026-11-27T12:09:15.324Z",
-      "taskId": "7.4",
-      "path": "task-7.4.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Eval suite expand + MCP catalogue + OS matrix + 15.6",
-      "message": "Updated — Eval suite expand + MCP catalogue + OS matrix + 15.6"
     }
   ],
   "boardHealth": {
     "inProgressIds": [
-      "5.4"
+      "5.0"
     ],
     "pendingPlannedIds": [
-      "5.0",
       "6.0",
       "6.1",
       "6.2",
@@ -5451,19 +5480,20 @@
       "4.4",
       "5.1",
       "5.2",
-      "5.3"
+      "5.3",
+      "5.4"
     ],
     "warnings": []
   },
   "_warnings": [],
   "timeDashboard": {
-    "agentMs": 12902575,
-    "humanMs": 353882,
-    "combinedMs": 13256457,
-    "updatedAt": "2026-11-27T16:50:03.852Z",
+    "agentMs": 12913463,
+    "humanMs": 366079,
+    "combinedMs": 13279542,
+    "updatedAt": "2026-11-27T16:50:26.938Z",
     "taskCount": 22,
     "activeTaskIds": [
-      "5.4"
+      "5.0"
     ]
   },
   "appRun": {
@@ -5476,9 +5506,9 @@
     "oneLiner": "npm install && npm run dev"
   },
   "boardProgress": {
-    "completed": 30,
+    "completed": 31,
     "total": 43,
-    "remaining": 13,
-    "percent": 70
+    "remaining": 12,
+    "percent": 72
   }
 }

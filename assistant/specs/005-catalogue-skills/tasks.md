@@ -20,7 +20,7 @@
 | T020–T024 | **5.2** | done |
 | T030–T034 | **5.3** | done |
 | T040–T046 | **5.4** | done |
-| Parent rollup | **5.0** | when children done |
+| Parent rollup | **5.0** | done |
 
 Detailed split:
 - **5.1** ← T004–T008, T010–T013 (deps, dirs, models/ports/JSON adapter, rebuild concepts+relationships)
