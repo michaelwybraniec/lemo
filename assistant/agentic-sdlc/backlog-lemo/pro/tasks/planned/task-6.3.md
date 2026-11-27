@@ -1,6 +1,6 @@
 # Task ID: 6.3
 # Title: MCP generate/validate/capability_list + registry
-# Status: [ ] Pending
+# Status: [~] In Progress
 # Priority: high
 # Owner: Dev Team
 # Estimated Effort: 3h
@@ -10,7 +10,7 @@
 Speckit T030–T035. MCP `capability_list`, `generate_deliverable`, `validate_deliverable`; extend TOOL_REGISTRY / catalogue_match; export path guard; stdio/handler tests. Enforce 9.12 (no external PM) and durable outputs (10.7).
 
 ## Dependencies
-- [ ] Task ID: 6.2
+- [x] Task ID: 6.2
 
 ## Testing Instructions
 tools/list includes new tools; refuse unknown; catalogue_match green; smoke calls capability_list
@@ -22,16 +22,16 @@ tools/list includes new tools; refuse unknown; catalogue_match green; smoke call
 Scope creep into other phases; inventing framework content — refuse both.
 
 ## Acceptance Criteria
-- [ ] three MCP tools wired (single generate with type arg)
-- [ ] unsupported → structured refuse
-- [ ] registry ≡ IMPLEMENTED_TOOLS
-- [ ] exports only under assistant/outputs (or configured non-framework dir)
+- [x] three MCP tools wired (single generate with type arg)
+- [x] unsupported → structured refuse
+- [x] registry ≡ IMPLEMENTED_TOOLS
+- [x] exports only under assistant/outputs (or configured non-framework dir)
 
 ## Definition of Done
-- [ ] All acceptance criteria above are met
-- [ ] Testing Instructions verification done
+- [x] All acceptance criteria above are met
+- [x] Testing Instructions verification done
 - [ ] Changes committed with AWP commit standard referencing task 6.3
-- [ ] Speckit T030–T035 ticked when done
+- [x] Speckit T030–T035 ticked when done
 
 ## Measurable Outcomes
 - **Verification Criteria**: Named artifacts/behaviours in acceptance criteria are demonstrable
@@ -48,6 +48,8 @@ Subtask · US1+US2 MCP · clarify: generate_deliverable(type)
 ## Sub-tasks
 
 ## Activity
+- 2026-11-27 18:15 — MCP tools + registry + tests green; Speckit T030–T035 ticked
+- 2026-11-27 17:15 — 6.2 committed c78dad5; start MCP generate/validate/capability_list T030–T035
 - 2026-11-27 — Aligned to Speckit tasks refresh (T030–T035)
 - 2026-11-27 — Task created / prior refine
 

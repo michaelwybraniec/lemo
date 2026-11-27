@@ -29,6 +29,9 @@ IMPLEMENTED_TOOLS = (
     "catalogue_browse",
     "catalogue_get_related",
     "skills_discover",
+    "capability_list",
+    "generate_deliverable",
+    "validate_deliverable",
 )
 
 

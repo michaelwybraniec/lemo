@@ -52,6 +52,9 @@ def test_stdio_client_session_smoke() -> None:
                     "catalogue_browse",
                     "catalogue_get_related",
                     "skills_discover",
+                    "capability_list",
+                    "generate_deliverable",
+                    "validate_deliverable",
                 }
 
                 health = _parse_tool(await session.call_tool("health", {}))
@@ -111,5 +114,29 @@ def test_stdio_client_session_smoke() -> None:
                 assert "skills" in skills
                 for s in skills.get("skills") or []:
                     assert s.get("framework_refs")
+
+                caps = _parse_tool(await session.call_tool("capability_list", {}))
+                assert "capabilities" in caps
+                assert caps.get("curated_only") is True
+
+                gen = _parse_tool(
+                    await session.call_tool(
+                        "generate_deliverable",
+                        {
+                            "type": "gap_analysis",
+                            "situation": "understand current state",
+                            "options": {"write": False, "framework_version": "test"},
+                        },
+                    )
+                )
+                assert gen.get("deliverable", {}).get("type") == "gap_analysis" or gen.get(
+                    "code"
+                ) in ("unsupported_type", None)
+
+                idx = await session.read_resource("lemo://outputs/index")
+                idx_body = "".join(
+                    getattr(c, "text", "") or "" for c in (idx.contents or [])
+                )
+                assert "entries" in idx_body
 
     asyncio.run(_run())

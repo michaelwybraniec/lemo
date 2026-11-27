@@ -30,6 +30,8 @@ def build_handlers(app: LemoApp | None = None) -> McpToolHandlers:
         explain=app.explain,
         catalogue=app.catalogue,
         skills=app.skills,
+        capabilities=app.capabilities,
+        deliverables=app.deliverables,
     )
 
 
@@ -39,10 +41,11 @@ def create_server(handlers: McpToolHandlers | None = None) -> MCPServer:
         name="lemo",
         instructions=(
             "Lemo framework assistant. Use health, search_framework, explain_topic, "
-            "catalogue_browse, catalogue_get_related, and skills_discover. "
-            "Do not invent framework content or skills."
+            "catalogue_browse, catalogue_get_related, skills_discover, capability_list, "
+            "generate_deliverable, and validate_deliverable. "
+            "Do not invent framework content, skills, or unsupported capabilities."
         ),
-        version="0.3.0",
+        version="0.4.0",
     )
 
     _by_name = {t.name: t for t in TOOL_REGISTRY}
@@ -96,6 +99,34 @@ def create_server(handlers: McpToolHandlers | None = None) -> MCPServer:
     def skills_discover(situation: str, top_k: int = 5) -> dict[str, Any]:
         return handlers.skills_discover(situation, top_k=top_k)
 
+    @server.tool(
+        name="capability_list",
+        description=_by_name["capability_list"].description,
+    )
+    def capability_list() -> dict[str, Any]:
+        return handlers.capability_list()
+
+    @server.tool(
+        name="generate_deliverable",
+        description=_by_name["generate_deliverable"].description,
+    )
+    def generate_deliverable(
+        type: str,
+        situation: str,
+        options: dict[str, Any] | None = None,
+    ) -> dict[str, Any]:
+        return handlers.generate_deliverable(type, situation, options)
+
+    @server.tool(
+        name="validate_deliverable",
+        description=_by_name["validate_deliverable"].description,
+    )
+    def validate_deliverable(
+        path: str | None = None,
+        json_obj: dict[str, Any] | None = None,
+    ) -> dict[str, Any]:
+        return handlers.validate_deliverable(path=path, json_obj=json_obj)
+
     @server.resource("lemo://health")
     def resource_health() -> str:
         return json.dumps(handlers.health_tool(), indent=2)
@@ -107,6 +138,10 @@ def create_server(handlers: McpToolHandlers | None = None) -> MCPServer:
     @server.resource("lemo://catalogue/{concept_id}")
     def resource_catalogue_concept(concept_id: str) -> str:
         return json.dumps(handlers.catalogue_get(concept_id), indent=2)
+
+    @server.resource("lemo://outputs/index")
+    def resource_outputs_index() -> str:
+        return json.dumps(handlers.outputs_index(), indent=2)
 
     @server.prompt(name="situation_to_scope")
     def situation_to_scope(situation: str) -> str:

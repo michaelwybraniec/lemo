@@ -99,12 +99,12 @@ Clarify locks (2026-11-27): GapAnalysis E2E only; curated `matrix.json`; `genera
 **Independent Test**: tools/list includes new tools; unsupported → structured refuse; catalogue_match green  
 **AWP**: **6.3**
 
-- [ ] T030 [US1] MCP tool `capability_list` in `assistant/src/lemo/adapters/mcp_stdio/`
-- [ ] T031 [US2] MCP tools `generate_deliverable` + `validate_deliverable` (single generate tool with `type` arg — clarify)
-- [ ] T032 Extend `TOOL_REGISTRY` / `IMPLEMENTED_TOOLS` + `docs/mcp-capability-catalogue.md` so CI+health `catalogue_match` passes
-- [ ] T033 [P] Tests: MCP handler invoke refuse/generate paths in `assistant/tests/mcp/test_deliverable_tools.py`
-- [ ] T034 [P] Extend `tests/mcp/test_stdio_smoke.py` to call `capability_list` / `generate_deliverable` (or validate) when index/matrix present
-- [ ] T035 Confirm exports never write into `framework/` / `presentation/` (guard + test)
+- [x] T030 [US1] MCP tool `capability_list` in `assistant/src/lemo/adapters/mcp_stdio/`
+- [x] T031 [US2] MCP tools `generate_deliverable` + `validate_deliverable` (single generate tool with `type` arg — clarify)
+- [x] T032 Extend `TOOL_REGISTRY` / `IMPLEMENTED_TOOLS` + `docs/mcp-capability-catalogue.md` so CI+health `catalogue_match` passes
+- [x] T033 [P] Tests: MCP handler invoke refuse/generate paths in `assistant/tests/mcp/test_deliverable_tools.py`
+- [x] T034 [P] Extend `tests/mcp/test_stdio_smoke.py` to call `capability_list` / `generate_deliverable` (or validate) when index/matrix present
+- [x] T035 Confirm exports never write into `framework/` / `presentation/` (guard + test)
 
 **Checkpoint**: FR-P5-006 tools live; 9.12 no external PM write-back
 

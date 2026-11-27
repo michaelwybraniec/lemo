@@ -78,6 +78,9 @@ class RetrievalService:
                 break
         return hits
 
+    def close(self) -> None:
+        self.store.close()
+
     def _match_filters(self, row, filters: dict) -> bool:
         prefix = filters.get("path_prefix")
         if prefix:

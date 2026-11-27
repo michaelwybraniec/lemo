@@ -36,6 +36,18 @@ TOOL_REGISTRY: tuple[ToolSpec, ...] = (
         "skills_discover",
         "Rank curated skills for a situation (framework_refs required; never fabricate).",
     ),
+    ToolSpec(
+        "capability_list",
+        "List enabled capabilities from curated matrix (never auto-enable).",
+    ),
+    ToolSpec(
+        "generate_deliverable",
+        "Generate deliverable by type (v1: gap_analysis only); refuse unsupported.",
+    ),
+    ToolSpec(
+        "validate_deliverable",
+        "Validate deliverable JSON/path against schema (+ grounding notes).",
+    ),
 )
 
 

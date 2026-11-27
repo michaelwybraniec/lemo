@@ -5,7 +5,10 @@ from __future__ import annotations
 from typing import Any
 
 from lemo.adapters.mcp_stdio.catalogue import registry_names
+from lemo.adapters.outputs_fs.store import OutputsFsStore
+from lemo.application.capabilities.service import CapabilityService
 from lemo.application.catalogue.service import CatalogueService
+from lemo.application.deliverables.service import DeliverableService
 from lemo.application.explain import ExplainService
 from lemo.application.health import HealthService
 from lemo.application.retrieval.search import RetrievalService
@@ -13,7 +16,7 @@ from lemo.application.skills.service import SkillsService
 
 
 class McpToolHandlers:
-    """Inbound adapters for health / search / explain / catalogue / skills tools."""
+    """Inbound adapters for health / search / explain / catalogue / skills / deliverables."""
 
     def __init__(
         self,
@@ -23,12 +26,19 @@ class McpToolHandlers:
         explain: ExplainService,
         catalogue: CatalogueService | None = None,
         skills: SkillsService | None = None,
+        capabilities: CapabilityService | None = None,
+        deliverables: DeliverableService | None = None,
     ) -> None:
         self.health = health
         self.retrieval = retrieval
         self.explain = explain
         self.catalogue = catalogue or CatalogueService()
         self.skills = skills or SkillsService(retrieval=retrieval)
+        self.capabilities = capabilities or CapabilityService()
+        self.deliverables = deliverables or DeliverableService(
+            capabilities=self.capabilities,
+            retrieval=retrieval,
+        )
 
     def tool_names(self) -> tuple[str, ...]:
         return tuple(sorted(registry_names()))
@@ -122,3 +132,33 @@ class McpToolHandlers:
             "count": len(skills),
             "curated_only": True,
         }
+
+    def capability_list(self) -> dict[str, Any]:
+        caps = self.capabilities.list_enabled()
+        return {
+            "capabilities": [c.to_dict() for c in caps],
+            "count": len(caps),
+            "curated_only": True,
+        }
+
+    def generate_deliverable(
+        self,
+        type: str,
+        situation: str,
+        options: dict[str, Any] | None = None,
+    ) -> dict[str, Any]:
+        return self.deliverables.generate(
+            type=type, situation=situation, options=options
+        )
+
+    def validate_deliverable(
+        self,
+        path: str | None = None,
+        json_obj: dict[str, Any] | None = None,
+    ) -> dict[str, Any]:
+        return self.deliverables.validate(path=path, json_obj=json_obj).to_dict()
+
+    def outputs_index(self) -> dict[str, Any]:
+        store = getattr(self.deliverables, "outputs", None) or OutputsFsStore()
+        entries = store.load_index()
+        return {"entries": [e.to_dict() for e in entries], "count": len(entries)}

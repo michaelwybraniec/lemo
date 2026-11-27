@@ -24,6 +24,9 @@ inference. Local LLM is not required for v1 (OQ 15.6).
 | `catalogue_browse` | Browse rebuilt CatalogueConcept entries |
 | `catalogue_get_related` | Related concepts with provenance labelling |
 | `skills_discover` | Rank curated skills for a situation (never fabricates) |
+| `capability_list` | Enabled capabilities from curated matrix |
+| `generate_deliverable` | Generate by type (v1: `gap_analysis` only) |
+| `validate_deliverable` | Schema validate (+ grounding notes) |
 
 ## Resources
 
@@ -32,6 +35,7 @@ inference. Local LLM is not required for v1 (OQ 15.6).
 | `lemo://health` | HealthReport JSON |
 | `lemo://docs/capability-catalogue` | Markdown from live registry |
 | `lemo://catalogue/{concept_id}` | CatalogueConcept JSON (or not_found) |
+| `lemo://outputs/index` | Append-only exports INDEX |
 
 ## Prompts
 
@@ -84,7 +88,7 @@ Automated CI smoke: `tests/mcp/test_stdio_smoke.py` (MCP Python SDK `ClientSessi
 | Protocol | `2025-11-25` |
 | Server | `lemo` `0.3.0` |
 | Date | 2026-11-27 |
-| `tools/list` (SDK smoke) | `health`, `search_framework`, `explain_topic`, `catalogue_browse`, `catalogue_get_related`, `skills_discover` |
+| `tools/list` (SDK smoke) | `health`, `search_framework`, `explain_topic`, `catalogue_browse`, `catalogue_get_related`, `skills_discover`, `capability_list`, `generate_deliverable`, `validate_deliverable` |
 | `tools/list` (Inspector CLI, earlier) | `health`, `search_framework`, `explain_topic` (pre-005; re-run for full list) |
 | `health` (Inspector CLI) | `status=degraded` (empty default index); `cloud_disclosure` present; `catalogue_ok=true`; `code=degraded` |
 | `explain_topic` abstain (Inspector CLI) | `status=abstain`, `code=abstain` |
