@@ -20,8 +20,8 @@
 | T007 | **2.2** | done |
 | T008 | **2.3** | done |
 | T009 | **2.4** | done |
-| T010, T011 | **2.5** | in progress |
-| T012, T013, T014 | **2.6** | pending |
+| T010, T011 | **2.5** | done |
+| T012, T013, T014 | **2.6** | in progress |
 | T015, T016, T017, T018, T019 | **2.7** | pending |
 | Parent rollup | **2.0** | when children done |
 

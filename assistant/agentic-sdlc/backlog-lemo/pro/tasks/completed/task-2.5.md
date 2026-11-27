@@ -1,6 +1,6 @@
 # Task ID: 2.5
 # Title: Mixed classification + catalogue/ID strategy
-# Status: [~] In Progress
+# Status: [x] Completed
 # Priority: high
 # Owner: Dev Team
 # Estimated Effort: 2h
@@ -48,6 +48,8 @@ Subtask · 002-framework-inspection T010, T011
 ## Sub-tasks
 
 ## Activity
+- 2026-11-27 14:32 — 2026-11-27 — awp next: T010–T011 closed; start T012–T014 attestation/handoffs
+- 2026-11-27 14:32 — Status reset — task 2.6 started
 - 2026-11-27 — awp next: verified §5 mixed + §6 hybrid ID (T010–T011)
 - 2026-11-27 14:32 — 2026-11-27 — awp next: T009 implicit §4 closed; start T010–T011 mixed + hybrid ID
 - 2026-11-27 — Task created / prior refine
