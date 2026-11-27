@@ -1,0 +1,873 @@
+[
+  {
+    "id": "overview",
+    "type": "overview",
+    "label": "Overview",
+    "source_path": "overview/README.md",
+    "manifest_kind": "overview",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": null
+    }
+  },
+  {
+    "id": "when-to-reach",
+    "type": "practice",
+    "label": "When to Reach for This",
+    "source_path": "overview/when-to-reach.md",
+    "manifest_kind": "section",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": "overview"
+    }
+  },
+  {
+    "id": "at-a-glance",
+    "type": "practice",
+    "label": "The Framework at a Glance",
+    "source_path": "overview/at-a-glance.md",
+    "manifest_kind": "section",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": "overview"
+    }
+  },
+  {
+    "id": "framework-map",
+    "type": "practice",
+    "label": "Framework map and visual maps",
+    "source_path": "overview/framework-map.md",
+    "manifest_kind": "section",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": "overview"
+    }
+  },
+  {
+    "id": "maturity-scorecard",
+    "type": "practice",
+    "label": "Maturity scorecard (Dimensions 0\u20134)",
+    "source_path": "overview/maturity-scorecard.md",
+    "manifest_kind": "section",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": "overview"
+    }
+  },
+  {
+    "id": "role-paths",
+    "type": "practice",
+    "label": "Role-based paths (30 / 60 / 90)",
+    "source_path": "overview/role-paths.md",
+    "manifest_kind": "section",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": "overview"
+    }
+  },
+  {
+    "id": "part-01",
+    "type": "domain",
+    "label": "PART I \u2014 STRATEGIC FOUNDATION",
+    "source_path": "part-01-strategic-foundation/README.md",
+    "manifest_kind": "part",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": null
+    }
+  },
+  {
+    "id": "sec-01",
+    "type": "practice",
+    "label": "1. Executive Summary",
+    "source_path": "part-01-strategic-foundation/01-executive-summary.md",
+    "manifest_kind": "section",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": "part-01"
+    }
+  },
+  {
+    "id": "sec-02",
+    "type": "practice",
+    "label": "2. Strategic Vision: Transition to AI-Native Engineering",
+    "source_path": "part-01-strategic-foundation/02-strategic-vision.md",
+    "manifest_kind": "section",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": "part-01"
+    }
+  },
+  {
+    "id": "sec-03",
+    "type": "practice",
+    "label": "3. Foundational Operating Principles",
+    "source_path": "part-01-strategic-foundation/03-foundational-principles.md",
+    "manifest_kind": "section",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": "part-01"
+    }
+  },
+  {
+    "id": "part-02",
+    "type": "domain",
+    "label": "PART II \u2014 ORGANIZATIONAL AND MANAGEMENT FRAMEWORK",
+    "source_path": "part-02-organizational-and-management/README.md",
+    "manifest_kind": "part",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": null
+    }
+  },
+  {
+    "id": "sec-04",
+    "type": "practice",
+    "label": "4. The Twelve Framework Dimensions",
+    "source_path": "part-02-organizational-and-management/04-twelve-dimensions.md",
+    "manifest_kind": "section",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": "part-02"
+    }
+  },
+  {
+    "id": "dim-01",
+    "type": "domain",
+    "label": "DIMENSION 1 \u2014 People, Growth and Performance",
+    "source_path": "part-02-organizational-and-management/dimensions/01-people-growth-performance.md",
+    "manifest_kind": "dimension",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": "sec-04"
+    }
+  },
+  {
+    "id": "dim-02",
+    "type": "domain",
+    "label": "DIMENSION 2 \u2014 Roles, Responsibilities and Collaboration",
+    "source_path": "part-02-organizational-and-management/dimensions/02-roles-responsibilities.md",
+    "manifest_kind": "dimension",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": "sec-04"
+    }
+  },
+  {
+    "id": "dim-03",
+    "type": "domain",
+    "label": "DIMENSION 3 \u2014 Change Management and Organizational Evolution",
+    "source_path": "part-02-organizational-and-management/dimensions/03-change-management.md",
+    "manifest_kind": "dimension",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": "sec-04"
+    }
+  },
+  {
+    "id": "dim-04",
+    "type": "domain",
+    "label": "DIMENSION 4 \u2014 AI Enablement and Adoption",
+    "source_path": "part-02-organizational-and-management/dimensions/04-ai-enablement.md",
+    "manifest_kind": "dimension",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": "sec-04"
+    }
+  },
+  {
+    "id": "dim-05",
+    "type": "domain",
+    "label": "DIMENSION 5 \u2014 Workflow Transformation and Agentic Engineering",
+    "source_path": "part-02-organizational-and-management/dimensions/05-workflow-transformation.md",
+    "manifest_kind": "dimension",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": "sec-04"
+    }
+  },
+  {
+    "id": "dim-06",
+    "type": "domain",
+    "label": "DIMENSION 6 \u2014 Agent Strategy and Governance",
+    "source_path": "part-02-organizational-and-management/dimensions/06-agent-strategy-governance.md",
+    "manifest_kind": "dimension",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": "sec-04"
+    }
+  },
+  {
+    "id": "dim-07",
+    "type": "domain",
+    "label": "DIMENSION 7 \u2014 Architecture and Engineering Platform",
+    "source_path": "part-02-organizational-and-management/dimensions/07-architecture-platform.md",
+    "manifest_kind": "dimension",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": "sec-04"
+    }
+  },
+  {
+    "id": "dim-08",
+    "type": "domain",
+    "label": "DIMENSION 8 \u2014 Engineering Excellence and Delivery",
+    "source_path": "part-02-organizational-and-management/dimensions/08-engineering-excellence.md",
+    "manifest_kind": "dimension",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": "sec-04"
+    }
+  },
+  {
+    "id": "dim-09",
+    "type": "domain",
+    "label": "DIMENSION 9 \u2014 Business Alignment and Strategic Direction",
+    "source_path": "part-02-organizational-and-management/dimensions/09-business-alignment.md",
+    "manifest_kind": "dimension",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": "sec-04"
+    }
+  },
+  {
+    "id": "dim-10",
+    "type": "domain",
+    "label": "DIMENSION 10 \u2014 AI Investment and Cost Management",
+    "source_path": "part-02-organizational-and-management/dimensions/10-ai-investment.md",
+    "manifest_kind": "dimension",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": "sec-04"
+    }
+  },
+  {
+    "id": "dim-11",
+    "type": "domain",
+    "label": "DIMENSION 11 \u2014 Security, Privacy and Responsible AI",
+    "source_path": "part-02-organizational-and-management/dimensions/11-security-privacy.md",
+    "manifest_kind": "dimension",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": "sec-04"
+    }
+  },
+  {
+    "id": "dim-12",
+    "type": "domain",
+    "label": "DIMENSION 12 \u2014 Technical Operations and Service Ownership",
+    "source_path": "part-02-organizational-and-management/dimensions/12-technical-operations.md",
+    "manifest_kind": "dimension",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": "sec-04"
+    }
+  },
+  {
+    "id": "part-03",
+    "type": "domain",
+    "label": "PART III \u2014 ENGINEERING OPERATING MODEL",
+    "source_path": "part-03-engineering-operating-model/README.md",
+    "manifest_kind": "part",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": null
+    }
+  },
+  {
+    "id": "sec-05",
+    "type": "practice",
+    "label": "5. Technical Alignment and Coding Framework",
+    "source_path": "part-03-engineering-operating-model/05-technical-alignment.md",
+    "manifest_kind": "section",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": "part-03"
+    }
+  },
+  {
+    "id": "sec-06",
+    "type": "practice",
+    "label": "6. Human\u2013AI Collaboration Model",
+    "source_path": "part-03-engineering-operating-model/06-human-ai-collaboration.md",
+    "manifest_kind": "section",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": "part-03"
+    }
+  },
+  {
+    "id": "sec-07",
+    "type": "practice",
+    "label": "7. Agentic Software Development Life Cycle",
+    "source_path": "part-03-engineering-operating-model/07-agentic-sdlc.md",
+    "manifest_kind": "section",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": "part-03"
+    }
+  },
+  {
+    "id": "part-04",
+    "type": "domain",
+    "label": "PART IV \u2014 AI AGENT STRATEGY",
+    "source_path": "part-04-ai-agent-strategy/README.md",
+    "manifest_kind": "part",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": null
+    }
+  },
+  {
+    "id": "sec-08",
+    "type": "practice",
+    "label": "8. Agent Strategy and Organizational Structure",
+    "source_path": "part-04-ai-agent-strategy/08-agent-strategy-structure.md",
+    "manifest_kind": "section",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": "part-04"
+    }
+  },
+  {
+    "id": "sec-09",
+    "type": "practice",
+    "label": "9. Standard Agent Definition and Responsibility Model",
+    "source_path": "part-04-ai-agent-strategy/09-standard-agent-definition.md",
+    "manifest_kind": "section",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": "part-04"
+    }
+  },
+  {
+    "id": "part-05",
+    "type": "domain",
+    "label": "PART V \u2014 INCIDENT AND CRISIS MANAGEMENT",
+    "source_path": "part-05-incident-and-crisis/README.md",
+    "manifest_kind": "part",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": null
+    }
+  },
+  {
+    "id": "sec-10",
+    "type": "practice",
+    "label": "10. Human\u2013AI Hybrid Incident Management",
+    "source_path": "part-05-incident-and-crisis/10-hybrid-incident-management.md",
+    "manifest_kind": "section",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": "part-05"
+    }
+  },
+  {
+    "id": "part-06",
+    "type": "domain",
+    "label": "PART VI \u2014 AI ECONOMICS AND PRODUCTIVITY",
+    "source_path": "part-06-ai-economics-and-productivity/README.md",
+    "manifest_kind": "part",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": null
+    }
+  },
+  {
+    "id": "sec-11",
+    "type": "practice",
+    "label": "11. Measuring the AI Productivity Transformation",
+    "source_path": "part-06-ai-economics-and-productivity/11-measuring-productivity.md",
+    "manifest_kind": "section",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": "part-06"
+    }
+  },
+  {
+    "id": "sec-12",
+    "type": "practice",
+    "label": "12. AI Economics, Token Consumption and Budget Ownership",
+    "source_path": "part-06-ai-economics-and-productivity/12-ai-economics-tokens.md",
+    "manifest_kind": "section",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": "part-06"
+    }
+  },
+  {
+    "id": "part-07",
+    "type": "domain",
+    "label": "PART VII \u2014 IMPLEMENTATION AND ROADMAP",
+    "source_path": "part-07-implementation-and-roadmap/README.md",
+    "manifest_kind": "part",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": null
+    }
+  },
+  {
+    "id": "sec-13",
+    "type": "practice",
+    "label": "13. Progressive Implementation Strategy",
+    "source_path": "part-07-implementation-and-roadmap/13-progressive-implementation.md",
+    "manifest_kind": "section",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": "part-07"
+    }
+  },
+  {
+    "id": "phase-01",
+    "type": "process",
+    "label": "Phase 1 \u2014 Understand the current state",
+    "source_path": "part-07-implementation-and-roadmap/phases/01-understand-current-state.md",
+    "manifest_kind": "phase",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": "sec-13"
+    }
+  },
+  {
+    "id": "phase-02",
+    "type": "process",
+    "label": "Phase 2 \u2014 Establish strategic alignment",
+    "source_path": "part-07-implementation-and-roadmap/phases/02-establish-strategic-alignment.md",
+    "manifest_kind": "phase",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": "sec-13"
+    }
+  },
+  {
+    "id": "phase-03",
+    "type": "process",
+    "label": "Phase 3 \u2014 Define engineering standards",
+    "source_path": "part-07-implementation-and-roadmap/phases/03-define-engineering-standards.md",
+    "manifest_kind": "phase",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": "sec-13"
+    }
+  },
+  {
+    "id": "phase-04",
+    "type": "process",
+    "label": "Phase 4 \u2014 Establish agent strategy",
+    "source_path": "part-07-implementation-and-roadmap/phases/04-establish-agent-strategy.md",
+    "manifest_kind": "phase",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": "sec-13"
+    }
+  },
+  {
+    "id": "phase-05",
+    "type": "process",
+    "label": "Phase 5 \u2014 Introduce operational readiness",
+    "source_path": "part-07-implementation-and-roadmap/phases/05-introduce-operational-readiness.md",
+    "manifest_kind": "phase",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": "sec-13"
+    }
+  },
+  {
+    "id": "phase-06",
+    "type": "process",
+    "label": "Phase 6 \u2014 Measure and improve",
+    "source_path": "part-07-implementation-and-roadmap/phases/06-measure-and-improve.md",
+    "manifest_kind": "phase",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": "sec-13"
+    }
+  },
+  {
+    "id": "phase-07",
+    "type": "process",
+    "label": "Phase 7 \u2014 Continuous evolution",
+    "source_path": "part-07-implementation-and-roadmap/phases/07-continuous-evolution.md",
+    "manifest_kind": "phase",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": "sec-13"
+    }
+  },
+  {
+    "id": "sec-14",
+    "type": "practice",
+    "label": "14. Implementation Governance Without Excessive Meetings",
+    "source_path": "part-07-implementation-and-roadmap/14-implementation-governance.md",
+    "manifest_kind": "section",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": "part-07"
+    }
+  },
+  {
+    "id": "part-08",
+    "type": "domain",
+    "label": "PART VIII \u2014 MANAGEMENT AND GOVERNANCE",
+    "source_path": "part-08-management-and-governance/README.md",
+    "manifest_kind": "part",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": null
+    }
+  },
+  {
+    "id": "sec-15",
+    "type": "practice",
+    "label": "15. Role of the AI Engineering Manager",
+    "source_path": "part-08-management-and-governance/15-ai-engineering-manager.md",
+    "manifest_kind": "section",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": "part-08"
+    }
+  },
+  {
+    "id": "sec-16",
+    "type": "practice",
+    "label": "16. Governance and Decision Framework",
+    "source_path": "part-08-management-and-governance/16-governance-decision-framework.md",
+    "manifest_kind": "section",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": "part-08"
+    }
+  },
+  {
+    "id": "part-09",
+    "type": "domain",
+    "label": "PART IX \u2014 EXTERNAL FRAMEWORKS AND INDUSTRY REFERENCES",
+    "source_path": "part-09-external-frameworks/README.md",
+    "manifest_kind": "part",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": null
+    }
+  },
+  {
+    "id": "foundations-credits",
+    "type": "practice",
+    "label": "Foundations, design elements and credits",
+    "source_path": "part-09-external-frameworks/foundations-and-credits.md",
+    "manifest_kind": "section",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": "part-09"
+    }
+  },
+  {
+    "id": "sec-17",
+    "type": "practice",
+    "label": "17. Existing Frameworks Relevant to This Framework",
+    "source_path": "part-09-external-frameworks/17-existing-frameworks.md",
+    "manifest_kind": "section",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": "part-09"
+    }
+  },
+  {
+    "id": "part-10",
+    "type": "domain",
+    "label": "PART X \u2014 SUCCESS CRITERIA",
+    "source_path": "part-10-success-criteria/README.md",
+    "manifest_kind": "part",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": null
+    }
+  },
+  {
+    "id": "sec-18",
+    "type": "practice",
+    "label": "18. What the Framework Must Ultimately Achieve",
+    "source_path": "part-10-success-criteria/18-what-framework-must-achieve.md",
+    "manifest_kind": "section",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": "part-10"
+    }
+  },
+  {
+    "id": "part-11",
+    "type": "domain",
+    "label": "PART XI \u2014 COMPLETE GLOSSARY AND DEFINITIONS",
+    "source_path": "part-11-glossary/README.md",
+    "manifest_kind": "part",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": null
+    }
+  },
+  {
+    "id": "part-12",
+    "type": "domain",
+    "label": "PART XII \u2014 FRAMEWORK MAINTENANCE AND EVOLUTION",
+    "source_path": "part-12-maintenance/README.md",
+    "manifest_kind": "part",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": null
+    }
+  },
+  {
+    "id": "sec-19",
+    "type": "practice",
+    "label": "19. Maintaining the Framework",
+    "source_path": "part-12-maintenance/19-maintaining-the-framework.md",
+    "manifest_kind": "section",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": "part-12"
+    }
+  },
+  {
+    "id": "final",
+    "type": "practice",
+    "label": "FINAL STRATEGIC STATEMENT",
+    "source_path": "final-strategic-statement.md",
+    "manifest_kind": "section",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": null
+    }
+  },
+  {
+    "id": "templates",
+    "type": "practice",
+    "label": "Working pack \u2014 templates",
+    "source_path": "templates/README.md",
+    "manifest_kind": "section",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": null
+    }
+  },
+  {
+    "id": "tpl-user-spec",
+    "type": "practice",
+    "label": "Template: User Spec",
+    "source_path": "templates/user-spec.md",
+    "manifest_kind": "section",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": "templates"
+    }
+  },
+  {
+    "id": "tpl-agent-definition",
+    "type": "practice",
+    "label": "Template: Agent definition",
+    "source_path": "templates/agent-definition.md",
+    "manifest_kind": "section",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": "templates"
+    }
+  },
+  {
+    "id": "tpl-adr",
+    "type": "practice",
+    "label": "Template: Architecture Decision Record",
+    "source_path": "templates/architecture-decision-record.md",
+    "manifest_kind": "section",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": "templates"
+    }
+  },
+  {
+    "id": "tpl-current-state",
+    "type": "practice",
+    "label": "Template: Current-state assessment",
+    "source_path": "templates/current-state-assessment.md",
+    "manifest_kind": "section",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": "templates"
+    }
+  },
+  {
+    "id": "tpl-promote-gate",
+    "type": "practice",
+    "label": "Template: Promote gate checklist",
+    "source_path": "templates/promote-gate-checklist.md",
+    "manifest_kind": "section",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": "templates"
+    }
+  },
+  {
+    "id": "tpl-postmortem",
+    "type": "practice",
+    "label": "Template: Blameless postmortem",
+    "source_path": "templates/blameless-postmortem.md",
+    "manifest_kind": "section",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": "templates"
+    }
+  },
+  {
+    "id": "examples",
+    "type": "practice",
+    "label": "Examples",
+    "source_path": "examples/README.md",
+    "manifest_kind": "section",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": null
+    }
+  },
+  {
+    "id": "worked-example",
+    "type": "practice",
+    "label": "Worked example \u2014 one change through Agentic SDLC",
+    "source_path": "examples/one-change-through-agentic-sdlc.md",
+    "manifest_kind": "section",
+    "heading": null,
+    "passage_excerpt": null,
+    "framework_version": "2.1",
+    "metadata": {
+      "parent": "examples"
+    }
+  }
+]

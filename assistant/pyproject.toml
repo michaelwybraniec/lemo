@@ -16,6 +16,7 @@ mcp = ["mcp>=1.0"]
 
 [project.scripts]
 lemo-rag = "lemo.cli.rag:main"
+lemo-catalogue = "lemo.cli.catalogue:main"
 lemo = "lemo.main:create_app"
 lemo-mcp = "lemo.adapters.mcp_stdio.server:main"
 

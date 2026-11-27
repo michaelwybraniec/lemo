@@ -2,7 +2,7 @@
   "meta": {
     "name": "lemo",
     "type": "pro",
-    "generatedAt": "2026-11-27T15:53:01.283Z",
+    "generatedAt": "2026-11-27T16:14:31.309Z",
     "sourcePath": "backlog-lemo/pro"
   },
   "config": {
@@ -63,8 +63,8 @@
         "column": "planned",
         "priority": "high",
         "owner": "Dev Team",
-        "description": "Parent for Speckit `005-catalogue-skills`. Complete when 5.1–5.4 done. Blocked on 002 findings for content.",
-        "descriptionPeek": "Parent for Speckit `005-catalogue-skills`. Complete when 5.1–5.4 done. Blocked …",
+        "description": "Parent for Speckit `005-catalogue-skills`. Complete when 5.1–5.4 done.\nClarify: curated skills; JSON+optional SQLite; MANIFEST/`002` rebuild; `type`+`manifest_kind`; Workflow deferred.",
+        "descriptionPeek": "Parent for Speckit `005-catalogue-skills`. Complete when 5.1–5.4 done. Clarify:…",
         "dependencies": [
           "4.0"
         ],
@@ -72,7 +72,7 @@
         "acceptanceCriteria": [
           "Subtasks 5.1–5.4 complete",
           "browse/related + skills discover demonstrable",
-          "inferred labelled",
+          "inferred labelled; skills curated with framework_refs",
           "no framework/presentation diffs"
         ],
         "notes": "Parent · Phase 4",
@@ -80,101 +80,65 @@
         "activity": [
           {
             "at": "",
-            "message": "2026-11-27 — Task created / prior refine",
+            "message": "2026-11-27 16:13 — Task started (backlog_sync)",
             "kind": "updated"
           },
           {
             "at": "",
-            "message": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md",
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (post-clarify plan/tasks)",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 — Task created / prior refine",
             "kind": "updated"
           }
         ],
-        "activityPeek": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md",
-        "lastUpdated": "2026-11-27T12:54:07.144Z",
+        "activityPeek": "2026-11-27 — Task created / prior refine",
+        "lastUpdated": "2026-11-27T16:13:48.532Z",
         "sourcePath": "backlog-lemo/pro/tasks/planned/task-5.0.md",
         "timeSpent": {
-          "agentMs": 0,
+          "agentMs": 14054,
           "humanMs": 0,
-          "combinedMs": 0,
-          "isActive": false
-        }
-      },
-      {
-        "id": "5.1",
-        "title": "Catalogue entries from inspection + MANIFEST",
-        "status": "pending",
-        "column": "planned",
-        "priority": "high",
-        "owner": "Dev Team",
-        "description": "T004, T005, T010, T015. Build CatalogueConcept records from 002 report + MANIFEST + retrieval metadata.",
-        "descriptionPeek": "T004, T005, T010, T015. Build CatalogueConcept records from 002 report + MANIFE…",
-        "dependencies": [
-          "4.0"
-        ],
-        "dependencyCount": 1,
-        "acceptanceCriteria": [
-          "Catalogue entries seeded from evidence",
-          "002 findings applied",
-          "rebuildable index"
-        ],
-        "notes": "Subtask · 005-catalogue-skills T004, T005,T010,T015",
-        "risk": "Scope creep into other phases; inventing framework content — refuse both.",
-        "activity": [
-          {
-            "at": "",
-            "message": "2026-11-27 — Task created / prior refine",
-            "kind": "updated"
-          },
-          {
-            "at": "",
-            "message": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md",
-            "kind": "updated"
-          }
-        ],
-        "activityPeek": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md",
-        "lastUpdated": "2026-11-27T12:42:19.211Z",
-        "sourcePath": "backlog-lemo/pro/tasks/planned/task-5.1.md",
-        "timeSpent": {
-          "agentMs": 0,
-          "humanMs": 0,
-          "combinedMs": 0,
+          "combinedMs": 14054,
           "isActive": false
         }
       },
       {
         "id": "5.2",
-        "title": "Browse / get-related with inferred labelling",
+        "title": "Browse / related + MCP catalogue tools",
         "status": "pending",
         "column": "planned",
         "priority": "high",
         "owner": "Dev Team",
-        "description": "T011, T016. CataloguePort.browse/related; inferred provenance labelled in MCP/UI strings.",
-        "descriptionPeek": "T011, T016. CataloguePort.browse/related; inferred provenance labelled in MCP/U…",
+        "description": "Speckit T020–T024. CataloguePort browse/get/related; MCP `catalogue_browse` / `catalogue_get_related` + `lemo://catalogue/{id}`; inferred labelling tests; extend TOOL_REGISTRY / catalogue_match.",
+        "descriptionPeek": "Speckit T020–T024. CataloguePort browse/get/related; MCP `catalogue_browse` / `…",
         "dependencies": [
           "5.1"
         ],
         "dependencyCount": 1,
         "acceptanceCriteria": [
           "browse + related work",
-          "inferred edges labelled",
-          "explicit vs inferred distinguishable"
+          "inferred edges labelled (`provenance` + `label_for_ui`)",
+          "MCP tools + resource live",
+          "capability catalogue / health match includes new tools"
         ],
-        "notes": "Subtask · 005-catalogue-skills T011,T016",
+        "notes": "Subtask · US1 browse · SC-001/SC-002",
         "risk": "Scope creep into other phases; inventing framework content — refuse both.",
         "activity": [
           {
             "at": "",
-            "message": "2026-11-27 — Task created / prior refine",
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T020–T024)",
             "kind": "updated"
           },
           {
             "at": "",
-            "message": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md",
+            "message": "2026-11-27 — Task created / prior refine",
             "kind": "updated"
           }
         ],
-        "activityPeek": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md",
-        "lastUpdated": "2026-11-27T12:04:58.169Z",
+        "activityPeek": "2026-11-27 — Task created / prior refine",
+        "lastUpdated": "2026-11-27T16:13:18.233Z",
         "sourcePath": "backlog-lemo/pro/tasks/planned/task-5.2.md",
         "timeSpent": {
           "agentMs": 0,
@@ -185,38 +149,39 @@
       },
       {
         "id": "5.3",
-        "title": "Skill schema + NL discovery + MCP packaging",
+        "title": "Curated skills + NL discover + MCP",
         "status": "pending",
         "column": "planned",
         "priority": "high",
         "owner": "Dev Team",
-        "description": "T012, T013. SkillEntry schema requires framework_refs; NL discover use case; MCP tools/prompts/resources.",
-        "descriptionPeek": "T012, T013. SkillEntry schema requires framework_refs; NL discover use case; MC…",
+        "description": "Speckit T030–T034. Curated `skills.json` with mandatory `framework_refs`; validate/load/discover (ranks curated only); MCP `skills_discover` + prompt; no Workflow entity (optional `steps` only).",
+        "descriptionPeek": "Speckit T030–T034. Curated `skills.json` with mandatory `framework_refs`; valid…",
         "dependencies": [
           "5.2"
         ],
         "dependencyCount": 1,
         "acceptanceCriteria": [
-          "schema rejects skills without framework_refs",
-          "discover returns ranked skills with refs",
-          "MCP surface documented"
+          "schema/load rejects skills without `framework_refs`",
+          "discover returns ranked curated skills with refs",
+          "MCP `skills_discover` + prompt live",
+          "no first-class Workflow API"
         ],
-        "notes": "Subtask · 005-catalogue-skills T012, T013",
+        "notes": "Subtask · US2 · clarify: curated skills only",
         "risk": "Scope creep into other phases; inventing framework content — refuse both.",
         "activity": [
           {
             "at": "",
-            "message": "2026-11-27 — Task created / prior refine",
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T030–T034)",
             "kind": "updated"
           },
           {
             "at": "",
-            "message": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md",
+            "message": "2026-11-27 — Task created / prior refine",
             "kind": "updated"
           }
         ],
-        "activityPeek": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md",
-        "lastUpdated": "2026-11-27T12:42:19.212Z",
+        "activityPeek": "2026-11-27 — Task created / prior refine",
+        "lastUpdated": "2026-11-27T16:13:24.379Z",
         "sourcePath": "backlog-lemo/pro/tasks/planned/task-5.3.md",
         "timeSpent": {
           "agentMs": 0,
@@ -232,35 +197,35 @@
         "column": "planned",
         "priority": "high",
         "owner": "Dev Team",
-        "description": "T014, T017, T018, T020, T021, T022, T023. docs/skills-catalogue.md; document no maintainer gate v1; OPEN-QUESTIONS 4.x/7.x; SC; handoff 006.",
-        "descriptionPeek": "T014, T017, T018, T020, T021, T022, T023. docs/skills-catalogue.md; document no…",
+        "description": "Speckit T040–T046. `docs/skills-catalogue.md` + §4.4 v1; MCP docs align; OPEN-QUESTIONS 4.x/7.x; SC checklist; RO attest; ADR if needed; handoff to `006`.",
+        "descriptionPeek": "Speckit T040–T046. `docs/skills-catalogue.md` + §4.4 v1; MCP docs align; OPEN-Q…",
         "dependencies": [
           "5.3"
         ],
         "dependencyCount": 1,
         "acceptanceCriteria": [
-          "skills-catalogue.md published",
-          "§4.4 v1 documented",
-          "OPEN-QUESTIONS updated",
-          "SC met",
-          "handoff 006"
+          "skills-catalogue.md published with §4.4 v1",
+          "OPEN-QUESTIONS 4.x/7.x updated",
+          "SC-001–SC-005 evidenced",
+          "no framework/presentation diffs",
+          "handoff to 006; feature.json advance when Phase 4 closed"
         ],
-        "notes": "Subtask · 005-catalogue-skills T014, T017, T018, T020, T021, T022, T023",
+        "notes": "Subtask · US3 + polish",
         "risk": "Scope creep into other phases; inventing framework content — refuse both.",
         "activity": [
           {
             "at": "",
-            "message": "2026-11-27 — Task created / prior refine",
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T040–T046)",
             "kind": "updated"
           },
           {
             "at": "",
-            "message": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md",
+            "message": "2026-11-27 — Task created / prior refine",
             "kind": "updated"
           }
         ],
-        "activityPeek": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md",
-        "lastUpdated": "2026-11-27T12:42:19.212Z",
+        "activityPeek": "2026-11-27 — Task created / prior refine",
+        "lastUpdated": "2026-11-27T16:13:30.083Z",
         "sourcePath": "backlog-lemo/pro/tasks/planned/task-5.4.md",
         "timeSpent": {
           "agentMs": 0,
@@ -741,7 +706,63 @@
         }
       }
     ],
-    "inProgress": [],
+    "inProgress": [
+      {
+        "id": "5.1",
+        "title": "Catalogue scaffold + rebuild concepts/relationships",
+        "status": "in_progress",
+        "column": "inProgress",
+        "priority": "high",
+        "owner": "Dev Team",
+        "description": "Speckit T004–T008, T010–T013. Confirm 002/004; scaffold `lemo` catalogue packages + `data/catalogue/`; models/ports/JSON adapter; rebuild concepts+relationships from MANIFEST/`002` (`type` + `manifest_kind`).",
+        "descriptionPeek": "Speckit T004–T008, T010–T013. Confirm 002/004; scaffold `lemo` catalogue packag…",
+        "dependencies": [
+          "4.0"
+        ],
+        "dependencyCount": 1,
+        "acceptanceCriteria": [
+          "`lemo` catalogue packages + JSON store exist",
+          "Concepts/relationships rebuilt from MANIFEST/`002` only",
+          "`type` + `manifest_kind` populated per mapping",
+          "Rebuild tests green / `seed_blocked` when inspection missing"
+        ],
+        "notes": "Subtask · US1 rebuild · clarify: rebuild not curated concepts",
+        "risk": "Scope creep into other phases; inventing framework content — refuse both.",
+        "activity": [
+          {
+            "at": "2026-11-27T16:14:32.298Z",
+            "message": "Updated — Catalogue scaffold + rebuild concepts/relationships",
+            "kind": "updated",
+            "taskId": "5.1",
+            "title": "Catalogue scaffold + rebuild concepts/relationships"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 16:14 — 2026-11-27 — awp next: start 5.1 scaffold + rebuild T004–T013",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T004–T008, T010–T013)",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 — Task created / prior refine",
+            "kind": "updated"
+          }
+        ],
+        "activityPeek": "Updated — Catalogue scaffold + rebuild concepts/relationships",
+        "lastUpdated": "2026-11-27T16:14:30.774Z",
+        "sourcePath": "backlog-lemo/pro/tasks/planned/task-5.1.md",
+        "timeSpent": {
+          "agentMs": 1166,
+          "humanMs": 0,
+          "combinedMs": 1166,
+          "isActive": true
+        }
+      }
+    ],
     "completed": [
       {
         "id": "1.0",
@@ -1940,13 +1961,6 @@
         "risk": "Scope creep into other phases; inventing framework content — refuse both.",
         "activity": [
           {
-            "at": "2026-11-27T15:53:01.648Z",
-            "message": "Moved to Completed · Status → Completed — Phase 3: Hexagonal core and MCP stdio",
-            "kind": "updated",
-            "taskId": "4.0",
-            "title": "Phase 3: Hexagonal core and MCP stdio"
-          },
-          {
             "at": "",
             "message": "2026-11-27 15:53 — 2026-11-27 — Phase 3 parent complete; children 4.1–4.4 shipped",
             "kind": "updated"
@@ -1967,7 +1981,7 @@
             "kind": "updated"
           }
         ],
-        "activityPeek": "Moved to Completed · Status → Completed — Phase 3: Hexagonal core and MCP stdio",
+        "activityPeek": "2026-11-27 — Task created / prior refine",
         "lastUpdated": "2026-11-27T15:53:01.003Z",
         "sourcePath": "backlog-lemo/pro/tasks/completed/task-4.0.md",
         "timeSpent": {
@@ -2225,8 +2239,8 @@
       "column": "planned",
       "priority": "high",
       "owner": "Dev Team",
-      "description": "Parent for Speckit `005-catalogue-skills`. Complete when 5.1–5.4 done. Blocked on 002 findings for content.",
-      "descriptionPeek": "Parent for Speckit `005-catalogue-skills`. Complete when 5.1–5.4 done. Blocked …",
+      "description": "Parent for Speckit `005-catalogue-skills`. Complete when 5.1–5.4 done.\nClarify: curated skills; JSON+optional SQLite; MANIFEST/`002` rebuild; `type`+`manifest_kind`; Workflow deferred.",
+      "descriptionPeek": "Parent for Speckit `005-catalogue-skills`. Complete when 5.1–5.4 done. Clarify:…",
       "dependencies": [
         "4.0"
       ],
@@ -2234,7 +2248,7 @@
       "acceptanceCriteria": [
         "Subtasks 5.1–5.4 complete",
         "browse/related + skills discover demonstrable",
-        "inferred labelled",
+        "inferred labelled; skills curated with framework_refs",
         "no framework/presentation diffs"
       ],
       "notes": "Parent · Phase 4",
@@ -2242,101 +2256,65 @@
       "activity": [
         {
           "at": "",
-          "message": "2026-11-27 — Task created / prior refine",
+          "message": "2026-11-27 16:13 — Task started (backlog_sync)",
           "kind": "updated"
         },
         {
           "at": "",
-          "message": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md",
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (post-clarify plan/tasks)",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 — Task created / prior refine",
           "kind": "updated"
         }
       ],
-      "activityPeek": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md",
-      "lastUpdated": "2026-11-27T12:54:07.144Z",
+      "activityPeek": "2026-11-27 — Task created / prior refine",
+      "lastUpdated": "2026-11-27T16:13:48.532Z",
       "sourcePath": "backlog-lemo/pro/tasks/planned/task-5.0.md",
       "timeSpent": {
-        "agentMs": 0,
+        "agentMs": 14054,
         "humanMs": 0,
-        "combinedMs": 0,
-        "isActive": false
-      }
-    },
-    "5.1": {
-      "id": "5.1",
-      "title": "Catalogue entries from inspection + MANIFEST",
-      "status": "pending",
-      "column": "planned",
-      "priority": "high",
-      "owner": "Dev Team",
-      "description": "T004, T005, T010, T015. Build CatalogueConcept records from 002 report + MANIFEST + retrieval metadata.",
-      "descriptionPeek": "T004, T005, T010, T015. Build CatalogueConcept records from 002 report + MANIFE…",
-      "dependencies": [
-        "4.0"
-      ],
-      "dependencyCount": 1,
-      "acceptanceCriteria": [
-        "Catalogue entries seeded from evidence",
-        "002 findings applied",
-        "rebuildable index"
-      ],
-      "notes": "Subtask · 005-catalogue-skills T004, T005,T010,T015",
-      "risk": "Scope creep into other phases; inventing framework content — refuse both.",
-      "activity": [
-        {
-          "at": "",
-          "message": "2026-11-27 — Task created / prior refine",
-          "kind": "updated"
-        },
-        {
-          "at": "",
-          "message": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md",
-          "kind": "updated"
-        }
-      ],
-      "activityPeek": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md",
-      "lastUpdated": "2026-11-27T12:42:19.211Z",
-      "sourcePath": "backlog-lemo/pro/tasks/planned/task-5.1.md",
-      "timeSpent": {
-        "agentMs": 0,
-        "humanMs": 0,
-        "combinedMs": 0,
+        "combinedMs": 14054,
         "isActive": false
       }
     },
     "5.2": {
       "id": "5.2",
-      "title": "Browse / get-related with inferred labelling",
+      "title": "Browse / related + MCP catalogue tools",
       "status": "pending",
       "column": "planned",
       "priority": "high",
       "owner": "Dev Team",
-      "description": "T011, T016. CataloguePort.browse/related; inferred provenance labelled in MCP/UI strings.",
-      "descriptionPeek": "T011, T016. CataloguePort.browse/related; inferred provenance labelled in MCP/U…",
+      "description": "Speckit T020–T024. CataloguePort browse/get/related; MCP `catalogue_browse` / `catalogue_get_related` + `lemo://catalogue/{id}`; inferred labelling tests; extend TOOL_REGISTRY / catalogue_match.",
+      "descriptionPeek": "Speckit T020–T024. CataloguePort browse/get/related; MCP `catalogue_browse` / `…",
       "dependencies": [
         "5.1"
       ],
       "dependencyCount": 1,
       "acceptanceCriteria": [
         "browse + related work",
-        "inferred edges labelled",
-        "explicit vs inferred distinguishable"
+        "inferred edges labelled (`provenance` + `label_for_ui`)",
+        "MCP tools + resource live",
+        "capability catalogue / health match includes new tools"
       ],
-      "notes": "Subtask · 005-catalogue-skills T011,T016",
+      "notes": "Subtask · US1 browse · SC-001/SC-002",
       "risk": "Scope creep into other phases; inventing framework content — refuse both.",
       "activity": [
         {
           "at": "",
-          "message": "2026-11-27 — Task created / prior refine",
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T020–T024)",
           "kind": "updated"
         },
         {
           "at": "",
-          "message": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md",
+          "message": "2026-11-27 — Task created / prior refine",
           "kind": "updated"
         }
       ],
-      "activityPeek": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md",
-      "lastUpdated": "2026-11-27T12:04:58.169Z",
+      "activityPeek": "2026-11-27 — Task created / prior refine",
+      "lastUpdated": "2026-11-27T16:13:18.233Z",
       "sourcePath": "backlog-lemo/pro/tasks/planned/task-5.2.md",
       "timeSpent": {
         "agentMs": 0,
@@ -2347,38 +2325,39 @@
     },
     "5.3": {
       "id": "5.3",
-      "title": "Skill schema + NL discovery + MCP packaging",
+      "title": "Curated skills + NL discover + MCP",
       "status": "pending",
       "column": "planned",
       "priority": "high",
       "owner": "Dev Team",
-      "description": "T012, T013. SkillEntry schema requires framework_refs; NL discover use case; MCP tools/prompts/resources.",
-      "descriptionPeek": "T012, T013. SkillEntry schema requires framework_refs; NL discover use case; MC…",
+      "description": "Speckit T030–T034. Curated `skills.json` with mandatory `framework_refs`; validate/load/discover (ranks curated only); MCP `skills_discover` + prompt; no Workflow entity (optional `steps` only).",
+      "descriptionPeek": "Speckit T030–T034. Curated `skills.json` with mandatory `framework_refs`; valid…",
       "dependencies": [
         "5.2"
       ],
       "dependencyCount": 1,
       "acceptanceCriteria": [
-        "schema rejects skills without framework_refs",
-        "discover returns ranked skills with refs",
-        "MCP surface documented"
+        "schema/load rejects skills without `framework_refs`",
+        "discover returns ranked curated skills with refs",
+        "MCP `skills_discover` + prompt live",
+        "no first-class Workflow API"
       ],
-      "notes": "Subtask · 005-catalogue-skills T012, T013",
+      "notes": "Subtask · US2 · clarify: curated skills only",
       "risk": "Scope creep into other phases; inventing framework content — refuse both.",
       "activity": [
         {
           "at": "",
-          "message": "2026-11-27 — Task created / prior refine",
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T030–T034)",
           "kind": "updated"
         },
         {
           "at": "",
-          "message": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md",
+          "message": "2026-11-27 — Task created / prior refine",
           "kind": "updated"
         }
       ],
-      "activityPeek": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md",
-      "lastUpdated": "2026-11-27T12:42:19.212Z",
+      "activityPeek": "2026-11-27 — Task created / prior refine",
+      "lastUpdated": "2026-11-27T16:13:24.379Z",
       "sourcePath": "backlog-lemo/pro/tasks/planned/task-5.3.md",
       "timeSpent": {
         "agentMs": 0,
@@ -2394,35 +2373,35 @@
       "column": "planned",
       "priority": "high",
       "owner": "Dev Team",
-      "description": "T014, T017, T018, T020, T021, T022, T023. docs/skills-catalogue.md; document no maintainer gate v1; OPEN-QUESTIONS 4.x/7.x; SC; handoff 006.",
-      "descriptionPeek": "T014, T017, T018, T020, T021, T022, T023. docs/skills-catalogue.md; document no…",
+      "description": "Speckit T040–T046. `docs/skills-catalogue.md` + §4.4 v1; MCP docs align; OPEN-QUESTIONS 4.x/7.x; SC checklist; RO attest; ADR if needed; handoff to `006`.",
+      "descriptionPeek": "Speckit T040–T046. `docs/skills-catalogue.md` + §4.4 v1; MCP docs align; OPEN-Q…",
       "dependencies": [
         "5.3"
       ],
       "dependencyCount": 1,
       "acceptanceCriteria": [
-        "skills-catalogue.md published",
-        "§4.4 v1 documented",
-        "OPEN-QUESTIONS updated",
-        "SC met",
-        "handoff 006"
+        "skills-catalogue.md published with §4.4 v1",
+        "OPEN-QUESTIONS 4.x/7.x updated",
+        "SC-001–SC-005 evidenced",
+        "no framework/presentation diffs",
+        "handoff to 006; feature.json advance when Phase 4 closed"
       ],
-      "notes": "Subtask · 005-catalogue-skills T014, T017, T018, T020, T021, T022, T023",
+      "notes": "Subtask · US3 + polish",
       "risk": "Scope creep into other phases; inventing framework content — refuse both.",
       "activity": [
         {
           "at": "",
-          "message": "2026-11-27 — Task created / prior refine",
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T040–T046)",
           "kind": "updated"
         },
         {
           "at": "",
-          "message": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md",
+          "message": "2026-11-27 — Task created / prior refine",
           "kind": "updated"
         }
       ],
-      "activityPeek": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md",
-      "lastUpdated": "2026-11-27T12:42:19.212Z",
+      "activityPeek": "2026-11-27 — Task created / prior refine",
+      "lastUpdated": "2026-11-27T16:13:30.083Z",
       "sourcePath": "backlog-lemo/pro/tasks/planned/task-5.4.md",
       "timeSpent": {
         "agentMs": 0,
@@ -2900,6 +2879,61 @@
         "humanMs": 0,
         "combinedMs": 0,
         "isActive": false
+      }
+    },
+    "5.1": {
+      "id": "5.1",
+      "title": "Catalogue scaffold + rebuild concepts/relationships",
+      "status": "in_progress",
+      "column": "inProgress",
+      "priority": "high",
+      "owner": "Dev Team",
+      "description": "Speckit T004–T008, T010–T013. Confirm 002/004; scaffold `lemo` catalogue packages + `data/catalogue/`; models/ports/JSON adapter; rebuild concepts+relationships from MANIFEST/`002` (`type` + `manifest_kind`).",
+      "descriptionPeek": "Speckit T004–T008, T010–T013. Confirm 002/004; scaffold `lemo` catalogue packag…",
+      "dependencies": [
+        "4.0"
+      ],
+      "dependencyCount": 1,
+      "acceptanceCriteria": [
+        "`lemo` catalogue packages + JSON store exist",
+        "Concepts/relationships rebuilt from MANIFEST/`002` only",
+        "`type` + `manifest_kind` populated per mapping",
+        "Rebuild tests green / `seed_blocked` when inspection missing"
+      ],
+      "notes": "Subtask · US1 rebuild · clarify: rebuild not curated concepts",
+      "risk": "Scope creep into other phases; inventing framework content — refuse both.",
+      "activity": [
+        {
+          "at": "2026-11-27T16:14:32.298Z",
+          "message": "Updated — Catalogue scaffold + rebuild concepts/relationships",
+          "kind": "updated",
+          "taskId": "5.1",
+          "title": "Catalogue scaffold + rebuild concepts/relationships"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 16:14 — 2026-11-27 — awp next: start 5.1 scaffold + rebuild T004–T013",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T004–T008, T010–T013)",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 — Task created / prior refine",
+          "kind": "updated"
+        }
+      ],
+      "activityPeek": "Updated — Catalogue scaffold + rebuild concepts/relationships",
+      "lastUpdated": "2026-11-27T16:14:30.774Z",
+      "sourcePath": "backlog-lemo/pro/tasks/planned/task-5.1.md",
+      "timeSpent": {
+        "agentMs": 1166,
+        "humanMs": 0,
+        "combinedMs": 1166,
+        "isActive": true
       }
     },
     "1.0": {
@@ -4099,13 +4133,6 @@
       "risk": "Scope creep into other phases; inventing framework content — refuse both.",
       "activity": [
         {
-          "at": "2026-11-27T15:53:01.648Z",
-          "message": "Moved to Completed · Status → Completed — Phase 3: Hexagonal core and MCP stdio",
-          "kind": "updated",
-          "taskId": "4.0",
-          "title": "Phase 3: Hexagonal core and MCP stdio"
-        },
-        {
           "at": "",
           "message": "2026-11-27 15:53 — 2026-11-27 — Phase 3 parent complete; children 4.1–4.4 shipped",
           "kind": "updated"
@@ -4126,7 +4153,7 @@
           "kind": "updated"
         }
       ],
-      "activityPeek": "Moved to Completed · Status → Completed — Phase 3: Hexagonal core and MCP stdio",
+      "activityPeek": "2026-11-27 — Task created / prior refine",
       "lastUpdated": "2026-11-27T15:53:01.003Z",
       "sourcePath": "backlog-lemo/pro/tasks/completed/task-4.0.md",
       "timeSpent": {
@@ -4376,6 +4403,105 @@
     }
   },
   "recentEvents": [
+    {
+      "at": "2026-11-27T16:14:32.298Z",
+      "taskId": "5.1",
+      "path": "task-5.1.md",
+      "type": "updated",
+      "kind": "updated",
+      "title": "Catalogue scaffold + rebuild concepts/relationships",
+      "message": "Updated — Catalogue scaffold + rebuild concepts/relationships"
+    },
+    {
+      "at": "2026-11-27T16:14:31.131Z",
+      "taskId": "5.1",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "Catalogue scaffold + rebuild concepts/relationships",
+      "message": "Moved to In Progress · Status → In Progress — Catalogue scaffold + rebuild concepts/relationships"
+    },
+    {
+      "at": "2026-11-27T16:13:51.402Z",
+      "taskId": "5.0",
+      "path": "task-5.0.md",
+      "type": "moved",
+      "kind": "moved",
+      "title": "Phase 4: Knowledge catalogue and skills discovery",
+      "message": "Moved to Planned · Status → Pending — Phase 4: Knowledge catalogue and skills discovery"
+    },
+    {
+      "at": "2026-11-27T16:13:37.613Z",
+      "taskId": "5.0",
+      "path": "task-5.0.md",
+      "type": "updated",
+      "kind": "updated",
+      "title": "Phase 4: Knowledge catalogue and skills discovery",
+      "message": "Updated — Phase 4: Knowledge catalogue and skills discovery"
+    },
+    {
+      "at": "2026-11-27T16:13:37.289Z",
+      "taskId": "5.0",
+      "path": "task-5.0.md",
+      "type": "moved",
+      "kind": "moved",
+      "title": "Phase 4: Knowledge catalogue and skills discovery",
+      "message": "Moved to In Progress · Status → In Progress — Phase 4: Knowledge catalogue and skills discovery"
+    },
+    {
+      "at": "2026-11-27T16:13:35.999Z",
+      "taskId": "5.4",
+      "path": "task-5.4.md",
+      "type": "updated",
+      "kind": "updated",
+      "title": "Skills docs §4.4 + OQ + verify/handoff",
+      "message": "Updated — Skills docs §4.4 + OQ + verify/handoff"
+    },
+    {
+      "at": "2026-11-27T16:13:27.208Z",
+      "taskId": "5.3",
+      "path": "task-5.3.md",
+      "type": "updated",
+      "kind": "updated",
+      "title": "Curated skills + NL discover + MCP",
+      "message": "Title updated — Curated skills + NL discover + MCP"
+    },
+    {
+      "at": "2026-11-27T16:13:18.977Z",
+      "taskId": "5.2",
+      "path": "task-5.2.md",
+      "type": "updated",
+      "kind": "updated",
+      "title": "Browse / related + MCP catalogue tools",
+      "message": "Title updated — Browse / related + MCP catalogue tools"
+    },
+    {
+      "at": "2026-11-27T16:13:12.603Z",
+      "taskId": "5.1",
+      "path": "task-5.1.md",
+      "type": "updated",
+      "kind": "updated",
+      "title": "Catalogue scaffold + rebuild concepts/relationships",
+      "message": "Title updated — Catalogue scaffold + rebuild concepts/relationships"
+    },
+    {
+      "at": "2026-11-27T16:13:10.527Z",
+      "taskId": "5.0",
+      "path": "task-5.0.md",
+      "type": "updated",
+      "kind": "updated",
+      "title": "Phase 4: Knowledge catalogue and skills discovery",
+      "message": "Updated — Phase 4: Knowledge catalogue and skills discovery"
+    },
+    {
+      "at": "2026-11-27T16:13:09.743Z",
+      "taskId": "5.0",
+      "path": "task-5.0.md",
+      "type": "updated",
+      "kind": "updated",
+      "title": "Phase 4: Knowledge catalogue and skills discovery",
+      "message": "Updated — Phase 4: Knowledge catalogue and skills discovery"
+    },
     {
       "at": "2026-11-27T15:53:01.648Z",
       "taskId": "4.0",
@@ -5175,38 +5301,14 @@
       "kind": "updated",
       "title": "Phase 2: Ingest, hybrid RAG, grounding and abstention",
       "message": "Updated — Phase 2: Ingest, hybrid RAG, grounding and abstention"
-    },
-    {
-      "at": "2026-11-27T11:41:29.862Z",
-      "taskId": "2.0",
-      "path": "task-2.0.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Phase 1: Framework inspection; explicit vs implicit relationships",
-      "message": "Updated — Phase 1: Framework inspection; explicit vs implicit relationships"
-    },
-    {
-      "at": "2026-11-27T11:38:51.562Z",
-      "taskId": "",
-      "path": "",
-      "type": "contract",
-      "kind": "contract",
-      "message": "Foundation agreement updated (base.md)"
-    },
-    {
-      "at": "2026-11-27T10:47:16.288Z",
-      "taskId": "",
-      "path": "",
-      "type": "sync",
-      "kind": "sync",
-      "message": "Backlog loaded · 31 tasks"
     }
   ],
   "boardHealth": {
-    "inProgressIds": [],
+    "inProgressIds": [
+      "5.1"
+    ],
     "pendingPlannedIds": [
       "5.0",
-      "5.1",
       "5.2",
       "5.3",
       "5.4",
@@ -5251,21 +5353,18 @@
       "4.3",
       "4.4"
     ],
-    "warnings": [
-      "No task In Progress — set `# Status: [~] In Progress` on the active task (e.g. task-5.0.md) or call backlog_sync with startTaskId"
-    ],
-    "suggestedNextTaskId": "5.0"
+    "warnings": []
   },
-  "_warnings": [
-    "No task In Progress — set `# Status: [~] In Progress` on the active task (e.g. task-5.0.md) or call backlog_sync with startTaskId"
-  ],
+  "_warnings": [],
   "timeDashboard": {
-    "agentMs": 10883920,
+    "agentMs": 10899140,
     "humanMs": 225764,
-    "combinedMs": 11109684,
-    "updatedAt": "2026-11-27T15:53:01.650Z",
-    "taskCount": 17,
-    "activeTaskIds": []
+    "combinedMs": 11124904,
+    "updatedAt": "2026-11-27T16:14:32.299Z",
+    "taskCount": 19,
+    "activeTaskIds": [
+      "5.1"
+    ]
   },
   "appRun": {
     "hasPackageJson": false,

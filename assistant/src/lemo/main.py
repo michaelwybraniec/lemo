@@ -4,8 +4,10 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
+from lemo.adapters.catalogue_json.store import CatalogueJsonStore
 from lemo.adapters.mcp_stdio.catalogue import registry_names
 from lemo.adapters.sqlite.app_db import AppDatabase
+from lemo.application.catalogue.service import CatalogueService
 from lemo.application.explain import ExplainService
 from lemo.application.health import HealthService
 from lemo.application.retrieval.embeddings import Embedder
@@ -21,6 +23,7 @@ class LemoApp:
     grounding: GroundingService
     explain: ExplainService
     health: HealthService
+    catalogue: CatalogueService
     app_db: AppDatabase
     embedder: Embedder
 
@@ -30,6 +33,7 @@ def create_app(
     index_dir: str | None = None,
     app_db_path: str | None = None,
     framework_path: str | None = None,
+    catalogue_dir: str | None = None,
 ) -> LemoApp:
     embedder = Embedder()
     ingest = IngestService(index_dir=index_dir, embedder=embedder)
@@ -44,12 +48,16 @@ def create_app(
         framework_path=framework_path,
         catalogue_names=registry_names(),
     )
+    catalogue = CatalogueService(
+        store=CatalogueJsonStore(catalogue_dir) if catalogue_dir else CatalogueJsonStore()
+    )
     return LemoApp(
         ingest=ingest,
         retrieval=retrieval,
         grounding=grounding,
         explain=explain,
         health=health,
+        catalogue=catalogue,
         app_db=app_db,
         embedder=embedder,
     )
