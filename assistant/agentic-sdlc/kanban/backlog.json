@@ -2,7 +2,7 @@
   "meta": {
     "name": "lemo",
     "type": "pro",
-    "generatedAt": "2026-11-27T15:52:47.812Z",
+    "generatedAt": "2026-11-27T15:53:01.283Z",
     "sourcePath": "backlog-lemo/pro"
   },
   "config": {
@@ -741,118 +741,7 @@
         }
       }
     ],
-    "inProgress": [
-      {
-        "id": "4.0",
-        "title": "Phase 3: Hexagonal core and MCP stdio",
-        "status": "in_progress",
-        "column": "inProgress",
-        "priority": "high",
-        "owner": "Dev Team",
-        "description": "Parent for Speckit `004-mcp-hex-core`. Complete when 4.1–4.4 done.\nClarify: `lemo/` hex + move Phase 2 RAG; split index vs `lemo-app.sqlite`; catalogue registry CI+health; Inspector SC-001.",
-        "descriptionPeek": "Parent for Speckit `004-mcp-hex-core`. Complete when 4.1–4.4 done. Clarify: `le…",
-        "dependencies": [
-          "3.0"
-        ],
-        "dependencyCount": 1,
-        "acceptanceCriteria": [
-          "Subtasks 4.1–4.4 complete",
-          "MCP health/search/explain demonstrable",
-          "Catalogue matches live tools (CI + health)",
-          "no framework/presentation diffs"
-        ],
-        "notes": "Parent · Phase 3",
-        "risk": "Scope creep into other phases; inventing framework content — refuse both.",
-        "activity": [
-          {
-            "at": "2026-11-27T15:52:48.283Z",
-            "message": "Moved to In Progress · Status → In Progress — Phase 3: Hexagonal core and MCP stdio",
-            "kind": "updated",
-            "taskId": "4.0",
-            "title": "Phase 3: Hexagonal core and MCP stdio"
-          },
-          {
-            "at": "",
-            "message": "2026-11-27 — Phase 3 parent complete after 4.1–4.4",
-            "kind": "updated"
-          },
-          {
-            "at": "",
-            "message": "2026-11-27 — Aligned to Speckit tasks refresh (post-clarify plan/tasks)",
-            "kind": "updated"
-          },
-          {
-            "at": "",
-            "message": "2026-11-27 — Task created / prior refine",
-            "kind": "updated"
-          }
-        ],
-        "activityPeek": "Moved to In Progress · Status → In Progress — Phase 3: Hexagonal core and MCP stdio",
-        "lastUpdated": "2026-11-27T15:52:45.112Z",
-        "sourcePath": "backlog-lemo/pro/tasks/planned/task-4.0.md",
-        "timeSpent": {
-          "agentMs": 264,
-          "humanMs": 0,
-          "combinedMs": 264,
-          "isActive": true
-        }
-      },
-      {
-        "id": "4.4",
-        "title": "Inspector smoke + ADR + OQ + verify/handoff",
-        "status": "in_progress",
-        "column": "inProgress",
-        "priority": "high",
-        "owner": "Dev Team",
-        "description": "Speckit T030–T035. MCP Inspector smoke (SC-001); ADR-0002/0003; OPEN-QUESTIONS 10–12; SC checklist; RO attest; handoff to 005.",
-        "descriptionPeek": "Speckit T030–T035. MCP Inspector smoke (SC-001); ADR-0002/0003; OPEN-QUESTIONS …",
-        "dependencies": [
-          "4.3"
-        ],
-        "dependencyCount": 1,
-        "acceptanceCriteria": [
-          "Inspector smoke documented (Desktop optional)",
-          "ADR-0002 and ADR-0003 written",
-          "OPEN-QUESTIONS updated for 10.x/11.x/12.x",
-          "SC-001–SC-005 evidenced",
-          "no framework/presentation diffs",
-          "handoff to 005; feature.json advance only when Phase 3 closed"
-        ],
-        "notes": "Subtask · polish",
-        "risk": "Scope creep into other phases; inventing framework content — refuse both.",
-        "activity": [
-          {
-            "at": "",
-            "message": "2026-11-27 — SC-001 stdio smoke; ADR-0002/0003; OQ 10–12; handoff 005",
-            "kind": "updated"
-          },
-          {
-            "at": "",
-            "message": "2026-11-27 15:50 — 2026-11-27 — awp next: 4.3 catalogue done; start Inspector/ADR/handoff T030–T035",
-            "kind": "updated"
-          },
-          {
-            "at": "",
-            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T030–T035)",
-            "kind": "updated"
-          },
-          {
-            "at": "",
-            "message": "2026-11-27 — Task created / prior refine",
-            "kind": "updated"
-          }
-        ],
-        "activityPeek": "2026-11-27 — Task created / prior refine",
-        "lastUpdated": "2026-11-27T15:52:45.104Z",
-        "sourcePath": "backlog-lemo/pro/tasks/planned/task-4.4.md",
-        "timeSpent": {
-          "agentMs": 0,
-          "humanMs": 154258,
-          "combinedMs": 154258,
-          "isActive": true
-        }
-      }
-    ],
+    "inProgress": [],
     "completed": [
       {
         "id": "1.0",
@@ -2029,6 +1918,66 @@
         }
       },
       {
+        "id": "4.0",
+        "title": "Phase 3: Hexagonal core and MCP stdio",
+        "status": "completed",
+        "column": "completed",
+        "priority": "high",
+        "owner": "Dev Team",
+        "description": "Parent for Speckit `004-mcp-hex-core`. Complete when 4.1–4.4 done.\nClarify: `lemo/` hex + move Phase 2 RAG; split index vs `lemo-app.sqlite`; catalogue registry CI+health; Inspector SC-001.",
+        "descriptionPeek": "Parent for Speckit `004-mcp-hex-core`. Complete when 4.1–4.4 done. Clarify: `le…",
+        "dependencies": [
+          "3.0"
+        ],
+        "dependencyCount": 1,
+        "acceptanceCriteria": [
+          "Subtasks 4.1–4.4 complete",
+          "MCP health/search/explain demonstrable",
+          "Catalogue matches live tools (CI + health)",
+          "no framework/presentation diffs"
+        ],
+        "notes": "Parent · Phase 3",
+        "risk": "Scope creep into other phases; inventing framework content — refuse both.",
+        "activity": [
+          {
+            "at": "2026-11-27T15:53:01.648Z",
+            "message": "Moved to Completed · Status → Completed — Phase 3: Hexagonal core and MCP stdio",
+            "kind": "updated",
+            "taskId": "4.0",
+            "title": "Phase 3: Hexagonal core and MCP stdio"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 15:53 — 2026-11-27 — Phase 3 parent complete; children 4.1–4.4 shipped",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 — Phase 3 parent complete after 4.1–4.4",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (post-clarify plan/tasks)",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 — Task created / prior refine",
+            "kind": "updated"
+          }
+        ],
+        "activityPeek": "Moved to Completed · Status → Completed — Phase 3: Hexagonal core and MCP stdio",
+        "lastUpdated": "2026-11-27T15:53:01.003Z",
+        "sourcePath": "backlog-lemo/pro/tasks/completed/task-4.0.md",
+        "timeSpent": {
+          "agentMs": 13378,
+          "humanMs": 0,
+          "combinedMs": 13378,
+          "isActive": false
+        }
+      },
+      {
         "id": "4.1",
         "title": "Hex lemo/ scaffold + relocate Phase 2 RAG + app DB",
         "status": "completed",
@@ -2203,6 +2152,66 @@
           "agentMs": 116520,
           "humanMs": 0,
           "combinedMs": 116520,
+          "isActive": false
+        }
+      },
+      {
+        "id": "4.4",
+        "title": "Inspector smoke + ADR + OQ + verify/handoff",
+        "status": "completed",
+        "column": "completed",
+        "priority": "high",
+        "owner": "Dev Team",
+        "description": "Speckit T030–T035. MCP Inspector smoke (SC-001); ADR-0002/0003; OPEN-QUESTIONS 10–12; SC checklist; RO attest; handoff to 005.",
+        "descriptionPeek": "Speckit T030–T035. MCP Inspector smoke (SC-001); ADR-0002/0003; OPEN-QUESTIONS …",
+        "dependencies": [
+          "4.3"
+        ],
+        "dependencyCount": 1,
+        "acceptanceCriteria": [
+          "Inspector smoke documented (Desktop optional)",
+          "ADR-0002 and ADR-0003 written",
+          "OPEN-QUESTIONS updated for 10.x/11.x/12.x",
+          "SC-001–SC-005 evidenced",
+          "no framework/presentation diffs",
+          "handoff to 005; feature.json advance only when Phase 3 closed"
+        ],
+        "notes": "Subtask · polish",
+        "risk": "Scope creep into other phases; inventing framework content — refuse both.",
+        "activity": [
+          {
+            "at": "",
+            "message": "2026-11-27 15:52 — 2026-11-27 — awp next: 4.4 done; Phase 3 polish + 005 handoff",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 — SC-001 stdio smoke; ADR-0002/0003; OQ 10–12; handoff 005",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 15:50 — 2026-11-27 — awp next: 4.3 catalogue done; start Inspector/ADR/handoff T030–T035",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T030–T035)",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 — Task created / prior refine",
+            "kind": "updated"
+          }
+        ],
+        "activityPeek": "2026-11-27 — Task created / prior refine",
+        "lastUpdated": "2026-11-27T15:52:57.544Z",
+        "sourcePath": "backlog-lemo/pro/tasks/completed/task-4.4.md",
+        "timeSpent": {
+          "agentMs": 0,
+          "humanMs": 163851,
+          "combinedMs": 163851,
           "isActive": false
         }
       }
@@ -2891,116 +2900,6 @@
         "humanMs": 0,
         "combinedMs": 0,
         "isActive": false
-      }
-    },
-    "4.0": {
-      "id": "4.0",
-      "title": "Phase 3: Hexagonal core and MCP stdio",
-      "status": "in_progress",
-      "column": "inProgress",
-      "priority": "high",
-      "owner": "Dev Team",
-      "description": "Parent for Speckit `004-mcp-hex-core`. Complete when 4.1–4.4 done.\nClarify: `lemo/` hex + move Phase 2 RAG; split index vs `lemo-app.sqlite`; catalogue registry CI+health; Inspector SC-001.",
-      "descriptionPeek": "Parent for Speckit `004-mcp-hex-core`. Complete when 4.1–4.4 done. Clarify: `le…",
-      "dependencies": [
-        "3.0"
-      ],
-      "dependencyCount": 1,
-      "acceptanceCriteria": [
-        "Subtasks 4.1–4.4 complete",
-        "MCP health/search/explain demonstrable",
-        "Catalogue matches live tools (CI + health)",
-        "no framework/presentation diffs"
-      ],
-      "notes": "Parent · Phase 3",
-      "risk": "Scope creep into other phases; inventing framework content — refuse both.",
-      "activity": [
-        {
-          "at": "2026-11-27T15:52:48.283Z",
-          "message": "Moved to In Progress · Status → In Progress — Phase 3: Hexagonal core and MCP stdio",
-          "kind": "updated",
-          "taskId": "4.0",
-          "title": "Phase 3: Hexagonal core and MCP stdio"
-        },
-        {
-          "at": "",
-          "message": "2026-11-27 — Phase 3 parent complete after 4.1–4.4",
-          "kind": "updated"
-        },
-        {
-          "at": "",
-          "message": "2026-11-27 — Aligned to Speckit tasks refresh (post-clarify plan/tasks)",
-          "kind": "updated"
-        },
-        {
-          "at": "",
-          "message": "2026-11-27 — Task created / prior refine",
-          "kind": "updated"
-        }
-      ],
-      "activityPeek": "Moved to In Progress · Status → In Progress — Phase 3: Hexagonal core and MCP stdio",
-      "lastUpdated": "2026-11-27T15:52:45.112Z",
-      "sourcePath": "backlog-lemo/pro/tasks/planned/task-4.0.md",
-      "timeSpent": {
-        "agentMs": 264,
-        "humanMs": 0,
-        "combinedMs": 264,
-        "isActive": true
-      }
-    },
-    "4.4": {
-      "id": "4.4",
-      "title": "Inspector smoke + ADR + OQ + verify/handoff",
-      "status": "in_progress",
-      "column": "inProgress",
-      "priority": "high",
-      "owner": "Dev Team",
-      "description": "Speckit T030–T035. MCP Inspector smoke (SC-001); ADR-0002/0003; OPEN-QUESTIONS 10–12; SC checklist; RO attest; handoff to 005.",
-      "descriptionPeek": "Speckit T030–T035. MCP Inspector smoke (SC-001); ADR-0002/0003; OPEN-QUESTIONS …",
-      "dependencies": [
-        "4.3"
-      ],
-      "dependencyCount": 1,
-      "acceptanceCriteria": [
-        "Inspector smoke documented (Desktop optional)",
-        "ADR-0002 and ADR-0003 written",
-        "OPEN-QUESTIONS updated for 10.x/11.x/12.x",
-        "SC-001–SC-005 evidenced",
-        "no framework/presentation diffs",
-        "handoff to 005; feature.json advance only when Phase 3 closed"
-      ],
-      "notes": "Subtask · polish",
-      "risk": "Scope creep into other phases; inventing framework content — refuse both.",
-      "activity": [
-        {
-          "at": "",
-          "message": "2026-11-27 — SC-001 stdio smoke; ADR-0002/0003; OQ 10–12; handoff 005",
-          "kind": "updated"
-        },
-        {
-          "at": "",
-          "message": "2026-11-27 15:50 — 2026-11-27 — awp next: 4.3 catalogue done; start Inspector/ADR/handoff T030–T035",
-          "kind": "updated"
-        },
-        {
-          "at": "",
-          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T030–T035)",
-          "kind": "updated"
-        },
-        {
-          "at": "",
-          "message": "2026-11-27 — Task created / prior refine",
-          "kind": "updated"
-        }
-      ],
-      "activityPeek": "2026-11-27 — Task created / prior refine",
-      "lastUpdated": "2026-11-27T15:52:45.104Z",
-      "sourcePath": "backlog-lemo/pro/tasks/planned/task-4.4.md",
-      "timeSpent": {
-        "agentMs": 0,
-        "humanMs": 154258,
-        "combinedMs": 154258,
-        "isActive": true
       }
     },
     "1.0": {
@@ -4177,6 +4076,66 @@
         "isActive": false
       }
     },
+    "4.0": {
+      "id": "4.0",
+      "title": "Phase 3: Hexagonal core and MCP stdio",
+      "status": "completed",
+      "column": "completed",
+      "priority": "high",
+      "owner": "Dev Team",
+      "description": "Parent for Speckit `004-mcp-hex-core`. Complete when 4.1–4.4 done.\nClarify: `lemo/` hex + move Phase 2 RAG; split index vs `lemo-app.sqlite`; catalogue registry CI+health; Inspector SC-001.",
+      "descriptionPeek": "Parent for Speckit `004-mcp-hex-core`. Complete when 4.1–4.4 done. Clarify: `le…",
+      "dependencies": [
+        "3.0"
+      ],
+      "dependencyCount": 1,
+      "acceptanceCriteria": [
+        "Subtasks 4.1–4.4 complete",
+        "MCP health/search/explain demonstrable",
+        "Catalogue matches live tools (CI + health)",
+        "no framework/presentation diffs"
+      ],
+      "notes": "Parent · Phase 3",
+      "risk": "Scope creep into other phases; inventing framework content — refuse both.",
+      "activity": [
+        {
+          "at": "2026-11-27T15:53:01.648Z",
+          "message": "Moved to Completed · Status → Completed — Phase 3: Hexagonal core and MCP stdio",
+          "kind": "updated",
+          "taskId": "4.0",
+          "title": "Phase 3: Hexagonal core and MCP stdio"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 15:53 — 2026-11-27 — Phase 3 parent complete; children 4.1–4.4 shipped",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 — Phase 3 parent complete after 4.1–4.4",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (post-clarify plan/tasks)",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 — Task created / prior refine",
+          "kind": "updated"
+        }
+      ],
+      "activityPeek": "Moved to Completed · Status → Completed — Phase 3: Hexagonal core and MCP stdio",
+      "lastUpdated": "2026-11-27T15:53:01.003Z",
+      "sourcePath": "backlog-lemo/pro/tasks/completed/task-4.0.md",
+      "timeSpent": {
+        "agentMs": 13378,
+        "humanMs": 0,
+        "combinedMs": 13378,
+        "isActive": false
+      }
+    },
     "4.1": {
       "id": "4.1",
       "title": "Hex lemo/ scaffold + relocate Phase 2 RAG + app DB",
@@ -4354,9 +4313,87 @@
         "combinedMs": 116520,
         "isActive": false
       }
+    },
+    "4.4": {
+      "id": "4.4",
+      "title": "Inspector smoke + ADR + OQ + verify/handoff",
+      "status": "completed",
+      "column": "completed",
+      "priority": "high",
+      "owner": "Dev Team",
+      "description": "Speckit T030–T035. MCP Inspector smoke (SC-001); ADR-0002/0003; OPEN-QUESTIONS 10–12; SC checklist; RO attest; handoff to 005.",
+      "descriptionPeek": "Speckit T030–T035. MCP Inspector smoke (SC-001); ADR-0002/0003; OPEN-QUESTIONS …",
+      "dependencies": [
+        "4.3"
+      ],
+      "dependencyCount": 1,
+      "acceptanceCriteria": [
+        "Inspector smoke documented (Desktop optional)",
+        "ADR-0002 and ADR-0003 written",
+        "OPEN-QUESTIONS updated for 10.x/11.x/12.x",
+        "SC-001–SC-005 evidenced",
+        "no framework/presentation diffs",
+        "handoff to 005; feature.json advance only when Phase 3 closed"
+      ],
+      "notes": "Subtask · polish",
+      "risk": "Scope creep into other phases; inventing framework content — refuse both.",
+      "activity": [
+        {
+          "at": "",
+          "message": "2026-11-27 15:52 — 2026-11-27 — awp next: 4.4 done; Phase 3 polish + 005 handoff",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 — SC-001 stdio smoke; ADR-0002/0003; OQ 10–12; handoff 005",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 15:50 — 2026-11-27 — awp next: 4.3 catalogue done; start Inspector/ADR/handoff T030–T035",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T030–T035)",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 — Task created / prior refine",
+          "kind": "updated"
+        }
+      ],
+      "activityPeek": "2026-11-27 — Task created / prior refine",
+      "lastUpdated": "2026-11-27T15:52:57.544Z",
+      "sourcePath": "backlog-lemo/pro/tasks/completed/task-4.4.md",
+      "timeSpent": {
+        "agentMs": 0,
+        "humanMs": 163851,
+        "combinedMs": 163851,
+        "isActive": false
+      }
     }
   },
   "recentEvents": [
+    {
+      "at": "2026-11-27T15:53:01.648Z",
+      "taskId": "4.0",
+      "path": "task-4.0.md",
+      "type": "moved",
+      "kind": "moved",
+      "title": "Phase 3: Hexagonal core and MCP stdio",
+      "message": "Moved to Completed · Status → Completed — Phase 3: Hexagonal core and MCP stdio"
+    },
+    {
+      "at": "2026-11-27T15:52:58.269Z",
+      "taskId": "4.4",
+      "path": "task-4.4.md",
+      "type": "moved",
+      "kind": "moved",
+      "title": "Inspector smoke + ADR + OQ + verify/handoff",
+      "message": "Moved to Completed · Status → Completed — Inspector smoke + ADR + OQ + verify/handoff"
+    },
     {
       "at": "2026-11-27T15:52:48.283Z",
       "taskId": "4.0",
@@ -5166,10 +5203,7 @@
     }
   ],
   "boardHealth": {
-    "inProgressIds": [
-      "4.0",
-      "4.4"
-    ],
+    "inProgressIds": [],
     "pendingPlannedIds": [
       "5.0",
       "5.1",
@@ -5211,27 +5245,27 @@
       "3.2",
       "3.3",
       "3.4",
+      "4.0",
       "4.1",
       "4.2",
-      "4.3"
+      "4.3",
+      "4.4"
     ],
     "warnings": [
-      "Multiple In Progress tasks (4.0, 4.4) — only one should be `# Status: [~] In Progress` at a time"
-    ]
+      "No task In Progress — set `# Status: [~] In Progress` on the active task (e.g. task-5.0.md) or call backlog_sync with startTaskId"
+    ],
+    "suggestedNextTaskId": "5.0"
   },
   "_warnings": [
-    "Multiple In Progress tasks (4.0, 4.4) — only one should be `# Status: [~] In Progress` at a time"
+    "No task In Progress — set `# Status: [~] In Progress` on the active task (e.g. task-5.0.md) or call backlog_sync with startTaskId"
   ],
   "timeDashboard": {
-    "agentMs": 10870806,
-    "humanMs": 216171,
-    "combinedMs": 11086977,
-    "updatedAt": "2026-11-27T15:52:48.288Z",
+    "agentMs": 10883920,
+    "humanMs": 225764,
+    "combinedMs": 11109684,
+    "updatedAt": "2026-11-27T15:53:01.650Z",
     "taskCount": 17,
-    "activeTaskIds": [
-      "4.4",
-      "4.0"
-    ]
+    "activeTaskIds": []
   },
   "appRun": {
     "hasPackageJson": false,
@@ -5243,9 +5277,9 @@
     "oneLiner": "npm install && npm run dev"
   },
   "boardProgress": {
-    "completed": 25,
+    "completed": 27,
     "total": 43,
-    "remaining": 18,
-    "percent": 58
+    "remaining": 16,
+    "percent": 63
   }
 }

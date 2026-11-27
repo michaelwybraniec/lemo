@@ -1,6 +1,6 @@
 # Task ID: 4.4
 # Title: Inspector smoke + ADR + OQ + verify/handoff
-# Status: [~] In Progress
+# Status: [x] Completed
 # Priority: high
 # Owner: Dev Team
 # Estimated Effort: 3h
@@ -50,6 +50,7 @@ Subtask · polish
 ## Sub-tasks
 
 ## Activity
+- 2026-11-27 15:52 — 2026-11-27 — awp next: 4.4 done; Phase 3 polish + 005 handoff
 - 2026-11-27 — SC-001 stdio smoke; ADR-0002/0003; OQ 10–12; handoff 005
 - 2026-11-27 15:50 — 2026-11-27 — awp next: 4.3 catalogue done; start Inspector/ADR/handoff T030–T035
 - 2026-11-27 — Aligned to Speckit tasks refresh (T030–T035)
