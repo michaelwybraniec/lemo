@@ -116,9 +116,9 @@ Clarify locks (2026-11-27): GapAnalysis E2E only; curated `matrix.json`; `genera
 **Independent Test**: N exports → N INDEX entries; resource mirrors file  
 **AWP**: **6.4** (start)
 
-- [ ] T040 [US3] Implement append-only `INDEX.json` update in `assistant/src/lemo/adapters/outputs_fs/` (no auto-prune)
-- [ ] T041 [US3] MCP resource `lemo://outputs/index` in mcp_stdio
-- [ ] T042 [P] [US3] Tests: INDEX append retains prior entries in `assistant/tests/deliverables/test_index_append.py`
+- [x] T040 [US3] Implement append-only `INDEX.json` update in `assistant/src/lemo/adapters/outputs_fs/` (no auto-prune)
+- [x] T041 [US3] MCP resource `lemo://outputs/index` in mcp_stdio
+- [x] T042 [P] [US3] Tests: INDEX append retains prior entries in `assistant/tests/deliverables/test_index_append.py`
 
 ---
 
@@ -127,11 +127,11 @@ Clarify locks (2026-11-27): GapAnalysis E2E only; curated `matrix.json`; `genera
 **Purpose**: Docs, OQ, SC, ADR, handoff  
 **AWP**: **6.4**
 
-- [ ] T043 Write `assistant/docs/capability-matrix.md` aligned to curated JSON (+ §8 evidence notes)
-- [ ] T044 [P] Write `assistant/docs/adr/ADR-0005-initial-deliverable-types.md` (GapAnalysis E2E lock)
-- [ ] T045 Update `assistant/specs/OPEN-QUESTIONS.md` for 8.x / 9.x from ship evidence
-- [ ] T046 [P] Meet SC-001–SC-005; tick `specs/006-capabilities-deliverables/checklists/requirements.md`
-- [ ] T047 Confirm `git status -- framework presentation` clean; handoff to Speckit `007` in `SPECS.md`; mark AWP Phase 5 complete; set `feature.json` → `specs/007-packaging-ops-qa` when 6.0–6.4 done
+- [x] T043 Write `assistant/docs/capability-matrix.md` aligned to curated JSON (+ §8 evidence notes)
+- [x] T044 [P] Write `assistant/docs/adr/ADR-0005-initial-deliverable-types.md` (GapAnalysis E2E lock)
+- [x] T045 Update `assistant/specs/OPEN-QUESTIONS.md` for 8.x / 9.x from ship evidence
+- [x] T046 [P] Meet SC-001–SC-005; tick `specs/006-capabilities-deliverables/checklists/requirements.md`
+- [x] T047 Confirm `git status -- framework presentation` clean; handoff to Speckit `007` in `SPECS.md`; mark AWP Phase 5 complete; set `feature.json` → `specs/007-packaging-ops-qa` when 6.0–6.4 done
 
 ---
 

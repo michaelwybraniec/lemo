@@ -12,8 +12,8 @@
 | 2 | [`003-rag-grounding`](./003-rag-grounding/) | **Excellent** | **shipped** 2026-11-27 (AWP 3.1–3.4; ADR-0001) |
 | 3 | [`004-mcp-hex-core`](./004-mcp-hex-core/) | **Excellent** | **shipped** 2026-11-27 (AWP 4.1–4.4; ADR-0002/0003) |
 | 4 | [`005-catalogue-skills`](./005-catalogue-skills/) | **Excellent** | **shipped** 2026-11-27 (AWP 5.1–5.4; ADR-0004) |
-| 5 | [`006-capabilities-deliverables`](./006-capabilities-deliverables/) | **Excellent** (evidence-gated) | **next** (after 005) |
-| 6 | [`007-packaging-ops-qa`](./007-packaging-ops-qa/) | **Excellent** | after 006 |
+| 5 | [`006-capabilities-deliverables`](./006-capabilities-deliverables/) | **Excellent** (evidence-gated) | **shipped** 2026-11-27 (AWP 6.1–6.4; ADR-0005) |
+| 6 | [`007-packaging-ops-qa`](./007-packaging-ops-qa/) | **Excellent** | **next** (after 006) |
 
 ## How to work
 
@@ -29,4 +29,6 @@
 
 **Handoff 005→006:** Catalogue rebuild + browse/related; curated `skills.json` + `skills_discover`; §4.4 v1 (inferred labelled, no maintainer gate); ADR-0004; docs `skills-catalogue.md` + MCP catalogue. Next: Speckit `006-capabilities-deliverables` / AWP **6.1**.
 
-**Active now:** Speckit `006-capabilities-deliverables` · next AWP **`6.1`** (parent **6.0**).
+**Handoff 006→007:** Curated capability matrix + GapAnalysis E2E (generate/validate/render); MCP `capability_list` / `generate_deliverable` / `validate_deliverable` + `lemo://outputs/index`; append-only INDEX; ADR-0005; docs `capability-matrix.md`. Next: Speckit `007-packaging-ops-qa` / AWP **7.1**.
+
+**Active now:** Speckit `007-packaging-ops-qa` · next AWP **`7.1`** (parent **7.0**; close **6.0** first).

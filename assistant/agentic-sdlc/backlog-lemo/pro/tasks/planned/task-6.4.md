@@ -1,6 +1,6 @@
 # Task ID: 6.4
 # Title: INDEX append-only + docs + OQ + handoff
-# Status: [ ] Pending
+# Status: [~] In Progress
 # Priority: high
 # Owner: Dev Team
 # Estimated Effort: 3h
@@ -10,7 +10,7 @@
 Speckit T040–T047. Append-only INDEX + `lemo://outputs/index`; capability-matrix.md; ADR-0005; OPEN-QUESTIONS 8.x/9.x; SC checklist; RO attest; handoff to `007`.
 
 ## Dependencies
-- [ ] Task ID: 6.3
+- [x] Task ID: 6.3
 
 ## Testing Instructions
 N exports → N INDEX entries; checklist SC boxes; pytest green
@@ -22,17 +22,17 @@ N exports → N INDEX entries; checklist SC boxes; pytest green
 Scope creep into other phases; inventing framework content — refuse both.
 
 ## Acceptance Criteria
-- [ ] INDEX append-only + outputs resource
-- [ ] capability-matrix.md + curated JSON aligned
-- [ ] ADR-0005 + OPEN-QUESTIONS 8.x/9.x
-- [ ] SC-001–SC-005 evidenced
-- [ ] handoff to 007; feature.json advance when Phase 5 closed
+- [x] INDEX append-only + outputs resource
+- [x] capability-matrix.md + curated JSON aligned
+- [x] ADR-0005 + OPEN-QUESTIONS 8.x/9.x
+- [x] SC-001–SC-005 evidenced
+- [x] handoff to 007; feature.json advance when Phase 5 closed
 
 ## Definition of Done
-- [ ] All acceptance criteria above are met
-- [ ] Testing Instructions verification done
+- [x] All acceptance criteria above are met
+- [x] Testing Instructions verification done
 - [ ] Changes committed with AWP commit standard referencing task 6.4
-- [ ] Speckit T040–T047 ticked when done
+- [x] Speckit T040–T047 ticked when done
 
 ## Measurable Outcomes
 - **Verification Criteria**: Named artifacts/behaviours in acceptance criteria are demonstrable
@@ -49,6 +49,8 @@ Subtask · US3 + polish · clarify: INDEX append-only; ADR-0005
 ## Sub-tasks
 
 ## Activity
+- 2026-11-27 18:25 — INDEX/docs/ADR-0005/OQ/handoff ready; Speckit T040–T047 ticked
+- 2026-11-27 17:17 — 6.3 committed 895d3f7; start INDEX + docs + OQ + handoff T040–T047
 - 2026-11-27 — Aligned to Speckit tasks refresh (T040–T047)
 - 2026-11-27 — Task created / prior refine
 

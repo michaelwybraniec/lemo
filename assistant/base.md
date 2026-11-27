@@ -30,7 +30,7 @@ and resolution state — it must not replace or rewrite question wording here.
 The goal is to create Lemo, a local AI-powered engineering management
 and operations assistant based on an existing written framework for IT
 teams adopting agentic solutions to accelerate software development and
-improve SDLC practices.
+   improve SDLC practices.
 
 “Local” here means the MCP server, framework files, databases and
 generated outputs can remain on the user’s machine, without public
@@ -44,8 +44,8 @@ practical situations. It should support both:
 - Knowledge access: finding, navigating, explaining and connecting
   framework content.
 - Framework application: helping users apply framework guidance to
-  teams, processes and engineering situations, and generating useful
-  deliverables.
+teams, processes and engineering situations, and generating useful
+deliverables.
 
 The assistant should:
 
@@ -64,20 +64,20 @@ The assistant should:
 Open questions
 
 1.1 Is the intended scope limited to engineering management and SDLC
-    adoption, or should the assistant support adjacent organisational
-    and product practices where the framework covers them?
+   adoption, or should the assistant support adjacent organisational
+   and product practices where the framework covers them?
 1.2 Which user problems should be treated as the primary entry points?
 1.3 What does success look like for an individual user, a team and an
-    organisation?
+   organisation?
 1.4 Are there any additional boundaries on what the assistant may
-    decide, generate or do on a user's behalf?
+   decide, generate or do on a user's behalf?
 
 2. Users, situations and experience
 
-The expected audience is broad. It may include developers, QA, product
-people, technical leads, managers and CEOs. People may hold several
-responsibilities, and fixed job titles do not reliably describe what
-they need.
+   The expected audience is broad. It may include developers, QA, product
+   people, technical leads, managers and CEOs. People may hold several
+   responsibilities, and fixed job titles do not reliably describe what
+   they need.
 
 The assistant should therefore not require users to select a role before
 they can begin. A user should be able to describe a problem, goal or
@@ -91,7 +91,7 @@ The assistant can then:
 4. Explain why that scope is relevant.
 5. Ask the user to confirm or refine it.
 6. Adjust the level of detail to the task and audience rather than
-   relying only on a job title.
+relying only on a job title.
 
 Possible presentation levels (depth and format of assistant output —
 not the repository’s `presentation/` folder) include an executive
@@ -103,19 +103,19 @@ authority.
 Open questions
 
 2.1 What should the first interaction look like when a user describes a
-    situation?
+   situation?
 2.2 How should the assistant propose and confirm scope without asking
-    too many questions?
+   too many questions?
 2.3 How should it adapt depth and terminology to the user's apparent
-    need?
+   need?
 2.4 Should users be able to save preferred scopes or working contexts
-    locally?
+   locally?
 2.5 What should happen when a user's situation spans several framework
-    domains?
+   domains?
 
 3. Framework source and structure
 
-The framework currently exists as a directory of Markdown (.md) files.
+   The framework currently exists as a directory of Markdown (.md) files.
 In this repository that content lives under `framework/`. The original
 files should remain the source of truth. The assistant should work with
 the existing directory structure rather than requiring the framework to
@@ -136,27 +136,27 @@ into `framework/`.
 Open questions
 
 3.1 What is the exact directory structure and format of the existing
-    Markdown framework?
+   Markdown framework?
 3.2 Do the documents use consistent headings, identifiers, front matter,
-    tags or cross-references?
+   tags or cross-references?
 3.3 Do the documents explicitly describe relationships between
-    practices, principles, processes, skills, roles, responsibilities
-    and outcomes?
+   practices, principles, processes, skills, roles, responsibilities
+   and outcomes?
 3.4 Where relationships are implicit, should the assistant identify
-    candidate links by analysing the documents?
+   candidate links by analysing the documents?
 3.5 How should inferred relationships be distinguished from
-    relationships explicitly stated by the framework?
+   relationships explicitly stated by the framework?
 3.6 Which framework concepts need stable identifiers?
 3.7 How should duplicate, overlapping or differently named concepts be
-    handled?
+   handled?
 3.8 Should users be able to navigate the framework starting from a
-    problem, practice, skill, process, role or desired outcome?
+   problem, practice, skill, process, role or desired outcome?
 
 4. Framework knowledge catalogue and relationships
 
-A framework knowledge catalogue should make the content discoverable and
-navigable. It should allow users and agents to start from a concept or
-situation and find relevant material and related concepts.
+   A framework knowledge catalogue should make the content discoverable and
+   navigable. It should allow users and agents to start from a concept or
+   situation and find relevant material and related concepts.
 
 Potential catalogue concepts include:
 
@@ -180,22 +180,22 @@ official framework statement unless validated.
 Open questions
 
 4.1 Which of these concepts are explicitly represented in the source
-    files?
+   files?
 4.2 Which relationships are explicit, and which are implicit?
 4.3 What relationship types are useful (for example, prerequisite,
-    supports, depends on, related to, implements or contributes to)?
+   supports, depends on, related to, implements or contributes to)?
 4.4 Should inferred relationships be reviewed or confirmed by a
-    framework maintainer?
+   framework maintainer?
 4.5 How should the catalogue preserve the original source path, heading
-    and relevant passage for each entry?
+   and relevant passage for each entry?
 4.6 What metadata is already present, and what additional metadata is
-    necessary?
+   necessary?
 4.7 How should the catalogue handle changes between framework versions?
 
 5. Framework-only answer policy and reasoning
 
-The framework is the sole authoritative source for framework-specific
-answers.
+   The framework is the sole authoritative source for framework-specific
+   answers.
 
 The assistant should behave differently depending on the evidence
 available:
@@ -229,7 +229,7 @@ Open questions
 5.2 How should conflicting or ambiguous framework statements be handled?
 5.3 How should the assistant label synthesis or interpretation?
 5.4 Should answers always include source references, or only when
-    framework claims are made?
+   framework claims are made?
 5.5 (resolved 2026-11-27) Outside-framework questions — including
     explicit requests for general advice — are always abstained; do not
     fill with general engineering knowledge as framework guidance.
@@ -238,11 +238,11 @@ Open questions
 
 6. Retrieval, indexing and RAG
 
-Retrieval-augmented generation (RAG) is intended to find relevant
-framework passages and provide them to Claude as evidence. RAG retrieves
-the information; Claude performs the reasoning and composes the
-conversational answer. The retrieval component does not need to generate
-the final answer itself.
+   Retrieval-augmented generation (RAG) is intended to find relevant
+   framework passages and provide them to Claude as evidence. RAG retrieves
+   the information; Claude performs the reasoning and composes the
+   conversational answer. The retrieval component does not need to generate
+   the final answer itself.
 
 The concerns should remain separate:
 
@@ -289,7 +289,7 @@ Open questions
 6.6 How should changed files be detected and reindexed?
 6.7 How should retrieval relevance and source selection be evaluated?
 6.8 What retrieval evidence should be returned to Claude and exposed to
-    users?
+   users?
 
 7. Skills catalogue and discovery
 
@@ -306,7 +306,7 @@ The design should distinguish:
   (product/domain skills — not an MCP protocol primitive; see
   section 10).
 - Workflows: combinations of skills and steps used to achieve a
-  broader outcome.
+broader outcome.
 
 A skill entry may include:
 
@@ -330,15 +330,15 @@ Open questions
 7.4 How are skills related to practices, processes, roles and outcomes?
 7.5 Are there skill dependencies or recommended sequences?
 7.6 Should a skill be directly invokable as an MCP tool, represented as
-    a prompt, or provided as a reusable instruction/resource package?
+   a prompt, or provided as a reusable instruction/resource package?
 7.7 How should users discover skills from a problem description?
 7.8 How should skill content and references be versioned?
 
 8. Application capabilities
 
-The assistant should do more than search and explain framework text. It
-should help users apply the framework to real engineering and
-organisational situations.
+   The assistant should do more than search and explain framework text. It
+   should help users apply the framework to real engineering and
+   organisational situations.
 
 Candidate capabilities, subject to what the framework actually supports,
 include:
@@ -357,7 +357,7 @@ include:
 - SDLC reviews and workflow diagrams.
 - Executive summaries and reports.
 - Exploration of agentic-solution adoption in software development and
-  SDLC practices.
+SDLC practices.
 
 The assistant should generate deliverables, not maintain or update
 external backlogs or project-management systems.
@@ -367,22 +367,22 @@ Open questions
 8.1 Which capabilities are directly supported by the framework?
 8.2 What criteria and evidence are needed for an assessment?
 8.3 How should gap analysis compare current evidence with framework
-    expectations?
+   expectations?
 8.4 What makes a recommendation sufficiently grounded?
 8.5 What inputs are needed for an improvement roadmap?
 8.6 Does the framework support responsibility mapping such as RACI?
 8.7 How should the assistant handle missing team information?
 8.8 Which capabilities should be available to all users and which
-    require more context?
+   require more context?
 8.9 Are there other high-value framework application scenarios to
-    include?
+   include?
 
 9. Deliverables, representations and exports
 
-People and agents may need different representations of the same result.
-The assistant should use a consistent internal structured representation
-and render it into different human-readable and machine-readable
-formats.
+    People and agents may need different representations of the same result.
+    The assistant should use a consistent internal structured representation
+    and render it into different human-readable and machine-readable
+    formats.
 
 Potential deliverables include:
 
@@ -451,23 +451,23 @@ Open questions
 9.4 Should JSON be the canonical representation for every deliverable?
 9.5 Which human-readable formats should be supported first?
 9.6 How should Mermaid be used for process, sequence, state and planning
-    diagrams?
+   diagrams?
 9.7 How should dates, effort and priority be represented when the user
-    has not supplied them?
+   has not supplied them?
 9.8 How should deliverables show evidence, scope, date, framework
-    version and local modifications?
+   version and local modifications?
 9.9 Where should generated files be saved, and how should users choose
-    or configure the output directory?
+   or configure the output directory?
 9.10 What naming and directory conventions should generated files use?
 9.11 How should other agents discover and consume exported files?
 9.12 Confirm the boundary: generation and export only, with no external
-     backlog or project-system maintenance.
+    backlog or project-system maintenance.
 
 10. MCP interface and capability catalogue
 
-MCP is an access adapter, not the core application architecture. The
-business logic should not depend on Claude or MCP, so it can be reused
-by other interfaces and integrations.
+    MCP is an access adapter, not the core application architecture. The
+    business logic should not depend on Claude or MCP, so it can be reused
+    by other interfaces and integrations.
 
 The MCP server may expose the following standard primitives:
 
@@ -565,14 +565,14 @@ Open questions
      skill-like packages?
 10.5 Which optional MCP features are supported by Claude Desktop?
 10.6 How should the capability catalogue be generated or validated
-     against the live server definitions?
+   against the live server definitions?
 10.7 What should other agents consume through MCP versus local exported
-     files?
+   files?
 10.8 Which additional MCP clients should be tested?
 
 11. Architecture: hexagonal design
 
-The agreed architectural direction is hexagonal architecture (Ports
+   The agreed architectural direction is hexagonal architecture (Ports
 and Adapters), implemented as a modular monolith rather than
 microservices. Splitting a module into a separate service would require
 concrete evidence of need (see open question 11.6).
@@ -590,12 +590,12 @@ A conceptual separation is:
 - Outbound adapters: ChromaDB, SQLite, local filesystem, local
   embedding model and Mermaid/rendering components.
 
-MCP tools should call application use cases. Domain and application
-logic should not know about Claude Desktop or MCP transport details.
-Database access should happen through ports and adapters rather than
-directly from MCP handlers or domain entities.
+  MCP tools should call application use cases. Domain and application
+  logic should not know about Claude Desktop or MCP transport details.
+  Database access should happen through ports and adapters rather than
+  directly from MCP handlers or domain entities.
 
-Open questions
+  Open questions
 
 11.1 Which domain concepts and business rules belong in the domain
      layer?
@@ -604,14 +604,14 @@ Open questions
 11.4 How should dependency injection and configuration be organised?
 11.5 Which modules belong in the modular monolith?
 11.6 What future evidence would justify splitting a module into a
-     separate service?
+   separate service?
 
 12. Local data stores and persistence
 
-Both ChromaDB and SQLite are part of the proposed local architecture,
-serving different purposes.
+   Both ChromaDB and SQLite are part of the proposed local architecture,
+   serving different purposes.
 
-ChromaDB
+   ChromaDB
 
 Intended for:
 
@@ -620,9 +620,9 @@ Intended for:
 - Semantic retrieval.
 - Source and section metadata used in retrieval.
 
-SQLite
+   SQLite
 
-Intended for structured application data when persistence is needed,
+   Intended for structured application data when persistence is needed,
 such as:
 
 - Team or organisational context.
@@ -641,18 +641,18 @@ Open questions
 12.2 What schemas and relationships are needed in SQLite?
 12.3 What retention and deletion rules should apply to assessment data?
 12.4 How should database migrations be managed across application
-     updates?
+   updates?
 12.5 How should indexes be rebuilt if ChromaDB data is lost or becomes
-     incompatible?
+   incompatible?
 12.6 Should users be able to export or back up all structured local
      data?
 
 13. Framework versioning, GitHub and local modifications
 
-The central framework is hosted on GitHub. Users install it locally and
-run it locally. They may modify their own copy; those modifications do
-not change the central authoritative framework. Users can pull the
-latest official version when they choose.
+   The central framework is hosted on GitHub. Users install it locally and
+   run it locally. They may modify their own copy; those modifications do
+   not change the central authoritative framework. Users can pull the
+   latest official version when they choose.
 
 Recommended release approach:
 
@@ -681,15 +681,15 @@ Open questions
 13.3 How should file-level modifications be detected?
 13.4 How should renames, deletions and merge conflicts be presented?
 13.5 Should the assistant support local extensions without changing core
-     files?
+   files?
 13.6 How should the application and framework compatibility matrix be
-     maintained?
+   maintained?
 13.7 How should local-only content be cited in answers and deliverables?
 
 14. Installation, Docker and operating systems
 
-The intended experience is local installation with Claude Desktop on the
-host and a local MCP server running through Docker.
+   The intended experience is local installation with Claude Desktop on the
+   host and a local MCP server running through Docker.
 
 The proposed arrangement:
 
@@ -722,17 +722,17 @@ Open questions
 14.4 Should Windows use PowerShell and macOS/Linux use shell scripts?
 14.5 Which CPU architectures must be supported?
 14.6 How should the installer detect and repair an incomplete
-     installation?
+   installation?
 14.7 How should Claude Desktop MCP configuration be registered and
-     updated safely?
+   updated safely?
 14.8 How should application updates preserve local data and
-     modifications?
+   modifications?
 14.9 What should happen if Docker is unavailable or blocked by
-     organisational policy?
+   organisational policy?
 
 15. Security, privacy and permissions
 
-The design should follow local-first principles and least privilege.
+    The design should follow local-first principles and least privilege.
 
 Proposed safeguards:
 
@@ -749,7 +749,7 @@ Proposed safeguards:
 - Do not expose confidential deliverables broadly through MCP resources.
 - Avoid logging sensitive content unnecessarily.
 - Protect local secrets and never include them in prompts, reports or
-  logs.
+logs.
 
 Important cloud-processing constraint: Claude Desktop uses an Anthropic
 cloud model. Prompts, retrieved framework passages and any assessment or
@@ -763,7 +763,7 @@ Open questions
 15.1 What exact filesystem paths should be allowlisted?
 15.2 Which MCP tools need read access, write access or neither?
 15.3 Should any user confirmation be required before generating or
-     exporting sensitive reports?
+   exporting sensitive reports?
 15.4 What data should be excluded from logs?
 15.5 What retention and deletion controls are required?
 15.6 Is a local-model deployment a requirement for any target users?
@@ -771,8 +771,8 @@ Open questions
 
 16. Diagnostics, observability and local source customisation
 
-The application should provide useful local diagnostics without
-requiring hosted monitoring.
+   The application should provide useful local diagnostics without
+   requiring hosted monitoring.
 
 Potential diagnostics include:
 
@@ -813,16 +813,16 @@ Open questions
 16.2 What information should the diagnostic report contain?
 16.3 How should modified, added and untracked source files be detected?
 16.4 Should source-code customisations be supported through a formal
-     extension mechanism?
+   extension mechanism?
 16.5 How should updates handle customised source files?
 16.6 Which retrieval and validation details should be logged?
 16.7 How can diagnostics be useful without disclosing confidential
-     content?
+   content?
 
 17. Quality assurance and evaluation
 
-Quality assurance must cover both conversational answers and generated
-deliverables.
+   Quality assurance must cover both conversational answers and generated
+   deliverables.
 
 Important checks include:
 
@@ -856,8 +856,8 @@ Open questions
 
 18. Documentation and reuse by people and agents
 
-Documentation is a first-class part of the solution, not an
-afterthought.
+   Documentation is a first-class part of the solution, not an
+   afterthought.
 
 The documentation should explain the framework catalogue, MCP
 capabilities, schemas, deliverables, security boundaries, installation
@@ -879,19 +879,19 @@ Open questions
 
 18.1 What documentation should ship with the installer?
 18.2 Should there be separate user, administrator, developer and
-     agent-consumer guides?
+   agent-consumer guides?
 18.3 Where should schemas and capability descriptions be stored?
 18.4 How should documentation versions match application and framework
-     versions?
+   versions?
 18.5 What discovery conventions should other agents use for exported
-     files?
+   files?
 18.6 Should sample deliverables and integration examples be included?
 
 19. Decisions and working agreements captured so far
 
-The following is the consolidated record of decisions or strong design
-directions reached in the discussion. They can be revised if new
-information changes the design.
+   The following is the consolidated record of decisions or strong design
+   directions reached in the discussion. They can be revised if new
+   information changes the design.
 
 | Area | Current agreement or direction |
 |------|--------------------------------|
@@ -957,19 +957,19 @@ sections 1–18 above.
       content (6.3–6.8) — provisional defaults in `003` research; confirm via longer eval / `007`.
 - [x] Define the skill catalogue format and skill discovery behaviour
       (7.1–7.8) — curated `skills.json` + `skills_discover` 2026-11-27; Workflow deferred.
-- [ ] Select the framework-supported application capabilities
-      (8.1–8.9) — Speckit `006`.
-- [ ] Define assessment and gap-analysis evidence requirements
-      (8.2–8.5) — Speckit `006`.
-- [ ] Select the initial deliverable types (9.1–9.3) — Speckit `006`.
-- [ ] Define shared deliverable fields and individual JSON Schemas
-      (9.2–9.4) — Speckit `006`.
-- [ ] Choose human-readable representations and export formats
-      (9.5–9.11) — Speckit `006`.
-- [ ] Define how exported files are discovered by other agents (9.11)
-      — Speckit `006`.
+- [x] Select the framework-supported application capabilities
+      (8.1–8.9) — curated `matrix.json` + `capability_list` 2026-11-27; GapAnalysis only enabled (ADR-0005).
+- [x] Define assessment and gap-analysis evidence requirements
+      (8.2–8.5) — refuse assess without criteria; gap items use framework_refs when retrieved (006).
+- [x] Select the initial deliverable types (9.1–9.3) — GapAnalysis E2E only; ADR-0005 2026-11-27.
+- [x] Define shared deliverable fields and individual JSON Schemas
+      (9.2–9.4) — shared fields + `schemas/deliverables/` 2026-11-27.
+- [x] Choose human-readable representations and export formats
+      (9.5–9.11) — MD/Mermaid + append-only INDEX + `lemo://outputs/index` 2026-11-27.
+- [x] Define how exported files are discovered by other agents (9.11)
+      — INDEX.json + MCP resource `lemo://outputs/index` 2026-11-27.
 - [x] Specify MCP tools, resources, templates and prompts
-      (10.1–10.4) — ADR-0003 v0 + 005 catalogue/skills tools 2026-11-27; deliverables tools → `006`.
+      (10.1–10.4) — ADR-0003 v0 + 005/006 tools (catalogue/skills/deliverables) 2026-11-27.
 - [ ] Document actual MCP client compatibility (10.5, 10.8)
       — stdio smoke done; Claude Desktop / full matrix → `007`.
 - [x] Define domain/application boundaries and outbound ports

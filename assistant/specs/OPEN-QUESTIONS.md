@@ -17,16 +17,16 @@ Status values: `open` | `provisional` (default chosen; confirm at ship) | `block
 | §21 | Relationship model | `002` | 2.x | **resolved (model)** | Mixed locked; Phase 1 inspects examples only (base.md §21 rewritten) |
 | 6.1–6.8 | Embeddings, keyword, chunking, filters, rerank, reindex, eval, evidence shape | `003` | 3.1–3.3 | provisional | **6.1–6.2 confirmed by eval + ADR-0001** (hashing-bow-v0 default / MiniLM preferred; FTS5; RRF). 6.3–6.8 remain provisional defaults in research. |
 | 7.1–7.8 | Skills catalogue format & discovery | `005` | 5.3–5.4 | provisional | **Shipped 2026-11-27 (AWP 5.3–5.4)** — curated `skills.json` + `skills_discover`; Workflow deferred; docs in `skills-catalogue.md`. Confirm coverage growth in later eval. |
-| 8.1–8.9 | Application capabilities selection | `006` | 6.1 | provisional | Candidate matrix in `006` research/spec; only enable with evidence (002/005 unblocked) |
-| 8.2–8.5 | Assessment / gap evidence requirements | `006` | 6.1–6.2 | provisional | Refuse assess if no criteria; gap items require framework_refs (002/005 unblocked) |
-| 9.1–9.3 | Initial deliverable types | `006` | 6.1 | provisional | Prefer GapAnalysisReport first; deliverables ADR at `006` ship (catalogue ADR-0004 already used) |
-| 9.2–9.4 | Shared fields + JSON Schemas | `006` | 6.1 | provisional | Shared provenance fields + per-type schema under `assistant/schemas/deliverables/` |
-| 9.5–9.11 | Human formats + agent export discovery | `006` | 6.2–6.4 | provisional | MD/Mermaid; INDEX.json + `lemo://outputs/index` |
-| 9.12 | External backlog / PM write-back boundary | `006` | 6.2–6.3 | **resolved (policy)** | Generation + export only; no external backlog/PM maintenance — locked in §19 + `006` research |
-| 10.1–10.4 | MCP tools/resources/prompts/templates | `004` (+`005`/`006` extend) | 4.x → 5.x | provisional | **v0 + 005 extend 2026-11-27** — +`catalogue_browse` / `catalogue_get_related` / `skills_discover` + `lemo://catalogue/{id}` + `discover_skills_for_situation`. Deliverables tools remain `006`. |
+| 8.1–8.9 | Application capabilities selection | `006` | 6.1–6.4 | provisional | **Shipped 2026-11-27 (AWP 6.1–6.4)** — curated `matrix.json` + `capability_list`; only GapAnalysis enabled; Assessment/RACI/ActionPlan disabled with refuse. Confirm unlocks via later evidence. |
+| 8.2–8.5 | Assessment / gap evidence requirements | `006` | 6.1–6.2 | provisional | **Shipped stance** — refuse assess without criteria; gap generate requires matrix enable + `framework_refs` on items when retrieved. |
+| 9.1–9.3 | Initial deliverable types | `006` | 6.1–6.4 | provisional | **Shipped 2026-11-27** — GapAnalysis E2E only; ADR-0005. |
+| 9.2–9.4 | Shared fields + JSON Schemas | `006` | 6.1 | provisional | **Shipped** — shared fields + `gap_analysis.schema.json` (+ stubs for deferred types). |
+| 9.5–9.11 | Human formats + agent export discovery | `006` | 6.2–6.4 | provisional | **Shipped** — MD/Mermaid render; append-only INDEX + `lemo://outputs/index`. |
+| 9.12 | External backlog / PM write-back boundary | `006` | 6.2–6.3 | **resolved (policy)** | Generation + export only; no external backlog/PM maintenance — locked in §19 + ADR-0005 |
+| 10.1–10.4 | MCP tools/resources/prompts/templates | `004` (+`005`/`006` extend) | 4.x → 6.x | provisional | **v0 + 005/006 extend 2026-11-27** — +catalogue/skills + `capability_list` / `generate_deliverable` / `validate_deliverable` + `lemo://outputs/index`. |
 | 10.5, 10.8 | Client compatibility | `004`/`007` | 4.2 / 7.4 | provisional | **Stdio protocol smoke 2026-11-27** (mcp SDK 2.3.0 ClientSession). Claude Desktop optional; full matrix in `007`. |
 | 10.6 | Capability catalogue vs live server defs | `004` | 4.3 | provisional | **Confirmed by ship** — registry generator + CI + health `catalogue_match` (SC-004). |
-| 10.7 | MCP vs local exported files for agents | `004`/`006` | 4.3 / 6.3–6.4 | provisional | Interactive/live → MCP; durable artifacts → `outputs/` + INDEX / `lemo://outputs/index` |
+| 10.7 | MCP vs local exported files for agents | `004`/`006` | 4.3 / 6.3–6.4 | provisional | **Confirmed by ship** — interactive/live → MCP; durable → `outputs/` + INDEX / `lemo://outputs/index` |
 | 11.1–11.6 | Hex boundaries / ports / DI | `004` | 4.1 | provisional | **Confirmed by ship** — `lemo/` layout + ADR-0002 + domain import lint (SC-002). |
 | 12.1–12.6 | SQLite records / retention | `004`/`007` | 4.1 / 7.3 | provisional | **App DB skeleton shipped** (`lemo-app.sqlite` / `app_meta`); retention defaults remain `007`. |
 | 13.1–13.7 | GitHub release / local update / conflicts | `007` | 7.3 | provisional | User-chosen updates; never silent overwrite |
