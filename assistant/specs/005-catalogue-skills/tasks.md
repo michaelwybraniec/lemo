@@ -17,8 +17,8 @@
 |---------|----------|--------|
 | T001–T003 | define | done / verify |
 | T004–T008, T010–T013 | **5.1** | done |
-| T020–T024 | **5.2** | pending |
-| T030–T034 | **5.3** | pending |
+| T020–T024 | **5.2** | done |
+| T030–T034 | **5.3** | done |
 | T040–T046 | **5.4** | pending |
 | Parent rollup | **5.0** | when children done |
 
@@ -73,11 +73,11 @@ Clarify locks (2026-11-27): curated skills; JSON+optional SQLite; MANIFEST/`002`
 
 ### Browse / related + MCP (AWP 5.2)
 
-- [ ] T020 [US1] Implement `CataloguePort.browse` / `get` / `related` use cases in `assistant/src/lemo/application/catalogue/`
-- [ ] T021 [US1] Add MCP tools `catalogue_browse` / `catalogue_get_related` + resource `lemo://catalogue/{id}` in `assistant/src/lemo/adapters/mcp_stdio/`
-- [ ] T022 [US1] Extend live `TOOL_REGISTRY` / capability catalogue so new tools pass `catalogue_match` CI+health
-- [ ] T023 [P] [US1] Tests: inferred edges labelled in `assistant/tests/catalogue/test_related_labels.py`
-- [ ] T024 [P] [US1] Tests: browse returns required fields in `assistant/tests/catalogue/test_browse.py`
+- [x] T020 [US1] Implement `CataloguePort.browse` / `get` / `related` use cases in `assistant/src/lemo/application/catalogue/`
+- [x] T021 [US1] Add MCP tools `catalogue_browse` / `catalogue_get_related` + resource `lemo://catalogue/{id}` in `assistant/src/lemo/adapters/mcp_stdio/`
+- [x] T022 [US1] Extend live `TOOL_REGISTRY` / capability catalogue so new tools pass `catalogue_match` CI+health
+- [x] T023 [P] [US1] Tests: inferred edges labelled in `assistant/tests/catalogue/test_related_labels.py`
+- [x] T024 [P] [US1] Tests: browse returns required fields in `assistant/tests/catalogue/test_browse.py`
 
 **Checkpoint**: SC-001/SC-002 demonstrable for catalogue navigation
 
@@ -89,11 +89,11 @@ Clarify locks (2026-11-27): curated skills; JSON+optional SQLite; MANIFEST/`002`
 **Independent Test**: Invalid skill rejected; discover ⊆ curated; no fabricated skill ids  
 **AWP**: **5.3**
 
-- [ ] T030 [US2] Author/load curated `assistant/data/catalogue/skills.json` (evidence-backed refs only; optional `steps`; no Workflow entity)
-- [ ] T031 [US2] Implement `SkillsPort.validate` / `load_catalogue` / `discover` in `assistant/src/lemo/application/skills/` (reuse RetrievalPort for ranking; never create SkillEntry from hits)
-- [ ] T032 [US2] Add MCP tool `skills_discover` + prompt `discover_skills_for_situation` in `assistant/src/lemo/adapters/mcp_stdio/`
-- [ ] T033 [P] [US2] Tests reject empty `framework_refs` in `assistant/tests/skills/test_validate.py`
-- [ ] T034 [P] [US2] Tests discover ⊆ curated in `assistant/tests/skills/test_discover.py`
+- [x] T030 [US2] Author/load curated `assistant/data/catalogue/skills.json` (evidence-backed refs only; optional `steps`; no Workflow entity)
+- [x] T031 [US2] Implement `SkillsPort.validate` / `load_catalogue` / `discover` in `assistant/src/lemo/application/skills/` (reuse RetrievalPort for ranking; never create SkillEntry from hits)
+- [x] T032 [US2] Add MCP tool `skills_discover` + prompt `discover_skills_for_situation` in `assistant/src/lemo/adapters/mcp_stdio/`
+- [x] T033 [P] [US2] Tests reject empty `framework_refs` in `assistant/tests/skills/test_validate.py`
+- [x] T034 [P] [US2] Tests discover ⊆ curated in `assistant/tests/skills/test_discover.py`
 
 **Checkpoint**: SC-003 enforceable
 

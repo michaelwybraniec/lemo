@@ -167,6 +167,7 @@ def test_create_app_wires_mcp_handlers(tmp_path: Path) -> None:
         retrieval=app.retrieval,
         explain=app.explain,
         catalogue=app.catalogue,
+        skills=app.skills,
     )
     try:
         assert set(handlers.tool_names()) == {
@@ -175,6 +176,7 @@ def test_create_app_wires_mcp_handlers(tmp_path: Path) -> None:
             "explain_topic",
             "health",
             "search_framework",
+            "skills_discover",
         }
         assert handlers.health_tool()["sqlite_ok"] is True
     finally:

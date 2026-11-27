@@ -13,6 +13,7 @@ from lemo.application.health import HealthService
 from lemo.application.retrieval.embeddings import Embedder
 from lemo.application.retrieval.ingest import IngestService
 from lemo.application.retrieval.search import RetrievalService
+from lemo.application.skills.service import SkillsService
 from lemo.domain.grounding.policy import GroundingService
 
 
@@ -24,6 +25,7 @@ class LemoApp:
     explain: ExplainService
     health: HealthService
     catalogue: CatalogueService
+    skills: SkillsService
     app_db: AppDatabase
     embedder: Embedder
 
@@ -48,9 +50,9 @@ def create_app(
         framework_path=framework_path,
         catalogue_names=registry_names(),
     )
-    catalogue = CatalogueService(
-        store=CatalogueJsonStore(catalogue_dir) if catalogue_dir else CatalogueJsonStore()
-    )
+    cat_store = CatalogueJsonStore(catalogue_dir) if catalogue_dir else CatalogueJsonStore()
+    catalogue = CatalogueService(store=cat_store)
+    skills = SkillsService(store=cat_store, retrieval=retrieval)
     return LemoApp(
         ingest=ingest,
         retrieval=retrieval,
@@ -58,6 +60,7 @@ def create_app(
         explain=explain,
         health=health,
         catalogue=catalogue,
+        skills=skills,
         app_db=app_db,
         embedder=embedder,
     )

@@ -1,0 +1,84 @@
+[
+  {
+    "id": "skill-agentic-sdlc-adoption",
+    "title": "Agentic SDLC adoption scoping",
+    "purpose": "Map a situation to agentic SDLC practices covered by the framework and propose a grounded scope.",
+    "situations": [
+      "adopting agentic SDLC",
+      "introducing AI agents into delivery",
+      "scoping an agentic operating model"
+    ],
+    "framework_refs": [
+      {
+        "path": "part-03-engineering-operating-model/07-agentic-sdlc.md",
+        "manifest_id": "sec-07"
+      },
+      {
+        "path": "overview/when-to-reach.md",
+        "manifest_id": "when-to-reach"
+      }
+    ],
+    "evidence_only": true,
+    "inputs": ["situation description", "current delivery constraints"],
+    "outputs": ["proposed framework scope", "source-backed next steps"],
+    "prerequisites": [],
+    "steps": [
+      "Interpret the situation against agentic SDLC coverage",
+      "Retrieve related framework passages",
+      "Propose scope and confirm with the user"
+    ]
+  },
+  {
+    "id": "skill-twelve-dimensions-scan",
+    "title": "Twelve dimensions organisational scan",
+    "purpose": "Identify which of the twelve organisational dimensions apply to a change or readiness ask.",
+    "situations": [
+      "organisational readiness",
+      "dimension assessment",
+      "people and platform gaps"
+    ],
+    "framework_refs": [
+      {
+        "path": "part-02-organizational-and-management/04-twelve-dimensions.md",
+        "manifest_id": "sec-04"
+      },
+      {
+        "path": "part-02-organizational-and-management/dimensions/01-people-growth-performance.md",
+        "manifest_id": "dim-01"
+      }
+    ],
+    "evidence_only": true,
+    "inputs": ["org context", "change goal"],
+    "outputs": ["relevant dimensions list", "framework refs"],
+    "prerequisites": [],
+    "steps": []
+  },
+  {
+    "id": "skill-implementation-roadmap-phase",
+    "title": "Implementation roadmap phase selection",
+    "purpose": "Select roadmap phases that the framework documents for a transformation journey.",
+    "situations": [
+      "implementation roadmap",
+      "phased transformation",
+      "where to start rollout"
+    ],
+    "framework_refs": [
+      {
+        "path": "part-07-implementation-and-roadmap/phases/01-understand-current-state.md",
+        "manifest_id": "phase-01"
+      },
+      {
+        "path": "part-07-implementation-and-roadmap/phases/02-establish-strategic-alignment.md",
+        "manifest_id": "phase-02"
+      }
+    ],
+    "evidence_only": true,
+    "inputs": ["current state summary"],
+    "outputs": ["candidate phases", "framework refs"],
+    "prerequisites": [],
+    "steps": [
+      "Match situation to documented phases",
+      "Return only phases with framework evidence"
+    ]
+  }
+]

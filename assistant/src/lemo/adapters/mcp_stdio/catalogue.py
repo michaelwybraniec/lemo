@@ -32,6 +32,10 @@ TOOL_REGISTRY: tuple[ToolSpec, ...] = (
         "catalogue_get_related",
         "Related concepts with explicit/inferred provenance labelling.",
     ),
+    ToolSpec(
+        "skills_discover",
+        "Rank curated skills for a situation (framework_refs required; never fabricate).",
+    ),
 )
 
 

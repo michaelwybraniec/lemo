@@ -9,10 +9,11 @@ from lemo.application.catalogue.service import CatalogueService
 from lemo.application.explain import ExplainService
 from lemo.application.health import HealthService
 from lemo.application.retrieval.search import RetrievalService
+from lemo.application.skills.service import SkillsService
 
 
 class McpToolHandlers:
-    """Inbound adapters for health / search / explain / catalogue tools."""
+    """Inbound adapters for health / search / explain / catalogue / skills tools."""
 
     def __init__(
         self,
@@ -21,11 +22,13 @@ class McpToolHandlers:
         retrieval: RetrievalService,
         explain: ExplainService,
         catalogue: CatalogueService | None = None,
+        skills: SkillsService | None = None,
     ) -> None:
         self.health = health
         self.retrieval = retrieval
         self.explain = explain
         self.catalogue = catalogue or CatalogueService()
+        self.skills = skills or SkillsService(retrieval=retrieval)
 
     def tool_names(self) -> tuple[str, ...]:
         return tuple(sorted(registry_names()))
@@ -111,3 +114,11 @@ class McpToolHandlers:
         if concept is None:
             return {"code": "not_found", "concept_id": concept_id}
         return concept.to_dict()
+
+    def skills_discover(self, situation: str, *, top_k: int = 5) -> dict[str, Any]:
+        skills = self.skills.discover(situation, top_k=top_k)
+        return {
+            "skills": [s.to_dict() for s in skills],
+            "count": len(skills),
+            "curated_only": True,
+        }

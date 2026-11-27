@@ -6,7 +6,11 @@ import json
 from typing import Any
 
 from lemo.adapters.mcp_stdio.catalogue import TOOL_REGISTRY, catalogue_markdown
-from lemo.adapters.mcp_stdio.prompts import SITUATION_TO_SCOPE, situation_to_scope_prompt
+from lemo.adapters.mcp_stdio.prompts import (
+    SITUATION_TO_SCOPE,
+    discover_skills_for_situation_prompt,
+    situation_to_scope_prompt,
+)
 from lemo.adapters.mcp_stdio.tools import McpToolHandlers
 from lemo.main import LemoApp, create_app
 
@@ -25,6 +29,7 @@ def build_handlers(app: LemoApp | None = None) -> McpToolHandlers:
         retrieval=app.retrieval,
         explain=app.explain,
         catalogue=app.catalogue,
+        skills=app.skills,
     )
 
 
@@ -34,7 +39,8 @@ def create_server(handlers: McpToolHandlers | None = None) -> MCPServer:
         name="lemo",
         instructions=(
             "Lemo framework assistant. Use health, search_framework, explain_topic, "
-            "catalogue_browse, and catalogue_get_related. Do not invent framework content."
+            "catalogue_browse, catalogue_get_related, and skills_discover. "
+            "Do not invent framework content or skills."
         ),
         version="0.3.0",
     )
@@ -83,6 +89,13 @@ def create_server(handlers: McpToolHandlers | None = None) -> MCPServer:
     def catalogue_get_related(concept_id: str) -> dict[str, Any]:
         return handlers.catalogue_get_related(concept_id)
 
+    @server.tool(
+        name="skills_discover",
+        description=_by_name["skills_discover"].description,
+    )
+    def skills_discover(situation: str, top_k: int = 5) -> dict[str, Any]:
+        return handlers.skills_discover(situation, top_k=top_k)
+
     @server.resource("lemo://health")
     def resource_health() -> str:
         return json.dumps(handlers.health_tool(), indent=2)
@@ -98,6 +111,10 @@ def create_server(handlers: McpToolHandlers | None = None) -> MCPServer:
     @server.prompt(name="situation_to_scope")
     def situation_to_scope(situation: str) -> str:
         return situation_to_scope_prompt(situation)
+
+    @server.prompt(name="discover_skills_for_situation")
+    def discover_skills_for_situation(situation: str) -> str:
+        return discover_skills_for_situation_prompt(situation)
 
     _ = SITUATION_TO_SCOPE
     return server

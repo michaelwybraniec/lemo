@@ -16,7 +16,10 @@ from lemo.adapters.mcp_stdio.catalogue import (  # noqa: E402
     catalogue_match,
     registry_names,
 )
-from lemo.adapters.mcp_stdio.prompts import situation_to_scope_prompt  # noqa: E402
+from lemo.adapters.mcp_stdio.prompts import (  # noqa: E402
+    discover_skills_for_situation_prompt,
+    situation_to_scope_prompt,
+)
 from lemo.adapters.mcp_stdio.server import create_server  # noqa: E402
 from lemo.adapters.sqlite.app_db import AppDatabase  # noqa: E402
 from lemo.application.health import IMPLEMENTED_TOOLS, HealthService  # noqa: E402
@@ -47,43 +50,60 @@ def test_catalogue_match_fails_on_drift() -> None:
 
 
 def test_health_catalogue_match_errors_on_drift(tmp_path: Path) -> None:
+    app_db = AppDatabase(tmp_path / "app.sqlite")
     health = HealthService(
-        app_db=AppDatabase(tmp_path / "app.sqlite"),
+        app_db=app_db,
         index_dir=tmp_path / "index",
         framework_path=tmp_path,
         catalogue_names=frozenset({"health"}),  # intentional drift
     )
-    report = health.report()
-    assert report.catalogue_ok is False
-    match = next(c for c in report.checks if c.name == "catalogue_match")
-    assert match.status == "error"
-    assert report.status == "error"
+    try:
+        report = health.report()
+        assert report.catalogue_ok is False
+        match = next(c for c in report.checks if c.name == "catalogue_match")
+        assert match.status == "error"
+        assert report.status == "error"
+        assert report.code == "catalogue_mismatch"
+    finally:
+        app_db.close()
 
 
-def test_server_registers_registry_tools_and_catalogue_resource() -> None:
+def test_server_registers_registry_tools_and_catalogue_resource(tmp_path: Path) -> None:
     import asyncio
 
     app = create_app(
-        index_dir=str(ROOT / "data" / "index"),
-        app_db_path=str(ROOT / "data" / "lemo-app.sqlite"),
+        index_dir=str(tmp_path / "index"),
+        app_db_path=str(tmp_path / "app.sqlite"),
+        framework_path=str(tmp_path),
     )
     from lemo.adapters.mcp_stdio.tools import McpToolHandlers
 
     handlers = McpToolHandlers(
         health=app.health, retrieval=app.retrieval, explain=app.explain
     )
-    server = create_server(handlers)
-    tools = asyncio.run(server.list_tools())
-    names = {t.name for t in tools}
-    assert names == registry_names()
+    try:
+        server = create_server(handlers)
+        tools = asyncio.run(server.list_tools())
+        names = {t.name for t in tools}
+        assert names == registry_names()
 
-    resources = asyncio.run(server.list_resources())
-    uris = {str(r.uri) for r in resources}
-    assert "lemo://docs/capability-catalogue" in uris
-    assert "lemo://health" in uris
+        resources = asyncio.run(server.list_resources())
+        uris = {str(r.uri) for r in resources}
+        assert "lemo://docs/capability-catalogue" in uris
+        assert "lemo://health" in uris
+    finally:
+        app.retrieval.close()
+        app.app_db.close()
 
 
 def test_situation_to_scope_forbids_invention() -> None:
     text = situation_to_scope_prompt("We need a release train")
     assert "Never invent" in text or "never invent" in text.lower()
     assert "We need a release train" in text
+
+
+def test_discover_skills_prompt_forbids_invention() -> None:
+    text = discover_skills_for_situation_prompt("adopting agentic SDLC")
+    assert "never invent" in text.lower() or "Never invent" in text
+    assert "skills_discover" in text
+    assert "adopting agentic SDLC" in text

@@ -28,6 +28,7 @@ IMPLEMENTED_TOOLS = (
     "explain_topic",
     "catalogue_browse",
     "catalogue_get_related",
+    "skills_discover",
 )
 
 

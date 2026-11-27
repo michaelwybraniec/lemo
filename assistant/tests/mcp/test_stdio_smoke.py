@@ -51,6 +51,7 @@ def test_stdio_client_session_smoke() -> None:
                     "explain_topic",
                     "catalogue_browse",
                     "catalogue_get_related",
+                    "skills_discover",
                 }
 
                 health = _parse_tool(await session.call_tool("health", {}))
