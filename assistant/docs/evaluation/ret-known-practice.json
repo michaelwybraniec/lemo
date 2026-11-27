@@ -1,0 +1,6 @@
+{
+  "id": "ret-known-practice",
+  "kind": "retrieval",
+  "query": "agentic SDLC",
+  "expect_path_substr": "agentic-sdlc"
+}

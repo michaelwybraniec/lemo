@@ -1,6 +1,6 @@
 # Task ID: 3.1
 # Title: Foundation + ingest pipeline + CLI ingest
-# Status: [~] In Progress
+# Status: [x] Completed
 # Priority: high
 # Owner: Dev Team
 # Estimated Effort: 5h
@@ -51,6 +51,8 @@ Subtask · US1 MVP · clarify: index `assistant/data/index/`
 ## Sub-tasks
 
 ## Activity
+- 2026-11-27 15:04 — 2026-11-27 — awp next: 3.1 ingest done; start RRF retrieval T016–T021
+- 2026-11-27 15:04 — Status reset — task 3.2 started
 - 2026-11-27 — awp next: ingest 375 chunks; pytest ingest smoke green
 - 2026-11-27 15:00 — 2026-11-27 — awp next Phase 2: start foundation + ingest (T004–T015)
 - 2026-11-27 — Aligned to Speckit tasks refresh (T004–T015)

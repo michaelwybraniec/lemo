@@ -78,12 +78,12 @@ Detailed AWP split:
 **Independent Test**: Known practice query → expected path family; `path_prefix` excludes outsiders; empty index → empty/degraded (no fabricated passages)  
 **AWP**: **3.2**
 
-- [ ] T016 [P] [US2] Implement `RetrievalHit` model (`score_fused` = RRF) in `assistant/src/domain/retrieval/models.py`
-- [ ] T017 [US2] Implement vector search adapter against Chroma in `assistant/src/adapters/outbound_chroma/search.py`
-- [ ] T018 [P] [US2] Implement FTS5 keyword search in `assistant/src/adapters/outbound_fts/search.py`
-- [ ] T019 [US2] Implement `RetrievalPort.search` with **RRF equal-weight** fusion + filters (`path_prefix`, `manifest_id`, `kind`, `official_or_local`) in `assistant/src/application/retrieval/search.py`
-- [ ] T020 [US2] Expose thin CLI `search` in `assistant/src/cli/rag.py`
-- [ ] T021 [P] [US2] Add fixture `ret-known-practice` under `assistant/docs/evaluation/` + test in `assistant/tests/evaluation/test_retrieval.py`
+- [x] T016 [P] [US2] Implement `RetrievalHit` model (`score_fused` = RRF) in `assistant/src/domain/retrieval/models.py`
+- [x] T017 [US2] Implement vector search adapter against Chroma in `assistant/src/adapters/outbound_chroma/search.py`
+- [x] T018 [P] [US2] Implement FTS5 keyword search in `assistant/src/adapters/outbound_fts/search.py`
+- [x] T019 [US2] Implement `RetrievalPort.search` with **RRF equal-weight** fusion + filters (`path_prefix`, `manifest_id`, `kind`, `official_or_local`) in `assistant/src/application/retrieval/search.py`
+- [x] T020 [US2] Expose thin CLI `search` in `assistant/src/cli/rag.py`
+- [x] T021 [P] [US2] Add fixture `ret-known-practice` under `assistant/docs/evaluation/` + test in `assistant/tests/evaluation/test_retrieval.py`
 
 **Checkpoint**: US2 retrieval demonstrable via CLI
 
