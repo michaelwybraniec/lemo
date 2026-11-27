@@ -1,6 +1,6 @@
 # Framework inspection report (Lemo Phase 1)
 
-**Status:** In progress (AWP Phase 1 / Speckit `002`)  
+**Status:** Awaiting human acceptance (AWP **2.7** / Speckit `002` SC-006)  
 **Date:** 2026-11-27  
 **Framework root:** `framework/` (monorepo checkout)  
 **Canonical design:** [`../base.md`](../base.md) (`assistant/base.md`)  
@@ -55,7 +55,27 @@
 
 - Explicit hierarchy is strong via MANIFEST `parent` and `relationsFile` → `overview/framework-map.md`.
 - Full id/parent table: see [`framework-inventory/manifest-summary.md`](./framework-inventory/manifest-summary.md).
-- Sample paths (spot-check): `framework/MANIFEST.json`, `framework/overview/framework-map.md`, `framework/part-01-strategic-foundation/README.md`.
+
+### Concrete paths cited (SC-001 ≥10)
+
+| # | Path |
+|---|------|
+| 1 | `framework/MANIFEST.json` |
+| 2 | `framework/README.md` |
+| 3 | `framework/overview/framework-map.md` |
+| 4 | `framework/overview/when-to-reach.md` |
+| 5 | `framework/overview/role-paths.md` |
+| 6 | `framework/templates/README.md` |
+| 7 | `framework/examples/one-change-through-agentic-sdlc.md` |
+| 8 | `framework/part-01-strategic-foundation/README.md` |
+| 9 | `framework/part-01-strategic-foundation/01-executive-summary.md` |
+| 10 | `framework/part-01-strategic-foundation/02-strategic-vision.md` |
+| 11 | `framework/part-01-strategic-foundation/03-foundational-principles.md` |
+| 12 | `framework/part-02-organizational-and-management/dimensions/01-people-growth-performance.md` |
+| 13 | `framework/part-03-engineering-operating-model/07-agentic-sdlc.md` |
+| 14 | `framework/part-04-ai-agent-strategy/09-standard-agent-definition.md` |
+
+Spot-check: these paths exist under the monorepo `framework/` tree (see inventory).
 
 ---
 

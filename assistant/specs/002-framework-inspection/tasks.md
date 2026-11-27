@@ -21,8 +21,9 @@
 | T008 | **2.3** | done |
 | T009 | **2.4** | done |
 | T010, T011 | **2.5** | done |
-| T012, T013, T014 | **2.6** | in progress |
-| T015, T016, T017, T018, T019 | **2.7** | pending |
+| T012, T013, T014 | **2.6** | done |
+| T015, T016, T017, T018 | **2.7** | done (await SC-006) |
+| T019 | **2.7** | blocked — human acceptance |
 | Parent rollup | **2.0** | when children done |
 
 Detailed AWP split used by backlog:
@@ -81,9 +82,9 @@ Detailed AWP split used by backlog:
 **Independent Test**: `assistant/specs/OPEN-QUESTIONS.md` notes/status updated for observed 3.x/4.x; `base.md` §20 ticked only when fully evidenced  
 **AWP**: **2.7** (with polish)
 
-- [ ] T015 [US2] Update `assistant/specs/OPEN-QUESTIONS.md` notes/status from inspection observations for 3.x (and 4.x prep notes if evidenced); do **not** mass-close — AWP **2.7**
-- [ ] T016 [US2] Tick matching rows in `assistant/base.md` §20 **only** when fully evidenced in this checkout; leave others open — AWP **2.7**
-- [ ] T017 [US2] Ensure report section 7 Deferred open questions in `assistant/docs/framework-inspection.md` lists remaining OQ ids — AWP **2.7**
+- [x] T015 [US2] Update `assistant/specs/OPEN-QUESTIONS.md` notes/status from inspection observations for 3.x (and 4.x prep notes if evidenced); do **not** mass-close — AWP **2.7**
+- [x] T016 [US2] Tick matching rows in `assistant/base.md` §20 **only** when fully evidenced in this checkout; leave others open — AWP **2.7**
+- [x] T017 [US2] Ensure report section 7 Deferred open questions in `assistant/docs/framework-inspection.md` lists remaining OQ ids — AWP **2.7**
 
 **Checkpoint**: Tracker honest; no invented framework answers
 
@@ -95,7 +96,7 @@ Detailed AWP split used by backlog:
 **Independent Test**: Report does not claim RAG/MCP/skills/packaging done; SC-006 acceptance recorded before feature.json → `003`  
 **AWP**: **2.7**
 
-- [ ] T018 [US3] Confirm `assistant/docs/framework-inspection.md` links `assistant/base.md` and does not claim `003`–`007` product work is done; update `specs/002-framework-inspection/checklists/requirements.md` SC boxes when met — AWP **2.7**
+- [x] T018 [US3] Confirm `assistant/docs/framework-inspection.md` links `assistant/base.md` and does not claim `003`–`007` product work is done; update `specs/002-framework-inspection/checklists/requirements.md` SC boxes when met — AWP **2.7**
 - [ ] T019 [US3] Obtain **human acceptance** of `assistant/docs/framework-inspection.md`; record in AWP task Activity (or checklist); only then mark AWP Phase 1 complete and set `assistant/.specify/feature.json` to `specs/003-rag-grounding` — AWP **2.7** (FR-P1-007 / SC-006)
 
 **Checkpoint**: Phase 1 exit + human gate satisfied
