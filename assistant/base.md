@@ -949,40 +949,49 @@ sections 1–18 above.
       (4.3–4.4) — inferred labelled in rebuild/MCP; **v1 no maintainer gate** (`docs/skills-catalogue.md` §4.4).
 - [x] Confirm outside-framework abstention / no general-knowledge mode
       (5.5–5.6) — resolved 2026-11-27; see §19.
-- [ ] Confirm evidence thresholds, conflict handling, synthesis
-      labelling, and citation rules (5.1–5.4).
-- [ ] Choose local embedding and keyword-search components (6.1–6.2).
+- [x] Confirm evidence thresholds, conflict handling, synthesis
+      labelling, and citation rules (5.1–5.4) — encoded in GroundingPort 2026-11-27; longer eval may refine.
+- [x] Choose local embedding and keyword-search components (6.1–6.2)
+      — ADR-0001 + eval (hashing-bow-v0 default / MiniLM preferred; FTS5; RRF).
 - [ ] Validate chunking, metadata and retrieval against real framework
-      content (6.3–6.8).
+      content (6.3–6.8) — provisional defaults in `003` research; confirm via longer eval / `007`.
 - [x] Define the skill catalogue format and skill discovery behaviour
       (7.1–7.8) — curated `skills.json` + `skills_discover` 2026-11-27; Workflow deferred.
 - [ ] Select the framework-supported application capabilities
-      (8.1–8.9).
+      (8.1–8.9) — Speckit `006`.
 - [ ] Define assessment and gap-analysis evidence requirements
-      (8.2–8.5).
-- [ ] Select the initial deliverable types (9.1–9.3).
+      (8.2–8.5) — Speckit `006`.
+- [ ] Select the initial deliverable types (9.1–9.3) — Speckit `006`.
 - [ ] Define shared deliverable fields and individual JSON Schemas
-      (9.2–9.4).
+      (9.2–9.4) — Speckit `006`.
 - [ ] Choose human-readable representations and export formats
-      (9.5–9.11).
-- [ ] Define how exported files are discovered by other agents (9.11).
-- [ ] Specify MCP tools, resources, templates and prompts
-      (10.1–10.4).
-- [ ] Document actual MCP client compatibility (10.5, 10.8).
-- [ ] Define domain/application boundaries and outbound ports
-      (11.1–11.5).
-- [ ] Define SQLite records, schemas and retention (12.1–12.6).
-- [ ] Define GitHub release and local update behaviour (13.1–13.7).
+      (9.5–9.11) — Speckit `006`.
+- [ ] Define how exported files are discovered by other agents (9.11)
+      — Speckit `006`.
+- [x] Specify MCP tools, resources, templates and prompts
+      (10.1–10.4) — ADR-0003 v0 + 005 catalogue/skills tools 2026-11-27; deliverables tools → `006`.
+- [ ] Document actual MCP client compatibility (10.5, 10.8)
+      — stdio smoke done; Claude Desktop / full matrix → `007`.
+- [x] Define domain/application boundaries and outbound ports
+      (11.1–11.5) — ADR-0002 + `lemo/` hex + domain import lint 2026-11-27.
+- [ ] Define SQLite records, schemas and retention (12.1–12.6)
+      — app DB skeleton shipped; retention defaults → `007`.
+- [ ] Define GitHub release and local update behaviour (13.1–13.7)
+      — Speckit `007`.
 - [ ] Define local customisation detection and conflict handling
-      (13.3–13.5, 16.3–16.5).
-- [ ] Specify Docker packaging and per-OS installation (14.1–14.9).
+      (13.3–13.5, 16.3–16.5) — Speckit `007`.
+- [ ] Specify Docker packaging and per-OS installation (14.1–14.9)
+      — Speckit `007`.
 - [ ] Define filesystem permissions and sensitive-data handling
-      (15.1–15.7).
-- [ ] Define diagnostics and health-check contents (16.1–16.7).
-- [ ] Build the evaluation dataset and regression tests (17.1–17.8).
-- [ ] Define human and agent documentation requirements (18.1–18.6).
+      (15.1–15.7) — Speckit `007`.
+- [ ] Define diagnostics and health-check contents (16.1–16.7)
+      — HealthReport v0 shipped; full DiagnosticReport → `007`.
+- [ ] Build the evaluation dataset and regression tests (17.1–17.8)
+      — 003 fixtures shipped; full suite → `007`.
+- [ ] Define human and agent documentation requirements (18.1–18.6)
+      — 005 docs slice shipped; packaging/agent ops → `007`.
 
-21. Phase 1 relationship gate (model resolved; inspection report awaiting human acceptance)
+21. Phase 1 relationship gate (model resolved; inspection accepted 2026-11-27)
 
 **Product model (resolved 2026-11-27):** Framework concept relationships
 are **mixed** — both explicit and implicit. See §19. Inferred links must

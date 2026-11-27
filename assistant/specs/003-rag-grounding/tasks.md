@@ -20,7 +20,7 @@
 | T016–T021 | **3.2** | done |
 | T022–T026 | **3.3** | done |
 | T030–T035 | **3.4** | done |
-| Parent rollup | **3.0** | when children done |
+| Parent rollup | **3.0** | done |
 
 Detailed AWP split:
 - **3.1** ← T004–T007, T010–T015 (foundation + US1 ingest + CLI ingest)

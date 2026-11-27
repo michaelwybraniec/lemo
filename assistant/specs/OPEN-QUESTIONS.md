@@ -17,9 +17,9 @@ Status values: `open` | `provisional` (default chosen; confirm at ship) | `block
 | §21 | Relationship model | `002` | 2.x | **resolved (model)** | Mixed locked; Phase 1 inspects examples only (base.md §21 rewritten) |
 | 6.1–6.8 | Embeddings, keyword, chunking, filters, rerank, reindex, eval, evidence shape | `003` | 3.1–3.3 | provisional | **6.1–6.2 confirmed by eval + ADR-0001** (hashing-bow-v0 default / MiniLM preferred; FTS5; RRF). 6.3–6.8 remain provisional defaults in research. |
 | 7.1–7.8 | Skills catalogue format & discovery | `005` | 5.3–5.4 | provisional | **Shipped 2026-11-27 (AWP 5.3–5.4)** — curated `skills.json` + `skills_discover`; Workflow deferred; docs in `skills-catalogue.md`. Confirm coverage growth in later eval. |
-| 8.1–8.9 | Application capabilities selection | `006` | 6.1 | blocked-on-002 | Candidate matrix in `006` research/spec; only enable with evidence |
-| 8.2–8.5 | Assessment / gap evidence requirements | `006` | 6.1–6.2 | blocked-on-002 | Refuse assess if no criteria; gap items require framework_refs |
-| 9.1–9.3 | Initial deliverable types | `006` | 6.1 | provisional / blocked-on-002 | Prefer GapAnalysisReport first; ADR-0004 at ship |
+| 8.1–8.9 | Application capabilities selection | `006` | 6.1 | provisional | Candidate matrix in `006` research/spec; only enable with evidence (002/005 unblocked) |
+| 8.2–8.5 | Assessment / gap evidence requirements | `006` | 6.1–6.2 | provisional | Refuse assess if no criteria; gap items require framework_refs (002/005 unblocked) |
+| 9.1–9.3 | Initial deliverable types | `006` | 6.1 | provisional | Prefer GapAnalysisReport first; deliverables ADR at `006` ship (catalogue ADR-0004 already used) |
 | 9.2–9.4 | Shared fields + JSON Schemas | `006` | 6.1 | provisional | Shared provenance fields + per-type schema under `assistant/schemas/deliverables/` |
 | 9.5–9.11 | Human formats + agent export discovery | `006` | 6.2–6.4 | provisional | MD/Mermaid; INDEX.json + `lemo://outputs/index` |
 | 9.12 | External backlog / PM write-back boundary | `006` | 6.2–6.3 | **resolved (policy)** | Generation + export only; no external backlog/PM maintenance — locked in §19 + `006` research |

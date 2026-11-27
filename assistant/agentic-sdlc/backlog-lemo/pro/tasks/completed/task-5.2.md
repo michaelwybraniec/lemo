@@ -1,6 +1,6 @@
 # Task ID: 5.2
 # Title: Browse / related + MCP catalogue tools
-# Status: [~] In Progress
+# Status: [x] Completed
 # Priority: high
 # Owner: Dev Team
 # Estimated Effort: 3h
@@ -10,7 +10,7 @@
 Speckit T020–T024. CataloguePort browse/get/related; MCP `catalogue_browse` / `catalogue_get_related` + `lemo://catalogue/{id}`; inferred labelling tests; extend TOOL_REGISTRY / catalogue_match.
 
 ## Dependencies
-- [ ] Task ID: 5.1
+- [x] Task ID: 5.1
 
 ## Testing Instructions
 related() on known id returns labelled inferred edges; browse fields present; registry match green
@@ -22,16 +22,16 @@ related() on known id returns labelled inferred edges; browse fields present; re
 Scope creep into other phases; inventing framework content — refuse both.
 
 ## Acceptance Criteria
-- [ ] browse + related work
-- [ ] inferred edges labelled (`provenance` + `label_for_ui`)
-- [ ] MCP tools + resource live
-- [ ] capability catalogue / health match includes new tools
+- [x] browse + related work
+- [x] inferred edges labelled (`provenance` + `label_for_ui`)
+- [x] MCP tools + resource live
+- [x] capability catalogue / health match includes new tools
 
 ## Definition of Done
-- [ ] All acceptance criteria above are met
-- [ ] Testing Instructions verification done
-- [ ] Changes committed with AWP commit standard referencing task 5.2
-- [ ] Speckit T020–T024 ticked when done
+- [x] All acceptance criteria above are met
+- [x] Testing Instructions verification done
+- [x] Changes committed with AWP commit standard referencing task 5.2
+- [x] Speckit T020–T024 ticked when done
 
 ## Measurable Outcomes
 - **Verification Criteria**: Named artifacts/behaviours in acceptance criteria are demonstrable
@@ -48,9 +48,12 @@ Subtask · US1 browse · SC-001/SC-002
 ## Sub-tasks
 
 ## Activity
+- 2026-11-27 17:55 — Hygiene: DoD/AC boxes aligned to Speckit ticks + completed status
+- 2026-11-27 16:45 — 2026-11-27 — awp next: 5.2 done; start curated skills + discover T030–T034
+- 2026-11-27 16:45 — Status reset — task 5.3 started
 - 2026-11-27 16:16 — 2026-11-27 — awp next: 5.1 done; start browse/related MCP T020–T024
 - 2026-11-27 — Aligned to Speckit tasks refresh (T020–T024)
 - 2026-11-27 — Task created / prior refine
 
 ## Completed
-[ ] Pending
+[x] Done 2026-11-27 — browse/related MCP + labelled inferred edges
