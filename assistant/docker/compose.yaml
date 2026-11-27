@@ -1,0 +1,29 @@
+# Lemo local MCP — Docker preferred path (007).
+# From assistant/: docker compose -f docker/compose.yaml config
+# Framework is mounted read-only from the monorepo sibling.
+
+services:
+  lemo:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    image: lemo-mcp:local
+    working_dir: /app
+    environment:
+      LEMO_FRAMEWORK_PATH: /framework
+      LEMO_DATA_DIR: /app/data
+      LEMO_OUTPUTS_DIR: /app/outputs
+    volumes:
+      # Persist app data / exports / logs on host (under assistant/)
+      - ../data:/app/data
+      - ../outputs:/app/outputs
+      - ../logs:/app/logs
+      # Official framework tree — READ ONLY
+      - ../../framework:/framework:ro
+    # Stdio MCP is typically launched by the Desktop client; keep container
+    # idle-friendly for smoke. Override command when wiring Desktop.
+    stdin_open: true
+    tty: true
+    read_only: false
+    security_opt:
+      - no-new-privileges:true

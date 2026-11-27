@@ -40,6 +40,8 @@ omit = [
   "*/lemo/ports/*",
   "*/lemo/application/catalogue/ports.py",
   "*/lemo/application/capabilities/ports.py",
+  "*/lemo/application/diagnostics/ports.py",
+  "*/lemo/application/updates/ports.py",
   "*/lemo/application/retrieval/ports.py",
 ]
 

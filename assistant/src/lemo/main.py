@@ -11,12 +11,14 @@ from lemo.adapters.sqlite.app_db import AppDatabase
 from lemo.application.capabilities.service import CapabilityService
 from lemo.application.catalogue.service import CatalogueService
 from lemo.application.deliverables.service import DeliverableService
+from lemo.application.diagnostics.service import DiagnosticsService
 from lemo.application.explain import ExplainService
 from lemo.application.health import HealthService
 from lemo.application.retrieval.embeddings import Embedder
 from lemo.application.retrieval.ingest import IngestService
 from lemo.application.retrieval.search import RetrievalService
 from lemo.application.skills.service import SkillsService
+from lemo.application.updates.service import UpdateService
 from lemo.domain.grounding.policy import GroundingService
 
 
@@ -31,6 +33,8 @@ class LemoApp:
     skills: SkillsService
     capabilities: CapabilityService
     deliverables: DeliverableService
+    diagnostics: DiagnosticsService
+    updates: UpdateService
     app_db: AppDatabase
     embedder: Embedder
 
@@ -66,6 +70,8 @@ def create_app(
         grounding=grounding,
         outputs=OutputsFsStore(outputs_dir) if outputs_dir else OutputsFsStore(),
     )
+    updates = UpdateService()
+    diagnostics = DiagnosticsService(health=health)
     return LemoApp(
         ingest=ingest,
         retrieval=retrieval,
@@ -76,6 +82,8 @@ def create_app(
         skills=skills,
         capabilities=capabilities,
         deliverables=deliverables,
+        diagnostics=diagnostics,
+        updates=updates,
         app_db=app_db,
         embedder=embedder,
     )
