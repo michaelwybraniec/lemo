@@ -1,6 +1,6 @@
 # Task ID: 6.3
 # Title: MCP generate/validate/capability_list + registry
-# Status: [~] In Progress
+# Status: [x] Completed
 # Priority: high
 # Owner: Dev Team
 # Estimated Effort: 3h
@@ -48,6 +48,8 @@ Subtask · US1+US2 MCP · clarify: generate_deliverable(type)
 ## Sub-tasks
 
 ## Activity
+- 2026-11-27 17:17 — 2026-11-27 — 6.3 committed 895d3f7; start INDEX + docs + OQ + handoff T040–T047
+- 2026-11-27 17:17 — Status reset — task 6.4 started
 - 2026-11-27 18:15 — MCP tools + registry + tests green; Speckit T030–T035 ticked
 - 2026-11-27 17:15 — 6.2 committed c78dad5; start MCP generate/validate/capability_list T030–T035
 - 2026-11-27 — Aligned to Speckit tasks refresh (T030–T035)

@@ -1,6 +1,6 @@
 # Task ID: 6.0
 # Title: Phase 5: Application capabilities and deliverables
-# Status: [ ] Pending
+# Status: [x] Completed
 # Priority: high
 # Owner: Dev Team
 # Estimated Effort: 12h
@@ -23,14 +23,14 @@ capability_list enabled-only; generate→validate→render GapAnalysis; INDEX ap
 Scope creep into other phases; inventing framework content — refuse both.
 
 ## Acceptance Criteria
-- [ ] Subtasks 6.1–6.4 complete
-- [ ] GapAnalysisReport E2E (JSON + schema + MD)
-- [ ] unsupported refused; curated matrix SoT
-- [ ] INDEX append-only; exports outside framework/
+- [x] Subtasks 6.1–6.4 complete
+- [x] GapAnalysisReport E2E (JSON + schema + MD)
+- [x] unsupported refused; curated matrix SoT
+- [x] INDEX append-only; exports outside framework/
 
 ## Definition of Done
-- [ ] All acceptance criteria above are met
-- [ ] Testing Instructions verification done
+- [x] All acceptance criteria above are met
+- [x] Testing Instructions verification done
 - [ ] Changes committed with AWP commit standard referencing task 6.0
 
 ## Measurable Outcomes
@@ -47,12 +47,14 @@ Scope creep into other phases; inventing framework content — refuse both.
 Parent · Phase 5
 
 ## Sub-tasks
-- [ ] Task ID: 6.1
-- [ ] Task ID: 6.2
-- [ ] Task ID: 6.3
-- [ ] Task ID: 6.4
+- [x] Task ID: 6.1
+- [x] Task ID: 6.2
+- [x] Task ID: 6.3
+- [x] Task ID: 6.4
 
 ## Activity
+- 2026-11-27 17:18 — 2026-11-27 — Phase 5 complete; children 6.1–6.4 shipped
+- 2026-11-27 18:30 — Phase 5 parent rollup; children 6.1–6.4 shipped (8c000d4, c78dad5, 895d3f7, 436512a)
 - 2026-11-27 — Aligned to Speckit tasks refresh (post-clarify plan/tasks)
 - 2026-11-27 — Task created / prior refine
 

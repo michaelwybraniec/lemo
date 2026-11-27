@@ -1,6 +1,6 @@
 # Task ID: 6.4
 # Title: INDEX append-only + docs + OQ + handoff
-# Status: [~] In Progress
+# Status: [x] Completed
 # Priority: high
 # Owner: Dev Team
 # Estimated Effort: 3h
@@ -49,6 +49,8 @@ Subtask · US3 + polish · clarify: INDEX append-only; ADR-0005
 ## Sub-tasks
 
 ## Activity
+- 2026-11-27 17:18 — 2026-11-27 — 6.4 committed 436512a; close Phase 5 parent 6.0
+- 2026-11-27 17:18 — Status reset — task 6.0 started
 - 2026-11-27 18:25 — INDEX/docs/ADR-0005/OQ/handoff ready; Speckit T040–T047 ticked
 - 2026-11-27 17:17 — 6.3 committed 895d3f7; start INDEX + docs + OQ + handoff T040–T047
 - 2026-11-27 — Aligned to Speckit tasks refresh (T040–T047)

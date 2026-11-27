@@ -2,7 +2,7 @@
   "meta": {
     "name": "lemo",
     "type": "pro",
-    "generatedAt": "2026-11-27T17:14:14.707Z",
+    "generatedAt": "2026-11-27T17:18:53.075Z",
     "sourcePath": "backlog-lemo/pro"
   },
   "config": {
@@ -56,136 +56,6 @@
   "columns": {
     "unplanned": [],
     "planned": [
-      {
-        "id": "6.0",
-        "title": "Phase 5: Application capabilities and deliverables",
-        "status": "pending",
-        "column": "planned",
-        "priority": "high",
-        "owner": "Dev Team",
-        "description": "Parent for Speckit `006-capabilities-deliverables`. Complete when 6.1–6.4 done.\nClarify: GapAnalysis E2E only; curated matrix.json; generate_deliverable(type); sensitivity field; INDEX append-only.",
-        "descriptionPeek": "Parent for Speckit `006-capabilities-deliverables`. Complete when 6.1–6.4 done.…",
-        "dependencies": [
-          "5.0"
-        ],
-        "dependencyCount": 1,
-        "acceptanceCriteria": [
-          "Subtasks 6.1–6.4 complete",
-          "GapAnalysisReport E2E (JSON + schema + MD)",
-          "unsupported refused; curated matrix SoT",
-          "INDEX append-only; exports outside framework/"
-        ],
-        "notes": "Parent · Phase 5",
-        "risk": "Scope creep into other phases; inventing framework content — refuse both.",
-        "activity": [
-          {
-            "at": "",
-            "message": "2026-11-27 — Aligned to Speckit tasks refresh (post-clarify plan/tasks)",
-            "kind": "updated"
-          },
-          {
-            "at": "",
-            "message": "2026-11-27 — Task created / prior refine",
-            "kind": "updated"
-          }
-        ],
-        "activityPeek": "2026-11-27 — Task created / prior refine",
-        "lastUpdated": "2026-11-27T17:11:12.688Z",
-        "sourcePath": "backlog-lemo/pro/tasks/planned/task-6.0.md",
-        "timeSpent": {
-          "agentMs": 32715,
-          "humanMs": 0,
-          "combinedMs": 32715,
-          "isActive": false
-        }
-      },
-      {
-        "id": "6.3",
-        "title": "MCP generate/validate/capability_list + registry",
-        "status": "pending",
-        "column": "planned",
-        "priority": "high",
-        "owner": "Dev Team",
-        "description": "Speckit T030–T035. MCP `capability_list`, `generate_deliverable`, `validate_deliverable`; extend TOOL_REGISTRY / catalogue_match; export path guard; stdio/handler tests. Enforce 9.12 (no external PM) and durable outputs (10.7).",
-        "descriptionPeek": "Speckit T030–T035. MCP `capability_list`, `generate_deliverable`, `validate_del…",
-        "dependencies": [
-          "6.2"
-        ],
-        "dependencyCount": 1,
-        "acceptanceCriteria": [
-          "three MCP tools wired (single generate with type arg)",
-          "unsupported → structured refuse",
-          "registry ≡ IMPLEMENTED_TOOLS",
-          "exports only under assistant/outputs (or configured non-framework dir)"
-        ],
-        "notes": "Subtask · US1+US2 MCP · clarify: generate_deliverable(type)",
-        "risk": "Scope creep into other phases; inventing framework content — refuse both.",
-        "activity": [
-          {
-            "at": "",
-            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T030–T035)",
-            "kind": "updated"
-          },
-          {
-            "at": "",
-            "message": "2026-11-27 — Task created / prior refine",
-            "kind": "updated"
-          }
-        ],
-        "activityPeek": "2026-11-27 — Task created / prior refine",
-        "lastUpdated": "2026-11-27T17:11:32.762Z",
-        "sourcePath": "backlog-lemo/pro/tasks/planned/task-6.3.md",
-        "timeSpent": {
-          "agentMs": 0,
-          "humanMs": 0,
-          "combinedMs": 0,
-          "isActive": false
-        }
-      },
-      {
-        "id": "6.4",
-        "title": "INDEX append-only + docs + OQ + handoff",
-        "status": "pending",
-        "column": "planned",
-        "priority": "high",
-        "owner": "Dev Team",
-        "description": "Speckit T040–T047. Append-only INDEX + `lemo://outputs/index`; capability-matrix.md; ADR-0005; OPEN-QUESTIONS 8.x/9.x; SC checklist; RO attest; handoff to `007`.",
-        "descriptionPeek": "Speckit T040–T047. Append-only INDEX + `lemo://outputs/index`; capability-matri…",
-        "dependencies": [
-          "6.3"
-        ],
-        "dependencyCount": 1,
-        "acceptanceCriteria": [
-          "INDEX append-only + outputs resource",
-          "capability-matrix.md + curated JSON aligned",
-          "ADR-0005 + OPEN-QUESTIONS 8.x/9.x",
-          "SC-001–SC-005 evidenced",
-          "handoff to 007; feature.json advance when Phase 5 closed"
-        ],
-        "notes": "Subtask · US3 + polish · clarify: INDEX append-only; ADR-0005",
-        "risk": "Scope creep into other phases; inventing framework content — refuse both.",
-        "activity": [
-          {
-            "at": "",
-            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T040–T047)",
-            "kind": "updated"
-          },
-          {
-            "at": "",
-            "message": "2026-11-27 — Task created / prior refine",
-            "kind": "updated"
-          }
-        ],
-        "activityPeek": "2026-11-27 — Task created / prior refine",
-        "lastUpdated": "2026-11-27T17:11:39.108Z",
-        "sourcePath": "backlog-lemo/pro/tasks/planned/task-6.4.md",
-        "timeSpent": {
-          "agentMs": 0,
-          "humanMs": 0,
-          "combinedMs": 0,
-          "isActive": false
-        }
-      },
       {
         "id": "7.0",
         "title": "Phase 6: Packaging, security, diagnostics, QA hardening",
@@ -445,56 +315,7 @@
         }
       }
     ],
-    "inProgress": [
-      {
-        "id": "6.2",
-        "title": "GapAnalysis generate + validate + render",
-        "status": "in_progress",
-        "column": "inProgress",
-        "priority": "high",
-        "owner": "Dev Team",
-        "description": "Speckit T020–T025. Implement GapAnalysis-only generate/validate/render; structural vs grounding; outputs_fs path guard; wire `main.py`; unit tests.",
-        "descriptionPeek": "Speckit T020–T025. Implement GapAnalysis-only generate/validate/render; structu…",
-        "dependencies": [
-          "6.1"
-        ],
-        "dependencyCount": 1,
-        "acceptanceCriteria": [
-          "generate produces canonical GapAnalysis JSON with sources/provenance",
-          "validate catches schema errors; grounding reported separately",
-          "MD/Mermaid under assistant/outputs/ only",
-          "unsupported_type for non-gap_analysis"
-        ],
-        "notes": "Subtask · US2 · clarify: GapAnalysis E2E only",
-        "risk": "Scope creep into other phases; inventing framework content — refuse both.",
-        "activity": [
-          {
-            "at": "",
-            "message": "2026-11-27 17:14 — 6.1 committed 8c000d4; start GapAnalysis generate/validate/render T020–T025",
-            "kind": "updated"
-          },
-          {
-            "at": "",
-            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T020–T025)",
-            "kind": "updated"
-          },
-          {
-            "at": "",
-            "message": "2026-11-27 — Task created / prior refine",
-            "kind": "updated"
-          }
-        ],
-        "activityPeek": "2026-11-27 — Task created / prior refine",
-        "lastUpdated": "2026-11-27T17:14:14.434Z",
-        "sourcePath": "backlog-lemo/pro/tasks/planned/task-6.2.md",
-        "timeSpent": {
-          "agentMs": 271,
-          "humanMs": 0,
-          "combinedMs": 271,
-          "isActive": true
-        }
-      }
-    ],
+    "inProgress": [],
     "completed": [
       {
         "id": "1.0",
@@ -2253,6 +2074,66 @@
         }
       },
       {
+        "id": "6.0",
+        "title": "Phase 5: Application capabilities and deliverables",
+        "status": "completed",
+        "column": "completed",
+        "priority": "high",
+        "owner": "Dev Team",
+        "description": "Parent for Speckit `006-capabilities-deliverables`. Complete when 6.1–6.4 done.\nClarify: GapAnalysis E2E only; curated matrix.json; generate_deliverable(type); sensitivity field; INDEX append-only.",
+        "descriptionPeek": "Parent for Speckit `006-capabilities-deliverables`. Complete when 6.1–6.4 done.…",
+        "dependencies": [
+          "5.0"
+        ],
+        "dependencyCount": 1,
+        "acceptanceCriteria": [
+          "Subtasks 6.1–6.4 complete",
+          "GapAnalysisReport E2E (JSON + schema + MD)",
+          "unsupported refused; curated matrix SoT",
+          "INDEX append-only; exports outside framework/"
+        ],
+        "notes": "Parent · Phase 5",
+        "risk": "Scope creep into other phases; inventing framework content — refuse both.",
+        "activity": [
+          {
+            "at": "2026-11-27T17:18:53.305Z",
+            "message": "Moved to Completed · Status → Completed — Phase 5: Application capabilities and deliverables",
+            "kind": "updated",
+            "taskId": "6.0",
+            "title": "Phase 5: Application capabilities and deliverables"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 17:18 — 2026-11-27 — Phase 5 complete; children 6.1–6.4 shipped",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 18:30 — Phase 5 parent rollup; children 6.1–6.4 shipped (8c000d4, c78dad5, 895d3f7, 436512a)",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (post-clarify plan/tasks)",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 — Task created / prior refine",
+            "kind": "updated"
+          }
+        ],
+        "activityPeek": "Moved to Completed · Status → Completed — Phase 5: Application capabilities and deliverables",
+        "lastUpdated": "2026-11-27T17:18:52.804Z",
+        "sourcePath": "backlog-lemo/pro/tasks/completed/task-6.0.md",
+        "timeSpent": {
+          "agentMs": 53175,
+          "humanMs": 0,
+          "combinedMs": 53175,
+          "isActive": false
+        }
+      },
+      {
         "id": "6.1",
         "title": "Scaffold + curated matrix + GapAnalysis schema",
         "status": "completed",
@@ -2274,13 +2155,6 @@
         "notes": "Subtask · US1 foundation · clarify: curated matrix; GapAnalysis schema only E2E",
         "risk": "Scope creep into other phases; inventing framework content — refuse both.",
         "activity": [
-          {
-            "at": "2026-11-27T17:14:14.960Z",
-            "message": "Updated — Scaffold + curated matrix + GapAnalysis schema",
-            "kind": "updated",
-            "taskId": "6.1",
-            "title": "Scaffold + curated matrix + GapAnalysis schema"
-          },
           {
             "at": "",
             "message": "2026-11-27 17:14 — 6.1 committed 8c000d4; start GapAnalysis generate/validate/render T020–T025",
@@ -2307,7 +2181,7 @@
             "kind": "updated"
           }
         ],
-        "activityPeek": "Updated — Scaffold + curated matrix + GapAnalysis schema",
+        "activityPeek": "2026-11-27 — Task created / prior refine",
         "lastUpdated": "2026-11-27T17:14:14.437Z",
         "sourcePath": "backlog-lemo/pro/tasks/completed/task-6.1.md",
         "timeSpent": {
@@ -2316,140 +2190,185 @@
           "combinedMs": 87960,
           "isActive": false
         }
+      },
+      {
+        "id": "6.2",
+        "title": "GapAnalysis generate + validate + render",
+        "status": "completed",
+        "column": "completed",
+        "priority": "high",
+        "owner": "Dev Team",
+        "description": "Speckit T020–T025. Implement GapAnalysis-only generate/validate/render; structural vs grounding; outputs_fs path guard; wire `main.py`; unit tests.",
+        "descriptionPeek": "Speckit T020–T025. Implement GapAnalysis-only generate/validate/render; structu…",
+        "dependencies": [
+          "6.1"
+        ],
+        "dependencyCount": 1,
+        "acceptanceCriteria": [
+          "generate produces canonical GapAnalysis JSON with sources/provenance",
+          "validate catches schema errors; grounding reported separately",
+          "MD/Mermaid under assistant/outputs/ only",
+          "unsupported_type for non-gap_analysis"
+        ],
+        "notes": "Subtask · US2 · clarify: GapAnalysis E2E only",
+        "risk": "Scope creep into other phases; inventing framework content — refuse both.",
+        "activity": [
+          {
+            "at": "",
+            "message": "2026-11-27 17:15 — 6.2 committed c78dad5; start MCP generate/validate/capability_list T030–T035",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 17:15 — Status reset — task 6.3 started",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 17:14 — 6.1 committed 8c000d4; start GapAnalysis generate/validate/render T020–T025",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T020–T025)",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 — Task created / prior refine",
+            "kind": "updated"
+          }
+        ],
+        "activityPeek": "2026-11-27 — Task created / prior refine",
+        "lastUpdated": "2026-11-27T17:15:34.319Z",
+        "sourcePath": "backlog-lemo/pro/tasks/completed/task-6.2.md",
+        "timeSpent": {
+          "agentMs": 79758,
+          "humanMs": 0,
+          "combinedMs": 79758,
+          "isActive": false
+        }
+      },
+      {
+        "id": "6.3",
+        "title": "MCP generate/validate/capability_list + registry",
+        "status": "completed",
+        "column": "completed",
+        "priority": "high",
+        "owner": "Dev Team",
+        "description": "Speckit T030–T035. MCP `capability_list`, `generate_deliverable`, `validate_deliverable`; extend TOOL_REGISTRY / catalogue_match; export path guard; stdio/handler tests. Enforce 9.12 (no external PM) and durable outputs (10.7).",
+        "descriptionPeek": "Speckit T030–T035. MCP `capability_list`, `generate_deliverable`, `validate_del…",
+        "dependencies": [
+          "6.2"
+        ],
+        "dependencyCount": 1,
+        "acceptanceCriteria": [
+          "three MCP tools wired (single generate with type arg)",
+          "unsupported → structured refuse",
+          "registry ≡ IMPLEMENTED_TOOLS",
+          "exports only under assistant/outputs (or configured non-framework dir)"
+        ],
+        "notes": "Subtask · US1+US2 MCP · clarify: generate_deliverable(type)",
+        "risk": "Scope creep into other phases; inventing framework content — refuse both.",
+        "activity": [
+          {
+            "at": "",
+            "message": "2026-11-27 17:17 — Status reset — task 6.4 started",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 18:15 — MCP tools + registry + tests green; Speckit T030–T035 ticked",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 17:15 — 6.2 committed c78dad5; start MCP generate/validate/capability_list T030–T035",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T030–T035)",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 — Task created / prior refine",
+            "kind": "updated"
+          }
+        ],
+        "activityPeek": "2026-11-27 — Task created / prior refine",
+        "lastUpdated": "2026-11-27T17:17:01.978Z",
+        "sourcePath": "backlog-lemo/pro/tasks/completed/task-6.3.md",
+        "timeSpent": {
+          "agentMs": 87665,
+          "humanMs": 0,
+          "combinedMs": 87665,
+          "isActive": false
+        }
+      },
+      {
+        "id": "6.4",
+        "title": "INDEX append-only + docs + OQ + handoff",
+        "status": "completed",
+        "column": "completed",
+        "priority": "high",
+        "owner": "Dev Team",
+        "description": "Speckit T040–T047. Append-only INDEX + `lemo://outputs/index`; capability-matrix.md; ADR-0005; OPEN-QUESTIONS 8.x/9.x; SC checklist; RO attest; handoff to `007`.",
+        "descriptionPeek": "Speckit T040–T047. Append-only INDEX + `lemo://outputs/index`; capability-matri…",
+        "dependencies": [
+          "6.3"
+        ],
+        "dependencyCount": 1,
+        "acceptanceCriteria": [
+          "INDEX append-only + outputs resource",
+          "capability-matrix.md + curated JSON aligned",
+          "ADR-0005 + OPEN-QUESTIONS 8.x/9.x",
+          "SC-001–SC-005 evidenced",
+          "handoff to 007; feature.json advance when Phase 5 closed"
+        ],
+        "notes": "Subtask · US3 + polish · clarify: INDEX append-only; ADR-0005",
+        "risk": "Scope creep into other phases; inventing framework content — refuse both.",
+        "activity": [
+          {
+            "at": "",
+            "message": "2026-11-27 17:18 — Status reset — task 6.0 started",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 18:25 — INDEX/docs/ADR-0005/OQ/handoff ready; Speckit T040–T047 ticked",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 17:17 — 6.3 committed 895d3f7; start INDEX + docs + OQ + handoff T040–T047",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T040–T047)",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 — Task created / prior refine",
+            "kind": "updated"
+          }
+        ],
+        "activityPeek": "2026-11-27 — Task created / prior refine",
+        "lastUpdated": "2026-11-27T17:18:32.546Z",
+        "sourcePath": "backlog-lemo/pro/tasks/completed/task-6.4.md",
+        "timeSpent": {
+          "agentMs": 0,
+          "humanMs": 90570,
+          "combinedMs": 90570,
+          "isActive": false
+        }
       }
     ]
   },
   "tasks": {
-    "6.0": {
-      "id": "6.0",
-      "title": "Phase 5: Application capabilities and deliverables",
-      "status": "pending",
-      "column": "planned",
-      "priority": "high",
-      "owner": "Dev Team",
-      "description": "Parent for Speckit `006-capabilities-deliverables`. Complete when 6.1–6.4 done.\nClarify: GapAnalysis E2E only; curated matrix.json; generate_deliverable(type); sensitivity field; INDEX append-only.",
-      "descriptionPeek": "Parent for Speckit `006-capabilities-deliverables`. Complete when 6.1–6.4 done.…",
-      "dependencies": [
-        "5.0"
-      ],
-      "dependencyCount": 1,
-      "acceptanceCriteria": [
-        "Subtasks 6.1–6.4 complete",
-        "GapAnalysisReport E2E (JSON + schema + MD)",
-        "unsupported refused; curated matrix SoT",
-        "INDEX append-only; exports outside framework/"
-      ],
-      "notes": "Parent · Phase 5",
-      "risk": "Scope creep into other phases; inventing framework content — refuse both.",
-      "activity": [
-        {
-          "at": "",
-          "message": "2026-11-27 — Aligned to Speckit tasks refresh (post-clarify plan/tasks)",
-          "kind": "updated"
-        },
-        {
-          "at": "",
-          "message": "2026-11-27 — Task created / prior refine",
-          "kind": "updated"
-        }
-      ],
-      "activityPeek": "2026-11-27 — Task created / prior refine",
-      "lastUpdated": "2026-11-27T17:11:12.688Z",
-      "sourcePath": "backlog-lemo/pro/tasks/planned/task-6.0.md",
-      "timeSpent": {
-        "agentMs": 32715,
-        "humanMs": 0,
-        "combinedMs": 32715,
-        "isActive": false
-      }
-    },
-    "6.3": {
-      "id": "6.3",
-      "title": "MCP generate/validate/capability_list + registry",
-      "status": "pending",
-      "column": "planned",
-      "priority": "high",
-      "owner": "Dev Team",
-      "description": "Speckit T030–T035. MCP `capability_list`, `generate_deliverable`, `validate_deliverable`; extend TOOL_REGISTRY / catalogue_match; export path guard; stdio/handler tests. Enforce 9.12 (no external PM) and durable outputs (10.7).",
-      "descriptionPeek": "Speckit T030–T035. MCP `capability_list`, `generate_deliverable`, `validate_del…",
-      "dependencies": [
-        "6.2"
-      ],
-      "dependencyCount": 1,
-      "acceptanceCriteria": [
-        "three MCP tools wired (single generate with type arg)",
-        "unsupported → structured refuse",
-        "registry ≡ IMPLEMENTED_TOOLS",
-        "exports only under assistant/outputs (or configured non-framework dir)"
-      ],
-      "notes": "Subtask · US1+US2 MCP · clarify: generate_deliverable(type)",
-      "risk": "Scope creep into other phases; inventing framework content — refuse both.",
-      "activity": [
-        {
-          "at": "",
-          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T030–T035)",
-          "kind": "updated"
-        },
-        {
-          "at": "",
-          "message": "2026-11-27 — Task created / prior refine",
-          "kind": "updated"
-        }
-      ],
-      "activityPeek": "2026-11-27 — Task created / prior refine",
-      "lastUpdated": "2026-11-27T17:11:32.762Z",
-      "sourcePath": "backlog-lemo/pro/tasks/planned/task-6.3.md",
-      "timeSpent": {
-        "agentMs": 0,
-        "humanMs": 0,
-        "combinedMs": 0,
-        "isActive": false
-      }
-    },
-    "6.4": {
-      "id": "6.4",
-      "title": "INDEX append-only + docs + OQ + handoff",
-      "status": "pending",
-      "column": "planned",
-      "priority": "high",
-      "owner": "Dev Team",
-      "description": "Speckit T040–T047. Append-only INDEX + `lemo://outputs/index`; capability-matrix.md; ADR-0005; OPEN-QUESTIONS 8.x/9.x; SC checklist; RO attest; handoff to `007`.",
-      "descriptionPeek": "Speckit T040–T047. Append-only INDEX + `lemo://outputs/index`; capability-matri…",
-      "dependencies": [
-        "6.3"
-      ],
-      "dependencyCount": 1,
-      "acceptanceCriteria": [
-        "INDEX append-only + outputs resource",
-        "capability-matrix.md + curated JSON aligned",
-        "ADR-0005 + OPEN-QUESTIONS 8.x/9.x",
-        "SC-001–SC-005 evidenced",
-        "handoff to 007; feature.json advance when Phase 5 closed"
-      ],
-      "notes": "Subtask · US3 + polish · clarify: INDEX append-only; ADR-0005",
-      "risk": "Scope creep into other phases; inventing framework content — refuse both.",
-      "activity": [
-        {
-          "at": "",
-          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T040–T047)",
-          "kind": "updated"
-        },
-        {
-          "at": "",
-          "message": "2026-11-27 — Task created / prior refine",
-          "kind": "updated"
-        }
-      ],
-      "activityPeek": "2026-11-27 — Task created / prior refine",
-      "lastUpdated": "2026-11-27T17:11:39.108Z",
-      "sourcePath": "backlog-lemo/pro/tasks/planned/task-6.4.md",
-      "timeSpent": {
-        "agentMs": 0,
-        "humanMs": 0,
-        "combinedMs": 0,
-        "isActive": false
-      }
-    },
     "7.0": {
       "id": "7.0",
       "title": "Phase 6: Packaging, security, diagnostics, QA hardening",
@@ -2706,54 +2625,6 @@
         "humanMs": 0,
         "combinedMs": 0,
         "isActive": false
-      }
-    },
-    "6.2": {
-      "id": "6.2",
-      "title": "GapAnalysis generate + validate + render",
-      "status": "in_progress",
-      "column": "inProgress",
-      "priority": "high",
-      "owner": "Dev Team",
-      "description": "Speckit T020–T025. Implement GapAnalysis-only generate/validate/render; structural vs grounding; outputs_fs path guard; wire `main.py`; unit tests.",
-      "descriptionPeek": "Speckit T020–T025. Implement GapAnalysis-only generate/validate/render; structu…",
-      "dependencies": [
-        "6.1"
-      ],
-      "dependencyCount": 1,
-      "acceptanceCriteria": [
-        "generate produces canonical GapAnalysis JSON with sources/provenance",
-        "validate catches schema errors; grounding reported separately",
-        "MD/Mermaid under assistant/outputs/ only",
-        "unsupported_type for non-gap_analysis"
-      ],
-      "notes": "Subtask · US2 · clarify: GapAnalysis E2E only",
-      "risk": "Scope creep into other phases; inventing framework content — refuse both.",
-      "activity": [
-        {
-          "at": "",
-          "message": "2026-11-27 17:14 — 6.1 committed 8c000d4; start GapAnalysis generate/validate/render T020–T025",
-          "kind": "updated"
-        },
-        {
-          "at": "",
-          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T020–T025)",
-          "kind": "updated"
-        },
-        {
-          "at": "",
-          "message": "2026-11-27 — Task created / prior refine",
-          "kind": "updated"
-        }
-      ],
-      "activityPeek": "2026-11-27 — Task created / prior refine",
-      "lastUpdated": "2026-11-27T17:14:14.434Z",
-      "sourcePath": "backlog-lemo/pro/tasks/planned/task-6.2.md",
-      "timeSpent": {
-        "agentMs": 271,
-        "humanMs": 0,
-        "combinedMs": 271,
-        "isActive": true
       }
     },
     "1.0": {
@@ -4512,6 +4383,66 @@
         "isActive": false
       }
     },
+    "6.0": {
+      "id": "6.0",
+      "title": "Phase 5: Application capabilities and deliverables",
+      "status": "completed",
+      "column": "completed",
+      "priority": "high",
+      "owner": "Dev Team",
+      "description": "Parent for Speckit `006-capabilities-deliverables`. Complete when 6.1–6.4 done.\nClarify: GapAnalysis E2E only; curated matrix.json; generate_deliverable(type); sensitivity field; INDEX append-only.",
+      "descriptionPeek": "Parent for Speckit `006-capabilities-deliverables`. Complete when 6.1–6.4 done.…",
+      "dependencies": [
+        "5.0"
+      ],
+      "dependencyCount": 1,
+      "acceptanceCriteria": [
+        "Subtasks 6.1–6.4 complete",
+        "GapAnalysisReport E2E (JSON + schema + MD)",
+        "unsupported refused; curated matrix SoT",
+        "INDEX append-only; exports outside framework/"
+      ],
+      "notes": "Parent · Phase 5",
+      "risk": "Scope creep into other phases; inventing framework content — refuse both.",
+      "activity": [
+        {
+          "at": "2026-11-27T17:18:53.305Z",
+          "message": "Moved to Completed · Status → Completed — Phase 5: Application capabilities and deliverables",
+          "kind": "updated",
+          "taskId": "6.0",
+          "title": "Phase 5: Application capabilities and deliverables"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 17:18 — 2026-11-27 — Phase 5 complete; children 6.1–6.4 shipped",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 18:30 — Phase 5 parent rollup; children 6.1–6.4 shipped (8c000d4, c78dad5, 895d3f7, 436512a)",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (post-clarify plan/tasks)",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 — Task created / prior refine",
+          "kind": "updated"
+        }
+      ],
+      "activityPeek": "Moved to Completed · Status → Completed — Phase 5: Application capabilities and deliverables",
+      "lastUpdated": "2026-11-27T17:18:52.804Z",
+      "sourcePath": "backlog-lemo/pro/tasks/completed/task-6.0.md",
+      "timeSpent": {
+        "agentMs": 53175,
+        "humanMs": 0,
+        "combinedMs": 53175,
+        "isActive": false
+      }
+    },
     "6.1": {
       "id": "6.1",
       "title": "Scaffold + curated matrix + GapAnalysis schema",
@@ -4534,13 +4465,6 @@
       "notes": "Subtask · US1 foundation · clarify: curated matrix; GapAnalysis schema only E2E",
       "risk": "Scope creep into other phases; inventing framework content — refuse both.",
       "activity": [
-        {
-          "at": "2026-11-27T17:14:14.960Z",
-          "message": "Updated — Scaffold + curated matrix + GapAnalysis schema",
-          "kind": "updated",
-          "taskId": "6.1",
-          "title": "Scaffold + curated matrix + GapAnalysis schema"
-        },
         {
           "at": "",
           "message": "2026-11-27 17:14 — 6.1 committed 8c000d4; start GapAnalysis generate/validate/render T020–T025",
@@ -4567,7 +4491,7 @@
           "kind": "updated"
         }
       ],
-      "activityPeek": "Updated — Scaffold + curated matrix + GapAnalysis schema",
+      "activityPeek": "2026-11-27 — Task created / prior refine",
       "lastUpdated": "2026-11-27T17:14:14.437Z",
       "sourcePath": "backlog-lemo/pro/tasks/completed/task-6.1.md",
       "timeSpent": {
@@ -4576,9 +4500,301 @@
         "combinedMs": 87960,
         "isActive": false
       }
+    },
+    "6.2": {
+      "id": "6.2",
+      "title": "GapAnalysis generate + validate + render",
+      "status": "completed",
+      "column": "completed",
+      "priority": "high",
+      "owner": "Dev Team",
+      "description": "Speckit T020–T025. Implement GapAnalysis-only generate/validate/render; structural vs grounding; outputs_fs path guard; wire `main.py`; unit tests.",
+      "descriptionPeek": "Speckit T020–T025. Implement GapAnalysis-only generate/validate/render; structu…",
+      "dependencies": [
+        "6.1"
+      ],
+      "dependencyCount": 1,
+      "acceptanceCriteria": [
+        "generate produces canonical GapAnalysis JSON with sources/provenance",
+        "validate catches schema errors; grounding reported separately",
+        "MD/Mermaid under assistant/outputs/ only",
+        "unsupported_type for non-gap_analysis"
+      ],
+      "notes": "Subtask · US2 · clarify: GapAnalysis E2E only",
+      "risk": "Scope creep into other phases; inventing framework content — refuse both.",
+      "activity": [
+        {
+          "at": "",
+          "message": "2026-11-27 17:15 — 6.2 committed c78dad5; start MCP generate/validate/capability_list T030–T035",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 17:15 — Status reset — task 6.3 started",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 17:14 — 6.1 committed 8c000d4; start GapAnalysis generate/validate/render T020–T025",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T020–T025)",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 — Task created / prior refine",
+          "kind": "updated"
+        }
+      ],
+      "activityPeek": "2026-11-27 — Task created / prior refine",
+      "lastUpdated": "2026-11-27T17:15:34.319Z",
+      "sourcePath": "backlog-lemo/pro/tasks/completed/task-6.2.md",
+      "timeSpent": {
+        "agentMs": 79758,
+        "humanMs": 0,
+        "combinedMs": 79758,
+        "isActive": false
+      }
+    },
+    "6.3": {
+      "id": "6.3",
+      "title": "MCP generate/validate/capability_list + registry",
+      "status": "completed",
+      "column": "completed",
+      "priority": "high",
+      "owner": "Dev Team",
+      "description": "Speckit T030–T035. MCP `capability_list`, `generate_deliverable`, `validate_deliverable`; extend TOOL_REGISTRY / catalogue_match; export path guard; stdio/handler tests. Enforce 9.12 (no external PM) and durable outputs (10.7).",
+      "descriptionPeek": "Speckit T030–T035. MCP `capability_list`, `generate_deliverable`, `validate_del…",
+      "dependencies": [
+        "6.2"
+      ],
+      "dependencyCount": 1,
+      "acceptanceCriteria": [
+        "three MCP tools wired (single generate with type arg)",
+        "unsupported → structured refuse",
+        "registry ≡ IMPLEMENTED_TOOLS",
+        "exports only under assistant/outputs (or configured non-framework dir)"
+      ],
+      "notes": "Subtask · US1+US2 MCP · clarify: generate_deliverable(type)",
+      "risk": "Scope creep into other phases; inventing framework content — refuse both.",
+      "activity": [
+        {
+          "at": "",
+          "message": "2026-11-27 17:17 — Status reset — task 6.4 started",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 18:15 — MCP tools + registry + tests green; Speckit T030–T035 ticked",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 17:15 — 6.2 committed c78dad5; start MCP generate/validate/capability_list T030–T035",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T030–T035)",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 — Task created / prior refine",
+          "kind": "updated"
+        }
+      ],
+      "activityPeek": "2026-11-27 — Task created / prior refine",
+      "lastUpdated": "2026-11-27T17:17:01.978Z",
+      "sourcePath": "backlog-lemo/pro/tasks/completed/task-6.3.md",
+      "timeSpent": {
+        "agentMs": 87665,
+        "humanMs": 0,
+        "combinedMs": 87665,
+        "isActive": false
+      }
+    },
+    "6.4": {
+      "id": "6.4",
+      "title": "INDEX append-only + docs + OQ + handoff",
+      "status": "completed",
+      "column": "completed",
+      "priority": "high",
+      "owner": "Dev Team",
+      "description": "Speckit T040–T047. Append-only INDEX + `lemo://outputs/index`; capability-matrix.md; ADR-0005; OPEN-QUESTIONS 8.x/9.x; SC checklist; RO attest; handoff to `007`.",
+      "descriptionPeek": "Speckit T040–T047. Append-only INDEX + `lemo://outputs/index`; capability-matri…",
+      "dependencies": [
+        "6.3"
+      ],
+      "dependencyCount": 1,
+      "acceptanceCriteria": [
+        "INDEX append-only + outputs resource",
+        "capability-matrix.md + curated JSON aligned",
+        "ADR-0005 + OPEN-QUESTIONS 8.x/9.x",
+        "SC-001–SC-005 evidenced",
+        "handoff to 007; feature.json advance when Phase 5 closed"
+      ],
+      "notes": "Subtask · US3 + polish · clarify: INDEX append-only; ADR-0005",
+      "risk": "Scope creep into other phases; inventing framework content — refuse both.",
+      "activity": [
+        {
+          "at": "",
+          "message": "2026-11-27 17:18 — Status reset — task 6.0 started",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 18:25 — INDEX/docs/ADR-0005/OQ/handoff ready; Speckit T040–T047 ticked",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 17:17 — 6.3 committed 895d3f7; start INDEX + docs + OQ + handoff T040–T047",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T040–T047)",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 — Task created / prior refine",
+          "kind": "updated"
+        }
+      ],
+      "activityPeek": "2026-11-27 — Task created / prior refine",
+      "lastUpdated": "2026-11-27T17:18:32.546Z",
+      "sourcePath": "backlog-lemo/pro/tasks/completed/task-6.4.md",
+      "timeSpent": {
+        "agentMs": 0,
+        "humanMs": 90570,
+        "combinedMs": 90570,
+        "isActive": false
+      }
     }
   },
   "recentEvents": [
+    {
+      "at": "2026-11-27T17:18:53.305Z",
+      "taskId": "6.0",
+      "path": "task-6.0.md",
+      "type": "moved",
+      "kind": "moved",
+      "title": "Phase 5: Application capabilities and deliverables",
+      "message": "Moved to Completed · Status → Completed — Phase 5: Application capabilities and deliverables"
+    },
+    {
+      "at": "2026-11-27T17:18:40.312Z",
+      "taskId": "6.0",
+      "path": "task-6.0.md",
+      "type": "updated",
+      "kind": "updated",
+      "title": "Phase 5: Application capabilities and deliverables",
+      "message": "Updated — Phase 5: Application capabilities and deliverables"
+    },
+    {
+      "at": "2026-11-27T17:18:32.933Z",
+      "taskId": "6.4",
+      "path": "task-6.4.md",
+      "type": "updated",
+      "kind": "updated",
+      "title": "INDEX append-only + docs + OQ + handoff",
+      "message": "Updated — INDEX append-only + docs + OQ + handoff"
+    },
+    {
+      "at": "2026-11-27T17:18:32.682Z",
+      "taskId": "6.0",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "Phase 5: Application capabilities and deliverables",
+      "message": "Moved to In Progress · Status → In Progress — Phase 5: Application capabilities and deliverables"
+    },
+    {
+      "at": "2026-11-27T17:18:32.682Z",
+      "taskId": "6.4",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "INDEX append-only + docs + OQ + handoff",
+      "message": "Moved to Completed · Status → Completed — INDEX append-only + docs + OQ + handoff"
+    },
+    {
+      "at": "2026-11-27T17:18:18.197Z",
+      "taskId": "6.4",
+      "path": "task-6.4.md",
+      "type": "updated",
+      "kind": "updated",
+      "title": "INDEX append-only + docs + OQ + handoff",
+      "message": "Updated — INDEX append-only + docs + OQ + handoff"
+    },
+    {
+      "at": "2026-11-27T17:17:02.393Z",
+      "taskId": "6.3",
+      "path": "task-6.3.md",
+      "type": "updated",
+      "kind": "updated",
+      "title": "MCP generate/validate/capability_list + registry",
+      "message": "Updated — MCP generate/validate/capability_list + registry"
+    },
+    {
+      "at": "2026-11-27T17:17:02.112Z",
+      "taskId": "6.4",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "INDEX append-only + docs + OQ + handoff",
+      "message": "Moved to In Progress · Status → In Progress — INDEX append-only + docs + OQ + handoff"
+    },
+    {
+      "at": "2026-11-27T17:17:02.112Z",
+      "taskId": "6.3",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "MCP generate/validate/capability_list + registry",
+      "message": "Moved to Completed · Status → Completed — MCP generate/validate/capability_list + registry"
+    },
+    {
+      "at": "2026-11-27T17:16:46.354Z",
+      "taskId": "6.3",
+      "path": "task-6.3.md",
+      "type": "updated",
+      "kind": "updated",
+      "title": "MCP generate/validate/capability_list + registry",
+      "message": "Updated — MCP generate/validate/capability_list + registry"
+    },
+    {
+      "at": "2026-11-27T17:15:34.728Z",
+      "taskId": "6.2",
+      "path": "task-6.2.md",
+      "type": "updated",
+      "kind": "updated",
+      "title": "GapAnalysis generate + validate + render",
+      "message": "Updated — GapAnalysis generate + validate + render"
+    },
+    {
+      "at": "2026-11-27T17:15:34.447Z",
+      "taskId": "6.3",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "MCP generate/validate/capability_list + registry",
+      "message": "Moved to In Progress · Status → In Progress — MCP generate/validate/capability_list + registry"
+    },
+    {
+      "at": "2026-11-27T17:15:34.447Z",
+      "taskId": "6.2",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "GapAnalysis generate + validate + render",
+      "message": "Moved to Completed · Status → Completed — GapAnalysis generate + validate + render"
+    },
     {
       "at": "2026-11-27T17:14:14.960Z",
       "taskId": "6.1",
@@ -5360,133 +5576,11 @@
       "kind": "moved",
       "title": "Document implicit relationships (≥3 examples)",
       "message": "Moved to In Progress · Status → In Progress — Document implicit relationships (≥3 examples)"
-    },
-    {
-      "at": "2026-11-27T14:31:49.641Z",
-      "taskId": "2.3",
-      "path": "",
-      "type": "moved",
-      "kind": "moved",
-      "title": "Document explicit relationships (≥3 examples)",
-      "message": "Moved to Completed · Status → Completed — Document explicit relationships (≥3 examples)"
-    },
-    {
-      "at": "2026-11-27T14:30:12.518Z",
-      "taskId": "2.2",
-      "path": "task-2.2.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Draft framework-inspection.md skeleton",
-      "message": "Updated — Draft framework-inspection.md skeleton"
-    },
-    {
-      "at": "2026-11-27T14:30:12.011Z",
-      "taskId": "2.3",
-      "path": "",
-      "type": "moved",
-      "kind": "moved",
-      "title": "Document explicit relationships (≥3 examples)",
-      "message": "Moved to In Progress · Status → In Progress — Document explicit relationships (≥3 examples)"
-    },
-    {
-      "at": "2026-11-27T14:30:12.011Z",
-      "taskId": "2.2",
-      "path": "",
-      "type": "moved",
-      "kind": "moved",
-      "title": "Draft framework-inspection.md skeleton",
-      "message": "Moved to Completed · Status → Completed — Draft framework-inspection.md skeleton"
-    },
-    {
-      "at": "2026-11-27T14:29:28.048Z",
-      "taskId": "2.2",
-      "path": "task-2.2.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Draft framework-inspection.md skeleton",
-      "message": "Updated — Draft framework-inspection.md skeleton"
-    },
-    {
-      "at": "2026-11-27T14:29:19.073Z",
-      "taskId": "2.2",
-      "path": "task-2.2.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Draft framework-inspection.md skeleton",
-      "message": "Updated — Draft framework-inspection.md skeleton"
-    },
-    {
-      "at": "2026-11-27T14:29:17.080Z",
-      "taskId": "2.2",
-      "path": "task-2.2.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Draft framework-inspection.md skeleton",
-      "message": "Updated — Draft framework-inspection.md skeleton"
-    },
-    {
-      "at": "2026-11-27T14:28:41.710Z",
-      "taskId": "2.1",
-      "path": "task-2.1.md",
-      "type": "moved",
-      "kind": "moved",
-      "title": "Inventory framework tree + MANIFEST + relationship samples",
-      "message": "Moved to Completed · Status → Completed — Inventory framework tree + MANIFEST + relationship samples"
-    },
-    {
-      "at": "2026-11-27T14:26:50.068Z",
-      "taskId": "2.5",
-      "path": "task-2.5.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Mixed classification + catalogue/ID strategy",
-      "message": "Updated — Mixed classification + catalogue/ID strategy"
-    },
-    {
-      "at": "2026-11-27T14:26:49.277Z",
-      "taskId": "2.5",
-      "path": "task-2.5.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Mixed classification + catalogue/ID strategy",
-      "message": "Updated — Mixed classification + catalogue/ID strategy"
-    },
-    {
-      "at": "2026-11-27T14:26:48.166Z",
-      "taskId": "2.1",
-      "path": "task-2.1.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Inventory framework tree + MANIFEST + relationship samples",
-      "message": "Updated — Inventory framework tree + MANIFEST + relationship samples"
-    },
-    {
-      "at": "2026-11-27T14:22:49.747Z",
-      "taskId": "2.4",
-      "path": "task-2.4.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Document implicit relationships (≥3 examples)",
-      "message": "Updated — Document implicit relationships (≥3 examples)"
-    },
-    {
-      "at": "2026-11-27T14:22:40.616Z",
-      "taskId": "2.7",
-      "path": "task-2.7.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Preserve design context + checklist + phase close",
-      "message": "Updated — Preserve design context + checklist + phase close"
     }
   ],
   "boardHealth": {
-    "inProgressIds": [
-      "6.2"
-    ],
+    "inProgressIds": [],
     "pendingPlannedIds": [
-      "6.0",
-      "6.3",
-      "6.4",
       "7.0",
       "7.1",
       "7.2",
@@ -5527,20 +5621,27 @@
       "5.2",
       "5.3",
       "5.4",
-      "6.1"
+      "6.0",
+      "6.1",
+      "6.2",
+      "6.3",
+      "6.4"
     ],
-    "warnings": []
+    "warnings": [
+      "No task In Progress — set `# Status: [~] In Progress` on the active task (e.g. task-7.0.md) or call backlog_sync with startTaskId"
+    ],
+    "suggestedNextTaskId": "7.0"
   },
-  "_warnings": [],
+  "_warnings": [
+    "No task In Progress — set `# Status: [~] In Progress` on the active task (e.g. task-7.0.md) or call backlog_sync with startTaskId"
+  ],
   "timeDashboard": {
-    "agentMs": 13043086,
-    "humanMs": 366079,
-    "combinedMs": 13409165,
-    "updatedAt": "2026-11-27T17:14:14.961Z",
-    "taskCount": 25,
-    "activeTaskIds": [
-      "6.2"
-    ]
+    "agentMs": 13230698,
+    "humanMs": 456649,
+    "combinedMs": 13687347,
+    "updatedAt": "2026-11-27T17:18:53.306Z",
+    "taskCount": 27,
+    "activeTaskIds": []
   },
   "appRun": {
     "hasPackageJson": false,
@@ -5552,9 +5653,9 @@
     "oneLiner": "npm install && npm run dev"
   },
   "boardProgress": {
-    "completed": 33,
+    "completed": 37,
     "total": 43,
-    "remaining": 10,
-    "percent": 77
+    "remaining": 6,
+    "percent": 86
   }
 }
