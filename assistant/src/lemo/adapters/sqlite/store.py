@@ -6,7 +6,7 @@ import json
 import sqlite3
 from pathlib import Path
 
-from domain.retrieval.models import Chunk
+from lemo.domain.retrieval.models import Chunk
 
 
 class IndexStore:

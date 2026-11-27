@@ -4,8 +4,8 @@ from __future__ import annotations
 
 from typing import Protocol
 
-from domain.grounding.models import GroundingResult
-from domain.retrieval.models import IngestReport, RetrievalHit
+from lemo.domain.grounding.models import GroundingResult
+from lemo.domain.retrieval.models import IngestReport, RetrievalHit
 
 
 class IngestPort(Protocol):

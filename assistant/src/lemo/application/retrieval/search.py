@@ -4,13 +4,13 @@ from __future__ import annotations
 
 import json
 
-from adapters.outbound_chroma.search import vector_search
-from adapters.outbound_chroma.store import ChromaFacade
-from adapters.outbound_fts.search import keyword_search
-from adapters.outbound_fts.store import IndexStore
-from application.retrieval.embeddings import Embedder
-from application.retrieval.paths import index_root
-from domain.retrieval.models import RetrievalHit
+from lemo.adapters.chroma.search import vector_search
+from lemo.adapters.chroma.store import ChromaFacade
+from lemo.adapters.sqlite.search import keyword_search
+from lemo.adapters.sqlite.store import IndexStore
+from lemo.application.retrieval.embeddings import Embedder
+from lemo.application.retrieval.paths import index_root
+from lemo.domain.retrieval.models import RetrievalHit
 
 RRF_K = 60
 

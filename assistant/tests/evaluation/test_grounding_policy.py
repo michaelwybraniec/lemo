@@ -7,8 +7,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "src"))
 
-from domain.grounding.policy import GroundingService, material_aspects  # noqa: E402
-from domain.retrieval.models import RetrievalHit  # noqa: E402
+from lemo.domain.grounding.policy import GroundingService, material_aspects  # noqa: E402
+from lemo.domain.retrieval.models import RetrievalHit  # noqa: E402
 
 
 def test_general_advice_abstains() -> None:

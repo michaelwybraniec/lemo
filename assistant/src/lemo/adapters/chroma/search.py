@@ -2,8 +2,8 @@
 
 from __future__ import annotations
 
-from adapters.outbound_chroma.store import ChromaFacade
-from application.retrieval.embeddings import Embedder
+from lemo.adapters.chroma.store import ChromaFacade
+from lemo.application.retrieval.embeddings import Embedder
 
 
 def vector_search(

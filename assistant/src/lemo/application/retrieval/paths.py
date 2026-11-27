@@ -5,7 +5,7 @@ from __future__ import annotations
 from pathlib import Path
 
 # assistant/ is parent of src/
-ASSISTANT_ROOT = Path(__file__).resolve().parents[3]
+ASSISTANT_ROOT = Path(__file__).resolve().parents[4]  # lemo/application/retrieval → assistant
 DEFAULT_INDEX_ROOT = ASSISTANT_ROOT / "data" / "index"
 
 

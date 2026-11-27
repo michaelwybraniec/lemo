@@ -5,12 +5,12 @@ from __future__ import annotations
 import time
 from datetime import datetime, timezone
 
-from adapters.outbound_fs.framework_reader import FrameworkReader
-from adapters.outbound_fts.store import IndexStore
-from application.retrieval.chunking import chunk_markdown
-from application.retrieval.embeddings import Embedder
-from application.retrieval.paths import index_root
-from domain.retrieval.models import Chunk, IngestReport
+from lemo.adapters.fs_framework.framework_reader import FrameworkReader
+from lemo.adapters.sqlite.store import IndexStore
+from lemo.application.retrieval.chunking import chunk_markdown
+from lemo.application.retrieval.embeddings import Embedder
+from lemo.application.retrieval.paths import index_root
+from lemo.domain.retrieval.models import Chunk, IngestReport
 
 
 class IngestService:

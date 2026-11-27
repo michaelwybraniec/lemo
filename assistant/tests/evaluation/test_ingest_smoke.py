@@ -11,8 +11,8 @@ ROOT = Path(__file__).resolve().parents[2]
 SRC = ROOT / "src"
 sys.path.insert(0, str(SRC))
 
-from application.retrieval.ingest import IngestService  # noqa: E402
-from application.retrieval.paths import ASSISTANT_ROOT  # noqa: E402
+from lemo.application.retrieval.ingest import IngestService  # noqa: E402
+from lemo.application.retrieval.paths import ASSISTANT_ROOT  # noqa: E402
 
 FRAMEWORK = ASSISTANT_ROOT.parent / "framework"
 

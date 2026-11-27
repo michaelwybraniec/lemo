@@ -11,9 +11,9 @@ import pytest
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "src"))
 
-from application.retrieval.ingest import IngestService  # noqa: E402
-from application.retrieval.paths import ASSISTANT_ROOT  # noqa: E402
-from application.retrieval.search import RetrievalService  # noqa: E402
+from lemo.application.retrieval.ingest import IngestService  # noqa: E402
+from lemo.application.retrieval.paths import ASSISTANT_ROOT  # noqa: E402
+from lemo.application.retrieval.search import RetrievalService  # noqa: E402
 
 FRAMEWORK = ASSISTANT_ROOT.parent / "framework"
 FIXTURE = ROOT / "docs" / "evaluation" / "ret-known-practice.json"

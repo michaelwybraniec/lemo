@@ -5,3 +5,7 @@ data/index/
 *.pyc
 .pytest_cache/
 .venv/
+
+# App/ops DB (004)
+data/lemo-app.sqlite
+data/lemo-app.sqlite-*

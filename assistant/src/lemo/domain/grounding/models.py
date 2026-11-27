@@ -5,7 +5,7 @@ from __future__ import annotations
 from dataclasses import asdict, dataclass, field
 from typing import Any
 
-from domain.retrieval.models import RetrievalHit
+from lemo.domain.retrieval.models import RetrievalHit
 
 
 @dataclass

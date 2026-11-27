@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from adapters.outbound_fts.store import IndexStore
+from lemo.adapters.sqlite.store import IndexStore
 
 
 def keyword_search(store: IndexStore, query: str, top_k: int = 20) -> list[tuple[str, float]]:

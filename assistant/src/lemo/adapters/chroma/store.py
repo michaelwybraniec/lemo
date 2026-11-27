@@ -4,8 +4,8 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from adapters.outbound_fts.store import IndexStore
-from application.retrieval.embeddings import cosine
+from lemo.adapters.sqlite.store import IndexStore
+from lemo.application.retrieval.embeddings import cosine
 
 
 class ChromaFacade:

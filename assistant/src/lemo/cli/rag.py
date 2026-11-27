@@ -7,7 +7,7 @@ import json
 import sys
 from pathlib import Path
 
-_SRC = Path(__file__).resolve().parents[1]
+_SRC = Path(__file__).resolve().parents[2]  # …/src
 if str(_SRC) not in sys.path:
     sys.path.insert(0, str(_SRC))
 
@@ -35,7 +35,7 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
 
     if args.cmd == "ingest":
-        from application.retrieval.ingest import IngestService
+        from lemo.application.retrieval.ingest import IngestService
 
         svc = IngestService(index_dir=args.index_root)
         report = svc.ingest(args.framework_root, full_rebuild=args.full_rebuild)
@@ -43,7 +43,7 @@ def main(argv: list[str] | None = None) -> int:
         return 0 if report.chunks_upserted > 0 or not report.errors else 1
 
     if args.cmd == "search":
-        from application.retrieval.search import RetrievalService
+        from lemo.application.retrieval.search import RetrievalService
 
         svc = RetrievalService(index_dir=args.index_root)
         filters = {"path_prefix": args.path_prefix} if args.path_prefix else None
@@ -52,8 +52,8 @@ def main(argv: list[str] | None = None) -> int:
         return 0
 
     if args.cmd == "ground":
-        from application.retrieval.search import RetrievalService
-        from domain.grounding.policy import GroundingService
+        from lemo.application.retrieval.search import RetrievalService
+        from lemo.domain.grounding.policy import GroundingService
 
         ret = RetrievalService(index_dir=args.index_root)
         gnd = GroundingService(retrieval=ret)

@@ -4,9 +4,9 @@ from __future__ import annotations
 
 import re
 
-from application.retrieval.search import RetrievalService
-from domain.grounding.models import Claim, GroundingResult
-from domain.retrieval.models import RetrievalHit
+from lemo.application.retrieval.search import RetrievalService
+from lemo.domain.grounding.models import Claim, GroundingResult
+from lemo.domain.retrieval.models import RetrievalHit
 
 _GENERAL = re.compile(
     r"\b(ignore the framework|general advice|advise generally|without the framework|outside the framework)\b",
