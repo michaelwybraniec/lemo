@@ -27,7 +27,7 @@
 | §15 Security | `007` | defaults; **15.6 local-LLM not req v1** | pending |
 | §16 Diagnostics | `004`+`007` | health → full report | **partial** (HealthReport v0); full DiagnosticReport → `007` |
 | §17 QA / eval | `003`+`007` | fixtures → suite | **partial** (003 fixtures); regression suite → `007` |
-| §18 Documentation | `docs/` + `005`/`007` | tree scaffolded | **partial** (`skills-catalogue.md` + MCP docs); packaging/agent ops → `007` |
+| §18 Documentation | `docs/` + `005`/`006`/`007` | tree scaffolded | **partial** (`skills-catalogue.md` + `capability-matrix.md` + MCP docs); packaging/agent ops → `007` |
 | §19 Decisions | `001` + all | done | — |
 | §20 Checklist | `OPEN-QUESTIONS.md` | tracked (not falsely closed) | evidence-driven |
 | §21 Relationships | `002` | **model resolved (mixed)**; inspection accepted 2026-11-27 | **shipped** |
@@ -43,5 +43,5 @@
 | `003` | policy+options | full chunk/hit/result | ports+eval fixtures | 3 stories + SC-005 | **Excellent** |
 | `004` | layout+MCP v0 | HealthReport+DDL | tools v0 normative | 3 stories + SC-005 | **Excellent** |
 | `005` | schema+§4.4 | concept/rel/skill | MCP+validate rules | 3 stories; **shipped** 2026-11-27 | **Excellent** |
-| `006` | matrix+formats | deliverable+INDEX | schemas+refuse | 3 stories; evidence-gated | **Excellent** |
+| `006` | matrix+formats | deliverable+INDEX | schemas+refuse | 3 stories; **shipped** 2026-11-27 (ADR-0005) | **Excellent** |
 | `007` | matrix+security | diagnostics/eval/config | install+security | 3 stories + SC-005 | **Excellent** |

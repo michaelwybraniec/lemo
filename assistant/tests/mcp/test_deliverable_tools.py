@@ -49,6 +49,15 @@ def test_capability_list_and_generate_refuse(tmp_path: Path) -> None:
 
         bad = handlers.validate_deliverable(json_obj={"type": "gap_analysis"})
         assert bad["ok"] is False
+
+        idx = handlers.outputs_index()
+        assert "entries" in idx
+        assert idx["count"] == len(idx["entries"])
+
+        missing = handlers.catalogue_get("no-such-concept")
+        assert missing.get("code") == "not_found"
+        browsed = handlers.catalogue_browse(type="phase", path_prefix="part")
+        assert "concepts" in browsed
     finally:
         app.retrieval.close()
         app.app_db.close()

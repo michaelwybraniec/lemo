@@ -31,4 +31,4 @@
 
 **Handoff 006→007:** Curated capability matrix + GapAnalysis E2E (generate/validate/render); MCP `capability_list` / `generate_deliverable` / `validate_deliverable` + `lemo://outputs/index`; append-only INDEX; ADR-0005; docs `capability-matrix.md`. Next: Speckit `007-packaging-ops-qa` / AWP **7.1**.
 
-**Active now:** Speckit `007-packaging-ops-qa` · next AWP **`7.1`** (parent **7.0**; close **6.0** first).
+**Active now:** Speckit `007-packaging-ops-qa` · next AWP **`7.1`** (parent **7.0**; Phase 5 / **6.0** closed 2026-11-27).

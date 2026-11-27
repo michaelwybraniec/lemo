@@ -16,11 +16,11 @@
 | Speckit | AWP card | Status |
 |---------|----------|--------|
 | T001–T003 | define | done |
-| T004–T008, T010–T014 | **6.1** | done |
-| T020–T025 | **6.2** | done |
-| T030–T035 | **6.3** | pending |
-| T040–T047 | **6.4** | pending |
-| Parent rollup | **6.0** | when children done |
+| T004–T008, T010–T014 | **6.1** | done (`8c000d4`) |
+| T020–T025 | **6.2** | done (`c78dad5`) |
+| T030–T035 | **6.3** | done (`895d3f7`) |
+| T040–T047 | **6.4** | done (`436512a`) |
+| Parent rollup | **6.0** | done (`0087c79`) |
 
 Detailed split:
 - **6.1** ← T004–T008, T010–T014 (deps, dirs, models/ports, curated matrix + GapAnalysis schema)
