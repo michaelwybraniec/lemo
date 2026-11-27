@@ -1,5 +1,5 @@
-# Task ID: 2.2
-# Title: Draft framework-inspection.md skeleton
+# Task ID: 2.3
+# Title: Document explicit relationships (≥3 examples)
 # Status: [~] In Progress
 # Priority: high
 # Owner: Dev Team
@@ -7,13 +7,13 @@
 # Source: awp refine ALL 2026-11-27 (Speckit + assistant/base.md)
 
 ## Description
-Speckit T007. Create report with scope/method/inventory summary; placeholders for later sections. Do not claim later phases done.
+Speckit T008. Explicit mechanisms: MANIFEST parent, map relations, markdown/TOC links — ≥3 concrete paths.
 
 ## Dependencies
-- [x] Task ID: 2.1 (completed)
+- [ ] Task ID: 2.2
 
 ## Testing Instructions
-Headings + links resolve
+Each example path exists
 
 ## Security Review
 `framework/` and `presentation/` read-only; writes only under `assistant/`.
@@ -22,33 +22,32 @@ Headings + links resolve
 Scope creep into other phases; inventing framework content — refuse both.
 
 ## Acceptance Criteria
-- [x] framework-inspection.md exists with scope/method/summary
-- [x] links inventory artifacts
-- [x] no false phase completion claims
+- [ ] Explicit section complete
+- [ ] ≥3 concrete examples across ≥2 mechanisms
+- [ ] paths real
 
 ## Definition of Done
-- [x] All acceptance criteria above are met
-- [x] Testing Instructions verification done
-- [ ] Changes committed with AWP commit standard referencing task 2.2
+- [ ] All acceptance criteria above are met
+- [ ] Testing Instructions verification done
+- [ ] Changes committed with AWP commit standard referencing task 2.3
 
 ## Measurable Outcomes
 - **Verification Criteria**: Named artifacts/behaviours in acceptance criteria are demonstrable
 - **Observable Outcomes**: Deliverables under `assistant/` only
 
 ## Speckit / design references
-- Speckit `002-framework-inspection` T007
+- Speckit `002-framework-inspection` T008
 - Canonical: `assistant/base.md`
 - OQ: `assistant/specs/OPEN-QUESTIONS.md`
 - Execute via `awp next`; Speckit defines / AWP ships
 
 ## Notes
-Subtask · 002-framework-inspection T007
+Parallel with 2.4 after 2.2
 
 ## Sub-tasks
 
 ## Activity
-- 2026-11-27 14:28 — awp next — 2.1 inventory complete; start 2.2 report skeleton (Speckit T007)
-- 2026-11-27 — Wrote `assistant/docs/framework-inspection.md` sections 1–2 + placeholders 3–10; Speckit T007 ticked
+- 2026-11-27 14:30 — awp next through Phase 1 — start T008 explicit relationships
 - 2026-11-27 — Task created / prior refine
 - - 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md
 

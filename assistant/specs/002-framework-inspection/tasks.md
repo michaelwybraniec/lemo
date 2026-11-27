@@ -60,13 +60,13 @@ Detailed AWP split used by backlog:
 ### Implementation for User Story 1
 
 - [x] T007 [US1] Draft `assistant/docs/framework-inspection.md` sections 1–2 (scope/method + tree/MANIFEST summary linking `assistant/docs/framework-inventory/`) — AWP **2.2**
-- [ ] T008 [US1] Add section 3 Explicit relationships in `assistant/docs/framework-inspection.md` with ≥3 concrete path examples and ≥2 mechanisms (`manifest_parent`, `framework_map_relations`, and/or markdown/TOC) — AWP **2.3**
-- [ ] T009 [P] [US1] Add section 4 Implicit relationships in `assistant/docs/framework-inspection.md` with ≥3 **strict-useful** examples (not MANIFEST parent / map-relations / explicit md-TOC); label inferred/non-official — AWP **2.4**
-- [ ] T010 [US1] Add section 5 Overall classification **mixed** with rationale citing `assistant/base.md` §21/§19 in `assistant/docs/framework-inspection.md` — AWP **2.5**
-- [ ] T011 [US1] Add section 6 Catalogue/ID strategy in `assistant/docs/framework-inspection.md`: **recommend hybrid** (MANIFEST id + anchors); alternatives as candidates only unless human-approved deviation — AWP **2.5**
-- [ ] T012 [US1] Add sections 8–9 (read-only attestation + handoffs to Speckit `003` and `005`) in `assistant/docs/framework-inspection.md` — AWP **2.6**
-- [ ] T013 [US1] Add section 10 Acceptance gate note (human accept required before `003` / AWP `3.x`) in `assistant/docs/framework-inspection.md` — AWP **2.6**
-- [ ] T014 [US1] Verify `git status` / diff shows **no** changes under `framework/` or `presentation/` attributable to this work — AWP **2.6**
+- [x] T008 [US1] Add section 3 Explicit relationships in `assistant/docs/framework-inspection.md` with ≥3 concrete path examples and ≥2 mechanisms (`manifest_parent`, `framework_map_relations`, and/or markdown/TOC) — AWP **2.3**
+- [x] T009 [P] [US1] Add section 4 Implicit relationships in `assistant/docs/framework-inspection.md` with ≥3 **strict-useful** examples (not MANIFEST parent / map-relations / explicit md-TOC); label inferred/non-official — AWP **2.4**
+- [x] T010 [US1] Add section 5 Overall classification **mixed** with rationale citing `assistant/base.md` §21/§19 in `assistant/docs/framework-inspection.md` — AWP **2.5**
+- [x] T011 [US1] Add section 6 Catalogue/ID strategy in `assistant/docs/framework-inspection.md`: **recommend hybrid** (MANIFEST id + anchors); alternatives as candidates only unless human-approved deviation — AWP **2.5**
+- [x] T012 [US1] Add sections 8–9 (read-only attestation + handoffs to Speckit `003` and `005`) in `assistant/docs/framework-inspection.md` — AWP **2.6**
+- [x] T013 [US1] Add section 10 Acceptance gate note (human accept required before `003` / AWP `3.x`) in `assistant/docs/framework-inspection.md` — AWP **2.6**
+- [x] T014 [US1] Verify `git status` / diff shows **no** changes under `framework/` or `presentation/` attributable to this work — AWP **2.6**
 
 **Checkpoint**: US1 report body meets SC-001–SC-005 content; RO attestation done
 
