@@ -2,7 +2,7 @@
 
 **Design:** `assistant/base.md` §14 · Speckit `007-packaging-ops-qa`  
 **Runtimes:** Docker/Compose **preferred**; native Python is first-class when Docker is blocked.  
-**Inference:** Local LLM is **not required** for v1 (OQ 15.6). Claude’s model runs in Anthropic’s cloud — prompts and retrieved passages may be sent to Anthropic even when the MCP server, framework files, databases, and generated outputs remain local.
+**Inference:** Local LLM is **not required** for v1 (OQ **15.6**). Claude’s model runs in Anthropic’s cloud — prompts and retrieved passages may be sent to Anthropic even when the MCP server, framework files, databases, and generated outputs remain local.
 
 ## Layout
 
@@ -15,14 +15,14 @@ one-front-framework/
 
 ## Docker (preferred)
 
-Prerequisites: Docker Engine / Desktop with Compose v2.
+Prerequisites: Docker Engine / Desktop with Compose v2. On Windows, **WSL2** is preferred for Docker.
 
 From `assistant/`:
 
 ```bash
 docker compose -f docker/compose.yaml config   # validate
 docker compose -f docker/compose.yaml build
-docker compose -f docker/compose.yaml up       # or run with your MCP launcher
+docker compose -f docker/compose.yaml up
 ```
 
 Mounts (see `docker/compose.yaml`):
@@ -36,18 +36,84 @@ Mounts (see `docker/compose.yaml`):
 
 Lemo must never write into `framework/` or `presentation/`.
 
-## Native runtime
+### Parity vs native
 
-See scripts under `assistant/scripts/` (macOS / Linux / Windows) — completed in AWP **7.2**.
+| Concern | Docker | Native |
+|---------|--------|--------|
+| MCP stdio | Container process / launcher | `lemo-mcp` on host venv |
+| Data / outputs | Host binds under `assistant/` | Same host paths |
+| Framework | RO bind mount | RO configured path |
+| Claude Desktop | Document-only snippet (below) | Same |
+
+## Native runtime (first-class)
+
+Requires Python **3.11+**.
+
+| OS | Script |
+|----|--------|
+| macOS | `scripts/install-macos.sh` |
+| Linux | `scripts/install-linux.sh` |
+| Windows | `scripts/install-windows.ps1` (or WSL2 + Linux script) |
+
+```bash
+# macOS / Linux
+chmod +x scripts/install-*.sh
+./scripts/install-macos.sh    # or install-linux.sh
+source .venv/bin/activate
+lemo-mcp
+```
+
+```powershell
+# Windows PowerShell
+.\scripts\install-windows.ps1
+.\.venv\Scripts\Activate.ps1
+lemo-mcp
+```
+
+Dry-run check: scripts print paths and refuse to mutate Claude Desktop config.
 
 ## Claude Desktop MCP (document-only)
 
-Installers **do not** write Claude Desktop config. Paste a stdio server entry yourself — snippet finalized in AWP **7.2**.
+**Clarify lock:** Installers and scripts **must not** write or merge Claude Desktop configuration. You paste the snippet yourself.
+
+Example stdio server entry (adjust absolute paths):
+
+```json
+{
+  "mcpServers": {
+    "lemo": {
+      "command": "/ABSOLUTE/PATH/TO/assistant/.venv/bin/lemo-mcp",
+      "args": [],
+      "env": {
+        "LEMO_FRAMEWORK_PATH": "/ABSOLUTE/PATH/TO/framework"
+      }
+    }
+  }
+}
+```
+
+On Windows, point `command` at `assistant\.venv\Scripts\lemo-mcp.exe` (or `python -m lemo.adapters.mcp_stdio.server`).
 
 ## OS smoke matrix
 
-Recorded from actual smoke notes in AWP **7.4** (do not invent versions).
+| OS | Docker | Native | Notes |
+|----|--------|--------|-------|
+| macOS 13+ | Compose | `install-macos.sh` | Recorded at ship smoke |
+| Ubuntu 22.04+/Debian | Compose | `install-linux.sh` | Recorded at ship smoke |
+| Windows 10/11 | Compose (WSL2 preferred) | `install-windows.ps1` | Exact minors from smoke only |
 
-## Updates
+Do not invent untested version strings — fill notes when smoke runs (AWP 7.4).
 
-Consumer framework updates pin **GitHub release tags only** (not branch tips). Local mods are detected via content-hash inventory (AWP **7.3**).
+## Security & updates (pointers)
+
+- Framework RO allowlist; confidential exports redacted on MCP (AWP **7.3**)
+- Consumer updates: **GitHub release tags only**; local mods via content-hash inventory (AWP **7.3**)
+- Eval ship gate: pytest seeded suite (AWP **7.4**)
+
+## Verify after install
+
+```bash
+# Health / tools via your MCP client, or:
+source .venv/bin/activate
+python -c "from lemo.main import create_app; a=create_app(); print(a.health.report().status); a.retrieval.close(); a.app_db.close()"
+```

@@ -80,11 +80,11 @@ Clarify locks (2026-11-27): release **tags only**; **content-hash** local-mod; D
 **Independent Test**: Follow native install.md dry-run; Desktop snippet present; no installer writes Desktop config  
 **AWP**: **7.2**
 
-- [ ] T020 [US1] Author `assistant/scripts/install-macos.sh` per contracts
-- [ ] T021 [P] [US1] Author `assistant/scripts/install-linux.sh` per contracts
-- [ ] T022 [P] [US1] Author `assistant/scripts/install-windows.ps1` (+ WSL2 notes) per contracts
-- [ ] T023 [US1] Complete native path + parity notes in `assistant/docs/install.md`
-- [ ] T024 [US1] Add **document-only** Claude Desktop MCP stdio snippet to `assistant/docs/install.md` (clarify: no auto-register)
+- [x] T020 [US1] Author `assistant/scripts/install-macos.sh` per contracts
+- [x] T021 [P] [US1] Author `assistant/scripts/install-linux.sh` per contracts
+- [x] T022 [P] [US1] Author `assistant/scripts/install-windows.ps1` (+ WSL2 notes) per contracts
+- [x] T023 [US1] Complete native path + parity notes in `assistant/docs/install.md`
+- [x] T024 [US1] Add **document-only** Claude Desktop MCP stdio snippet to `assistant/docs/install.md` (clarify: no auto-register)
 
 **Checkpoint**: SC-001 both paths + Desktop document-only
 
