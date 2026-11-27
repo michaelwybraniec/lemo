@@ -1,6 +1,6 @@
 # Task ID: 5.1
 # Title: Catalogue scaffold + rebuild concepts/relationships
-# Status: [~] In Progress
+# Status: [x] Completed
 # Priority: high
 # Owner: Dev Team
 # Estimated Effort: 4h
@@ -48,6 +48,8 @@ Subtask · US1 rebuild · clarify: rebuild not curated concepts
 ## Sub-tasks
 
 ## Activity
+- 2026-11-27 16:16 — 2026-11-27 — awp next: 5.1 done; start browse/related MCP T020–T024
+- 2026-11-27 16:16 — Status reset — task 5.2 started
 - 2026-11-27 — Implemented rebuild + lemo catalogue scaffold T004–T013
 - 2026-11-27 16:14 — 2026-11-27 — awp next: start 5.1 scaffold + rebuild T004–T013
 - 2026-11-27 — Aligned to Speckit tasks refresh (T004–T008, T010–T013)

@@ -13,7 +13,7 @@ class ToolSpec:
     description: str
 
 
-# Live registry — single source of truth for implemented v0 tools.
+# Live registry — single source of truth for implemented tools.
 TOOL_REGISTRY: tuple[ToolSpec, ...] = (
     ToolSpec("health", "Return HealthReport (always callable)."),
     ToolSpec(
@@ -23,6 +23,14 @@ TOOL_REGISTRY: tuple[ToolSpec, ...] = (
     ToolSpec(
         "explain_topic",
         "Grounded explain; may abstain/partial/covered per Phase 2 policy.",
+    ),
+    ToolSpec(
+        "catalogue_browse",
+        "Browse rebuilt CatalogueConcept entries (optional type/manifest_kind filters).",
+    ),
+    ToolSpec(
+        "catalogue_get_related",
+        "Related concepts with explicit/inferred provenance labelling.",
     ),
 )
 

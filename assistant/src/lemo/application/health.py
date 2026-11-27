@@ -21,8 +21,14 @@ CLOUD_DISCLOSURE = (
 
 DEFAULT_FRAMEWORK = ASSISTANT_ROOT.parent / "framework"
 
-# Implemented MCP tools v0 — catalogue must match (enforced fully in 4.3).
-IMPLEMENTED_TOOLS = ("health", "search_framework", "explain_topic")
+# Implemented MCP tools — must match TOOL_REGISTRY (CI + health catalogue_match).
+IMPLEMENTED_TOOLS = (
+    "health",
+    "search_framework",
+    "explain_topic",
+    "catalogue_browse",
+    "catalogue_get_related",
+)
 
 
 class HealthService:
@@ -49,6 +55,7 @@ class HealthService:
                 name="framework_reachable",
                 status="ok" if fw_ok else "error",
                 detail=str(self.framework_path),
+                code=None if fw_ok else "framework_unreachable",
             )
         )
 
@@ -116,6 +123,13 @@ class HealthService:
         )
 
         aggregate = self._aggregate(checks, empty_index=chunk_count == 0 and index_ok)
+        code: str | None = None
+        if not fw_ok:
+            code = "framework_unreachable"
+        elif not catalogue_ok:
+            code = "catalogue_mismatch"
+        elif aggregate == "degraded":
+            code = "degraded"
         return HealthReport(
             status=aggregate,
             app_version=self.app_version,
@@ -130,7 +144,11 @@ class HealthService:
             generated_at=datetime.now(timezone.utc).isoformat(),
             index_ok=index_ok,
             index_chunk_count=chunk_count,
+            code=code,
         )
+
+    def framework_reachable(self) -> bool:
+        return self.framework_path.is_dir()
 
     @staticmethod
     def _aggregate(checks: list[HealthCheck], *, empty_index: bool) -> str:

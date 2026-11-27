@@ -14,13 +14,15 @@ be sent to Anthropic even when the MCP server, framework files, databases, and
 generated outputs remain local. Local MCP does **not** imply fully local
 inference. Local LLM is not required for v1 (OQ 15.6).
 
-## Implemented tools (v0)
+## Implemented tools
 
 | Tool | Purpose |
 |------|---------|
 | `health` | HealthReport: status, stores, `catalogue_ok`, cloud disclosure |
 | `search_framework` | Hybrid RRF search; empty index → degraded / `index_empty` |
 | `explain_topic` | Grounded explain; `covered` / `partial` / `abstain` |
+| `catalogue_browse` | Browse rebuilt CatalogueConcept entries |
+| `catalogue_get_related` | Related concepts with provenance labelling |
 
 ## Resources
 
@@ -35,37 +37,50 @@ inference. Local LLM is not required for v1 (OQ 15.6).
 |------|--------|
 | `situation_to_scope` | Implemented — must not invent framework content |
 
+## Error codes (contract)
+
+| code | When |
+|------|------|
+| `index_empty` | Search/explain with no chunks / no hits |
+| `framework_unreachable` | Allowlisted framework path missing |
+| `degraded` | Partial subsystem failure (e.g. empty index on health) |
+| `abstain` | Grounding outside coverage |
+| `catalogue_mismatch` | Live registry ≠ catalogue names |
+
 ## MCP Inspector / stdio smoke (SC-001)
 
 **Required** for Speckit SC-001. Claude Desktop optional.
 
-### Procedure (human GUI Inspector)
+### Procedure
 
 ```bash
 cd assistant
+# GUI
 npx @modelcontextprotocol/inspector \
+  -e PYTHONPATH=src \
   .venv/bin/python -m lemo.adapters.mcp_stdio.server
+
+# CLI (non-interactive)
+npx @modelcontextprotocol/inspector --cli \
+  -e PYTHONPATH=src \
+  .venv/bin/python -m lemo.adapters.mcp_stdio.server \
+  --method tools/list
 ```
 
-Or console script: `lemo-mcp` (with `PYTHONPATH=src` / editable install).
+Automated CI smoke: `tests/mcp/test_stdio_smoke.py` (MCP Python SDK `ClientSession`).
 
-### Results (2026-11-27) — protocol smoke
-
-Agent environment used the **official MCP Python SDK `ClientSession` over stdio**
-(same protocol surface as MCP Inspector; GUI Inspector not automated here).
+### Results (2026-11-27)
 
 | Field | Value |
 |-------|-------|
-| Client | MCP Python SDK `ClientSession` (stdio; Inspector-equivalent protocol) |
-| Client version | mcp `2.3.0` |
+| Client | **MCP Inspector CLI** + MCP Python SDK `ClientSession` |
+| Inspector version | `@modelcontextprotocol/inspector` **2.17.0** |
+| SDK version | mcp **2.3.0** |
 | Protocol | `2025-11-25` |
 | Server | `lemo` `0.2.0` |
 | Date | 2026-11-27 |
-| `health` | `status=degraded` (empty default index OK); `cloud_disclosure` present; `catalogue_ok=true` |
-| `search_framework` | empty index → `degraded` / `index_empty` |
-| `explain_topic` abstain | `status=abstain` on general-advice query |
-| Catalogue resource | lists only the three implemented tools |
+| `tools/list` (Inspector CLI) | `health`, `search_framework`, `explain_topic` |
+| `health` (Inspector CLI) | `status=degraded` (empty default index); `cloud_disclosure` present; `catalogue_ok=true`; `code=degraded` |
+| `explain_topic` abstain (Inspector CLI) | `status=abstain`, `code=abstain` |
+| SDK stdio smoke | `tests/mcp/test_stdio_smoke.py` (CI) |
 | Claude Desktop (optional) | _not tested_ |
-
-GUI MCP Inspector: run the procedure above locally to confirm UI parity; record
-client version if different from SDK smoke.

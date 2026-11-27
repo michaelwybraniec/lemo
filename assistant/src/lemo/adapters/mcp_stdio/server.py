@@ -1,7 +1,8 @@
-"""MCP stdio server — health, search_framework, explain_topic + catalogue resource."""
+"""MCP stdio server — RAG tools + catalogue browse/related."""
 
 from __future__ import annotations
 
+import json
 from typing import Any
 
 from lemo.adapters.mcp_stdio.catalogue import TOOL_REGISTRY, catalogue_markdown
@@ -23,6 +24,7 @@ def build_handlers(app: LemoApp | None = None) -> McpToolHandlers:
         health=app.health,
         retrieval=app.retrieval,
         explain=app.explain,
+        catalogue=app.catalogue,
     )
 
 
@@ -31,19 +33,15 @@ def create_server(handlers: McpToolHandlers | None = None) -> MCPServer:
     server = MCPServer(
         name="lemo",
         instructions=(
-            "Lemo framework assistant (v0). Use health, search_framework, and "
-            "explain_topic. Do not invent framework content outside retrieved evidence."
+            "Lemo framework assistant. Use health, search_framework, explain_topic, "
+            "catalogue_browse, and catalogue_get_related. Do not invent framework content."
         ),
-        version="0.2.0",
+        version="0.3.0",
     )
 
-    # Register from live TOOL_REGISTRY so catalogue cannot drift from server tools.
     _by_name = {t.name: t for t in TOOL_REGISTRY}
 
-    @server.tool(
-        name="health",
-        description=_by_name["health"].description,
-    )
+    @server.tool(name="health", description=_by_name["health"].description)
     def health() -> dict[str, Any]:
         return handlers.health_tool()
 
@@ -65,28 +63,47 @@ def create_server(handlers: McpToolHandlers | None = None) -> MCPServer:
     def explain_topic(query: str, top_k: int = 8) -> dict[str, Any]:
         return handlers.explain_topic(query, top_k=top_k)
 
+    @server.tool(
+        name="catalogue_browse",
+        description=_by_name["catalogue_browse"].description,
+    )
+    def catalogue_browse(
+        type: str | None = None,
+        manifest_kind: str | None = None,
+        path_prefix: str | None = None,
+    ) -> dict[str, Any]:
+        return handlers.catalogue_browse(
+            type=type, manifest_kind=manifest_kind, path_prefix=path_prefix
+        )
+
+    @server.tool(
+        name="catalogue_get_related",
+        description=_by_name["catalogue_get_related"].description,
+    )
+    def catalogue_get_related(concept_id: str) -> dict[str, Any]:
+        return handlers.catalogue_get_related(concept_id)
+
     @server.resource("lemo://health")
     def resource_health() -> str:
-        import json
-
         return json.dumps(handlers.health_tool(), indent=2)
 
     @server.resource("lemo://docs/capability-catalogue")
-    def resource_catalogue() -> str:
+    def resource_capability_catalogue() -> str:
         return catalogue_markdown()
+
+    @server.resource("lemo://catalogue/{concept_id}")
+    def resource_catalogue_concept(concept_id: str) -> str:
+        return json.dumps(handlers.catalogue_get(concept_id), indent=2)
 
     @server.prompt(name="situation_to_scope")
     def situation_to_scope(situation: str) -> str:
         return situation_to_scope_prompt(situation)
 
-    # Keep prompt template accessible for non-MCP callers / tests
     _ = SITUATION_TO_SCOPE
-
     return server
 
 
 def main() -> None:
-    """Console entry: lemo-mcp — stdio transport."""
     create_server().run(transport="stdio")
 
 
