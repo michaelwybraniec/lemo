@@ -2,7 +2,7 @@
   "meta": {
     "name": "lemo",
     "type": "pro",
-    "generatedAt": "2026-11-27T17:33:30.416Z",
+    "generatedAt": "2026-11-27T17:34:15.912Z",
     "sourcePath": "backlog-lemo/pro"
   },
   "config": {
@@ -101,50 +101,6 @@
         }
       },
       {
-        "id": "7.3",
-        "title": "Security + content-hash local-mod + diagnostics + tag updates",
-        "status": "pending",
-        "column": "planned",
-        "priority": "high",
-        "owner": "Dev Team",
-        "description": "Speckit T030–T038. RO allowlist + secret scrub; content-hash inventory vs pinned **release tag** manifest; DiagnosticReport + MCP; UpdatePreview never silent-overwrite; confidential MCP redaction; security tests.",
-        "descriptionPeek": "Speckit T030–T038. RO allowlist + secret scrub; content-hash inventory vs pinne…",
-        "dependencies": [
-          "7.2"
-        ],
-        "dependencyCount": 1,
-        "acceptanceCriteria": [
-          "content-hash local-mod (no git required)",
-          "updates from release tags only; no silent overwrite",
-          "diagnostics includes versions + local-mod",
-          "secrets not logged; framework RO enforced",
-          "confidential MCP redacted (id/type/sensitivity only)"
-        ],
-        "notes": "Subtask · US2 · clarify: tags-only; content-hash; confidential redact",
-        "risk": "Scope creep into other phases; inventing framework content — refuse both.",
-        "activity": [
-          {
-            "at": "",
-            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T030–T038)",
-            "kind": "updated"
-          },
-          {
-            "at": "",
-            "message": "2026-11-27 — Task created / prior refine",
-            "kind": "updated"
-          }
-        ],
-        "activityPeek": "2026-11-27 — Task created / prior refine",
-        "lastUpdated": "2026-11-27T17:30:18.609Z",
-        "sourcePath": "backlog-lemo/pro/tasks/planned/task-7.3.md",
-        "timeSpent": {
-          "agentMs": 0,
-          "humanMs": 0,
-          "combinedMs": 0,
-          "isActive": false
-        }
-      },
-      {
         "id": "7.4",
         "title": "Eval pytest ship gate + catalogue + OS matrix + 15.6",
         "status": "pending",
@@ -235,34 +191,36 @@
     ],
     "inProgress": [
       {
-        "id": "7.2",
-        "title": "Native install scripts + document-only Desktop MCP",
+        "id": "7.3",
+        "title": "Security + content-hash local-mod + diagnostics + tag updates",
         "status": "in_progress",
         "column": "inProgress",
         "priority": "high",
         "owner": "Dev Team",
-        "description": "Speckit T020–T024. First-class non-Docker scripts (macOS/Linux/Windows); install.md native + parity; Claude Desktop MCP **document-only** snippet (no installer writes Desktop config).",
-        "descriptionPeek": "Speckit T020–T024. First-class non-Docker scripts (macOS/Linux/Windows); instal…",
+        "description": "Speckit T030–T038. RO allowlist + secret scrub; content-hash inventory vs pinned **release tag** manifest; DiagnosticReport + MCP; UpdatePreview never silent-overwrite; confidential MCP redaction; security tests.",
+        "descriptionPeek": "Speckit T030–T038. RO allowlist + secret scrub; content-hash inventory vs pinne…",
         "dependencies": [
-          "7.1"
+          "7.2"
         ],
         "dependencyCount": 1,
         "acceptanceCriteria": [
-          "install scripts for macOS/Linux/Windows present",
-          "non-Docker path first-class in install.md",
-          "Desktop MCP snippet document-only (clarify lock)"
+          "content-hash local-mod (no git required)",
+          "updates from release tags only; no silent overwrite",
+          "diagnostics includes versions + local-mod",
+          "secrets not logged; framework RO enforced",
+          "confidential MCP redacted (id/type/sensitivity only)"
         ],
-        "notes": "Subtask · US1 native · clarify: Desktop document-only",
+        "notes": "Subtask · US2 · clarify: tags-only; content-hash; confidential redact",
         "risk": "Scope creep into other phases; inventing framework content — refuse both.",
         "activity": [
           {
             "at": "",
-            "message": "2026-11-27 17:33 — 2026-11-27 — 7.1 committed 873b0db; start native install + Desktop document-only T020–T024",
+            "message": "2026-11-27 17:34 — 2026-11-27 — 7.2 committed 257940a; start security/diagnostics/updates T030–T038",
             "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T020–T024)",
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T030–T038)",
             "kind": "updated"
           },
           {
@@ -272,12 +230,12 @@
           }
         ],
         "activityPeek": "2026-11-27 — Task created / prior refine",
-        "lastUpdated": "2026-11-27T17:33:30.149Z",
-        "sourcePath": "backlog-lemo/pro/tasks/planned/task-7.2.md",
+        "lastUpdated": "2026-11-27T17:34:15.645Z",
+        "sourcePath": "backlog-lemo/pro/tasks/planned/task-7.3.md",
         "timeSpent": {
-          "agentMs": 279,
+          "agentMs": 265,
           "humanMs": 0,
-          "combinedMs": 279,
+          "combinedMs": 265,
           "isActive": true
         }
       }
@@ -2348,13 +2306,6 @@
         "risk": "Scope creep into other phases; inventing framework content — refuse both.",
         "activity": [
           {
-            "at": "2026-11-27T17:33:30.573Z",
-            "message": "Updated — Scaffold + Docker/Compose with RO framework mounts",
-            "kind": "updated",
-            "taskId": "7.1",
-            "title": "Scaffold + Docker/Compose with RO framework mounts"
-          },
-          {
             "at": "",
             "message": "2026-11-27 17:33 — 2026-11-27 — 7.1 committed 873b0db; start native install + Desktop document-only T020–T024",
             "kind": "updated"
@@ -2380,13 +2331,77 @@
             "kind": "updated"
           }
         ],
-        "activityPeek": "Updated — Scaffold + Docker/Compose with RO framework mounts",
+        "activityPeek": "2026-11-27 — Task created / prior refine",
         "lastUpdated": "2026-11-27T17:33:30.149Z",
         "sourcePath": "backlog-lemo/pro/tasks/completed/task-7.1.md",
         "timeSpent": {
           "agentMs": 119579,
           "humanMs": 0,
           "combinedMs": 119579,
+          "isActive": false
+        }
+      },
+      {
+        "id": "7.2",
+        "title": "Native install scripts + document-only Desktop MCP",
+        "status": "completed",
+        "column": "completed",
+        "priority": "high",
+        "owner": "Dev Team",
+        "description": "Speckit T020–T024. First-class non-Docker scripts (macOS/Linux/Windows); install.md native + parity; Claude Desktop MCP **document-only** snippet (no installer writes Desktop config).",
+        "descriptionPeek": "Speckit T020–T024. First-class non-Docker scripts (macOS/Linux/Windows); instal…",
+        "dependencies": [
+          "7.1"
+        ],
+        "dependencyCount": 1,
+        "acceptanceCriteria": [
+          "install scripts for macOS/Linux/Windows present",
+          "non-Docker path first-class in install.md",
+          "Desktop MCP snippet document-only (clarify lock)"
+        ],
+        "notes": "Subtask · US1 native · clarify: Desktop document-only",
+        "risk": "Scope creep into other phases; inventing framework content — refuse both.",
+        "activity": [
+          {
+            "at": "2026-11-27T17:34:16.044Z",
+            "message": "Updated — Native install scripts + document-only Desktop MCP",
+            "kind": "updated",
+            "taskId": "7.2",
+            "title": "Native install scripts + document-only Desktop MCP"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 17:34 — 2026-11-27 — 7.2 committed 257940a; start security/diagnostics/updates T030–T038",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 17:34 — Status reset — task 7.3 started",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 17:33 — 2026-11-27 — 7.1 committed 873b0db; start native install + Desktop document-only T020–T024",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T020–T024)",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 — Task created / prior refine",
+            "kind": "updated"
+          }
+        ],
+        "activityPeek": "Updated — Native install scripts + document-only Desktop MCP",
+        "lastUpdated": "2026-11-27T17:34:15.646Z",
+        "sourcePath": "backlog-lemo/pro/tasks/completed/task-7.2.md",
+        "timeSpent": {
+          "agentMs": 45485,
+          "humanMs": 0,
+          "combinedMs": 45485,
           "isActive": false
         }
       }
@@ -2434,50 +2449,6 @@
         "agentMs": 33635,
         "humanMs": 0,
         "combinedMs": 33635,
-        "isActive": false
-      }
-    },
-    "7.3": {
-      "id": "7.3",
-      "title": "Security + content-hash local-mod + diagnostics + tag updates",
-      "status": "pending",
-      "column": "planned",
-      "priority": "high",
-      "owner": "Dev Team",
-      "description": "Speckit T030–T038. RO allowlist + secret scrub; content-hash inventory vs pinned **release tag** manifest; DiagnosticReport + MCP; UpdatePreview never silent-overwrite; confidential MCP redaction; security tests.",
-      "descriptionPeek": "Speckit T030–T038. RO allowlist + secret scrub; content-hash inventory vs pinne…",
-      "dependencies": [
-        "7.2"
-      ],
-      "dependencyCount": 1,
-      "acceptanceCriteria": [
-        "content-hash local-mod (no git required)",
-        "updates from release tags only; no silent overwrite",
-        "diagnostics includes versions + local-mod",
-        "secrets not logged; framework RO enforced",
-        "confidential MCP redacted (id/type/sensitivity only)"
-      ],
-      "notes": "Subtask · US2 · clarify: tags-only; content-hash; confidential redact",
-      "risk": "Scope creep into other phases; inventing framework content — refuse both.",
-      "activity": [
-        {
-          "at": "",
-          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T030–T038)",
-          "kind": "updated"
-        },
-        {
-          "at": "",
-          "message": "2026-11-27 — Task created / prior refine",
-          "kind": "updated"
-        }
-      ],
-      "activityPeek": "2026-11-27 — Task created / prior refine",
-      "lastUpdated": "2026-11-27T17:30:18.609Z",
-      "sourcePath": "backlog-lemo/pro/tasks/planned/task-7.3.md",
-      "timeSpent": {
-        "agentMs": 0,
-        "humanMs": 0,
-        "combinedMs": 0,
         "isActive": false
       }
     },
@@ -2569,35 +2540,37 @@
         "isActive": false
       }
     },
-    "7.2": {
-      "id": "7.2",
-      "title": "Native install scripts + document-only Desktop MCP",
+    "7.3": {
+      "id": "7.3",
+      "title": "Security + content-hash local-mod + diagnostics + tag updates",
       "status": "in_progress",
       "column": "inProgress",
       "priority": "high",
       "owner": "Dev Team",
-      "description": "Speckit T020–T024. First-class non-Docker scripts (macOS/Linux/Windows); install.md native + parity; Claude Desktop MCP **document-only** snippet (no installer writes Desktop config).",
-      "descriptionPeek": "Speckit T020–T024. First-class non-Docker scripts (macOS/Linux/Windows); instal…",
+      "description": "Speckit T030–T038. RO allowlist + secret scrub; content-hash inventory vs pinned **release tag** manifest; DiagnosticReport + MCP; UpdatePreview never silent-overwrite; confidential MCP redaction; security tests.",
+      "descriptionPeek": "Speckit T030–T038. RO allowlist + secret scrub; content-hash inventory vs pinne…",
       "dependencies": [
-        "7.1"
+        "7.2"
       ],
       "dependencyCount": 1,
       "acceptanceCriteria": [
-        "install scripts for macOS/Linux/Windows present",
-        "non-Docker path first-class in install.md",
-        "Desktop MCP snippet document-only (clarify lock)"
+        "content-hash local-mod (no git required)",
+        "updates from release tags only; no silent overwrite",
+        "diagnostics includes versions + local-mod",
+        "secrets not logged; framework RO enforced",
+        "confidential MCP redacted (id/type/sensitivity only)"
       ],
-      "notes": "Subtask · US1 native · clarify: Desktop document-only",
+      "notes": "Subtask · US2 · clarify: tags-only; content-hash; confidential redact",
       "risk": "Scope creep into other phases; inventing framework content — refuse both.",
       "activity": [
         {
           "at": "",
-          "message": "2026-11-27 17:33 — 2026-11-27 — 7.1 committed 873b0db; start native install + Desktop document-only T020–T024",
+          "message": "2026-11-27 17:34 — 2026-11-27 — 7.2 committed 257940a; start security/diagnostics/updates T030–T038",
           "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T020–T024)",
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T030–T038)",
           "kind": "updated"
         },
         {
@@ -2607,12 +2580,12 @@
         }
       ],
       "activityPeek": "2026-11-27 — Task created / prior refine",
-      "lastUpdated": "2026-11-27T17:33:30.149Z",
-      "sourcePath": "backlog-lemo/pro/tasks/planned/task-7.2.md",
+      "lastUpdated": "2026-11-27T17:34:15.645Z",
+      "sourcePath": "backlog-lemo/pro/tasks/planned/task-7.3.md",
       "timeSpent": {
-        "agentMs": 279,
+        "agentMs": 265,
         "humanMs": 0,
-        "combinedMs": 279,
+        "combinedMs": 265,
         "isActive": true
       }
     },
@@ -4681,13 +4654,6 @@
       "risk": "Scope creep into other phases; inventing framework content — refuse both.",
       "activity": [
         {
-          "at": "2026-11-27T17:33:30.573Z",
-          "message": "Updated — Scaffold + Docker/Compose with RO framework mounts",
-          "kind": "updated",
-          "taskId": "7.1",
-          "title": "Scaffold + Docker/Compose with RO framework mounts"
-        },
-        {
           "at": "",
           "message": "2026-11-27 17:33 — 2026-11-27 — 7.1 committed 873b0db; start native install + Desktop document-only T020–T024",
           "kind": "updated"
@@ -4713,7 +4679,7 @@
           "kind": "updated"
         }
       ],
-      "activityPeek": "Updated — Scaffold + Docker/Compose with RO framework mounts",
+      "activityPeek": "2026-11-27 — Task created / prior refine",
       "lastUpdated": "2026-11-27T17:33:30.149Z",
       "sourcePath": "backlog-lemo/pro/tasks/completed/task-7.1.md",
       "timeSpent": {
@@ -4722,9 +4688,100 @@
         "combinedMs": 119579,
         "isActive": false
       }
+    },
+    "7.2": {
+      "id": "7.2",
+      "title": "Native install scripts + document-only Desktop MCP",
+      "status": "completed",
+      "column": "completed",
+      "priority": "high",
+      "owner": "Dev Team",
+      "description": "Speckit T020–T024. First-class non-Docker scripts (macOS/Linux/Windows); install.md native + parity; Claude Desktop MCP **document-only** snippet (no installer writes Desktop config).",
+      "descriptionPeek": "Speckit T020–T024. First-class non-Docker scripts (macOS/Linux/Windows); instal…",
+      "dependencies": [
+        "7.1"
+      ],
+      "dependencyCount": 1,
+      "acceptanceCriteria": [
+        "install scripts for macOS/Linux/Windows present",
+        "non-Docker path first-class in install.md",
+        "Desktop MCP snippet document-only (clarify lock)"
+      ],
+      "notes": "Subtask · US1 native · clarify: Desktop document-only",
+      "risk": "Scope creep into other phases; inventing framework content — refuse both.",
+      "activity": [
+        {
+          "at": "2026-11-27T17:34:16.044Z",
+          "message": "Updated — Native install scripts + document-only Desktop MCP",
+          "kind": "updated",
+          "taskId": "7.2",
+          "title": "Native install scripts + document-only Desktop MCP"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 17:34 — 2026-11-27 — 7.2 committed 257940a; start security/diagnostics/updates T030–T038",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 17:34 — Status reset — task 7.3 started",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 17:33 — 2026-11-27 — 7.1 committed 873b0db; start native install + Desktop document-only T020–T024",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T020–T024)",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 — Task created / prior refine",
+          "kind": "updated"
+        }
+      ],
+      "activityPeek": "Updated — Native install scripts + document-only Desktop MCP",
+      "lastUpdated": "2026-11-27T17:34:15.646Z",
+      "sourcePath": "backlog-lemo/pro/tasks/completed/task-7.2.md",
+      "timeSpent": {
+        "agentMs": 45485,
+        "humanMs": 0,
+        "combinedMs": 45485,
+        "isActive": false
+      }
     }
   },
   "recentEvents": [
+    {
+      "at": "2026-11-27T17:34:16.044Z",
+      "taskId": "7.2",
+      "path": "task-7.2.md",
+      "type": "updated",
+      "kind": "updated",
+      "title": "Native install scripts + document-only Desktop MCP",
+      "message": "Updated — Native install scripts + document-only Desktop MCP"
+    },
+    {
+      "at": "2026-11-27T17:34:15.778Z",
+      "taskId": "7.3",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "Security + content-hash local-mod + diagnostics + tag updates",
+      "message": "Moved to In Progress · Status → In Progress — Security + content-hash local-mod + diagnostics + tag updates"
+    },
+    {
+      "at": "2026-11-27T17:34:15.778Z",
+      "taskId": "7.2",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "Native install scripts + document-only Desktop MCP",
+      "message": "Moved to Completed · Status → Completed — Native install scripts + document-only Desktop MCP"
+    },
     {
       "at": "2026-11-27T17:33:30.573Z",
       "taskId": "7.1",
@@ -5596,42 +5653,14 @@
       "kind": "updated",
       "title": "Phase 1: Framework inspection; explicit vs implicit relationships",
       "message": "Updated — Phase 1: Framework inspection; explicit vs implicit relationships"
-    },
-    {
-      "at": "2026-11-27T14:49:44.620Z",
-      "taskId": "2.0",
-      "path": "",
-      "type": "moved",
-      "kind": "moved",
-      "title": "Phase 1: Framework inspection; explicit vs implicit relationships",
-      "message": "Moved to Completed — Phase 1: Framework inspection; explicit vs implicit relationships"
-    },
-    {
-      "at": "2026-11-27T14:49:41.215Z",
-      "taskId": "2.7",
-      "path": "task-2.7.md",
-      "type": "moved",
-      "kind": "moved",
-      "title": "Preserve design context + checklist + phase close",
-      "message": "Moved to Completed — Preserve design context + checklist + phase close"
-    },
-    {
-      "at": "2026-11-27T14:49:38.062Z",
-      "taskId": "2.0",
-      "path": "task-2.0.md",
-      "type": "status",
-      "kind": "status",
-      "title": "Phase 1: Framework inspection; explicit vs implicit relationships",
-      "message": "Status → Completed — Phase 1: Framework inspection; explicit vs implicit relationships"
     }
   ],
   "boardHealth": {
     "inProgressIds": [
-      "7.2"
+      "7.3"
     ],
     "pendingPlannedIds": [
       "7.0",
-      "7.3",
       "7.4",
       "7.5"
     ],
@@ -5673,19 +5702,20 @@
       "6.2",
       "6.3",
       "6.4",
-      "7.1"
+      "7.1",
+      "7.2"
     ],
     "warnings": []
   },
   "_warnings": [],
   "timeDashboard": {
-    "agentMs": 13384191,
+    "agentMs": 13429662,
     "humanMs": 456649,
-    "combinedMs": 13840840,
-    "updatedAt": "2026-11-27T17:33:30.574Z",
-    "taskCount": 30,
+    "combinedMs": 13886311,
+    "updatedAt": "2026-11-27T17:34:16.045Z",
+    "taskCount": 31,
     "activeTaskIds": [
-      "7.2"
+      "7.3"
     ]
   },
   "appRun": {
@@ -5698,9 +5728,9 @@
     "oneLiner": "npm install && npm run dev"
   },
   "boardProgress": {
-    "completed": 38,
+    "completed": 39,
     "total": 43,
-    "remaining": 5,
-    "percent": 88
+    "remaining": 4,
+    "percent": 91
   }
 }

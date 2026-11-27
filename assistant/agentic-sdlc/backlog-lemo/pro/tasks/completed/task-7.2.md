@@ -1,6 +1,6 @@
 # Task ID: 7.2
 # Title: Native install scripts + document-only Desktop MCP
-# Status: [~] In Progress
+# Status: [x] Completed
 # Priority: high
 # Owner: Dev Team
 # Estimated Effort: 3h
@@ -47,6 +47,8 @@ Subtask · US1 native · clarify: Desktop document-only
 ## Sub-tasks
 
 ## Activity
+- 2026-11-27 17:34 — 2026-11-27 — 7.2 committed 257940a; start security/diagnostics/updates T030–T038
+- 2026-11-27 17:34 — Status reset — task 7.3 started
 - 2026-11-27 17:33 — 2026-11-27 — 7.1 committed 873b0db; start native install + Desktop document-only T020–T024
 - 2026-11-27 — Aligned to Speckit tasks refresh (T020–T024)
 - 2026-11-27 — Task created / prior refine

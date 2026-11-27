@@ -174,6 +174,7 @@ def test_create_app_wires_mcp_handlers(tmp_path: Path) -> None:
             "capability_list",
             "catalogue_browse",
             "catalogue_get_related",
+            "diagnostics",
             "explain_topic",
             "generate_deliverable",
             "health",

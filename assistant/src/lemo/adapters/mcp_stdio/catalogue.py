@@ -48,6 +48,10 @@ TOOL_REGISTRY: tuple[ToolSpec, ...] = (
         "validate_deliverable",
         "Validate deliverable JSON/path against schema (+ grounding notes).",
     ),
+    ToolSpec(
+        "diagnostics",
+        "DiagnosticReport: health + pinned tag + content-hash local mods (scrubbed).",
+    ),
 )
 
 

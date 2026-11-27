@@ -9,10 +9,22 @@ from lemo.adapters.outputs_fs.store import OutputsFsStore
 from lemo.application.capabilities.service import CapabilityService
 from lemo.application.catalogue.service import CatalogueService
 from lemo.application.deliverables.service import DeliverableService
+from lemo.application.diagnostics.service import DiagnosticsService
 from lemo.application.explain import ExplainService
 from lemo.application.health import HealthService
 from lemo.application.retrieval.search import RetrievalService
 from lemo.application.skills.service import SkillsService
+
+
+def _mcp_index_entry(entry: dict[str, Any]) -> dict[str, Any]:
+    """Redact confidential entries for MCP (clarify 007)."""
+    if entry.get("sensitivity") != "confidential":
+        return entry
+    return {
+        "id": entry.get("id"),
+        "type": entry.get("type"),
+        "sensitivity": "confidential",
+    }
 
 
 class McpToolHandlers:
@@ -28,6 +40,7 @@ class McpToolHandlers:
         skills: SkillsService | None = None,
         capabilities: CapabilityService | None = None,
         deliverables: DeliverableService | None = None,
+        diagnostics: DiagnosticsService | None = None,
     ) -> None:
         self.health = health
         self.retrieval = retrieval
@@ -39,6 +52,7 @@ class McpToolHandlers:
             capabilities=self.capabilities,
             retrieval=retrieval,
         )
+        self.diagnostics = diagnostics or DiagnosticsService(health=health)
 
     def tool_names(self) -> tuple[str, ...]:
         return tuple(sorted(registry_names()))
@@ -160,5 +174,12 @@ class McpToolHandlers:
 
     def outputs_index(self) -> dict[str, Any]:
         store = getattr(self.deliverables, "outputs", None) or OutputsFsStore()
-        entries = store.load_index()
-        return {"entries": [e.to_dict() for e in entries], "count": len(entries)}
+        entries = [_mcp_index_entry(e.to_dict()) for e in store.load_index()]
+        return {
+            "entries": entries,
+            "count": len(entries),
+            "confidential_mcp_policy": "redact",
+        }
+
+    def diagnostics_tool(self) -> dict[str, Any]:
+        return self.diagnostics.report()

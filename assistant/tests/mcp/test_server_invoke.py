@@ -131,6 +131,10 @@ def test_server_call_all_tools_and_resources(tmp_path: Path) -> None:
         )
         assert validated.get("ok") is False
 
+        diag = json.loads(_text(await server.call_tool("diagnostics", {})))
+        assert "framework_tag" in diag
+        assert diag.get("confidential_mcp_policy") == "redact"
+
         for uri in (
             "lemo://health",
             "lemo://docs/capability-catalogue",

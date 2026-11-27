@@ -32,6 +32,7 @@ IMPLEMENTED_TOOLS = (
     "capability_list",
     "generate_deliverable",
     "validate_deliverable",
+    "diagnostics",
 )
 
 

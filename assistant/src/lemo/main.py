@@ -71,7 +71,7 @@ def create_app(
         outputs=OutputsFsStore(outputs_dir) if outputs_dir else OutputsFsStore(),
     )
     updates = UpdateService()
-    diagnostics = DiagnosticsService(health=health)
+    diagnostics = DiagnosticsService(health=health, updates=updates)
     return LemoApp(
         ingest=ingest,
         retrieval=retrieval,

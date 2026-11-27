@@ -96,15 +96,15 @@ Clarify locks (2026-11-27): release **tags only**; **content-hash** local-mod; D
 **Independent Test**: diagnostics shows tag + mods without git; update preview requires confirm; confidential INDEX redacted  
 **AWP**: **7.3**
 
-- [ ] T030 [US2] Implement content-hash inventory vs `ReleaseManifest` in `assistant/src/lemo/application/updates/` (no git required)
-- [ ] T031 [US2] Implement release-tag pin + `UpdatePreview` (tags only; never silent overwrite; optional backup when mods) in `assistant/src/lemo/application/updates/`
-- [ ] T032 [US2] Enforce framework RO allowlist + secret scrubbing for logs/diagnostics in `assistant/src/lemo/` (+ config defaults per data-model)
-- [ ] T033 [US2] Implement `DiagnosticReport` service extending HealthReport in `assistant/src/lemo/application/diagnostics/`
-- [ ] T034 [US2] MCP tool `diagnostics` (or extend `health`) + registry/`IMPLEMENTED_TOOLS` + `docs/mcp-capability-catalogue.md`
-- [ ] T035 [US2] Redact `sensitivity=confidential` on MCP outputs index/listings (id/type/sensitivity only) in `assistant/src/lemo/adapters/mcp_stdio/` + `outputs_fs` view
-- [ ] T036 [P] [US2] Tests: content-hash local-mod + update preview confirm in `assistant/tests/security/` or `tests/ops/`
-- [ ] T037 [P] [US2] Tests: framework write-deny + secret scrub in `assistant/tests/security/`
-- [ ] T038 [P] [US2] Tests: confidential MCP redaction in `assistant/tests/mcp/` or `tests/security/`
+- [x] T030 [US2] Implement content-hash inventory vs `ReleaseManifest` in `assistant/src/lemo/application/updates/` (no git required)
+- [x] T031 [US2] Implement release-tag pin + `UpdatePreview` (tags only; never silent overwrite; optional backup when mods) in `assistant/src/lemo/application/updates/`
+- [x] T032 [US2] Enforce framework RO allowlist + secret scrubbing for logs/diagnostics in `assistant/src/lemo/` (+ config defaults per data-model)
+- [x] T033 [US2] Implement `DiagnosticReport` service extending HealthReport in `assistant/src/lemo/application/diagnostics/`
+- [x] T034 [US2] MCP tool `diagnostics` (or extend `health`) + registry/`IMPLEMENTED_TOOLS` + `docs/mcp-capability-catalogue.md`
+- [x] T035 [US2] Redact `sensitivity=confidential` on MCP outputs index/listings (id/type/sensitivity only) in `assistant/src/lemo/adapters/mcp_stdio/` + `outputs_fs` view
+- [x] T036 [P] [US2] Tests: content-hash local-mod + update preview confirm in `assistant/tests/security/` or `tests/ops/`
+- [x] T037 [P] [US2] Tests: framework write-deny + secret scrub in `assistant/tests/security/`
+- [x] T038 [P] [US2] Tests: confidential MCP redaction in `assistant/tests/mcp/` or `tests/security/`
 
 **Checkpoint**: SC-002, SC-004 redact, SC-005
 

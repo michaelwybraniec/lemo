@@ -32,6 +32,7 @@ def build_handlers(app: LemoApp | None = None) -> McpToolHandlers:
         skills=app.skills,
         capabilities=app.capabilities,
         deliverables=app.deliverables,
+        diagnostics=app.diagnostics,
     )
 
 
@@ -42,10 +43,10 @@ def create_server(handlers: McpToolHandlers | None = None) -> MCPServer:
         instructions=(
             "Lemo framework assistant. Use health, search_framework, explain_topic, "
             "catalogue_browse, catalogue_get_related, skills_discover, capability_list, "
-            "generate_deliverable, and validate_deliverable. "
+            "generate_deliverable, validate_deliverable, and diagnostics. "
             "Do not invent framework content, skills, or unsupported capabilities."
         ),
-        version="0.4.0",
+        version="0.5.0",
     )
 
     _by_name = {t.name: t for t in TOOL_REGISTRY}
@@ -126,6 +127,13 @@ def create_server(handlers: McpToolHandlers | None = None) -> MCPServer:
         json_obj: dict[str, Any] | None = None,
     ) -> dict[str, Any]:
         return handlers.validate_deliverable(path=path, json_obj=json_obj)
+
+    @server.tool(
+        name="diagnostics",
+        description=_by_name["diagnostics"].description,
+    )
+    def diagnostics() -> dict[str, Any]:
+        return handlers.diagnostics_tool()
 
     @server.resource("lemo://health")
     def resource_health() -> str:

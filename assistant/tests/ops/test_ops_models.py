@@ -60,9 +60,11 @@ def test_diagnostics_and_update_stubs(tmp_path: Path) -> None:
         preview = app.updates.preview(from_tag="v0.1.0", to_tag="v0.2.0")
         assert preview.requires_confirmation is True
         assert app.updates.load_manifest("missing") is None
+        empty_fw = tmp_path / "empty_fw"
+        empty_fw.mkdir()
         assert (
-            UpdateService(releases_dir=tmp_path).inventory(
-                tmp_path, ReleaseManifest("t", "c", "now", [])
+            UpdateService(releases_dir=tmp_path / "releases").inventory(
+                empty_fw, ReleaseManifest("t", "c", "now", [])
             )
             == []
         )

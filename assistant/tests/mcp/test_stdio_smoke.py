@@ -55,6 +55,7 @@ def test_stdio_client_session_smoke() -> None:
                     "capability_list",
                     "generate_deliverable",
                     "validate_deliverable",
+                    "diagnostics",
                 }
 
                 health = _parse_tool(await session.call_tool("health", {}))
