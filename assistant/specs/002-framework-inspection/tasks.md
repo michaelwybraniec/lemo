@@ -17,8 +17,11 @@
 |---------|----------|--------|
 | T001–T003 | define / Phase 0 | done |
 | T004, T005, T006 | **2.1** | **done** |
-| T007, T008, T009, T010, T011, T012 | **2.2**–**2.5** (see phases) | pending |
-| T013, T014 | **2.6** | pending |
+| T007 | **2.2** | done |
+| T008 | **2.3** | done |
+| T009 | **2.4** | in progress |
+| T010, T011 | **2.5** | pending |
+| T012, T013, T014 | **2.6** | pending |
 | T015, T016, T017, T018, T019 | **2.7** | pending |
 | Parent rollup | **2.0** | when children done |
 
