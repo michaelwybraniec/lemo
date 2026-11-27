@@ -1,6 +1,6 @@
 # Task ID: 4.1
 # Title: Hex lemo/ scaffold + relocate Phase 2 RAG + app DB
-# Status: [~] In Progress
+# Status: [x] Completed
 # Priority: high
 # Owner: Dev Team
 # Estimated Effort: 5h
@@ -50,6 +50,8 @@ Subtask · US1 · clarify: move into lemo/
 ## Sub-tasks
 
 ## Activity
+- 2026-11-27 15:44 — 2026-11-27 — awp next: 4.1 done; start MCP stdio tools T013–T017
+- 2026-11-27 15:44 — Status reset — task 4.2 started
 - 2026-11-27 — awp next: lemo/ relocate + app_db + import lint; 12 tests green
 - 2026-11-27 15:43 — 2026-11-27 — awp next Phase 3: start lemo/ hex + relocate RAG (T004–T012)
 - 2026-11-27 — Aligned to Speckit tasks refresh (T004–T012)

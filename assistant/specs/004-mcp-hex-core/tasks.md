@@ -17,7 +17,7 @@
 |---------|----------|--------|
 | T001–T003 | define | done / verify |
 | T004–T008, T010–T012 | **4.1** | done |
-| T013–T017 | **4.2** | pending |
+| T013–T017 | **4.2** | done |
 | T020–T025 | **4.3** | pending |
 | T030–T035 | **4.4** | pending |
 | Parent rollup | **4.0** | when children done |
@@ -74,11 +74,11 @@ Detailed split:
 **Independent Test**: Unit/integration call tools → structured JSON; abstain on OOD; empty index degraded  
 **AWP**: **4.2**
 
-- [ ] T013 [US2] Implement Health use case + HealthReport (incl. `catalogue_ok`, cloud disclosure) in `assistant/src/lemo/application/health.py`
-- [ ] T014 [US2] Implement MCP tool handlers in `assistant/src/lemo/adapters/mcp_stdio/tools.py` delegating only to application use cases (no direct DB)
-- [ ] T015 [US2] Wire `search_framework` → RetrievalPort; `explain_topic` → GroundingPort in mcp_stdio adapter
-- [ ] T016 [US2] Expose stdio server entry in `assistant/src/lemo/adapters/mcp_stdio/server.py` (+ console script)
-- [ ] T017 [US2] Document MCP Inspector smoke procedure stub in `assistant/docs/mcp-capability-catalogue.md` (fill results in 4.4 / SC-001)
+- [x] T013 [US2] Implement Health use case + HealthReport (incl. `catalogue_ok`, cloud disclosure) in `assistant/src/lemo/application/health.py`
+- [x] T014 [US2] Implement MCP tool handlers in `assistant/src/lemo/adapters/mcp_stdio/tools.py` delegating only to application use cases (no direct DB)
+- [x] T015 [US2] Wire `search_framework` → RetrievalPort; `explain_topic` → GroundingPort in mcp_stdio adapter
+- [x] T016 [US2] Expose stdio server entry in `assistant/src/lemo/adapters/mcp_stdio/server.py` (+ console script)
+- [x] T017 [US2] Document MCP Inspector smoke procedure stub in `assistant/docs/mcp-capability-catalogue.md` (fill results in 4.4 / SC-001)
 
 **Checkpoint**: Tools callable via stdio; abstain path covered by tests
 
