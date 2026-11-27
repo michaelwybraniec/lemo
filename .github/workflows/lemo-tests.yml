@@ -1,0 +1,32 @@
+name: Lemo tests
+
+on:
+  push:
+    paths:
+      - "assistant/**"
+      - ".github/workflows/lemo-tests.yml"
+  pull_request:
+    paths:
+      - "assistant/**"
+      - ".github/workflows/lemo-tests.yml"
+
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: assistant
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: |
+          python -m venv .venv
+          .venv/bin/pip install -U pip
+          .venv/bin/pip install -e ".[dev,mcp]"
+      - name: Pytest + coverage gate
+        run: .venv/bin/python -m pytest -q
+        env:
+          PYTHONPATH: src

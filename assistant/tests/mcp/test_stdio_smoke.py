@@ -81,6 +81,35 @@ def test_stdio_client_session_smoke() -> None:
                     getattr(c, "text", "") or "" for c in (cat.contents or [])
                 )
                 assert "`health`" in body and "`search_framework`" in body
+                assert "`skills_discover`" in body
                 assert init.server_info and init.server_info.name == "lemo"
+
+                browse = _parse_tool(await session.call_tool("catalogue_browse", {}))
+                assert "concepts" in browse and "count" in browse
+
+                related = _parse_tool(
+                    await session.call_tool(
+                        "catalogue_get_related", {"concept_id": "phase-01"}
+                    )
+                )
+                assert related.get("concept_id") == "phase-01" or related.get("code") in (
+                    "not_found",
+                    None,
+                )
+                if related.get("relationships"):
+                    for r in related["relationships"]:
+                        if r.get("provenance") == "inferred":
+                            assert "inferred" in (r.get("label_for_ui") or "").lower()
+
+                skills = _parse_tool(
+                    await session.call_tool(
+                        "skills_discover",
+                        {"situation": "adopting agentic SDLC"},
+                    )
+                )
+                assert skills.get("curated_only") is True
+                assert "skills" in skills
+                for s in skills.get("skills") or []:
+                    assert s.get("framework_refs")
 
     asyncio.run(_run())

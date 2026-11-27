@@ -182,3 +182,82 @@ def test_create_app_wires_mcp_handlers(tmp_path: Path) -> None:
     finally:
         app.retrieval.close()
         app.app_db.close()
+
+
+@pytest.fixture
+def catalogue_handlers(tmp_path: Path) -> McpToolHandlers:
+    """Handlers wired to default rebuilt catalogue + curated skills."""
+    app = create_app(
+        index_dir=str(tmp_path / "index"),
+        app_db_path=str(tmp_path / "app.sqlite"),
+        framework_path=str(FRAMEWORK if FRAMEWORK.is_dir() else tmp_path),
+    )
+    handlers = McpToolHandlers(
+        health=app.health,
+        retrieval=app.retrieval,
+        explain=app.explain,
+        catalogue=app.catalogue,
+        skills=app.skills,
+    )
+    yield handlers
+    handlers.retrieval.close()
+    handlers.health.app_db.close()
+
+
+@pytest.mark.skipif(
+    not (ASSISTANT_ROOT / "data" / "catalogue" / "concepts.json").is_file(),
+    reason="catalogue concepts.json missing",
+)
+def test_catalogue_browse_handler_returns_concepts(
+    catalogue_handlers: McpToolHandlers,
+) -> None:
+    out = catalogue_handlers.catalogue_browse()
+    assert out["count"] >= 1
+    assert out["concepts"]
+    c = out["concepts"][0]
+    for key in ("id", "type", "label", "source_path"):
+        assert c.get(key)
+    filtered = catalogue_handlers.catalogue_browse(manifest_kind="phase")
+    assert filtered["count"] >= 1
+    assert all(x.get("manifest_kind") == "phase" for x in filtered["concepts"])
+
+
+@pytest.mark.skipif(
+    not (ASSISTANT_ROOT / "data" / "catalogue" / "relationships.json").is_file(),
+    reason="catalogue relationships.json missing",
+)
+def test_catalogue_get_related_handler_labels_inferred(
+    catalogue_handlers: McpToolHandlers,
+) -> None:
+    missing = catalogue_handlers.catalogue_get_related("does-not-exist-xyz")
+    assert missing["code"] == "not_found"
+    assert missing["relationships"] == []
+
+    out = catalogue_handlers.catalogue_get_related("phase-01")
+    assert out.get("code") != "not_found"
+    assert out["concept_id"] == "phase-01"
+    inferred = [r for r in out["relationships"] if r.get("provenance") == "inferred"]
+    assert inferred, "expected inferred edges for phase-01"
+    for r in inferred:
+        assert "inferred" in (r.get("label_for_ui") or "").lower()
+
+
+@pytest.mark.skipif(
+    not (ASSISTANT_ROOT / "data" / "catalogue" / "skills.json").is_file(),
+    reason="skills.json missing",
+)
+def test_skills_discover_handler_returns_curated_only(
+    catalogue_handlers: McpToolHandlers,
+) -> None:
+    out = catalogue_handlers.skills_discover("adopting agentic SDLC with AI agents")
+    assert out["curated_only"] is True
+    assert out["count"] == len(out["skills"])
+    assert out["count"] >= 1
+    curated_ids = {s.id for s in catalogue_handlers.skills.list()}
+    for skill in out["skills"]:
+        assert skill["id"] in curated_ids
+        assert skill["framework_refs"]
+        assert skill["evidence_only"] is True
+    empty = catalogue_handlers.skills_discover("completely unrelated quantum potatoes")
+    assert empty["skills"] == []
+    assert empty["curated_only"] is True
