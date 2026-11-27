@@ -28,14 +28,14 @@ Status values: `open` | `provisional` (default chosen; confirm at ship) | `block
 | 10.6 | Capability catalogue vs live server defs | `004` | 4.3 | provisional | **Confirmed by ship** — registry generator + CI + health `catalogue_match` (SC-004). |
 | 10.7 | MCP vs local exported files for agents | `004`/`006` | 4.3 / 6.3–6.4 | provisional | **Confirmed by ship** — interactive/live → MCP; durable → `outputs/` + INDEX / `lemo://outputs/index` |
 | 11.1–11.6 | Hex boundaries / ports / DI | `004` | 4.1 | provisional | **Confirmed by ship** — `lemo/` layout + ADR-0002 + domain import lint (SC-002). |
-| 12.1–12.6 | SQLite records / retention | `004`/`007` | 4.1 / 7.3 | provisional | **App DB skeleton shipped** (`lemo-app.sqlite` / `app_meta`); retention defaults remain `007`. |
-| 13.1–13.7 | GitHub release / local update / conflicts | `007` | 7.3 | provisional | User-chosen updates; never silent overwrite |
-| 13.3–13.5 / 16.3–16.5 | Local customisation detection + conflict + visibility | `007` | 7.3 | provisional | LocalModification model + diagnostics fields; confirm at ship |
-| 14.1–14.9 | Docker + per-OS install | `007` | 7.1–7.2 | provisional | Docker preferred; first-class non-Docker; Win/macOS/Linux |
-| 15.1–15.7 | Permissions / sensitive data / local-LLM | `007` | 7.3 | provisional | Allowlist RO framework; **15.6 local-LLM = not required for v1** (disclose Anthropic cloud) |
-| 16.1–16.7 | Diagnostics / health | `004` health + `007` full | 4.2 / 7.3 | provisional | Health v0 in `004`; full report in `007` |
-| 17.1–17.8 | Eval dataset / regression | `003` fixtures + `007` suite | 3.3 / 7.4 | open | Fixtures grow each phase |
-| 18.1–18.6 | Human/agent docs | `005`/`007` | 5.4 / 7.4 | provisional | **005 slice shipped** — `skills-catalogue.md` + MCP catalogue aligned; packaging/agent ops docs remain `007`. |
+| 12.1–12.6 | SQLite records / retention | `004`/`007` | 4.1 / 7.3–7.5 | provisional | **App DB skeleton shipped**; retention default **keep-until-user-deletes** documented 2026-11-27 (`007`). |
+| 13.1–13.7 | GitHub release / local update / conflicts | `007` | 7.3–7.5 | provisional | **Shipped 2026-11-27** — release **tags only**; never silent overwrite; ADR-0006. |
+| 13.3–13.5 / 16.3–16.5 | Local customisation detection + conflict + visibility | `007` | 7.3 | provisional | **Shipped** — content-hash inventory + diagnostics `local_modifications` (no git required). |
+| 14.1–14.9 | Docker + per-OS install | `007` | 7.1–7.2 | provisional | **Shipped** — Compose + native scripts; Desktop MCP **document-only**; OS matrix notes in `install.md`. |
+| 15.1–15.7 | Permissions / sensitive data / local-LLM | `007` | 7.3–7.4 | provisional | **Shipped stance** — RO allowlist; confidential MCP **redact**; **15.6** local-LLM not required + cloud disclosure. |
+| 16.1–16.7 | Diagnostics / health | `004` health + `007` full | 4.2 / 7.3 | provisional | **Shipped** — MCP `diagnostics` extends health with tag + local-mod + scrubbing. |
+| 17.1–17.8 | Eval dataset / regression | `003` fixtures + `007` suite | 3.3 / 7.4 | provisional | **Shipped gate** — pytest seeded suite (retrieval/grounding/abstain/deliverable/security); human inferred review not required. |
+| 18.1–18.6 | Human/agent docs | `005`/`007` | 5.4 / 7.4–7.5 | provisional | **Shipped packaging slice** — `install.md`, `security.md`, eval README + prior catalogue docs. |
 | 22.1 | Speckit defines / AWP ships ownership | constitution + `001` + README | 1.x done | **resolved** | Speckit owns define artifacts; AWP owns ship backlog/tasks — no dual-execute |
 | 22.2 | Hard path boundaries | constitution + all | all phases | **resolved** | Writes under `assistant/` only; `framework/` RO; `presentation/` untouched |
 | 22.3 | Phase intent order | `SPECS.md` + AWP `2`–`7` | 2.0–7.5 | **resolved** | Outline only in base.md; detail in Speckit/AWP chronology |

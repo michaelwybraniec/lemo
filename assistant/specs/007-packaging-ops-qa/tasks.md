@@ -16,12 +16,12 @@
 | Speckit | AWP card | Status |
 |---------|----------|--------|
 | T001–T003 | define | done |
-| T004–T008, T010–T012 | **7.1** | pending |
-| T020–T024 | **7.2** | pending |
-| T030–T038 | **7.3** | pending |
-| T040–T045 | **7.4** | pending |
-| T050–T056 | **7.5** | pending |
-| Parent rollup | **7.0** | when children done |
+| T004–T008, T010–T012 | **7.1** | done |
+| T020–T024 | **7.2** | done |
+| T030–T038 | **7.3** | done |
+| T040–T045 | **7.4** | done |
+| T050–T056 | **7.5** | done |
+| Parent rollup | **7.0** | closing |
 
 Detailed split:
 - **7.1** ← T004–T008, T010–T012 (deps, dirs, Docker/Compose RO framework)
@@ -132,13 +132,13 @@ Clarify locks (2026-11-27): release **tags only**; **content-hash** local-mod; D
 **Purpose**: OQ, §20, SC checklist, RO attest, handoff  
 **AWP**: **7.5**
 
-- [ ] T050 Update `assistant/specs/OPEN-QUESTIONS.md` for 13.x–18.x from ship evidence
-- [ ] T051 Tick `assistant/base.md` §20 only where evidence exists (13–18 items)
-- [ ] T052 [P] Meet SC-001–SC-005; tick `specs/007-packaging-ops-qa/checklists/requirements.md`
-- [ ] T053 Confirm `git status -- framework presentation` clean (no Lemo writes)
-- [ ] T054 [P] Write ADR if needed under `assistant/docs/adr/` (e.g. update channel + content-hash) — skip only if research+contracts suffice and noted in SPECS
-- [ ] T055 Update `assistant/specs/SPECS.md` + `BASE-COVERAGE.md` for `007` shipped; set `feature.json` mode complete / next n/a
-- [ ] T056 Mark AWP Phase 6 parent **7.0** complete when 7.1–7.5 done
+- [x] T050 Update `assistant/specs/OPEN-QUESTIONS.md` for 13.x–18.x from ship evidence
+- [x] T051 Tick `assistant/base.md` §20 only where evidence exists (13–18 items)
+- [x] T052 [P] Meet SC-001–SC-005; tick `specs/007-packaging-ops-qa/checklists/requirements.md`
+- [x] T053 Confirm `git status -- framework presentation` clean (no Lemo writes)
+- [x] T054 [P] Write ADR if needed under `assistant/docs/adr/` (e.g. update channel + content-hash) — skip only if research+contracts suffice and noted in SPECS
+- [x] T055 Update `assistant/specs/SPECS.md` + `BASE-COVERAGE.md` for `007` shipped; set `feature.json` mode complete / next n/a
+- [x] T056 Mark AWP Phase 6 parent **7.0** complete when 7.1–7.5 done
 
 ---
 

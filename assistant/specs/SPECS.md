@@ -13,7 +13,7 @@
 | 3 | [`004-mcp-hex-core`](./004-mcp-hex-core/) | **Excellent** | **shipped** 2026-11-27 (AWP 4.1–4.4; ADR-0002/0003) |
 | 4 | [`005-catalogue-skills`](./005-catalogue-skills/) | **Excellent** | **shipped** 2026-11-27 (AWP 5.1–5.4; ADR-0004) |
 | 5 | [`006-capabilities-deliverables`](./006-capabilities-deliverables/) | **Excellent** (evidence-gated) | **shipped** 2026-11-27 (AWP 6.1–6.4; ADR-0005) |
-| 6 | [`007-packaging-ops-qa`](./007-packaging-ops-qa/) | **Excellent** | **next** (after 006) |
+| 6 | [`007-packaging-ops-qa`](./007-packaging-ops-qa/) | **Excellent** | **shipped** 2026-11-27 (AWP 7.1–7.5; ADR-0006) |
 
 ## How to work
 
@@ -31,4 +31,6 @@
 
 **Handoff 006→007:** Curated capability matrix + GapAnalysis E2E (generate/validate/render); MCP `capability_list` / `generate_deliverable` / `validate_deliverable` + `lemo://outputs/index`; append-only INDEX; ADR-0005; docs `capability-matrix.md`. Next: Speckit `007-packaging-ops-qa` / AWP **7.1**.
 
-**Active now:** Speckit `007-packaging-ops-qa` · next AWP **`7.1`** (parent **7.0**; Phase 5 / **6.0** closed 2026-11-27).
+**Handoff 007 complete:** Docker + native install; diagnostics + content-hash local-mod; tags-only updates; confidential MCP redact; pytest eval ship gate; ADR-0006; docs `install.md` / `security.md`. Program packaging track closed 2026-11-27.
+
+**Active now:** Speckit chronology complete through `007` · AWP Phase 6 / **7.0** closing (no further Speckit feature in SPECS.md).

@@ -970,26 +970,26 @@ sections 1–18 above.
       — INDEX.json + MCP resource `lemo://outputs/index` 2026-11-27.
 - [x] Specify MCP tools, resources, templates and prompts
       (10.1–10.4) — ADR-0003 v0 + 005/006 tools (catalogue/skills/deliverables) 2026-11-27.
-- [ ] Document actual MCP client compatibility (10.5, 10.8)
-      — stdio smoke done; Claude Desktop / full matrix → `007`.
+- [x] Document actual MCP client compatibility (10.5, 10.8)
+      — stdio smoke + document-only Claude Desktop snippet 2026-11-27 (`007`); deeper Desktop matrix optional later.
 - [x] Define domain/application boundaries and outbound ports
       (11.1–11.5) — ADR-0002 + `lemo/` hex + domain import lint 2026-11-27.
-- [ ] Define SQLite records, schemas and retention (12.1–12.6)
-      — app DB skeleton shipped; retention defaults → `007`.
-- [ ] Define GitHub release and local update behaviour (13.1–13.7)
-      — Speckit `007`.
-- [ ] Define local customisation detection and conflict handling
-      (13.3–13.5, 16.3–16.5) — Speckit `007`.
-- [ ] Specify Docker packaging and per-OS installation (14.1–14.9)
-      — Speckit `007`.
-- [ ] Define filesystem permissions and sensitive-data handling
-      (15.1–15.7) — Speckit `007`.
-- [ ] Define diagnostics and health-check contents (16.1–16.7)
-      — HealthReport v0 shipped; full DiagnosticReport → `007`.
-- [ ] Build the evaluation dataset and regression tests (17.1–17.8)
-      — 003 fixtures shipped; full suite → `007`.
-- [ ] Define human and agent documentation requirements (18.1–18.6)
-      — 005 docs slice shipped; packaging/agent ops → `007`.
+- [x] Define SQLite records, schemas and retention (12.1–12.6)
+      — app DB skeleton + retention keep-until-user-deletes documented 2026-11-27 (`007`).
+- [x] Define GitHub release and local update behaviour (13.1–13.7)
+      — release tags only; never silent overwrite; ADR-0006 2026-11-27.
+- [x] Define local customisation detection and conflict handling
+      (13.3–13.5, 16.3–16.5) — content-hash inventory + diagnostics 2026-11-27.
+- [x] Specify Docker packaging and per-OS installation (14.1–14.9)
+      — Compose + native scripts + OS matrix notes 2026-11-27 (`docs/install.md`).
+- [x] Define filesystem permissions and sensitive-data handling
+      (15.1–15.7) — RO allowlist; confidential MCP redact; 15.6 not required 2026-11-27.
+- [x] Define diagnostics and health-check contents (16.1–16.7)
+      — MCP `diagnostics` + HealthReport 2026-11-27.
+- [x] Build the evaluation dataset and regression tests (17.1–17.8)
+      — pytest ship-gate suite (retrieval/grounding/abstain/deliverable/security) 2026-11-27.
+- [x] Define human and agent documentation requirements (18.1–18.6)
+      — install/security/eval docs + prior catalogue docs 2026-11-27.
 
 21. Phase 1 relationship gate (model resolved; inspection accepted 2026-11-27)
 

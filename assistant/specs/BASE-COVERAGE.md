@@ -21,13 +21,13 @@
 | §9 Deliverables | `006` | GapAnalysis E2E only; MD/Mermaid; INDEX append-only; **9.12** no PM | **shipped** 2026-11-27 (AWP 6.1–6.4; ADR-0005) |
 | §10 MCP | `004` (+`005`/`006` ext) | **tools v0+005/006**; **10.6** live catalogue; **10.7** MCP vs files | **shipped** v0+catalogue/skills/deliverables (004–006); Desktop matrix → `007` |
 | §11 Hex architecture | `004` | package layout | **shipped** 2026-11-27 (ADR-0002 + domain import lint) |
-| §12 Local stores | `003`/`004`/`007` | Chroma+FTS+app sqlite v0 | **partial** (index + `lemo-app.sqlite`); retention → `007` |
-| §13 Versioning | `007` | provisional update/conflict | pending |
-| §14 Install / Docker | `007` | OS matrix provisional | pending |
-| §15 Security | `007` | defaults; **15.6 local-LLM not req v1** | pending |
-| §16 Diagnostics | `004`+`007` | health → full report | **partial** (HealthReport v0); full DiagnosticReport → `007` |
-| §17 QA / eval | `003`+`007` | fixtures → suite | **partial** (003 fixtures); regression suite → `007` |
-| §18 Documentation | `docs/` + `005`/`006`/`007` | tree scaffolded | **partial** (`skills-catalogue.md` + `capability-matrix.md` + MCP docs); packaging/agent ops → `007` |
+| §12 Local stores | `003`/`004`/`007` | Chroma+FTS+app sqlite v0 | **shipped** retention default keep-until-delete (`007` 2026-11-27) |
+| §13 Versioning | `007` | tags-only updates; content-hash local-mod | **shipped** 2026-11-27 (AWP 7.3–7.5; ADR-0006) |
+| §14 Install / Docker | `007` | Desktop MCP document-only; OS matrix notes | **shipped** 2026-11-27 (AWP 7.1–7.2, 7.4) |
+| §15 Security | `007` | **15.6** local-LLM not req; confidential MCP redact | **shipped** 2026-11-27 (AWP 7.3–7.4) |
+| §16 Diagnostics | `004`+`007` | health → full DiagnosticReport + content-hash mods | **shipped** 2026-11-27 (MCP `diagnostics`) |
+| §17 QA / eval | `003`+`007` | pytest seeded suite = ship gate | **shipped** 2026-11-27 (AWP 7.4) |
+| §18 Documentation | `docs/` + `005`/`006`/`007` | install/security/eval + catalogues | **shipped** packaging slice 2026-11-27 |
 | §19 Decisions | `001` + all | done | — |
 | §20 Checklist | `OPEN-QUESTIONS.md` | tracked (not falsely closed) | evidence-driven |
 | §21 Relationships | `002` | **model resolved (mixed)**; inspection accepted 2026-11-27 | **shipped** |
@@ -44,4 +44,4 @@
 | `004` | layout+MCP v0 | HealthReport+DDL | tools v0 normative | 3 stories + SC-005 | **Excellent** |
 | `005` | schema+§4.4 | concept/rel/skill | MCP+validate rules | 3 stories; **shipped** 2026-11-27 | **Excellent** |
 | `006` | matrix+formats | deliverable+INDEX | schemas+refuse | 3 stories; **shipped** 2026-11-27 (ADR-0005) | **Excellent** |
-| `007` | matrix+security | diagnostics/eval/config | install+security | 3 stories + SC-005 | **Excellent** |
+| `007` | matrix+security | diagnostics/eval/config | install+security | 3 stories; **shipped** 2026-11-27 (ADR-0006) | **Excellent** |

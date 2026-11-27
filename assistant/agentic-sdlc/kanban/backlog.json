@@ -2,7 +2,7 @@
   "meta": {
     "name": "lemo",
     "type": "pro",
-    "generatedAt": "2026-11-27T17:35:56.735Z",
+    "generatedAt": "2026-11-27T17:36:26.761Z",
     "sourcePath": "backlog-lemo/pro"
   },
   "config": {
@@ -99,12 +99,14 @@
           "combinedMs": 33635,
           "isActive": false
         }
-      },
+      }
+    ],
+    "inProgress": [
       {
         "id": "7.5",
         "title": "OPEN-QUESTIONS + SC verify + Phase 6 close",
-        "status": "pending",
-        "column": "planned",
+        "status": "in_progress",
+        "column": "inProgress",
         "priority": "high",
         "owner": "Dev Team",
         "description": "Speckit T050–T056. Update OPEN-QUESTIONS 13–18; tick base.md §20 only with evidence; SC checklist; RO attest; optional ADR; SPECS/BASE-COVERAGE/`feature.json` close; mark parent 7.0 complete.",
@@ -125,6 +127,11 @@
         "activity": [
           {
             "at": "",
+            "message": "2026-11-27 17:36 — 2026-11-27 — 7.4 committed e1430bc; start OQ SC Phase 6 close T050–T056",
+            "kind": "updated"
+          },
+          {
+            "at": "",
             "message": "2026-11-27 — Aligned to Speckit tasks refresh (T050–T056)",
             "kind": "updated"
           },
@@ -135,63 +142,12 @@
           }
         ],
         "activityPeek": "2026-11-27 — Task created / prior refine",
-        "lastUpdated": "2026-11-27T17:30:27.643Z",
+        "lastUpdated": "2026-11-27T17:36:26.489Z",
         "sourcePath": "backlog-lemo/pro/tasks/planned/task-7.5.md",
         "timeSpent": {
-          "agentMs": 0,
+          "agentMs": 261,
           "humanMs": 0,
-          "combinedMs": 0,
-          "isActive": false
-        }
-      }
-    ],
-    "inProgress": [
-      {
-        "id": "7.4",
-        "title": "Eval pytest ship gate + catalogue + OS matrix + 15.6",
-        "status": "in_progress",
-        "column": "inProgress",
-        "priority": "high",
-        "owner": "Dev Team",
-        "description": "Speckit T040–T045. Expand seeded eval (retrieval/grounding/abstain/deliverable/security) as **pytest ship gate**; align MCP catalogue; OS smoke matrix; document 15.6 + cloud disclosure; security/eval docs.",
-        "descriptionPeek": "Speckit T040–T045. Expand seeded eval (retrieval/grounding/abstain/deliverable/…",
-        "dependencies": [
-          "7.3"
-        ],
-        "dependencyCount": 1,
-        "acceptanceCriteria": [
-          "eval covers retrieval/grounding/abstain/deliverable/security (pytest gate)",
-          "capability catalogue matches live server",
-          "OS matrix recorded from smoke notes",
-          "15.6 + cloud disclosure documented",
-          "human inferred-edge review not required for ship"
-        ],
-        "notes": "Subtask · US3 · clarify: pytest eval gate",
-        "risk": "Scope creep into other phases; inventing framework content — refuse both.",
-        "activity": [
-          {
-            "at": "",
-            "message": "2026-11-27 17:35 — 2026-11-27 — 7.3 committed abea917; start eval suite + docs T040–T045",
-            "kind": "updated"
-          },
-          {
-            "at": "",
-            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T040–T045)",
-            "kind": "updated"
-          },
-          {
-            "at": "",
-            "message": "2026-11-27 — Task created / prior refine",
-            "kind": "updated"
-          }
-        ],
-        "activityPeek": "2026-11-27 — Task created / prior refine",
-        "lastUpdated": "2026-11-27T17:35:56.385Z",
-        "sourcePath": "backlog-lemo/pro/tasks/planned/task-7.4.md",
-        "timeSpent": {
-          "agentMs": 258,
-          "humanMs": 0,
-          "combinedMs": 258,
+          "combinedMs": 261,
           "isActive": true
         }
       }
@@ -2378,13 +2334,6 @@
         "risk": "Scope creep into other phases; inventing framework content — refuse both.",
         "activity": [
           {
-            "at": "2026-11-27T17:35:56.867Z",
-            "message": "Updated — Security + content-hash local-mod + diagnostics + tag updates",
-            "kind": "updated",
-            "taskId": "7.3",
-            "title": "Security + content-hash local-mod + diagnostics + tag updates"
-          },
-          {
             "at": "",
             "message": "2026-11-27 17:35 — 2026-11-27 — 7.3 committed abea917; start eval suite + docs T040–T045",
             "kind": "updated"
@@ -2410,13 +2359,79 @@
             "kind": "updated"
           }
         ],
-        "activityPeek": "Updated — Security + content-hash local-mod + diagnostics + tag updates",
+        "activityPeek": "2026-11-27 — Task created / prior refine",
         "lastUpdated": "2026-11-27T17:35:56.385Z",
         "sourcePath": "backlog-lemo/pro/tasks/completed/task-7.3.md",
         "timeSpent": {
           "agentMs": 100830,
           "humanMs": 0,
           "combinedMs": 100830,
+          "isActive": false
+        }
+      },
+      {
+        "id": "7.4",
+        "title": "Eval pytest ship gate + catalogue + OS matrix + 15.6",
+        "status": "completed",
+        "column": "completed",
+        "priority": "high",
+        "owner": "Dev Team",
+        "description": "Speckit T040–T045. Expand seeded eval (retrieval/grounding/abstain/deliverable/security) as **pytest ship gate**; align MCP catalogue; OS smoke matrix; document 15.6 + cloud disclosure; security/eval docs.",
+        "descriptionPeek": "Speckit T040–T045. Expand seeded eval (retrieval/grounding/abstain/deliverable/…",
+        "dependencies": [
+          "7.3"
+        ],
+        "dependencyCount": 1,
+        "acceptanceCriteria": [
+          "eval covers retrieval/grounding/abstain/deliverable/security (pytest gate)",
+          "capability catalogue matches live server",
+          "OS matrix recorded from smoke notes",
+          "15.6 + cloud disclosure documented",
+          "human inferred-edge review not required for ship"
+        ],
+        "notes": "Subtask · US3 · clarify: pytest eval gate",
+        "risk": "Scope creep into other phases; inventing framework content — refuse both.",
+        "activity": [
+          {
+            "at": "2026-11-27T17:36:26.889Z",
+            "message": "Updated — Eval pytest ship gate + catalogue + OS matrix + 15.6",
+            "kind": "updated",
+            "taskId": "7.4",
+            "title": "Eval pytest ship gate + catalogue + OS matrix + 15.6"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 17:36 — 2026-11-27 — 7.4 committed e1430bc; start OQ SC Phase 6 close T050–T056",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 17:36 — Status reset — task 7.5 started",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 17:35 — 2026-11-27 — 7.3 committed abea917; start eval suite + docs T040–T045",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T040–T045)",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 — Task created / prior refine",
+            "kind": "updated"
+          }
+        ],
+        "activityPeek": "Updated — Eval pytest ship gate + catalogue + OS matrix + 15.6",
+        "lastUpdated": "2026-11-27T17:36:26.490Z",
+        "sourcePath": "backlog-lemo/pro/tasks/completed/task-7.4.md",
+        "timeSpent": {
+          "agentMs": 30018,
+          "humanMs": 0,
+          "combinedMs": 30018,
           "isActive": false
         }
       }
@@ -2470,8 +2485,8 @@
     "7.5": {
       "id": "7.5",
       "title": "OPEN-QUESTIONS + SC verify + Phase 6 close",
-      "status": "pending",
-      "column": "planned",
+      "status": "in_progress",
+      "column": "inProgress",
       "priority": "high",
       "owner": "Dev Team",
       "description": "Speckit T050–T056. Update OPEN-QUESTIONS 13–18; tick base.md §20 only with evidence; SC checklist; RO attest; optional ADR; SPECS/BASE-COVERAGE/`feature.json` close; mark parent 7.0 complete.",
@@ -2492,6 +2507,11 @@
       "activity": [
         {
           "at": "",
+          "message": "2026-11-27 17:36 — 2026-11-27 — 7.4 committed e1430bc; start OQ SC Phase 6 close T050–T056",
+          "kind": "updated"
+        },
+        {
+          "at": "",
           "message": "2026-11-27 — Aligned to Speckit tasks refresh (T050–T056)",
           "kind": "updated"
         },
@@ -2502,61 +2522,12 @@
         }
       ],
       "activityPeek": "2026-11-27 — Task created / prior refine",
-      "lastUpdated": "2026-11-27T17:30:27.643Z",
+      "lastUpdated": "2026-11-27T17:36:26.489Z",
       "sourcePath": "backlog-lemo/pro/tasks/planned/task-7.5.md",
       "timeSpent": {
-        "agentMs": 0,
+        "agentMs": 261,
         "humanMs": 0,
-        "combinedMs": 0,
-        "isActive": false
-      }
-    },
-    "7.4": {
-      "id": "7.4",
-      "title": "Eval pytest ship gate + catalogue + OS matrix + 15.6",
-      "status": "in_progress",
-      "column": "inProgress",
-      "priority": "high",
-      "owner": "Dev Team",
-      "description": "Speckit T040–T045. Expand seeded eval (retrieval/grounding/abstain/deliverable/security) as **pytest ship gate**; align MCP catalogue; OS smoke matrix; document 15.6 + cloud disclosure; security/eval docs.",
-      "descriptionPeek": "Speckit T040–T045. Expand seeded eval (retrieval/grounding/abstain/deliverable/…",
-      "dependencies": [
-        "7.3"
-      ],
-      "dependencyCount": 1,
-      "acceptanceCriteria": [
-        "eval covers retrieval/grounding/abstain/deliverable/security (pytest gate)",
-        "capability catalogue matches live server",
-        "OS matrix recorded from smoke notes",
-        "15.6 + cloud disclosure documented",
-        "human inferred-edge review not required for ship"
-      ],
-      "notes": "Subtask · US3 · clarify: pytest eval gate",
-      "risk": "Scope creep into other phases; inventing framework content — refuse both.",
-      "activity": [
-        {
-          "at": "",
-          "message": "2026-11-27 17:35 — 2026-11-27 — 7.3 committed abea917; start eval suite + docs T040–T045",
-          "kind": "updated"
-        },
-        {
-          "at": "",
-          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T040–T045)",
-          "kind": "updated"
-        },
-        {
-          "at": "",
-          "message": "2026-11-27 — Task created / prior refine",
-          "kind": "updated"
-        }
-      ],
-      "activityPeek": "2026-11-27 — Task created / prior refine",
-      "lastUpdated": "2026-11-27T17:35:56.385Z",
-      "sourcePath": "backlog-lemo/pro/tasks/planned/task-7.4.md",
-      "timeSpent": {
-        "agentMs": 258,
-        "humanMs": 0,
-        "combinedMs": 258,
+        "combinedMs": 261,
         "isActive": true
       }
     },
@@ -4741,13 +4712,6 @@
       "risk": "Scope creep into other phases; inventing framework content — refuse both.",
       "activity": [
         {
-          "at": "2026-11-27T17:35:56.867Z",
-          "message": "Updated — Security + content-hash local-mod + diagnostics + tag updates",
-          "kind": "updated",
-          "taskId": "7.3",
-          "title": "Security + content-hash local-mod + diagnostics + tag updates"
-        },
-        {
           "at": "",
           "message": "2026-11-27 17:35 — 2026-11-27 — 7.3 committed abea917; start eval suite + docs T040–T045",
           "kind": "updated"
@@ -4773,7 +4737,7 @@
           "kind": "updated"
         }
       ],
-      "activityPeek": "Updated — Security + content-hash local-mod + diagnostics + tag updates",
+      "activityPeek": "2026-11-27 — Task created / prior refine",
       "lastUpdated": "2026-11-27T17:35:56.385Z",
       "sourcePath": "backlog-lemo/pro/tasks/completed/task-7.3.md",
       "timeSpent": {
@@ -4782,9 +4746,102 @@
         "combinedMs": 100830,
         "isActive": false
       }
+    },
+    "7.4": {
+      "id": "7.4",
+      "title": "Eval pytest ship gate + catalogue + OS matrix + 15.6",
+      "status": "completed",
+      "column": "completed",
+      "priority": "high",
+      "owner": "Dev Team",
+      "description": "Speckit T040–T045. Expand seeded eval (retrieval/grounding/abstain/deliverable/security) as **pytest ship gate**; align MCP catalogue; OS smoke matrix; document 15.6 + cloud disclosure; security/eval docs.",
+      "descriptionPeek": "Speckit T040–T045. Expand seeded eval (retrieval/grounding/abstain/deliverable/…",
+      "dependencies": [
+        "7.3"
+      ],
+      "dependencyCount": 1,
+      "acceptanceCriteria": [
+        "eval covers retrieval/grounding/abstain/deliverable/security (pytest gate)",
+        "capability catalogue matches live server",
+        "OS matrix recorded from smoke notes",
+        "15.6 + cloud disclosure documented",
+        "human inferred-edge review not required for ship"
+      ],
+      "notes": "Subtask · US3 · clarify: pytest eval gate",
+      "risk": "Scope creep into other phases; inventing framework content — refuse both.",
+      "activity": [
+        {
+          "at": "2026-11-27T17:36:26.889Z",
+          "message": "Updated — Eval pytest ship gate + catalogue + OS matrix + 15.6",
+          "kind": "updated",
+          "taskId": "7.4",
+          "title": "Eval pytest ship gate + catalogue + OS matrix + 15.6"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 17:36 — 2026-11-27 — 7.4 committed e1430bc; start OQ SC Phase 6 close T050–T056",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 17:36 — Status reset — task 7.5 started",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 17:35 — 2026-11-27 — 7.3 committed abea917; start eval suite + docs T040–T045",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T040–T045)",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 — Task created / prior refine",
+          "kind": "updated"
+        }
+      ],
+      "activityPeek": "Updated — Eval pytest ship gate + catalogue + OS matrix + 15.6",
+      "lastUpdated": "2026-11-27T17:36:26.490Z",
+      "sourcePath": "backlog-lemo/pro/tasks/completed/task-7.4.md",
+      "timeSpent": {
+        "agentMs": 30018,
+        "humanMs": 0,
+        "combinedMs": 30018,
+        "isActive": false
+      }
     }
   },
   "recentEvents": [
+    {
+      "at": "2026-11-27T17:36:26.888Z",
+      "taskId": "7.4",
+      "path": "task-7.4.md",
+      "type": "updated",
+      "kind": "updated",
+      "title": "Eval pytest ship gate + catalogue + OS matrix + 15.6",
+      "message": "Updated — Eval pytest ship gate + catalogue + OS matrix + 15.6"
+    },
+    {
+      "at": "2026-11-27T17:36:26.627Z",
+      "taskId": "7.5",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "OPEN-QUESTIONS + SC verify + Phase 6 close",
+      "message": "Moved to In Progress · Status → In Progress — OPEN-QUESTIONS + SC verify + Phase 6 close"
+    },
+    {
+      "at": "2026-11-27T17:36:26.627Z",
+      "taskId": "7.4",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "Eval pytest ship gate + catalogue + OS matrix + 15.6",
+      "message": "Moved to Completed · Status → Completed — Eval pytest ship gate + catalogue + OS matrix + 15.6"
+    },
     {
       "at": "2026-11-27T17:35:56.867Z",
       "taskId": "7.3",
@@ -5656,42 +5713,14 @@
       "kind": "moved",
       "title": "Foundation + ingest pipeline + CLI ingest",
       "message": "Moved to In Progress · Status → In Progress — Foundation + ingest pipeline + CLI ingest"
-    },
-    {
-      "at": "2026-11-27T14:59:29.642Z",
-      "taskId": "3.4",
-      "path": "task-3.4.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Eval gate + ADR-0001 + OQ + verify/handoff",
-      "message": "Title updated — Eval gate + ADR-0001 + OQ + verify/handoff"
-    },
-    {
-      "at": "2026-11-27T14:59:23.905Z",
-      "taskId": "3.3",
-      "path": "task-3.3.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Grounding covered/partial/abstain + CLI ground",
-      "message": "Title updated — Grounding covered/partial/abstain + CLI ground"
-    },
-    {
-      "at": "2026-11-27T14:59:19.136Z",
-      "taskId": "3.2",
-      "path": "task-3.2.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Hybrid RRF retrieval + CLI search",
-      "message": "Title updated — Hybrid RRF retrieval + CLI search"
     }
   ],
   "boardHealth": {
     "inProgressIds": [
-      "7.4"
+      "7.5"
     ],
     "pendingPlannedIds": [
-      "7.0",
-      "7.5"
+      "7.0"
     ],
     "completedIds": [
       "1.0",
@@ -5733,19 +5762,20 @@
       "6.4",
       "7.1",
       "7.2",
-      "7.3"
+      "7.3",
+      "7.4"
     ],
     "warnings": []
   },
   "_warnings": [],
   "timeDashboard": {
-    "agentMs": 13530485,
+    "agentMs": 13560506,
     "humanMs": 456649,
-    "combinedMs": 13987134,
-    "updatedAt": "2026-11-27T17:35:56.868Z",
-    "taskCount": 32,
+    "combinedMs": 14017155,
+    "updatedAt": "2026-11-27T17:36:26.889Z",
+    "taskCount": 33,
     "activeTaskIds": [
-      "7.4"
+      "7.5"
     ]
   },
   "appRun": {
@@ -5758,9 +5788,9 @@
     "oneLiner": "npm install && npm run dev"
   },
   "boardProgress": {
-    "completed": 40,
+    "completed": 41,
     "total": 43,
-    "remaining": 3,
-    "percent": 93
+    "remaining": 2,
+    "percent": 95
   }
 }
