@@ -1,0 +1,7 @@
+
+# RAG indexes (003)
+data/index/
+**/__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
