@@ -1,6 +1,6 @@
 # Task ID: 3.2
 # Title: Hybrid RRF retrieval + CLI search
-# Status: [~] In Progress
+# Status: [x] Completed
 # Priority: high
 # Owner: Dev Team
 # Estimated Effort: 4h
@@ -51,6 +51,8 @@ Subtask · US2 · clarify: RRF equal weight
 ## Sub-tasks
 
 ## Activity
+- 2026-11-27 15:05 — 2026-11-27 — awp next: 3.2 RRF done; start grounding T022–T026
+- 2026-11-27 15:05 — Status reset — task 3.3 started
 - 2026-11-27 15:04 — 2026-11-27 — awp next: 3.1 ingest done; start RRF retrieval T016–T021
 - 2026-11-27 — Aligned to Speckit tasks refresh (T016–T021 + RRF)
 - 2026-11-27 — Task created / prior refine

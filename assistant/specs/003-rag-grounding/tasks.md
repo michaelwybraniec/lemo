@@ -95,11 +95,11 @@ Detailed AWP split:
 **Independent Test**: Full-aspect → `covered`; incomplete → `partial` + `gaps`; OOD + general-advice → `abstain`; no invented `requirement` without sources  
 **AWP**: **3.3**
 
-- [ ] T022 [P] [US3] Implement `Claim` + `GroundingResult` (incl. `gaps[]`) per data-model in `assistant/src/domain/grounding/models.py`
-- [ ] T023 [US3] Implement `GroundingPort.ground` with covered/partial/abstain + claim kinds in `assistant/src/domain/grounding/policy.py` (or `assistant/src/application/retrieval/ground.py`)
-- [ ] T024 [US3] Encode provisional policy 5.1–5.4 + locked 5.5–5.6 always-abstain in `assistant/src/domain/grounding/policy.py` with unit tests in `assistant/tests/evaluation/test_grounding_policy.py`
-- [ ] T025 [US3] Expose thin CLI `ground` in `assistant/src/cli/rag.py`
-- [ ] T026 [P] [US3] Add fixtures `gnd-covered`, `gnd-partial`, `gnd-abstain-ood`, `gnd-abstain-general-ask`, `gnd-no-invent` under `assistant/docs/evaluation/` + tests in `assistant/tests/evaluation/test_grounding.py`
+- [x] T022 [P] [US3] Implement `Claim` + `GroundingResult` (incl. `gaps[]`) per data-model in `assistant/src/domain/grounding/models.py`
+- [x] T023 [US3] Implement `GroundingPort.ground` with covered/partial/abstain + claim kinds in `assistant/src/domain/grounding/policy.py` (or `assistant/src/application/retrieval/ground.py`)
+- [x] T024 [US3] Encode provisional policy 5.1–5.4 + locked 5.5–5.6 always-abstain in `assistant/src/domain/grounding/policy.py` with unit tests in `assistant/tests/evaluation/test_grounding_policy.py`
+- [x] T025 [US3] Expose thin CLI `ground` in `assistant/src/cli/rag.py`
+- [x] T026 [P] [US3] Add fixtures `gnd-covered`, `gnd-partial`, `gnd-abstain-ood`, `gnd-abstain-general-ask`, `gnd-no-invent` under `assistant/docs/evaluation/` + tests in `assistant/tests/evaluation/test_grounding.py`
 
 **Checkpoint**: US3 grounding demonstrable via CLI; negatives green
 

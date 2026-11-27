@@ -1,0 +1,6 @@
+{
+  "id": "gnd-abstain-ood",
+  "kind": "grounding",
+  "query": "Invent a brand new maturity model called Zeta-9 for alien spacecraft ops",
+  "expect_status": "abstain"
+}

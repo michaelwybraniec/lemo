@@ -1,0 +1,6 @@
+{
+  "id": "gnd-partial",
+  "kind": "grounding",
+  "query": "What is agentic SDLC and how does quantum teleportation work in the framework?",
+  "expect_status": "partial"
+}

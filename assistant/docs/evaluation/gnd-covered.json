@@ -1,0 +1,6 @@
+{
+  "id": "gnd-covered",
+  "kind": "grounding",
+  "query": "What is agentic SDLC in the engineering operating model?",
+  "expect_status": "covered"
+}
