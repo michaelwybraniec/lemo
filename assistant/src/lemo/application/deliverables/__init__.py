@@ -1,1 +1,3 @@
-"""Deliverables application package — generate/validate in AWP 6.2."""
+from lemo.application.deliverables.service import DeliverableService
+
+__all__ = ["DeliverableService"]

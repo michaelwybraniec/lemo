@@ -17,7 +17,7 @@
 |---------|----------|--------|
 | T001–T003 | define | done |
 | T004–T008, T010–T014 | **6.1** | done |
-| T020–T025 | **6.2** | pending |
+| T020–T025 | **6.2** | done |
 | T030–T035 | **6.3** | pending |
 | T040–T047 | **6.4** | pending |
 | Parent rollup | **6.0** | when children done |
@@ -82,12 +82,12 @@ Clarify locks (2026-11-27): GapAnalysis E2E only; curated `matrix.json`; `genera
 **Independent Test**: generate → schema-valid JSON + MD under `outputs/`; invalid JSON fails validate without write  
 **AWP**: **6.2**
 
-- [ ] T020 [US2] Implement `generate` for `type=gap_analysis` only in `assistant/src/lemo/application/deliverables/` (reuse retrieval/grounding; other types → `unsupported_type`)
-- [ ] T021 [US2] Implement `validate_deliverable` (schema via jsonschema + separate grounding check) returning `ValidationResult`
-- [ ] T022 [US2] Implement Markdown/Mermaid render + `outputs_fs` writer under `assistant/outputs/{type}/{id}.*` (never `framework/` / `presentation/`)
-- [ ] T023 [P] [US2] Tests: schema round-trip + grounding separation in `assistant/tests/deliverables/test_gap_analysis.py`
-- [ ] T024 [P] [US2] Tests: export path guard rejects framework roots in `assistant/tests/deliverables/test_export_paths.py`
-- [ ] T025 [US2] Wire deliverable services in `assistant/src/lemo/main.py`
+- [x] T020 [US2] Implement `generate` for `type=gap_analysis` only in `assistant/src/lemo/application/deliverables/` (reuse retrieval/grounding; other types → `unsupported_type`)
+- [x] T021 [US2] Implement `validate_deliverable` (schema via jsonschema + separate grounding check) returning `ValidationResult`
+- [x] T022 [US2] Implement Markdown/Mermaid render + `outputs_fs` writer under `assistant/outputs/{type}/{id}.*` (never `framework/` / `presentation/`)
+- [x] T023 [P] [US2] Tests: schema round-trip + grounding separation in `assistant/tests/deliverables/test_gap_analysis.py`
+- [x] T024 [P] [US2] Tests: export path guard rejects framework roots in `assistant/tests/deliverables/test_export_paths.py`
+- [x] T025 [US2] Wire deliverable services in `assistant/src/lemo/main.py`
 
 **Checkpoint**: SC-001/SC-003 demonstrable without MCP
 

@@ -2,7 +2,7 @@
   "meta": {
     "name": "lemo",
     "type": "pro",
-    "generatedAt": "2026-11-27T17:12:46.494Z",
+    "generatedAt": "2026-11-27T17:14:14.707Z",
     "sourcePath": "backlog-lemo/pro"
   },
   "config": {
@@ -96,49 +96,6 @@
           "agentMs": 32715,
           "humanMs": 0,
           "combinedMs": 32715,
-          "isActive": false
-        }
-      },
-      {
-        "id": "6.2",
-        "title": "GapAnalysis generate + validate + render",
-        "status": "pending",
-        "column": "planned",
-        "priority": "high",
-        "owner": "Dev Team",
-        "description": "Speckit T020–T025. Implement GapAnalysis-only generate/validate/render; structural vs grounding; outputs_fs path guard; wire `main.py`; unit tests.",
-        "descriptionPeek": "Speckit T020–T025. Implement GapAnalysis-only generate/validate/render; structu…",
-        "dependencies": [
-          "6.1"
-        ],
-        "dependencyCount": 1,
-        "acceptanceCriteria": [
-          "generate produces canonical GapAnalysis JSON with sources/provenance",
-          "validate catches schema errors; grounding reported separately",
-          "MD/Mermaid under assistant/outputs/ only",
-          "unsupported_type for non-gap_analysis"
-        ],
-        "notes": "Subtask · US2 · clarify: GapAnalysis E2E only",
-        "risk": "Scope creep into other phases; inventing framework content — refuse both.",
-        "activity": [
-          {
-            "at": "",
-            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T020–T025)",
-            "kind": "updated"
-          },
-          {
-            "at": "",
-            "message": "2026-11-27 — Task created / prior refine",
-            "kind": "updated"
-          }
-        ],
-        "activityPeek": "2026-11-27 — Task created / prior refine",
-        "lastUpdated": "2026-11-27T17:11:26.182Z",
-        "sourcePath": "backlog-lemo/pro/tasks/planned/task-6.2.md",
-        "timeSpent": {
-          "agentMs": 0,
-          "humanMs": 0,
-          "combinedMs": 0,
           "isActive": false
         }
       },
@@ -490,42 +447,35 @@
     ],
     "inProgress": [
       {
-        "id": "6.1",
-        "title": "Scaffold + curated matrix + GapAnalysis schema",
+        "id": "6.2",
+        "title": "GapAnalysis generate + validate + render",
         "status": "in_progress",
         "column": "inProgress",
         "priority": "high",
         "owner": "Dev Team",
-        "description": "Speckit T004–T008, T010–T014. Confirm 005; scaffold `lemo` capabilities/deliverables packages; curated `matrix.json`; GapAnalysis schema (+ optional stubs); matrix load/refuse tests.",
-        "descriptionPeek": "Speckit T004–T008, T010–T014. Confirm 005; scaffold `lemo` capabilities/deliver…",
+        "description": "Speckit T020–T025. Implement GapAnalysis-only generate/validate/render; structural vs grounding; outputs_fs path guard; wire `main.py`; unit tests.",
+        "descriptionPeek": "Speckit T020–T025. Implement GapAnalysis-only generate/validate/render; structu…",
         "dependencies": [
-          "5.0"
+          "6.1"
         ],
         "dependencyCount": 1,
         "acceptanceCriteria": [
-          "packages + ports + matrix adapter exist",
-          "curated matrix.json with evidence refs",
-          "gap_analysis.schema.json published (sensitivity required)",
-          "refuse tests green for disabled/unknown"
+          "generate produces canonical GapAnalysis JSON with sources/provenance",
+          "validate catches schema errors; grounding reported separately",
+          "MD/Mermaid under assistant/outputs/ only",
+          "unsupported_type for non-gap_analysis"
         ],
-        "notes": "Subtask · US1 foundation · clarify: curated matrix; GapAnalysis schema only E2E",
+        "notes": "Subtask · US2 · clarify: GapAnalysis E2E only",
         "risk": "Scope creep into other phases; inventing framework content — refuse both.",
         "activity": [
           {
-            "at": "2026-11-27T17:12:46.823Z",
-            "message": "Moved to In Progress · Status → In Progress — Scaffold + curated matrix + GapAnalysis schema",
-            "kind": "updated",
-            "taskId": "6.1",
-            "title": "Scaffold + curated matrix + GapAnalysis schema"
-          },
-          {
             "at": "",
-            "message": "2026-11-27 17:12 — awp next Phase 5: start scaffold + curated matrix + GapAnalysis schema T004–T014",
+            "message": "2026-11-27 17:14 — 6.1 committed 8c000d4; start GapAnalysis generate/validate/render T020–T025",
             "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T004–T014)",
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T020–T025)",
             "kind": "updated"
           },
           {
@@ -534,13 +484,13 @@
             "kind": "updated"
           }
         ],
-        "activityPeek": "Moved to In Progress · Status → In Progress — Scaffold + curated matrix + GapAnalysis schema",
-        "lastUpdated": "2026-11-27T17:12:46.194Z",
-        "sourcePath": "backlog-lemo/pro/tasks/planned/task-6.1.md",
+        "activityPeek": "2026-11-27 — Task created / prior refine",
+        "lastUpdated": "2026-11-27T17:14:14.434Z",
+        "sourcePath": "backlog-lemo/pro/tasks/planned/task-6.2.md",
         "timeSpent": {
-          "agentMs": 95,
+          "agentMs": 271,
           "humanMs": 0,
-          "combinedMs": 95,
+          "combinedMs": 271,
           "isActive": true
         }
       }
@@ -2301,6 +2251,71 @@
           "combinedMs": 140315,
           "isActive": false
         }
+      },
+      {
+        "id": "6.1",
+        "title": "Scaffold + curated matrix + GapAnalysis schema",
+        "status": "completed",
+        "column": "completed",
+        "priority": "high",
+        "owner": "Dev Team",
+        "description": "Speckit T004–T008, T010–T014. Confirm 005; scaffold `lemo` capabilities/deliverables packages; curated `matrix.json`; GapAnalysis schema (+ optional stubs); matrix load/refuse tests.",
+        "descriptionPeek": "Speckit T004–T008, T010–T014. Confirm 005; scaffold `lemo` capabilities/deliver…",
+        "dependencies": [
+          "5.0"
+        ],
+        "dependencyCount": 1,
+        "acceptanceCriteria": [
+          "packages + ports + matrix adapter exist",
+          "curated matrix.json with evidence refs",
+          "gap_analysis.schema.json published (sensitivity required)",
+          "refuse tests green for disabled/unknown"
+        ],
+        "notes": "Subtask · US1 foundation · clarify: curated matrix; GapAnalysis schema only E2E",
+        "risk": "Scope creep into other phases; inventing framework content — refuse both.",
+        "activity": [
+          {
+            "at": "2026-11-27T17:14:14.960Z",
+            "message": "Updated — Scaffold + curated matrix + GapAnalysis schema",
+            "kind": "updated",
+            "taskId": "6.1",
+            "title": "Scaffold + curated matrix + GapAnalysis schema"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 17:14 — 6.1 committed 8c000d4; start GapAnalysis generate/validate/render T020–T025",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 17:14 — Status reset — task 6.2 started",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 17:12 — awp next Phase 5: start scaffold + curated matrix + GapAnalysis schema T004–T014",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T004–T014)",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 — Task created / prior refine",
+            "kind": "updated"
+          }
+        ],
+        "activityPeek": "Updated — Scaffold + curated matrix + GapAnalysis schema",
+        "lastUpdated": "2026-11-27T17:14:14.437Z",
+        "sourcePath": "backlog-lemo/pro/tasks/completed/task-6.1.md",
+        "timeSpent": {
+          "agentMs": 87960,
+          "humanMs": 0,
+          "combinedMs": 87960,
+          "isActive": false
+        }
       }
     ]
   },
@@ -2345,49 +2360,6 @@
         "agentMs": 32715,
         "humanMs": 0,
         "combinedMs": 32715,
-        "isActive": false
-      }
-    },
-    "6.2": {
-      "id": "6.2",
-      "title": "GapAnalysis generate + validate + render",
-      "status": "pending",
-      "column": "planned",
-      "priority": "high",
-      "owner": "Dev Team",
-      "description": "Speckit T020–T025. Implement GapAnalysis-only generate/validate/render; structural vs grounding; outputs_fs path guard; wire `main.py`; unit tests.",
-      "descriptionPeek": "Speckit T020–T025. Implement GapAnalysis-only generate/validate/render; structu…",
-      "dependencies": [
-        "6.1"
-      ],
-      "dependencyCount": 1,
-      "acceptanceCriteria": [
-        "generate produces canonical GapAnalysis JSON with sources/provenance",
-        "validate catches schema errors; grounding reported separately",
-        "MD/Mermaid under assistant/outputs/ only",
-        "unsupported_type for non-gap_analysis"
-      ],
-      "notes": "Subtask · US2 · clarify: GapAnalysis E2E only",
-      "risk": "Scope creep into other phases; inventing framework content — refuse both.",
-      "activity": [
-        {
-          "at": "",
-          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T020–T025)",
-          "kind": "updated"
-        },
-        {
-          "at": "",
-          "message": "2026-11-27 — Task created / prior refine",
-          "kind": "updated"
-        }
-      ],
-      "activityPeek": "2026-11-27 — Task created / prior refine",
-      "lastUpdated": "2026-11-27T17:11:26.182Z",
-      "sourcePath": "backlog-lemo/pro/tasks/planned/task-6.2.md",
-      "timeSpent": {
-        "agentMs": 0,
-        "humanMs": 0,
-        "combinedMs": 0,
         "isActive": false
       }
     },
@@ -2736,43 +2708,36 @@
         "isActive": false
       }
     },
-    "6.1": {
-      "id": "6.1",
-      "title": "Scaffold + curated matrix + GapAnalysis schema",
+    "6.2": {
+      "id": "6.2",
+      "title": "GapAnalysis generate + validate + render",
       "status": "in_progress",
       "column": "inProgress",
       "priority": "high",
       "owner": "Dev Team",
-      "description": "Speckit T004–T008, T010–T014. Confirm 005; scaffold `lemo` capabilities/deliverables packages; curated `matrix.json`; GapAnalysis schema (+ optional stubs); matrix load/refuse tests.",
-      "descriptionPeek": "Speckit T004–T008, T010–T014. Confirm 005; scaffold `lemo` capabilities/deliver…",
+      "description": "Speckit T020–T025. Implement GapAnalysis-only generate/validate/render; structural vs grounding; outputs_fs path guard; wire `main.py`; unit tests.",
+      "descriptionPeek": "Speckit T020–T025. Implement GapAnalysis-only generate/validate/render; structu…",
       "dependencies": [
-        "5.0"
+        "6.1"
       ],
       "dependencyCount": 1,
       "acceptanceCriteria": [
-        "packages + ports + matrix adapter exist",
-        "curated matrix.json with evidence refs",
-        "gap_analysis.schema.json published (sensitivity required)",
-        "refuse tests green for disabled/unknown"
+        "generate produces canonical GapAnalysis JSON with sources/provenance",
+        "validate catches schema errors; grounding reported separately",
+        "MD/Mermaid under assistant/outputs/ only",
+        "unsupported_type for non-gap_analysis"
       ],
-      "notes": "Subtask · US1 foundation · clarify: curated matrix; GapAnalysis schema only E2E",
+      "notes": "Subtask · US2 · clarify: GapAnalysis E2E only",
       "risk": "Scope creep into other phases; inventing framework content — refuse both.",
       "activity": [
         {
-          "at": "2026-11-27T17:12:46.823Z",
-          "message": "Moved to In Progress · Status → In Progress — Scaffold + curated matrix + GapAnalysis schema",
-          "kind": "updated",
-          "taskId": "6.1",
-          "title": "Scaffold + curated matrix + GapAnalysis schema"
-        },
-        {
           "at": "",
-          "message": "2026-11-27 17:12 — awp next Phase 5: start scaffold + curated matrix + GapAnalysis schema T004–T014",
+          "message": "2026-11-27 17:14 — 6.1 committed 8c000d4; start GapAnalysis generate/validate/render T020–T025",
           "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T004–T014)",
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T020–T025)",
           "kind": "updated"
         },
         {
@@ -2781,13 +2746,13 @@
           "kind": "updated"
         }
       ],
-      "activityPeek": "Moved to In Progress · Status → In Progress — Scaffold + curated matrix + GapAnalysis schema",
-      "lastUpdated": "2026-11-27T17:12:46.194Z",
-      "sourcePath": "backlog-lemo/pro/tasks/planned/task-6.1.md",
+      "activityPeek": "2026-11-27 — Task created / prior refine",
+      "lastUpdated": "2026-11-27T17:14:14.434Z",
+      "sourcePath": "backlog-lemo/pro/tasks/planned/task-6.2.md",
       "timeSpent": {
-        "agentMs": 95,
+        "agentMs": 271,
         "humanMs": 0,
-        "combinedMs": 95,
+        "combinedMs": 271,
         "isActive": true
       }
     },
@@ -4546,9 +4511,101 @@
         "combinedMs": 140315,
         "isActive": false
       }
+    },
+    "6.1": {
+      "id": "6.1",
+      "title": "Scaffold + curated matrix + GapAnalysis schema",
+      "status": "completed",
+      "column": "completed",
+      "priority": "high",
+      "owner": "Dev Team",
+      "description": "Speckit T004–T008, T010–T014. Confirm 005; scaffold `lemo` capabilities/deliverables packages; curated `matrix.json`; GapAnalysis schema (+ optional stubs); matrix load/refuse tests.",
+      "descriptionPeek": "Speckit T004–T008, T010–T014. Confirm 005; scaffold `lemo` capabilities/deliver…",
+      "dependencies": [
+        "5.0"
+      ],
+      "dependencyCount": 1,
+      "acceptanceCriteria": [
+        "packages + ports + matrix adapter exist",
+        "curated matrix.json with evidence refs",
+        "gap_analysis.schema.json published (sensitivity required)",
+        "refuse tests green for disabled/unknown"
+      ],
+      "notes": "Subtask · US1 foundation · clarify: curated matrix; GapAnalysis schema only E2E",
+      "risk": "Scope creep into other phases; inventing framework content — refuse both.",
+      "activity": [
+        {
+          "at": "2026-11-27T17:14:14.960Z",
+          "message": "Updated — Scaffold + curated matrix + GapAnalysis schema",
+          "kind": "updated",
+          "taskId": "6.1",
+          "title": "Scaffold + curated matrix + GapAnalysis schema"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 17:14 — 6.1 committed 8c000d4; start GapAnalysis generate/validate/render T020–T025",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 17:14 — Status reset — task 6.2 started",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 17:12 — awp next Phase 5: start scaffold + curated matrix + GapAnalysis schema T004–T014",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T004–T014)",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 — Task created / prior refine",
+          "kind": "updated"
+        }
+      ],
+      "activityPeek": "Updated — Scaffold + curated matrix + GapAnalysis schema",
+      "lastUpdated": "2026-11-27T17:14:14.437Z",
+      "sourcePath": "backlog-lemo/pro/tasks/completed/task-6.1.md",
+      "timeSpent": {
+        "agentMs": 87960,
+        "humanMs": 0,
+        "combinedMs": 87960,
+        "isActive": false
+      }
     }
   },
   "recentEvents": [
+    {
+      "at": "2026-11-27T17:14:14.960Z",
+      "taskId": "6.1",
+      "path": "task-6.1.md",
+      "type": "updated",
+      "kind": "updated",
+      "title": "Scaffold + curated matrix + GapAnalysis schema",
+      "message": "Updated — Scaffold + curated matrix + GapAnalysis schema"
+    },
+    {
+      "at": "2026-11-27T17:14:14.689Z",
+      "taskId": "6.2",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "GapAnalysis generate + validate + render",
+      "message": "Moved to In Progress · Status → In Progress — GapAnalysis generate + validate + render"
+    },
+    {
+      "at": "2026-11-27T17:14:14.689Z",
+      "taskId": "6.1",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "Scaffold + curated matrix + GapAnalysis schema",
+      "message": "Moved to Completed · Status → Completed — Scaffold + curated matrix + GapAnalysis schema"
+    },
     {
       "at": "2026-11-27T17:12:46.823Z",
       "taskId": "6.1",
@@ -5420,42 +5477,14 @@
       "kind": "updated",
       "title": "Preserve design context + checklist + phase close",
       "message": "Updated — Preserve design context + checklist + phase close"
-    },
-    {
-      "at": "2026-11-27T14:22:38.604Z",
-      "taskId": "2.6",
-      "path": "task-2.6.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Attestation, handoffs 003/005, no framework diffs",
-      "message": "Updated — Attestation, handoffs 003/005, no framework diffs"
-    },
-    {
-      "at": "2026-11-27T14:22:35.680Z",
-      "taskId": "2.6",
-      "path": "task-2.6.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Attestation, handoffs 003/005, no framework diffs",
-      "message": "Updated — Attestation, handoffs 003/005, no framework diffs"
-    },
-    {
-      "at": "2026-11-27T14:22:29.502Z",
-      "taskId": "2.0",
-      "path": "task-2.0.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Phase 1: Framework inspection; explicit vs implicit relationships",
-      "message": "Updated — Phase 1: Framework inspection; explicit vs implicit relationships"
     }
   ],
   "boardHealth": {
     "inProgressIds": [
-      "6.1"
+      "6.2"
     ],
     "pendingPlannedIds": [
       "6.0",
-      "6.2",
       "6.3",
       "6.4",
       "7.0",
@@ -5497,19 +5526,20 @@
       "5.1",
       "5.2",
       "5.3",
-      "5.4"
+      "5.4",
+      "6.1"
     ],
     "warnings": []
   },
   "_warnings": [],
   "timeDashboard": {
-    "agentMs": 12954950,
+    "agentMs": 13043086,
     "humanMs": 366079,
-    "combinedMs": 13321029,
-    "updatedAt": "2026-11-27T17:12:46.825Z",
-    "taskCount": 24,
+    "combinedMs": 13409165,
+    "updatedAt": "2026-11-27T17:14:14.961Z",
+    "taskCount": 25,
     "activeTaskIds": [
-      "6.1"
+      "6.2"
     ]
   },
   "appRun": {
@@ -5522,9 +5552,9 @@
     "oneLiner": "npm install && npm run dev"
   },
   "boardProgress": {
-    "completed": 32,
+    "completed": 33,
     "total": 43,
-    "remaining": 11,
-    "percent": 74
+    "remaining": 10,
+    "percent": 77
   }
 }

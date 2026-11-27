@@ -6,8 +6,11 @@ from dataclasses import dataclass
 
 from lemo.adapters.catalogue_json.store import CatalogueJsonStore
 from lemo.adapters.mcp_stdio.catalogue import registry_names
+from lemo.adapters.outputs_fs.store import OutputsFsStore
 from lemo.adapters.sqlite.app_db import AppDatabase
+from lemo.application.capabilities.service import CapabilityService
 from lemo.application.catalogue.service import CatalogueService
+from lemo.application.deliverables.service import DeliverableService
 from lemo.application.explain import ExplainService
 from lemo.application.health import HealthService
 from lemo.application.retrieval.embeddings import Embedder
@@ -26,6 +29,8 @@ class LemoApp:
     health: HealthService
     catalogue: CatalogueService
     skills: SkillsService
+    capabilities: CapabilityService
+    deliverables: DeliverableService
     app_db: AppDatabase
     embedder: Embedder
 
@@ -36,6 +41,7 @@ def create_app(
     app_db_path: str | None = None,
     framework_path: str | None = None,
     catalogue_dir: str | None = None,
+    outputs_dir: str | None = None,
 ) -> LemoApp:
     embedder = Embedder()
     ingest = IngestService(index_dir=index_dir, embedder=embedder)
@@ -53,6 +59,13 @@ def create_app(
     cat_store = CatalogueJsonStore(catalogue_dir) if catalogue_dir else CatalogueJsonStore()
     catalogue = CatalogueService(store=cat_store)
     skills = SkillsService(store=cat_store, retrieval=retrieval)
+    capabilities = CapabilityService()
+    deliverables = DeliverableService(
+        capabilities=capabilities,
+        retrieval=retrieval,
+        grounding=grounding,
+        outputs=OutputsFsStore(outputs_dir) if outputs_dir else OutputsFsStore(),
+    )
     return LemoApp(
         ingest=ingest,
         retrieval=retrieval,
@@ -61,6 +74,8 @@ def create_app(
         health=health,
         catalogue=catalogue,
         skills=skills,
+        capabilities=capabilities,
+        deliverables=deliverables,
         app_db=app_db,
         embedder=embedder,
     )

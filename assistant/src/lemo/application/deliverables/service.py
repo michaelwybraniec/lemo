@@ -1,0 +1,270 @@
+"""DeliverableService — GapAnalysis generate/validate/render (006)."""
+
+from __future__ import annotations
+
+import json
+import uuid
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any
+
+from lemo.adapters.outputs_fs.store import OutputsFsStore
+from lemo.application.capabilities.service import CapabilityService
+from lemo.application.retrieval.paths import ASSISTANT_ROOT
+from lemo.application.retrieval.search import RetrievalService
+from lemo.domain.deliverables.models import E2E_TYPES, Deliverable, ValidationResult
+from lemo.domain.grounding.policy import GroundingService
+
+GENERATOR_VERSION = "deliverables-v0"
+SCHEMA_GAP = "assistant/schemas/deliverables/gap_analysis.schema.json"
+
+
+class DeliverableService:
+    def __init__(
+        self,
+        *,
+        capabilities: CapabilityService | None = None,
+        retrieval: RetrievalService | None = None,
+        grounding: GroundingService | None = None,
+        outputs: OutputsFsStore | None = None,
+        schema_dir: Path | None = None,
+    ) -> None:
+        self.capabilities = capabilities or CapabilityService()
+        self.retrieval = retrieval
+        self.grounding = grounding
+        self.outputs = outputs or OutputsFsStore()
+        self.schema_dir = schema_dir or (ASSISTANT_ROOT / "schemas" / "deliverables")
+
+    def generate(
+        self,
+        *,
+        type: str,
+        situation: str,
+        options: dict[str, Any] | None = None,
+    ) -> dict[str, Any]:
+        options = options or {}
+        if type not in E2E_TYPES:
+            return {
+                "code": "unsupported_type",
+                "type": type,
+                "message": f"Deliverable type not E2E in v1: {type}",
+            }
+        if not self.capabilities.type_allowed(type):
+            return {
+                "code": "unsupported_type",
+                "type": type,
+                "message": f"Type not enabled in curated matrix: {type}",
+            }
+        if type == "gap_analysis":
+            return self._generate_gap_analysis(situation, options)
+        return {"code": "unsupported_type", "type": type, "message": "Unknown type"}
+
+    def _generate_gap_analysis(
+        self, situation: str, options: dict[str, Any]
+    ) -> dict[str, Any]:
+        hits: list[Any] = []
+        if self.retrieval is not None and situation.strip():
+            try:
+                hits = self.retrieval.search(situation, top_k=int(options.get("top_k", 8)))
+            except Exception:  # noqa: BLE001
+                hits = []
+
+        sources = [
+            {
+                "path": h.path,
+                "heading_path": list(getattr(h, "heading_path", None) or []),
+                "chunk_id": getattr(h, "chunk_id", None),
+                "manifest_id": getattr(h, "manifest_id", None),
+            }
+            for h in hits
+        ]
+        covered = [
+            {
+                "description": (h.text or "")[:240],
+                "framework_refs": [h.path],
+            }
+            for h in hits[:5]
+        ]
+        gaps: list[dict[str, Any]] = []
+        if not hits:
+            gaps.append(
+                {
+                    "description": "No framework passages retrieved for this situation",
+                    "framework_refs": [],
+                    "severity": "high",
+                }
+            )
+        recommendations = []
+        if hits:
+            recommendations.append(
+                {
+                    "text": f"Review framework coverage for: {situation.strip()[:120]}",
+                    "kind": "synthesis",
+                    "framework_refs": [hits[0].path],
+                }
+            )
+        else:
+            recommendations.append(
+                {
+                    "text": "Abstain from invented gaps — refine the situation or ingest index",
+                    "kind": "synthesis",
+                    "framework_refs": [],
+                }
+            )
+
+        now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        deliverable = Deliverable(
+            id=str(uuid.uuid4()),
+            type="gap_analysis",
+            title=f"Gap analysis: {situation.strip()[:80] or 'untitled'}",
+            created_at=now,
+            framework_version=str(options.get("framework_version") or "unknown"),
+            sensitivity=str(options.get("sensitivity") or "internal"),
+            generator_version=GENERATOR_VERSION,
+            sources=sources,
+            body={
+                "situation": situation.strip(),
+                "in_scope_concepts": list(options.get("in_scope_concepts") or []),
+                "gaps": gaps,
+                "covered": covered,
+                "recommendations": recommendations,
+            },
+            claims_kind_summary={
+                "synthesis": sum(
+                    1 for r in recommendations if r["kind"] == "synthesis"
+                ),
+                "framework_recommendation": sum(
+                    1 for r in recommendations if r["kind"] == "framework_recommendation"
+                ),
+            },
+        )
+        if deliverable.sensitivity not in ("public", "internal", "confidential"):
+            deliverable.sensitivity = "internal"
+
+        structural = self.validate(json_obj=deliverable.to_dict())
+        grounding_notes: list[str] = []
+        grounding_ok = True
+        if self.grounding is not None and situation.strip():
+            try:
+                gr = self.grounding.ground(situation)
+                grounding_ok = gr.status != "abstain" or bool(hits)
+                grounding_notes.append(f"grounding_status={gr.status}")
+            except Exception as exc:  # noqa: BLE001
+                grounding_ok = False
+                grounding_notes.append(f"grounding_error={exc}")
+        elif not hits:
+            grounding_ok = False
+            grounding_notes.append("no_retrieval_hits")
+
+        markdown = self._render_gap_md(deliverable)
+        write = bool(options.get("write", True))
+        paths: dict[str, str] = {}
+        if write and structural.ok:
+            try:
+                paths = self.outputs.write_deliverable(
+                    deliverable, markdown=markdown, schema_id=SCHEMA_GAP
+                )
+            except PermissionError as exc:
+                return {
+                    "code": "export_path_forbidden",
+                    "message": str(exc),
+                    "deliverable": deliverable.to_dict(),
+                }
+
+        return {
+            "deliverable": deliverable.to_dict(),
+            "paths": paths,
+            "validation": structural.to_dict(),
+            "grounding_ok": grounding_ok,
+            "grounding_notes": grounding_notes,
+        }
+
+    def validate(
+        self,
+        *,
+        path: str | None = None,
+        json_obj: dict[str, Any] | None = None,
+    ) -> ValidationResult:
+        data = json_obj
+        if path:
+            data = json.loads(Path(path).read_text(encoding="utf-8"))
+        if data is None:
+            return ValidationResult(
+                ok=False, errors=[{"path": "$", "message": "no json provided"}]
+            )
+        dtype = data.get("type")
+        schema_path = self.schema_dir / f"{dtype}.schema.json"
+        if dtype == "gap_analysis":
+            schema_path = self.schema_dir / "gap_analysis.schema.json"
+        if not schema_path.is_file():
+            return ValidationResult(
+                ok=False,
+                errors=[{"path": "type", "message": f"no schema for type={dtype}"}],
+            )
+        try:
+            import jsonschema
+
+            schema = json.loads(schema_path.read_text(encoding="utf-8"))
+            jsonschema.validate(instance=data, schema=schema)
+        except Exception as exc:  # noqa: BLE001 — surface as schema_invalid
+            return ValidationResult(
+                ok=False,
+                errors=[{"path": "$", "message": str(exc)}],
+            )
+        notes: list[str] = []
+        grounding_ok: bool | None = None
+        sources = data.get("sources") or []
+        if not sources:
+            grounding_ok = False
+            notes.append("no sources — structural OK but weakly grounded")
+        else:
+            grounding_ok = True
+        return ValidationResult(
+            ok=True, errors=[], grounding_ok=grounding_ok, grounding_notes=notes
+        )
+
+    def _render_gap_md(self, d: Deliverable) -> str:
+        body = d.body
+        lines = [
+            f"# {d.title}",
+            "",
+            f"- id: `{d.id}`",
+            f"- type: `{d.type}`",
+            f"- sensitivity: `{d.sensitivity}`",
+            f"- created: `{d.created_at}`",
+            "",
+            "## Situation",
+            "",
+            body.get("situation") or "",
+            "",
+            "## Covered",
+            "",
+        ]
+        for item in body.get("covered") or []:
+            refs = ", ".join(item.get("framework_refs") or [])
+            lines.append(f"- {item.get('description')} _(refs: {refs})_")
+        lines.extend(["", "## Gaps", ""])
+        for item in body.get("gaps") or []:
+            refs = ", ".join(item.get("framework_refs") or [])
+            lines.append(f"- {item.get('description')} _(refs: {refs})_")
+        lines.extend(["", "## Recommendations", ""])
+        for item in body.get("recommendations") or []:
+            lines.append(
+                f"- **{item.get('kind')}**: {item.get('text')} "
+                f"(refs: {', '.join(item.get('framework_refs') or [])})"
+            )
+        if body.get("covered") or body.get("gaps"):
+            lines.extend(
+                [
+                    "",
+                    "```mermaid",
+                    "flowchart LR",
+                    "  S[Situation] --> C[Covered]",
+                    "  S --> G[Gaps]",
+                    "  C --> R[Recommendations]",
+                    "  G --> R",
+                    "```",
+                    "",
+                ]
+            )
+        return "\n".join(lines) + "\n"
