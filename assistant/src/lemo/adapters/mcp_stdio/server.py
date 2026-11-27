@@ -12,6 +12,7 @@ from lemo.adapters.mcp_stdio.prompts import (
     situation_to_scope_prompt,
 )
 from lemo.adapters.mcp_stdio.tools import McpToolHandlers
+from lemo.branding import mcp_icons
 from lemo.main import LemoApp, create_app
 
 try:
@@ -38,6 +39,7 @@ def build_handlers(app: LemoApp | None = None) -> McpToolHandlers:
 
 def create_server(handlers: McpToolHandlers | None = None) -> MCPServer:
     handlers = handlers or build_handlers()
+    icons = mcp_icons()
     server = MCPServer(
         name="lemo",
         instructions=(
@@ -47,6 +49,7 @@ def create_server(handlers: McpToolHandlers | None = None) -> MCPServer:
             "Do not invent framework content, skills, or unsupported capabilities."
         ),
         version="0.5.0",
+        icons=icons or None,
     )
 
     _by_name = {t.name: t for t in TOOL_REGISTRY}

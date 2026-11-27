@@ -70,11 +70,11 @@ lemo-mcp
 lemo-mcp
 ```
 
-Dry-run check: scripts print paths and refuse to mutate Claude Desktop config.
+Install scripts print absolute-path MCP JSON and refuse to mutate Claude Desktop / Cursor config (no autoconfig writer — by design).
 
-## Claude Desktop MCP (document-only)
+## Claude Desktop / Cursor MCP (document-only)
 
-**Clarify lock:** Installers and scripts **must not** write or merge Claude Desktop configuration. You paste the snippet yourself.
+**Clarify lock:** Installers and scripts **must not** write or merge client MCP configuration. They **print** a paste-ready snippet; you add it to Desktop / Cursor yourself. There is no `autoconfig` that edits `mcp.json`.
 
 Example stdio server entry (adjust absolute paths):
 
@@ -93,6 +93,8 @@ Example stdio server entry (adjust absolute paths):
 ```
 
 On Windows, point `command` at `assistant\.venv\Scripts\lemo-mcp.exe` (or `python -m lemo.adapters.mcp_stdio.server`).
+
+The Lemo mark is advertised by the server itself (`Implementation.icons` from `assistant/assets/lemo-icon-256.png`). You do not set an icon in the Desktop / Cursor MCP JSON snippet.
 
 ## OS smoke matrix
 

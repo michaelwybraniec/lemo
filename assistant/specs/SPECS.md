@@ -33,4 +33,4 @@
 
 **Handoff 007 complete:** Docker + native install; diagnostics + content-hash local-mod; tags-only updates; confidential MCP redact; pytest eval ship gate; ADR-0006; docs `install.md` / `security.md`. Program packaging track closed 2026-11-27.
 
-**Active now:** Speckit chronology complete through `007` · AWP Phase 6 / **7.0** closing (no further Speckit feature in SPECS.md).
+**Active now:** Speckit chronology **complete** through `007` · AWP Phases 1–6 (`2.0`–`7.0`) **shipped** · `feature.json` mode `007-shipped` · no further Speckit feature queued.

@@ -26,8 +26,25 @@ $python = Join-Path $venv "Scripts\python.exe"
 & $python -m pip install -U pip
 & $pip install -e ".[mcp,dev]"
 
+$LemoMcp = Join-Path $venv "Scripts\lemo-mcp.exe"
+
 Write-Host ""
 Write-Host "OK. Run MCP stdio server with:"
 Write-Host "  .\.venv\Scripts\Activate.ps1; lemo-mcp"
-Write-Host "Paste the Claude Desktop snippet from docs/install.md (document-only; this script does not edit Desktop)."
+Write-Host ""
+Write-Host "Paste into Claude Desktop / Cursor MCP config (document-only — this script does not write client config):"
+Write-Host @"
+{
+  "mcpServers": {
+    "lemo": {
+      "command": "$LemoMcp",
+      "args": [],
+      "env": {
+        "LEMO_FRAMEWORK_PATH": "$Framework"
+      }
+    }
+  }
+}
+"@
+Write-Host ""
 Write-Host "Cloud disclosure: Anthropic cloud may receive prompts/passages; local LLM not required (15.6)."
