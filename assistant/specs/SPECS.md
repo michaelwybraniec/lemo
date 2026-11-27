@@ -1,0 +1,28 @@
+# Lemo Speckit features — chronology
+
+**Canonical design:** [`_shared/design-source/base.md`](./_shared/design-source/base.md) ≡ `assistant/base.md`  
+**Coverage:** [`BASE-COVERAGE.md`](./BASE-COVERAGE.md) · **OQs:** [`OPEN-QUESTIONS.md`](./OPEN-QUESTIONS.md) · **UX:** [`../docs/product-ux.md`](../docs/product-ux.md)
+
+**Mode:** All feature defines **Excellent** (2026-11-27) — checklists, schemas starter, constitution v1.1. OQ tracker complete (134/134 + §22). Ship via AWP in order.
+
+| Order | Feature | Define grade | Ship |
+|------:|---------|--------------|------|
+| 0 | [`001-lemo-full-product`](./001-lemo-full-product/) | **Excellent** (program) | n/a |
+| 1 | [`002-framework-inspection`](./002-framework-inspection/) | **Excellent** | **shipped** 2026-11-27 |
+| 2 | [`003-rag-grounding`](./003-rag-grounding/) | **Excellent** | **shipped** 2026-11-27 (AWP 3.1–3.4; ADR-0001) |
+| 3 | [`004-mcp-hex-core`](./004-mcp-hex-core/) | **Excellent** | **next** (after 003) |
+| 4 | [`005-catalogue-skills`](./005-catalogue-skills/) | **Excellent** (content gated on 002) | after 004 |
+| 5 | [`006-capabilities-deliverables`](./006-capabilities-deliverables/) | **Excellent** (evidence-gated) | after 005 |
+| 6 | [`007-packaging-ops-qa`](./007-packaging-ops-qa/) | **Excellent** | after 006 |
+
+## How to work
+
+1. **Use Speckit** for defines (skills: specify/plan/tasks/clarify/analyze/checklist). Each feature `tasks.md` includes a **Speckit ↔ AWP map**.
+2. **Ship with AWP** (`awp next`) — cards implement the mapped Speckit T-ids. No `/speckit-implement`.
+3. After a card closes, tick the matching Speckit T-ids in that feature’s `tasks.md`.
+4. When resolving an OQ with evidence, update `OPEN-QUESTIONS.md` and tick `base.md` §20 in the same commit.
+5. Do not invent framework content; provisional defaults are labelled provisional.
+
+**Handoff 003→004:** Ingest/RRF/grounding ports + CLI under `assistant/src/`; index `assistant/data/index/`; eval in `assistant/tests/evaluation/` + `docs/evaluation/`; ADR-0001. Next: Speckit `004` / AWP **4.1**.
+
+**Active now:** Speckit `004-mcp-hex-core` · next AWP **`4.1`**.

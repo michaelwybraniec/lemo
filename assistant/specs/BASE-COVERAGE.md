@@ -14,8 +14,8 @@
 | §3 Framework source | `002` | strong | **shipped** (inspection report + inventory 2026-11-27) |
 | §4 Knowledge catalogue | `002` inspect → `005` | strong scaffold; hybrid ID from `002` | `005` pending |
 | §4.4 Maintainer review | `005`/`007` | provisional: no gate v1 | pending |
-| §5 Framework-only answers | `003` | **policy table 5.1–5.4** + locked abstain | pending |
-| §6 Retrieval / RAG | `003` | **options + defaults 6.1–6.8** | pending |
+| §5 Framework-only answers | `003` | **policy table 5.1–5.4** + locked abstain | **shipped** (GroundingPort + eval 2026-11-27) |
+| §6 Retrieval / RAG | `003` | **options + defaults 6.1–6.8**; ADR-0001 | **shipped** (ingest/RRF/CLI; 6.1–6.2 via ADR) |
 | §7 Skills | `005` | schema + MCP plan | pending |
 | §8 Capabilities | `006` | **enable/refuse matrix** | pending |
 | §9 Deliverables | `006` | shared fields + discovery; **9.12** no external PM | pending |

@@ -12,10 +12,10 @@ Status values: `open` | `provisional` (default chosen; confirm at ship) | `block
 | 3.1–3.8 | Framework structure & relationships facts | `002` | 2.1–2.7 | provisional | **Phase 1 accepted 2026-11-27.** Evidence: `assistant/docs/framework-inspection.md` + inventory. Structure/MANIFEST/mixed examples documented; individual 3.x wording not mass-closed. |
 | 4.1–4.3, 4.5–4.7 | Catalogue concepts, types, provenance, versions | `002` then `005` | 2.x → 5.x | provisional | Hybrid ID recommendation in report §6 unblocks design; full catalogue productisation remains `005`. No longer blocked on missing inspection. |
 | 4.4 | Maintainer review of inferred links | `005` + `007` docs | 5.4 / 7.x | provisional | **v1: inferred labelled, no maintainer gate required**; optional review workflow later |
-| 5.1–5.4 | Evidence threshold, conflicts, synthesis labels, citations | `003` | 3.2–3.3 | provisional | See `003` research policy table |
+| 5.1–5.4 | Evidence threshold, conflicts, synthesis labels, citations | `003` | 3.2–3.3 | provisional | Encoded in GroundingPort; covered=all material aspects (clarify). Confirm further via longer eval. |
 | 5.5–5.6 | Outside framework / general mode | `003` | 3.2 | **resolved** | Always abstain; no general-knowledge mode — also marked resolved in `base.md` §5 and §20 |
 | §21 | Relationship model | `002` | 2.x | **resolved (model)** | Mixed locked; Phase 1 inspects examples only (base.md §21 rewritten) |
-| 6.1–6.8 | Embeddings, keyword, chunking, filters, rerank, reindex, eval, evidence shape | `003` | 3.1–3.3 | provisional | See `003` research options; confirm with eval |
+| 6.1–6.8 | Embeddings, keyword, chunking, filters, rerank, reindex, eval, evidence shape | `003` | 3.1–3.3 | provisional | **6.1–6.2 confirmed by eval + ADR-0001** (hashing-bow-v0 default / MiniLM preferred; FTS5; RRF). 6.3–6.8 remain provisional defaults in research. |
 | 7.1–7.8 | Skills catalogue format & discovery | `005` | 5.3–5.4 | blocked-on-002 | Schema scaffold in `005` contracts |
 | 8.1–8.9 | Application capabilities selection | `006` | 6.1 | blocked-on-002 | Candidate matrix in `006` research/spec; only enable with evidence |
 | 8.2–8.5 | Assessment / gap evidence requirements | `006` | 6.1–6.2 | blocked-on-002 | Refuse assess if no criteria; gap items require framework_refs |

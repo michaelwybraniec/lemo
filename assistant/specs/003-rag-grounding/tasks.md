@@ -16,10 +16,10 @@
 | Speckit | AWP card | Status |
 |---------|----------|--------|
 | T001–T003 | define | done / verify |
-| T004–T007, T010–T015 | **3.1** | pending |
-| T016–T021 | **3.2** | pending |
-| T022–T026 | **3.3** | pending |
-| T030–T035 | **3.4** | pending |
+| T004–T007, T010–T015 | **3.1** | done |
+| T016–T021 | **3.2** | done |
+| T022–T026 | **3.3** | done |
+| T030–T035 | **3.4** | done |
 | Parent rollup | **3.0** | when children done |
 
 Detailed AWP split:
@@ -110,12 +110,12 @@ Detailed AWP split:
 **Purpose**: Eval gate → ADR → OQ → SC → handoff  
 **AWP**: **3.4**
 
-- [ ] T030 Run full minimum eval set from `contracts/retrieval-and-grounding.md` via `assistant/tests/evaluation/` (must be green before ADR)
-- [ ] T031 Write `assistant/docs/adr/ADR-0001-embeddings-and-keyword.md` **only after** T030 passes; keep MiniLM+FTS5 provisional in OPEN-QUESTIONS until then
-- [ ] T032 Update `assistant/specs/OPEN-QUESTIONS.md` notes/status for 5.x/6.x from ship evidence (no mass-close without evidence)
-- [ ] T033 [P] Meet SC-001–SC-005 in `specs/003-rag-grounding/spec.md`; tick boxes in `specs/003-rag-grounding/checklists/requirements.md` when evidenced
-- [ ] T034 Confirm `git status -- framework presentation` shows no Phase 2 writes; update quickstart verify notes in `specs/003-rag-grounding/quickstart.md` if CLI names differ
-- [ ] T035 Handoff notes for Speckit `004` in `specs/SPECS.md` (or feature Activity); mark AWP Phase 2 complete; set `assistant/.specify/feature.json` to `specs/004-mcp-hex-core` only when 3.0–3.4 done
+- [x] T030 Run full minimum eval set from `contracts/retrieval-and-grounding.md` via `assistant/tests/evaluation/` (must be green before ADR)
+- [x] T031 Write `assistant/docs/adr/ADR-0001-embeddings-and-keyword.md` **only after** T030 passes; keep MiniLM+FTS5 provisional in OPEN-QUESTIONS until then
+- [x] T032 Update `assistant/specs/OPEN-QUESTIONS.md` notes/status for 5.x/6.x from ship evidence (no mass-close without evidence)
+- [x] T033 [P] Meet SC-001–SC-005 in `specs/003-rag-grounding/spec.md`; tick boxes in `specs/003-rag-grounding/checklists/requirements.md` when evidenced
+- [x] T034 Confirm `git status -- framework presentation` shows no Phase 2 writes; update quickstart verify notes in `specs/003-rag-grounding/quickstart.md` if CLI names differ
+- [x] T035 Handoff notes for Speckit `004` in `specs/SPECS.md` (or feature Activity); mark AWP Phase 2 complete; set `assistant/.specify/feature.json` to `specs/004-mcp-hex-core` only when 3.0–3.4 done
 
 ---
 

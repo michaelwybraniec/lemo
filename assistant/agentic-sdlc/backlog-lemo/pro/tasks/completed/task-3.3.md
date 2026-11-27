@@ -1,6 +1,6 @@
 # Task ID: 3.3
 # Title: Grounding covered/partial/abstain + CLI ground
-# Status: [~] In Progress
+# Status: [x] Completed
 # Priority: high
 # Owner: Dev Team
 # Estimated Effort: 4h
@@ -52,6 +52,8 @@ Subtask · US3 · clarify: covered = all material aspects
 ## Sub-tasks
 
 ## Activity
+- 2026-11-27 15:05 — 2026-11-27 — awp next: 3.3 grounding done; start eval/ADR/OQ T030–T035
+- 2026-11-27 15:05 — Status reset — task 3.4 started
 - 2026-11-27 — awp next: grounding covered/partial/abstain fixtures green
 - 2026-11-27 15:05 — 2026-11-27 — awp next: 3.2 RRF done; start grounding T022–T026
 - 2026-11-27 — Aligned to Speckit tasks refresh (T022–T026 + covered/partial)
