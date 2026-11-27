@@ -10,20 +10,20 @@ Status values: `open` | `provisional` (default chosen; confirm at ship) | `block
 | 1.1–1.4 | Vision scope, entry points, success, boundaries | `001` + `docs/product-ux.md` | 1.x / UX slice | provisional | Adjacent practices **only if framework covers**; primary entry = NL situation; success = grounded usable guidance + abstention honesty; boundaries = no external PM write-back, no inventing framework |
 | 2.1–2.5 | First interaction, scope confirm, depth, saved contexts, multi-domain | `001`/`005`/`docs/product-ux.md` | after 005 catalogue | provisional | First turn: interpret → propose scope → confirm; soft confirm (1–2 Qs max); adapt depth from ask; **saved contexts = SQLite optional later** (default off until 004/007); multi-domain = union with labelled sources |
 | 3.1–3.8 | Framework structure & relationships facts | `002` | 2.1–2.7 | provisional | **Phase 1 accepted 2026-11-27.** Evidence: `assistant/docs/framework-inspection.md` + inventory. Structure/MANIFEST/mixed examples documented; individual 3.x wording not mass-closed. |
-| 4.1–4.3, 4.5–4.7 | Catalogue concepts, types, provenance, versions | `002` then `005` | 2.x → 5.x | provisional | Hybrid ID recommendation in report §6 unblocks design; full catalogue productisation remains `005`. No longer blocked on missing inspection. |
-| 4.4 | Maintainer review of inferred links | `005` + `007` docs | 5.4 / 7.x | provisional | **v1: inferred labelled, no maintainer gate required**; optional review workflow later |
+| 4.1–4.3, 4.5–4.7 | Catalogue concepts, types, provenance, versions | `002` then `005` | 2.x → 5.x | provisional | **Shipped 2026-11-27 (AWP 5.1–5.2)** — rebuild + browse/related; hybrid ids; `type`+`manifest_kind`; JSON store (ADR-0004). Confirm further via longer eval / optional SQLite mirror. |
+| 4.4 | Maintainer review of inferred links | `005` + `007` docs | 5.4 / 7.x | provisional | **v1 shipped** — inferred labelled; **no maintainer gate** (`docs/skills-catalogue.md` §4.4). Optional review workflow later (`007`). |
 | 5.1–5.4 | Evidence threshold, conflicts, synthesis labels, citations | `003` | 3.2–3.3 | provisional | Encoded in GroundingPort; covered=all material aspects (clarify). Confirm further via longer eval. |
 | 5.5–5.6 | Outside framework / general mode | `003` | 3.2 | **resolved** | Always abstain; no general-knowledge mode — also marked resolved in `base.md` §5 and §20 |
 | §21 | Relationship model | `002` | 2.x | **resolved (model)** | Mixed locked; Phase 1 inspects examples only (base.md §21 rewritten) |
 | 6.1–6.8 | Embeddings, keyword, chunking, filters, rerank, reindex, eval, evidence shape | `003` | 3.1–3.3 | provisional | **6.1–6.2 confirmed by eval + ADR-0001** (hashing-bow-v0 default / MiniLM preferred; FTS5; RRF). 6.3–6.8 remain provisional defaults in research. |
-| 7.1–7.8 | Skills catalogue format & discovery | `005` | 5.3–5.4 | blocked-on-002 | Schema scaffold in `005` contracts |
+| 7.1–7.8 | Skills catalogue format & discovery | `005` | 5.3–5.4 | provisional | **Shipped 2026-11-27 (AWP 5.3–5.4)** — curated `skills.json` + `skills_discover`; Workflow deferred; docs in `skills-catalogue.md`. Confirm coverage growth in later eval. |
 | 8.1–8.9 | Application capabilities selection | `006` | 6.1 | blocked-on-002 | Candidate matrix in `006` research/spec; only enable with evidence |
 | 8.2–8.5 | Assessment / gap evidence requirements | `006` | 6.1–6.2 | blocked-on-002 | Refuse assess if no criteria; gap items require framework_refs |
 | 9.1–9.3 | Initial deliverable types | `006` | 6.1 | provisional / blocked-on-002 | Prefer GapAnalysisReport first; ADR-0004 at ship |
 | 9.2–9.4 | Shared fields + JSON Schemas | `006` | 6.1 | provisional | Shared provenance fields + per-type schema under `assistant/schemas/deliverables/` |
 | 9.5–9.11 | Human formats + agent export discovery | `006` | 6.2–6.4 | provisional | MD/Mermaid; INDEX.json + `lemo://outputs/index` |
 | 9.12 | External backlog / PM write-back boundary | `006` | 6.2–6.3 | **resolved (policy)** | Generation + export only; no external backlog/PM maintenance — locked in §19 + `006` research |
-| 10.1–10.4 | MCP tools/resources/prompts/templates | `004` (+`005`/`006` extend) | 4.x | provisional | **v0 shipped 2026-11-27** — health/search/explain + resources + `situation_to_scope` (ADR-0003). Further tools in `005`/`006`. |
+| 10.1–10.4 | MCP tools/resources/prompts/templates | `004` (+`005`/`006` extend) | 4.x → 5.x | provisional | **v0 + 005 extend 2026-11-27** — +`catalogue_browse` / `catalogue_get_related` / `skills_discover` + `lemo://catalogue/{id}` + `discover_skills_for_situation`. Deliverables tools remain `006`. |
 | 10.5, 10.8 | Client compatibility | `004`/`007` | 4.2 / 7.4 | provisional | **Stdio protocol smoke 2026-11-27** (mcp SDK 2.3.0 ClientSession). Claude Desktop optional; full matrix in `007`. |
 | 10.6 | Capability catalogue vs live server defs | `004` | 4.3 | provisional | **Confirmed by ship** — registry generator + CI + health `catalogue_match` (SC-004). |
 | 10.7 | MCP vs local exported files for agents | `004`/`006` | 4.3 / 6.3–6.4 | provisional | Interactive/live → MCP; durable artifacts → `outputs/` + INDEX / `lemo://outputs/index` |
@@ -35,7 +35,7 @@ Status values: `open` | `provisional` (default chosen; confirm at ship) | `block
 | 15.1–15.7 | Permissions / sensitive data / local-LLM | `007` | 7.3 | provisional | Allowlist RO framework; **15.6 local-LLM = not required for v1** (disclose Anthropic cloud) |
 | 16.1–16.7 | Diagnostics / health | `004` health + `007` full | 4.2 / 7.3 | provisional | Health v0 in `004`; full report in `007` |
 | 17.1–17.8 | Eval dataset / regression | `003` fixtures + `007` suite | 3.3 / 7.4 | open | Fixtures grow each phase |
-| 18.1–18.6 | Human/agent docs | `005`/`007` | 5.4 / 7.4 | provisional | Doc tree under `assistant/docs/` |
+| 18.1–18.6 | Human/agent docs | `005`/`007` | 5.4 / 7.4 | provisional | **005 slice shipped** — `skills-catalogue.md` + MCP catalogue aligned; packaging/agent ops docs remain `007`. |
 | 22.1 | Speckit defines / AWP ships ownership | constitution + `001` + README | 1.x done | **resolved** | Speckit owns define artifacts; AWP owns ship backlog/tasks — no dual-execute |
 | 22.2 | Hard path boundaries | constitution + all | all phases | **resolved** | Writes under `assistant/` only; `framework/` RO; `presentation/` untouched |
 | 22.3 | Phase intent order | `SPECS.md` + AWP `2`–`7` | 2.0–7.5 | **resolved** | Outline only in base.md; detail in Speckit/AWP chronology |

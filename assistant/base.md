@@ -943,10 +943,10 @@ sections 1–18 above.
       files (3.1–3.8) — evidenced 2026-11-27 in `assistant/docs/framework-inventory/` + `framework-inspection.md`.
 - [x] Determine which framework relationships are explicit versus
       implicit (3.3–3.5, 4.2) — evidenced in report §§3–5 (mixed; inferred labelled).
-- [ ] Define the framework knowledge catalogue and stable concept
-      identifiers (4.1–4.7) — hybrid ID **recommended** in report §6; catalogue productisation remains Speckit `005`.
-- [ ] Define how inferred relationships are labelled and validated
-      (4.3–4.4) — labelling rule stated in report; maintainer validation gate remains provisional (OQ 4.4).
+- [x] Define the framework knowledge catalogue and stable concept
+      identifiers (4.1–4.7) — evidenced 2026-11-27 in `assistant/data/catalogue/` + ADR-0004 (hybrid ids; `type`+`manifest_kind`).
+- [x] Define how inferred relationships are labelled and validated
+      (4.3–4.4) — inferred labelled in rebuild/MCP; **v1 no maintainer gate** (`docs/skills-catalogue.md` §4.4).
 - [x] Confirm outside-framework abstention / no general-knowledge mode
       (5.5–5.6) — resolved 2026-11-27; see §19.
 - [ ] Confirm evidence thresholds, conflict handling, synthesis
@@ -954,8 +954,8 @@ sections 1–18 above.
 - [ ] Choose local embedding and keyword-search components (6.1–6.2).
 - [ ] Validate chunking, metadata and retrieval against real framework
       content (6.3–6.8).
-- [ ] Define the skill catalogue format and skill discovery behaviour
-      (7.1–7.8).
+- [x] Define the skill catalogue format and skill discovery behaviour
+      (7.1–7.8) — curated `skills.json` + `skills_discover` 2026-11-27; Workflow deferred.
 - [ ] Select the framework-supported application capabilities
       (8.1–8.9).
 - [ ] Define assessment and gap-analysis evidence requirements

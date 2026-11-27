@@ -19,7 +19,7 @@
 | T004–T008, T010–T013 | **5.1** | done |
 | T020–T024 | **5.2** | done |
 | T030–T034 | **5.3** | done |
-| T040–T046 | **5.4** | pending |
+| T040–T046 | **5.4** | done |
 | Parent rollup | **5.0** | when children done |
 
 Detailed split:
@@ -105,8 +105,8 @@ Clarify locks (2026-11-27): curated skills; JSON+optional SQLite; MANIFEST/`002`
 **Independent Test**: `skills-catalogue.md` states no maintainer gate; MCP catalogue lists new tools only when implemented  
 **AWP**: **5.4** (start)
 
-- [ ] T040 [US3] Write `assistant/docs/skills-catalogue.md` with §4.4 v1 (inferred labelled; no maintainer gate)
-- [ ] T041 [P] [US3] Align `assistant/docs/mcp-capability-catalogue.md` with live registry (cloud disclosure unchanged)
+- [x] T040 [US3] Write `assistant/docs/skills-catalogue.md` with §4.4 v1 (inferred labelled; no maintainer gate)
+- [x] T041 [P] [US3] Align `assistant/docs/mcp-capability-catalogue.md` with live registry (cloud disclosure unchanged)
 
 ---
 
@@ -115,11 +115,11 @@ Clarify locks (2026-11-27): curated skills; JSON+optional SQLite; MANIFEST/`002`
 **Purpose**: OQ, SC, RO, handoff  
 **AWP**: **5.4**
 
-- [ ] T042 Update `assistant/specs/OPEN-QUESTIONS.md` for 4.x / 7.x from ship evidence
-- [ ] T043 [P] Meet SC-001–SC-005; tick `specs/005-catalogue-skills/checklists/requirements.md`
-- [ ] T044 Confirm `git status -- framework presentation` clean of Phase 4 writes
-- [ ] T045 Handoff to Speckit `006` in `specs/SPECS.md`; mark AWP Phase 4 complete; set `feature.json` → `specs/006-capabilities-deliverables` when 5.0–5.4 done
-- [ ] T046 [P] ADR for catalogue persistence / type map if ship choices need recording under `assistant/docs/adr/`
+- [x] T042 Update `assistant/specs/OPEN-QUESTIONS.md` for 4.x / 7.x from ship evidence
+- [x] T043 [P] Meet SC-001–SC-005; tick `specs/005-catalogue-skills/checklists/requirements.md`
+- [x] T044 Confirm `git status -- framework presentation` clean of Phase 4 writes
+- [x] T045 Handoff to Speckit `006` in `specs/SPECS.md`; mark AWP Phase 4 complete; set `feature.json` → `specs/006-capabilities-deliverables` when 5.0–5.4 done
+- [x] T046 [P] ADR for catalogue persistence / type map if ship choices need recording under `assistant/docs/adr/`
 
 ---
 

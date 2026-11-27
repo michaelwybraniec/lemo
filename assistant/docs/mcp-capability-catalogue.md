@@ -23,6 +23,7 @@ inference. Local LLM is not required for v1 (OQ 15.6).
 | `explain_topic` | Grounded explain; `covered` / `partial` / `abstain` |
 | `catalogue_browse` | Browse rebuilt CatalogueConcept entries |
 | `catalogue_get_related` | Related concepts with provenance labelling |
+| `skills_discover` | Rank curated skills for a situation (never fabricates) |
 
 ## Resources
 
@@ -30,12 +31,16 @@ inference. Local LLM is not required for v1 (OQ 15.6).
 |-----|--------|
 | `lemo://health` | HealthReport JSON |
 | `lemo://docs/capability-catalogue` | Markdown from live registry |
+| `lemo://catalogue/{concept_id}` | CatalogueConcept JSON (or not_found) |
 
 ## Prompts
 
 | Name | Status |
 |------|--------|
 | `situation_to_scope` | Implemented — must not invent framework content |
+| `discover_skills_for_situation` | Implemented — call `skills_discover`; never invent skills |
+
+Human skills index: [`skills-catalogue.md`](./skills-catalogue.md) (§4.4 v1).
 
 ## Error codes (contract)
 
@@ -77,9 +82,10 @@ Automated CI smoke: `tests/mcp/test_stdio_smoke.py` (MCP Python SDK `ClientSessi
 | Inspector version | `@modelcontextprotocol/inspector` **2.17.0** |
 | SDK version | mcp **2.3.0** |
 | Protocol | `2025-11-25` |
-| Server | `lemo` `0.2.0` |
+| Server | `lemo` `0.3.0` |
 | Date | 2026-11-27 |
-| `tools/list` (Inspector CLI) | `health`, `search_framework`, `explain_topic` |
+| `tools/list` (SDK smoke) | `health`, `search_framework`, `explain_topic`, `catalogue_browse`, `catalogue_get_related`, `skills_discover` |
+| `tools/list` (Inspector CLI, earlier) | `health`, `search_framework`, `explain_topic` (pre-005; re-run for full list) |
 | `health` (Inspector CLI) | `status=degraded` (empty default index); `cloud_disclosure` present; `catalogue_ok=true`; `code=degraded` |
 | `explain_topic` abstain (Inspector CLI) | `status=abstain`, `code=abstain` |
 | SDK stdio smoke | `tests/mcp/test_stdio_smoke.py` (CI) |

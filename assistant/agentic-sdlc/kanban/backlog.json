@@ -2,7 +2,7 @@
   "meta": {
     "name": "lemo",
     "type": "pro",
-    "generatedAt": "2026-11-27T16:16:31.400Z",
+    "generatedAt": "2026-11-27T16:50:03.656Z",
     "sourcePath": "backlog-lemo/pro"
   },
   "config": {
@@ -101,93 +101,6 @@
           "agentMs": 14054,
           "humanMs": 0,
           "combinedMs": 14054,
-          "isActive": false
-        }
-      },
-      {
-        "id": "5.3",
-        "title": "Curated skills + NL discover + MCP",
-        "status": "pending",
-        "column": "planned",
-        "priority": "high",
-        "owner": "Dev Team",
-        "description": "Speckit T030–T034. Curated `skills.json` with mandatory `framework_refs`; validate/load/discover (ranks curated only); MCP `skills_discover` + prompt; no Workflow entity (optional `steps` only).",
-        "descriptionPeek": "Speckit T030–T034. Curated `skills.json` with mandatory `framework_refs`; valid…",
-        "dependencies": [
-          "5.2"
-        ],
-        "dependencyCount": 1,
-        "acceptanceCriteria": [
-          "schema/load rejects skills without `framework_refs`",
-          "discover returns ranked curated skills with refs",
-          "MCP `skills_discover` + prompt live",
-          "no first-class Workflow API"
-        ],
-        "notes": "Subtask · US2 · clarify: curated skills only",
-        "risk": "Scope creep into other phases; inventing framework content — refuse both.",
-        "activity": [
-          {
-            "at": "",
-            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T030–T034)",
-            "kind": "updated"
-          },
-          {
-            "at": "",
-            "message": "2026-11-27 — Task created / prior refine",
-            "kind": "updated"
-          }
-        ],
-        "activityPeek": "2026-11-27 — Task created / prior refine",
-        "lastUpdated": "2026-11-27T16:13:24.379Z",
-        "sourcePath": "backlog-lemo/pro/tasks/planned/task-5.3.md",
-        "timeSpent": {
-          "agentMs": 0,
-          "humanMs": 0,
-          "combinedMs": 0,
-          "isActive": false
-        }
-      },
-      {
-        "id": "5.4",
-        "title": "Skills docs §4.4 + OQ + verify/handoff",
-        "status": "pending",
-        "column": "planned",
-        "priority": "high",
-        "owner": "Dev Team",
-        "description": "Speckit T040–T046. `docs/skills-catalogue.md` + §4.4 v1; MCP docs align; OPEN-QUESTIONS 4.x/7.x; SC checklist; RO attest; ADR if needed; handoff to `006`.",
-        "descriptionPeek": "Speckit T040–T046. `docs/skills-catalogue.md` + §4.4 v1; MCP docs align; OPEN-Q…",
-        "dependencies": [
-          "5.3"
-        ],
-        "dependencyCount": 1,
-        "acceptanceCriteria": [
-          "skills-catalogue.md published with §4.4 v1",
-          "OPEN-QUESTIONS 4.x/7.x updated",
-          "SC-001–SC-005 evidenced",
-          "no framework/presentation diffs",
-          "handoff to 006; feature.json advance when Phase 4 closed"
-        ],
-        "notes": "Subtask · US3 + polish",
-        "risk": "Scope creep into other phases; inventing framework content — refuse both.",
-        "activity": [
-          {
-            "at": "",
-            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T040–T046)",
-            "kind": "updated"
-          },
-          {
-            "at": "",
-            "message": "2026-11-27 — Task created / prior refine",
-            "kind": "updated"
-          }
-        ],
-        "activityPeek": "2026-11-27 — Task created / prior refine",
-        "lastUpdated": "2026-11-27T16:13:30.083Z",
-        "sourcePath": "backlog-lemo/pro/tasks/planned/task-5.4.md",
-        "timeSpent": {
-          "agentMs": 0,
-          "humanMs": 0,
-          "combinedMs": 0,
           "isActive": false
         }
       },
@@ -665,35 +578,48 @@
     ],
     "inProgress": [
       {
-        "id": "5.2",
-        "title": "Browse / related + MCP catalogue tools",
+        "id": "5.4",
+        "title": "Skills docs §4.4 + OQ + verify/handoff",
         "status": "in_progress",
         "column": "inProgress",
         "priority": "high",
         "owner": "Dev Team",
-        "description": "Speckit T020–T024. CataloguePort browse/get/related; MCP `catalogue_browse` / `catalogue_get_related` + `lemo://catalogue/{id}`; inferred labelling tests; extend TOOL_REGISTRY / catalogue_match.",
-        "descriptionPeek": "Speckit T020–T024. CataloguePort browse/get/related; MCP `catalogue_browse` / `…",
+        "description": "Speckit T040–T046. `docs/skills-catalogue.md` + §4.4 v1; MCP docs align; OPEN-QUESTIONS 4.x/7.x; SC checklist; RO attest; ADR if needed; handoff to `006`.",
+        "descriptionPeek": "Speckit T040–T046. `docs/skills-catalogue.md` + §4.4 v1; MCP docs align; OPEN-Q…",
         "dependencies": [
-          "5.1"
+          "5.3"
         ],
         "dependencyCount": 1,
         "acceptanceCriteria": [
-          "browse + related work",
-          "inferred edges labelled (`provenance` + `label_for_ui`)",
-          "MCP tools + resource live",
-          "capability catalogue / health match includes new tools"
+          "skills-catalogue.md published with §4.4 v1",
+          "OPEN-QUESTIONS 4.x/7.x updated",
+          "SC-001–SC-005 evidenced",
+          "no framework/presentation diffs",
+          "handoff to 006; feature.json advance when Phase 4 closed"
         ],
-        "notes": "Subtask · US1 browse · SC-001/SC-002",
+        "notes": "Subtask · US3 + polish",
         "risk": "Scope creep into other phases; inventing framework content — refuse both.",
         "activity": [
           {
+            "at": "2026-11-27T16:50:03.850Z",
+            "message": "Updated — Skills docs §4.4 + OQ + verify/handoff",
+            "kind": "updated",
+            "taskId": "5.4",
+            "title": "Skills docs §4.4 + OQ + verify/handoff"
+          },
+          {
             "at": "",
-            "message": "2026-11-27 16:16 — 2026-11-27 — awp next: 5.1 done; start browse/related MCP T020–T024",
+            "message": "2026-11-27 17:55 — Docs §4.4 + ADR-0004 + OQ/SC/handoff to 006; feature.json → 006",
             "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T020–T024)",
+            "message": "2026-11-27 16:47 — 5.3 committed 12736f9; start docs §4.4 + OQ + handoff T040–T046",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T040–T046)",
             "kind": "updated"
           },
           {
@@ -702,13 +628,13 @@
             "kind": "updated"
           }
         ],
-        "activityPeek": "2026-11-27 — Task created / prior refine",
-        "lastUpdated": "2026-11-27T16:16:30.903Z",
-        "sourcePath": "backlog-lemo/pro/tasks/planned/task-5.2.md",
+        "activityPeek": "Updated — Skills docs §4.4 + OQ + verify/handoff",
+        "lastUpdated": "2026-11-27T16:50:03.325Z",
+        "sourcePath": "backlog-lemo/pro/tasks/planned/task-5.4.md",
         "timeSpent": {
-          "agentMs": 488,
-          "humanMs": 0,
-          "combinedMs": 488,
+          "agentMs": 0,
+          "humanMs": 128118,
+          "combinedMs": 128118,
           "isActive": true
         }
       }
@@ -2202,13 +2128,6 @@
         "risk": "Scope creep into other phases; inventing framework content — refuse both.",
         "activity": [
           {
-            "at": "2026-11-27T16:16:31.838Z",
-            "message": "Moved to Completed · Status → Completed — Catalogue scaffold + rebuild concepts/relationships",
-            "kind": "updated",
-            "taskId": "5.1",
-            "title": "Catalogue scaffold + rebuild concepts/relationships"
-          },
-          {
             "at": "",
             "message": "2026-11-27 16:16 — Status reset — task 5.2 started",
             "kind": "updated"
@@ -2234,13 +2153,129 @@
             "kind": "updated"
           }
         ],
-        "activityPeek": "Moved to Completed · Status → Completed — Catalogue scaffold + rebuild concepts/relationships",
+        "activityPeek": "2026-11-27 — Task created / prior refine",
         "lastUpdated": "2026-11-27T16:16:30.903Z",
         "sourcePath": "backlog-lemo/pro/tasks/completed/task-5.1.md",
         "timeSpent": {
           "agentMs": 120217,
           "humanMs": 0,
           "combinedMs": 120217,
+          "isActive": false
+        }
+      },
+      {
+        "id": "5.2",
+        "title": "Browse / related + MCP catalogue tools",
+        "status": "completed",
+        "column": "completed",
+        "priority": "high",
+        "owner": "Dev Team",
+        "description": "Speckit T020–T024. CataloguePort browse/get/related; MCP `catalogue_browse` / `catalogue_get_related` + `lemo://catalogue/{id}`; inferred labelling tests; extend TOOL_REGISTRY / catalogue_match.",
+        "descriptionPeek": "Speckit T020–T024. CataloguePort browse/get/related; MCP `catalogue_browse` / `…",
+        "dependencies": [
+          "5.1"
+        ],
+        "dependencyCount": 1,
+        "acceptanceCriteria": [
+          "browse + related work",
+          "inferred edges labelled (`provenance` + `label_for_ui`)",
+          "MCP tools + resource live",
+          "capability catalogue / health match includes new tools"
+        ],
+        "notes": "Subtask · US1 browse · SC-001/SC-002",
+        "risk": "Scope creep into other phases; inventing framework content — refuse both.",
+        "activity": [
+          {
+            "at": "",
+            "message": "2026-11-27 16:45 — 2026-11-27 — awp next: 5.2 done; start curated skills + discover T030–T034",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 16:45 — Status reset — task 5.3 started",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 16:16 — 2026-11-27 — awp next: 5.1 done; start browse/related MCP T020–T024",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T020–T024)",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 — Task created / prior refine",
+            "kind": "updated"
+          }
+        ],
+        "activityPeek": "2026-11-27 — Task created / prior refine",
+        "lastUpdated": "2026-11-27T16:45:29.279Z",
+        "sourcePath": "backlog-lemo/pro/tasks/completed/task-5.2.md",
+        "timeSpent": {
+          "agentMs": 1738087,
+          "humanMs": 0,
+          "combinedMs": 1738087,
+          "isActive": false
+        }
+      },
+      {
+        "id": "5.3",
+        "title": "Curated skills + NL discover + MCP",
+        "status": "completed",
+        "column": "completed",
+        "priority": "high",
+        "owner": "Dev Team",
+        "description": "Speckit T030–T034. Curated `skills.json` with mandatory `framework_refs`; validate/load/discover (ranks curated only); MCP `skills_discover` + prompt; no Workflow entity (optional `steps` only).",
+        "descriptionPeek": "Speckit T030–T034. Curated `skills.json` with mandatory `framework_refs`; valid…",
+        "dependencies": [
+          "5.2"
+        ],
+        "dependencyCount": 1,
+        "acceptanceCriteria": [
+          "schema/load rejects skills without `framework_refs`",
+          "discover returns ranked curated skills with refs",
+          "MCP `skills_discover` + prompt live",
+          "no first-class Workflow API"
+        ],
+        "notes": "Subtask · US2 · clarify: curated skills only",
+        "risk": "Scope creep into other phases; inventing framework content — refuse both.",
+        "activity": [
+          {
+            "at": "",
+            "message": "2026-11-27 16:47 — Status reset — task 5.4 started",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 17:50 — Shipped curated skills.json + SkillsService + skills_discover MCP/prompt; pytest skills+mcp green",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 16:45 — 2026-11-27 — awp next: 5.2 done; start curated skills + discover T030–T034",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T030–T034)",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 — Task created / prior refine",
+            "kind": "updated"
+          }
+        ],
+        "activityPeek": "2026-11-27 — Task created / prior refine",
+        "lastUpdated": "2026-11-27T16:47:55.522Z",
+        "sourcePath": "backlog-lemo/pro/tasks/completed/task-5.3.md",
+        "timeSpent": {
+          "agentMs": 146297,
+          "humanMs": 0,
+          "combinedMs": 146297,
           "isActive": false
         }
       }
@@ -2292,93 +2327,6 @@
         "agentMs": 14054,
         "humanMs": 0,
         "combinedMs": 14054,
-        "isActive": false
-      }
-    },
-    "5.3": {
-      "id": "5.3",
-      "title": "Curated skills + NL discover + MCP",
-      "status": "pending",
-      "column": "planned",
-      "priority": "high",
-      "owner": "Dev Team",
-      "description": "Speckit T030–T034. Curated `skills.json` with mandatory `framework_refs`; validate/load/discover (ranks curated only); MCP `skills_discover` + prompt; no Workflow entity (optional `steps` only).",
-      "descriptionPeek": "Speckit T030–T034. Curated `skills.json` with mandatory `framework_refs`; valid…",
-      "dependencies": [
-        "5.2"
-      ],
-      "dependencyCount": 1,
-      "acceptanceCriteria": [
-        "schema/load rejects skills without `framework_refs`",
-        "discover returns ranked curated skills with refs",
-        "MCP `skills_discover` + prompt live",
-        "no first-class Workflow API"
-      ],
-      "notes": "Subtask · US2 · clarify: curated skills only",
-      "risk": "Scope creep into other phases; inventing framework content — refuse both.",
-      "activity": [
-        {
-          "at": "",
-          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T030–T034)",
-          "kind": "updated"
-        },
-        {
-          "at": "",
-          "message": "2026-11-27 — Task created / prior refine",
-          "kind": "updated"
-        }
-      ],
-      "activityPeek": "2026-11-27 — Task created / prior refine",
-      "lastUpdated": "2026-11-27T16:13:24.379Z",
-      "sourcePath": "backlog-lemo/pro/tasks/planned/task-5.3.md",
-      "timeSpent": {
-        "agentMs": 0,
-        "humanMs": 0,
-        "combinedMs": 0,
-        "isActive": false
-      }
-    },
-    "5.4": {
-      "id": "5.4",
-      "title": "Skills docs §4.4 + OQ + verify/handoff",
-      "status": "pending",
-      "column": "planned",
-      "priority": "high",
-      "owner": "Dev Team",
-      "description": "Speckit T040–T046. `docs/skills-catalogue.md` + §4.4 v1; MCP docs align; OPEN-QUESTIONS 4.x/7.x; SC checklist; RO attest; ADR if needed; handoff to `006`.",
-      "descriptionPeek": "Speckit T040–T046. `docs/skills-catalogue.md` + §4.4 v1; MCP docs align; OPEN-Q…",
-      "dependencies": [
-        "5.3"
-      ],
-      "dependencyCount": 1,
-      "acceptanceCriteria": [
-        "skills-catalogue.md published with §4.4 v1",
-        "OPEN-QUESTIONS 4.x/7.x updated",
-        "SC-001–SC-005 evidenced",
-        "no framework/presentation diffs",
-        "handoff to 006; feature.json advance when Phase 4 closed"
-      ],
-      "notes": "Subtask · US3 + polish",
-      "risk": "Scope creep into other phases; inventing framework content — refuse both.",
-      "activity": [
-        {
-          "at": "",
-          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T040–T046)",
-          "kind": "updated"
-        },
-        {
-          "at": "",
-          "message": "2026-11-27 — Task created / prior refine",
-          "kind": "updated"
-        }
-      ],
-      "activityPeek": "2026-11-27 — Task created / prior refine",
-      "lastUpdated": "2026-11-27T16:13:30.083Z",
-      "sourcePath": "backlog-lemo/pro/tasks/planned/task-5.4.md",
-      "timeSpent": {
-        "agentMs": 0,
-        "humanMs": 0,
-        "combinedMs": 0,
         "isActive": false
       }
     },
@@ -2853,36 +2801,49 @@
         "isActive": false
       }
     },
-    "5.2": {
-      "id": "5.2",
-      "title": "Browse / related + MCP catalogue tools",
+    "5.4": {
+      "id": "5.4",
+      "title": "Skills docs §4.4 + OQ + verify/handoff",
       "status": "in_progress",
       "column": "inProgress",
       "priority": "high",
       "owner": "Dev Team",
-      "description": "Speckit T020–T024. CataloguePort browse/get/related; MCP `catalogue_browse` / `catalogue_get_related` + `lemo://catalogue/{id}`; inferred labelling tests; extend TOOL_REGISTRY / catalogue_match.",
-      "descriptionPeek": "Speckit T020–T024. CataloguePort browse/get/related; MCP `catalogue_browse` / `…",
+      "description": "Speckit T040–T046. `docs/skills-catalogue.md` + §4.4 v1; MCP docs align; OPEN-QUESTIONS 4.x/7.x; SC checklist; RO attest; ADR if needed; handoff to `006`.",
+      "descriptionPeek": "Speckit T040–T046. `docs/skills-catalogue.md` + §4.4 v1; MCP docs align; OPEN-Q…",
       "dependencies": [
-        "5.1"
+        "5.3"
       ],
       "dependencyCount": 1,
       "acceptanceCriteria": [
-        "browse + related work",
-        "inferred edges labelled (`provenance` + `label_for_ui`)",
-        "MCP tools + resource live",
-        "capability catalogue / health match includes new tools"
+        "skills-catalogue.md published with §4.4 v1",
+        "OPEN-QUESTIONS 4.x/7.x updated",
+        "SC-001–SC-005 evidenced",
+        "no framework/presentation diffs",
+        "handoff to 006; feature.json advance when Phase 4 closed"
       ],
-      "notes": "Subtask · US1 browse · SC-001/SC-002",
+      "notes": "Subtask · US3 + polish",
       "risk": "Scope creep into other phases; inventing framework content — refuse both.",
       "activity": [
         {
+          "at": "2026-11-27T16:50:03.850Z",
+          "message": "Updated — Skills docs §4.4 + OQ + verify/handoff",
+          "kind": "updated",
+          "taskId": "5.4",
+          "title": "Skills docs §4.4 + OQ + verify/handoff"
+        },
+        {
           "at": "",
-          "message": "2026-11-27 16:16 — 2026-11-27 — awp next: 5.1 done; start browse/related MCP T020–T024",
+          "message": "2026-11-27 17:55 — Docs §4.4 + ADR-0004 + OQ/SC/handoff to 006; feature.json → 006",
           "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T020–T024)",
+          "message": "2026-11-27 16:47 — 5.3 committed 12736f9; start docs §4.4 + OQ + handoff T040–T046",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T040–T046)",
           "kind": "updated"
         },
         {
@@ -2891,13 +2852,13 @@
           "kind": "updated"
         }
       ],
-      "activityPeek": "2026-11-27 — Task created / prior refine",
-      "lastUpdated": "2026-11-27T16:16:30.903Z",
-      "sourcePath": "backlog-lemo/pro/tasks/planned/task-5.2.md",
+      "activityPeek": "Updated — Skills docs §4.4 + OQ + verify/handoff",
+      "lastUpdated": "2026-11-27T16:50:03.325Z",
+      "sourcePath": "backlog-lemo/pro/tasks/planned/task-5.4.md",
       "timeSpent": {
-        "agentMs": 488,
-        "humanMs": 0,
-        "combinedMs": 488,
+        "agentMs": 0,
+        "humanMs": 128118,
+        "combinedMs": 128118,
         "isActive": true
       }
     },
@@ -4389,13 +4350,6 @@
       "risk": "Scope creep into other phases; inventing framework content — refuse both.",
       "activity": [
         {
-          "at": "2026-11-27T16:16:31.838Z",
-          "message": "Moved to Completed · Status → Completed — Catalogue scaffold + rebuild concepts/relationships",
-          "kind": "updated",
-          "taskId": "5.1",
-          "title": "Catalogue scaffold + rebuild concepts/relationships"
-        },
-        {
           "at": "",
           "message": "2026-11-27 16:16 — Status reset — task 5.2 started",
           "kind": "updated"
@@ -4421,7 +4375,7 @@
           "kind": "updated"
         }
       ],
-      "activityPeek": "Moved to Completed · Status → Completed — Catalogue scaffold + rebuild concepts/relationships",
+      "activityPeek": "2026-11-27 — Task created / prior refine",
       "lastUpdated": "2026-11-27T16:16:30.903Z",
       "sourcePath": "backlog-lemo/pro/tasks/completed/task-5.1.md",
       "timeSpent": {
@@ -4430,9 +4384,205 @@
         "combinedMs": 120217,
         "isActive": false
       }
+    },
+    "5.2": {
+      "id": "5.2",
+      "title": "Browse / related + MCP catalogue tools",
+      "status": "completed",
+      "column": "completed",
+      "priority": "high",
+      "owner": "Dev Team",
+      "description": "Speckit T020–T024. CataloguePort browse/get/related; MCP `catalogue_browse` / `catalogue_get_related` + `lemo://catalogue/{id}`; inferred labelling tests; extend TOOL_REGISTRY / catalogue_match.",
+      "descriptionPeek": "Speckit T020–T024. CataloguePort browse/get/related; MCP `catalogue_browse` / `…",
+      "dependencies": [
+        "5.1"
+      ],
+      "dependencyCount": 1,
+      "acceptanceCriteria": [
+        "browse + related work",
+        "inferred edges labelled (`provenance` + `label_for_ui`)",
+        "MCP tools + resource live",
+        "capability catalogue / health match includes new tools"
+      ],
+      "notes": "Subtask · US1 browse · SC-001/SC-002",
+      "risk": "Scope creep into other phases; inventing framework content — refuse both.",
+      "activity": [
+        {
+          "at": "",
+          "message": "2026-11-27 16:45 — 2026-11-27 — awp next: 5.2 done; start curated skills + discover T030–T034",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 16:45 — Status reset — task 5.3 started",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 16:16 — 2026-11-27 — awp next: 5.1 done; start browse/related MCP T020–T024",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T020–T024)",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 — Task created / prior refine",
+          "kind": "updated"
+        }
+      ],
+      "activityPeek": "2026-11-27 — Task created / prior refine",
+      "lastUpdated": "2026-11-27T16:45:29.279Z",
+      "sourcePath": "backlog-lemo/pro/tasks/completed/task-5.2.md",
+      "timeSpent": {
+        "agentMs": 1738087,
+        "humanMs": 0,
+        "combinedMs": 1738087,
+        "isActive": false
+      }
+    },
+    "5.3": {
+      "id": "5.3",
+      "title": "Curated skills + NL discover + MCP",
+      "status": "completed",
+      "column": "completed",
+      "priority": "high",
+      "owner": "Dev Team",
+      "description": "Speckit T030–T034. Curated `skills.json` with mandatory `framework_refs`; validate/load/discover (ranks curated only); MCP `skills_discover` + prompt; no Workflow entity (optional `steps` only).",
+      "descriptionPeek": "Speckit T030–T034. Curated `skills.json` with mandatory `framework_refs`; valid…",
+      "dependencies": [
+        "5.2"
+      ],
+      "dependencyCount": 1,
+      "acceptanceCriteria": [
+        "schema/load rejects skills without `framework_refs`",
+        "discover returns ranked curated skills with refs",
+        "MCP `skills_discover` + prompt live",
+        "no first-class Workflow API"
+      ],
+      "notes": "Subtask · US2 · clarify: curated skills only",
+      "risk": "Scope creep into other phases; inventing framework content — refuse both.",
+      "activity": [
+        {
+          "at": "",
+          "message": "2026-11-27 16:47 — Status reset — task 5.4 started",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 17:50 — Shipped curated skills.json + SkillsService + skills_discover MCP/prompt; pytest skills+mcp green",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 16:45 — 2026-11-27 — awp next: 5.2 done; start curated skills + discover T030–T034",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T030–T034)",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 — Task created / prior refine",
+          "kind": "updated"
+        }
+      ],
+      "activityPeek": "2026-11-27 — Task created / prior refine",
+      "lastUpdated": "2026-11-27T16:47:55.522Z",
+      "sourcePath": "backlog-lemo/pro/tasks/completed/task-5.3.md",
+      "timeSpent": {
+        "agentMs": 146297,
+        "humanMs": 0,
+        "combinedMs": 146297,
+        "isActive": false
+      }
     }
   },
   "recentEvents": [
+    {
+      "at": "2026-11-27T16:50:03.850Z",
+      "taskId": "5.4",
+      "path": "task-5.4.md",
+      "type": "updated",
+      "kind": "updated",
+      "title": "Skills docs §4.4 + OQ + verify/handoff",
+      "message": "Updated — Skills docs §4.4 + OQ + verify/handoff"
+    },
+    {
+      "at": "2026-11-27T16:49:47.739Z",
+      "taskId": "5.4",
+      "path": "task-5.4.md",
+      "type": "updated",
+      "kind": "updated",
+      "title": "Skills docs §4.4 + OQ + verify/handoff",
+      "message": "Updated — Skills docs §4.4 + OQ + verify/handoff"
+    },
+    {
+      "at": "2026-11-27T16:47:56.353Z",
+      "taskId": "5.3",
+      "path": "task-5.3.md",
+      "type": "moved",
+      "kind": "moved",
+      "title": "Curated skills + NL discover + MCP",
+      "message": "Moved to Completed · Status → Completed — Curated skills + NL discover + MCP"
+    },
+    {
+      "at": "2026-11-27T16:47:42.320Z",
+      "taskId": "5.3",
+      "path": "task-5.3.md",
+      "type": "updated",
+      "kind": "updated",
+      "title": "Curated skills + NL discover + MCP",
+      "message": "Updated — Curated skills + NL discover + MCP"
+    },
+    {
+      "at": "2026-11-27T16:47:39.333Z",
+      "taskId": "5.3",
+      "path": "task-5.3.md",
+      "type": "updated",
+      "kind": "updated",
+      "title": "Curated skills + NL discover + MCP",
+      "message": "Updated — Curated skills + NL discover + MCP"
+    },
+    {
+      "at": "2026-11-27T16:45:29.725Z",
+      "taskId": "5.2",
+      "path": "task-5.2.md",
+      "type": "updated",
+      "kind": "updated",
+      "title": "Browse / related + MCP catalogue tools",
+      "message": "Updated — Browse / related + MCP catalogue tools"
+    },
+    {
+      "at": "2026-11-27T16:45:29.437Z",
+      "taskId": "5.3",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "Curated skills + NL discover + MCP",
+      "message": "Moved to In Progress · Status → In Progress — Curated skills + NL discover + MCP"
+    },
+    {
+      "at": "2026-11-27T16:45:29.437Z",
+      "taskId": "5.2",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "Browse / related + MCP catalogue tools",
+      "message": "Moved to Completed · Status → Completed — Browse / related + MCP catalogue tools"
+    },
+    {
+      "at": "2026-11-27T16:44:40.868Z",
+      "taskId": "",
+      "path": "",
+      "type": "contract",
+      "kind": "contract",
+      "message": "Foundation agreement updated (base.md)"
+    },
     {
       "at": "2026-11-27T16:16:31.838Z",
       "taskId": "5.1",
@@ -5251,96 +5401,14 @@
       "kind": "updated",
       "title": "Eval suite expand + MCP catalogue + OS matrix + 15.6",
       "message": "Updated — Eval suite expand + MCP catalogue + OS matrix + 15.6"
-    },
-    {
-      "at": "2026-11-27T12:04:59.613Z",
-      "taskId": "7.5",
-      "path": "task-7.5.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "OPEN-QUESTIONS + SC verify + final close",
-      "message": "Title updated — OPEN-QUESTIONS + SC verify + final close"
-    },
-    {
-      "at": "2026-11-27T12:02:22.764Z",
-      "taskId": "2.0",
-      "path": "task-2.0.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Phase 1: Framework inspection; explicit vs implicit relationships",
-      "message": "Updated — Phase 1: Framework inspection; explicit vs implicit relationships"
-    },
-    {
-      "at": "2026-11-27T12:00:13.636Z",
-      "taskId": "2.1",
-      "path": "task-2.1.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Inventory framework tree + MANIFEST + relationship samples",
-      "message": "Updated — Inventory framework tree + MANIFEST + relationship samples"
-    },
-    {
-      "at": "2026-11-27T12:00:02.459Z",
-      "taskId": "1.0",
-      "path": "task-1.0.md",
-      "type": "moved",
-      "kind": "moved",
-      "title": "Phase 0: Speckit + AWP init under assistant/; constitution and boundaries",
-      "message": "Moved to Completed · Status → Completed — Phase 0: Speckit + AWP init under assistant/; constitution and boundaries"
-    },
-    {
-      "at": "2026-11-27T11:53:15.254Z",
-      "taskId": "7.0",
-      "path": "task-7.0.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Phase 6: Packaging, security, diagnostics, QA hardening",
-      "message": "Updated — Phase 6: Packaging, security, diagnostics, QA hardening"
-    },
-    {
-      "at": "2026-11-27T11:48:10.650Z",
-      "taskId": "",
-      "path": "",
-      "type": "contract",
-      "kind": "contract",
-      "message": "Foundation agreement updated (base.md)"
-    },
-    {
-      "at": "2026-11-27T11:48:01.957Z",
-      "taskId": "7.0",
-      "path": "task-7.0.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Phase 6: Packaging, security, diagnostics, QA hardening",
-      "message": "Updated — Phase 6: Packaging, security, diagnostics, QA hardening"
-    },
-    {
-      "at": "2026-11-27T11:47:59.659Z",
-      "taskId": "6.0",
-      "path": "task-6.0.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Phase 5: Application capabilities and deliverables",
-      "message": "Updated — Phase 5: Application capabilities and deliverables"
-    },
-    {
-      "at": "2026-11-27T11:47:55.674Z",
-      "taskId": "5.0",
-      "path": "task-5.0.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Phase 4: Knowledge catalogue and skills discovery",
-      "message": "Updated — Phase 4: Knowledge catalogue and skills discovery"
     }
   ],
   "boardHealth": {
     "inProgressIds": [
-      "5.2"
+      "5.4"
     ],
     "pendingPlannedIds": [
       "5.0",
-      "5.3",
-      "5.4",
       "6.0",
       "6.1",
       "6.2",
@@ -5381,19 +5449,21 @@
       "4.2",
       "4.3",
       "4.4",
-      "5.1"
+      "5.1",
+      "5.2",
+      "5.3"
     ],
     "warnings": []
   },
   "_warnings": [],
   "timeDashboard": {
-    "agentMs": 11018679,
-    "humanMs": 225764,
-    "combinedMs": 11244443,
-    "updatedAt": "2026-11-27T16:16:31.838Z",
-    "taskCount": 20,
+    "agentMs": 12902575,
+    "humanMs": 353882,
+    "combinedMs": 13256457,
+    "updatedAt": "2026-11-27T16:50:03.852Z",
+    "taskCount": 22,
     "activeTaskIds": [
-      "5.2"
+      "5.4"
     ]
   },
   "appRun": {
@@ -5406,9 +5476,9 @@
     "oneLiner": "npm install && npm run dev"
   },
   "boardProgress": {
-    "completed": 28,
+    "completed": 30,
     "total": 43,
-    "remaining": 15,
-    "percent": 65
+    "remaining": 13,
+    "percent": 70
   }
 }
