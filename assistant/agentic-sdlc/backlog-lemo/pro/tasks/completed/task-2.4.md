@@ -1,6 +1,6 @@
 # Task ID: 2.4
 # Title: Document implicit relationships (≥3 examples)
-# Status: [~] In Progress
+# Status: [x] Completed
 # Priority: high
 # Owner: Dev Team
 # Estimated Effort: 2h
@@ -47,6 +47,9 @@ Parallel with 2.3 after 2.2
 ## Sub-tasks
 
 ## Activity
+- 2026-11-27 — awp next: T009 closed
+- 2026-11-27 14:32 — 2026-11-27 — awp next: T009 implicit §4 closed; start T010–T011 mixed + hybrid ID
+- 2026-11-27 14:32 — Status reset — task 2.5 started
 - 2026-11-27 — awp next: verified §4 Implicit (I1–I3 strict-useful) in framework-inspection.md (T009)
 - 2026-11-27 14:31 — 2026-11-27 — awp next: T008 explicit §3 done; start T009 implicit §4
 - 2026-11-27 — Task created / prior refine
