@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
+from lemo.adapters.mcp_stdio.catalogue import registry_names
 from lemo.adapters.sqlite.app_db import AppDatabase
 from lemo.application.explain import ExplainService
 from lemo.application.health import HealthService
@@ -41,6 +42,7 @@ def create_app(
         app_db=app_db,
         index_dir=index_dir,
         framework_path=framework_path,
+        catalogue_names=registry_names(),
     )
     return LemoApp(
         ingest=ingest,

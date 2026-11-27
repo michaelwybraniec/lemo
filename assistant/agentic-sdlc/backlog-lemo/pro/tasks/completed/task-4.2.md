@@ -1,6 +1,6 @@
 # Task ID: 4.2
 # Title: MCP stdio tools health/search/explain
-# Status: [~] In Progress
+# Status: [x] Completed
 # Priority: high
 # Owner: Dev Team
 # Estimated Effort: 5h
@@ -49,6 +49,8 @@ Subtask · US2 · SC-001 Inspector required at 4.4
 ## Sub-tasks
 
 ## Activity
+- 2026-11-27 15:48 — 2026-11-27 — awp next: 4.2 MCP tools shipped; start catalogue registry CI+health T020–T025
+- 2026-11-27 15:48 — Status reset — task 4.3 started
 - 2026-11-27 — Implemented health/search/explain MCP stdio; T013–T017; Inspector stub
 - 2026-11-27 15:44 — 2026-11-27 — awp next: 4.1 done; start MCP stdio tools T013–T017
 - 2026-11-27 — Aligned to Speckit tasks refresh (T013–T017)

@@ -18,7 +18,7 @@
 | T001–T003 | define | done / verify |
 | T004–T008, T010–T012 | **4.1** | done |
 | T013–T017 | **4.2** | done |
-| T020–T025 | **4.3** | pending |
+| T020–T025 | **4.3** | done |
 | T030–T035 | **4.4** | pending |
 | Parent rollup | **4.0** | when children done |
 
@@ -90,12 +90,12 @@ Detailed split:
 **Independent Test**: Drift fixture fails test and health `catalogue_match`; catalogue lists only v0 tools  
 **AWP**: **4.3**
 
-- [ ] T020 [US3] Implement live tool registry + catalogue generator in `assistant/src/lemo/adapters/mcp_stdio/catalogue.py`
-- [ ] T021 [US3] Serve resource `lemo://docs/capability-catalogue` from registry in mcp_stdio
-- [ ] T022 [P] [US3] Add pytest asserting catalogue names == registry in `assistant/tests/mcp/test_catalogue_match.py`
-- [ ] T023 [US3] Add health check `catalogue_match` (degraded/error on mismatch) in health use case
-- [ ] T024 [P] [US3] Add prompt `situation_to_scope` (no invent-framework instructions) in `assistant/src/lemo/adapters/mcp_stdio/prompts.py`
-- [ ] T025 [P] [US3] Align human docs under `assistant/docs/` with catalogue (cloud disclosure)
+- [x] T020 [US3] Implement live tool registry + catalogue generator in `assistant/src/lemo/adapters/mcp_stdio/catalogue.py`
+- [x] T021 [US3] Serve resource `lemo://docs/capability-catalogue` from registry in mcp_stdio
+- [x] T022 [P] [US3] Add pytest asserting catalogue names == registry in `assistant/tests/mcp/test_catalogue_match.py`
+- [x] T023 [US3] Add health check `catalogue_match` (degraded/error on mismatch) in health use case
+- [x] T024 [P] [US3] Add prompt `situation_to_scope` (no invent-framework instructions) in `assistant/src/lemo/adapters/mcp_stdio/prompts.py`
+- [x] T025 [P] [US3] Align human docs under `assistant/docs/` with catalogue (cloud disclosure)
 
 **Checkpoint**: SC-004 enforceable in CI and runtime health
 

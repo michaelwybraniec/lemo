@@ -1,9 +1,11 @@
-"""MCP stdio server — health, search_framework, explain_topic."""
+"""MCP stdio server — health, search_framework, explain_topic + catalogue resource."""
 
 from __future__ import annotations
 
 from typing import Any
 
+from lemo.adapters.mcp_stdio.catalogue import TOOL_REGISTRY, catalogue_markdown
+from lemo.adapters.mcp_stdio.prompts import SITUATION_TO_SCOPE, situation_to_scope_prompt
 from lemo.adapters.mcp_stdio.tools import McpToolHandlers
 from lemo.main import LemoApp, create_app
 
@@ -35,13 +37,19 @@ def create_server(handlers: McpToolHandlers | None = None) -> MCPServer:
         version="0.2.0",
     )
 
-    @server.tool(name="health", description="Return HealthReport (always callable).")
+    # Register from live TOOL_REGISTRY so catalogue cannot drift from server tools.
+    _by_name = {t.name: t for t in TOOL_REGISTRY}
+
+    @server.tool(
+        name="health",
+        description=_by_name["health"].description,
+    )
     def health() -> dict[str, Any]:
         return handlers.health_tool()
 
     @server.tool(
         name="search_framework",
-        description="Hybrid search over framework index via RetrievalPort.",
+        description=_by_name["search_framework"].description,
     )
     def search_framework(
         query: str,
@@ -52,10 +60,27 @@ def create_server(handlers: McpToolHandlers | None = None) -> MCPServer:
 
     @server.tool(
         name="explain_topic",
-        description="Grounded explain; may abstain/partial/covered per Phase 2 policy.",
+        description=_by_name["explain_topic"].description,
     )
     def explain_topic(query: str, top_k: int = 8) -> dict[str, Any]:
         return handlers.explain_topic(query, top_k=top_k)
+
+    @server.resource("lemo://health")
+    def resource_health() -> str:
+        import json
+
+        return json.dumps(handlers.health_tool(), indent=2)
+
+    @server.resource("lemo://docs/capability-catalogue")
+    def resource_catalogue() -> str:
+        return catalogue_markdown()
+
+    @server.prompt(name="situation_to_scope")
+    def situation_to_scope(situation: str) -> str:
+        return situation_to_scope_prompt(situation)
+
+    # Keep prompt template accessible for non-MCP callers / tests
+    _ = SITUATION_TO_SCOPE
 
     return server
 

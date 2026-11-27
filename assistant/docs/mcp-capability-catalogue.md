@@ -1,9 +1,11 @@
 # MCP capability catalogue (v0)
 
-**Source of truth for implemented tools**: live MCP tool registry in
-`lemo.adapters.mcp_stdio` (see also `IMPLEMENTED_TOOLS` in
-`lemo.application.health`). Catalogue drift must fail CI and health
-`catalogue_match` (Phase 3 card 4.3).
+**Live source of truth**: `lemo.adapters.mcp_stdio.catalogue.TOOL_REGISTRY`  
+(must equal `IMPLEMENTED_TOOLS` in `lemo.application.health`).  
+Resource URI: `lemo://docs/capability-catalogue` (markdown from `catalogue_markdown()`).
+
+Drift between catalogue/docs and the live registry **fails CI**
+(`tests/mcp/test_catalogue_match.py`) and health check `catalogue_match`.
 
 ## Cloud disclosure
 
@@ -20,40 +22,40 @@ inference. Local LLM is not required for v1 (OQ 15.6).
 | `search_framework` | Hybrid RRF search; empty index → degraded / `index_empty` |
 | `explain_topic` | Grounded explain; `covered` / `partial` / `abstain` |
 
-## Resources (planned / partial)
+## Resources
 
 | URI | Status |
 |-----|--------|
-| `lemo://health` | Via `health` tool (resource wire-up in 4.3) |
-| `lemo://docs/capability-catalogue` | Generated from live registry in 4.3 |
+| `lemo://health` | HealthReport JSON |
+| `lemo://docs/capability-catalogue` | Markdown from live registry |
 
 ## Prompts
 
 | Name | Status |
 |------|--------|
-| `situation_to_scope` | 4.3 |
+| `situation_to_scope` | Implemented — must not invent framework content |
 
 ## MCP Inspector smoke (SC-001)
 
 **Required** for Speckit SC-001. Claude Desktop optional.
 
-### Procedure (stub — fill results in 4.4)
+### Procedure
 
 1. From `assistant/`: ensure index exists (`lemo-rag ingest` if needed) and
    deps installed (`.venv` with `mcp`).
 2. Launch Inspector against stdio:
 
    ```bash
-   # Example — adjust to your Inspector install
    npx @modelcontextprotocol/inspector \
      .venv/bin/python -m lemo.adapters.mcp_stdio.server
    ```
 
-   Or use console script: `lemo-mcp` (same module).
+   Or console script: `lemo-mcp`.
 
-3. Call `health` → expect JSON with `cloud_disclosure` and `status` ok|degraded.
-4. Call `search_framework` with a known practice query → hits or degraded empty.
-5. Call `explain_topic` with an OOD query → `status: abstain`.
+3. Call `health` → JSON with `cloud_disclosure` and `catalogue_ok`.
+4. Read resource `lemo://docs/capability-catalogue` → only the three tools above.
+5. Call `search_framework` with a known practice query → hits or degraded empty.
+6. Call `explain_topic` with an OOD query → `status: abstain`.
 
 ### Results (fill in task 4.4 / T030)
 
@@ -65,4 +67,5 @@ inference. Local LLM is not required for v1 (OQ 15.6).
 | `health` | _TBD_ |
 | `search_framework` | _TBD_ |
 | `explain_topic` abstain | _TBD_ |
+| Catalogue resource | _TBD_ |
 | Claude Desktop (optional) | _not tested_ |

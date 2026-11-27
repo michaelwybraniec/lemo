@@ -2,7 +2,7 @@
   "meta": {
     "name": "lemo",
     "type": "pro",
-    "generatedAt": "2026-11-27T15:44:35.008Z",
+    "generatedAt": "2026-11-27T15:48:17.232Z",
     "sourcePath": "backlog-lemo/pro"
   },
   "config": {
@@ -92,50 +92,6 @@
         "activityPeek": "2026-11-27 — Task created / prior refine",
         "lastUpdated": "2026-11-27T15:39:45.651Z",
         "sourcePath": "backlog-lemo/pro/tasks/planned/task-4.0.md",
-        "timeSpent": {
-          "agentMs": 0,
-          "humanMs": 0,
-          "combinedMs": 0,
-          "isActive": false
-        }
-      },
-      {
-        "id": "4.3",
-        "title": "Capability catalogue registry + CI/health match",
-        "status": "pending",
-        "column": "planned",
-        "priority": "high",
-        "owner": "Dev Team",
-        "description": "Speckit T020–T025. Catalogue from live tool registry; resource URI; pytest match; health `catalogue_match`; prompt; docs alignment.",
-        "descriptionPeek": "Speckit T020–T025. Catalogue from live tool registry; resource URI; pytest matc…",
-        "dependencies": [
-          "4.2"
-        ],
-        "dependencyCount": 1,
-        "acceptanceCriteria": [
-          "Catalogue generated from registry",
-          "Resource `lemo://docs/capability-catalogue` served",
-          "CI test fails on drift",
-          "Health `catalogue_match` degraded/error on drift",
-          "Docs + cloud disclosure aligned"
-        ],
-        "notes": "Subtask · US3 · clarify: CI + health",
-        "risk": "Scope creep into other phases; inventing framework content — refuse both.",
-        "activity": [
-          {
-            "at": "",
-            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T020–T025)",
-            "kind": "updated"
-          },
-          {
-            "at": "",
-            "message": "2026-11-27 — Task created / prior refine",
-            "kind": "updated"
-          }
-        ],
-        "activityPeek": "2026-11-27 — Task created / prior refine",
-        "lastUpdated": "2026-11-27T15:39:59.487Z",
-        "sourcePath": "backlog-lemo/pro/tasks/planned/task-4.3.md",
         "timeSpent": {
           "agentMs": 0,
           "humanMs": 0,
@@ -875,36 +831,36 @@
     ],
     "inProgress": [
       {
-        "id": "4.2",
-        "title": "MCP stdio tools health/search/explain",
+        "id": "4.3",
+        "title": "Capability catalogue registry + CI/health match",
         "status": "in_progress",
         "column": "inProgress",
         "priority": "high",
         "owner": "Dev Team",
-        "description": "Speckit T013–T017. HealthReport use case; MCP tools delegate to use cases only; stdio server; Inspector smoke procedure stub in docs.",
-        "descriptionPeek": "Speckit T013–T017. HealthReport use case; MCP tools delegate to use cases only;…",
+        "description": "Speckit T020–T025. Catalogue from live tool registry; resource URI; pytest match; health `catalogue_match`; prompt; docs alignment.",
+        "descriptionPeek": "Speckit T020–T025. Catalogue from live tool registry; resource URI; pytest matc…",
         "dependencies": [
-          "4.1"
+          "4.2"
         ],
         "dependencyCount": 1,
         "acceptanceCriteria": [
-          "`health` / `search_framework` / `explain_topic` implemented",
-          "Handlers call use cases only (no direct DB)",
-          "Cloud disclosure on health",
-          "Stdio server entrypoint exists",
-          "Inspector smoke doc stub present"
+          "Catalogue generated from registry",
+          "Resource `lemo://docs/capability-catalogue` served",
+          "CI test fails on drift",
+          "Health `catalogue_match` degraded/error on drift",
+          "Docs + cloud disclosure aligned"
         ],
-        "notes": "Subtask · US2 · SC-001 Inspector required at 4.4",
+        "notes": "Subtask · US3 · clarify: CI + health",
         "risk": "Scope creep into other phases; inventing framework content — refuse both.",
         "activity": [
           {
             "at": "",
-            "message": "2026-11-27 15:44 — 2026-11-27 — awp next: 4.1 done; start MCP stdio tools T013–T017",
+            "message": "2026-11-27 15:48 — 2026-11-27 — awp next: 4.2 MCP tools shipped; start catalogue registry CI+health T020–T025",
             "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T013–T017)",
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T020–T025)",
             "kind": "updated"
           },
           {
@@ -914,12 +870,12 @@
           }
         ],
         "activityPeek": "2026-11-27 — Task created / prior refine",
-        "lastUpdated": "2026-11-27T15:44:34.755Z",
-        "sourcePath": "backlog-lemo/pro/tasks/planned/task-4.2.md",
+        "lastUpdated": "2026-11-27T15:48:16.979Z",
+        "sourcePath": "backlog-lemo/pro/tasks/planned/task-4.3.md",
         "timeSpent": {
-          "agentMs": 212,
+          "agentMs": 224,
           "humanMs": 0,
-          "combinedMs": 212,
+          "combinedMs": 224,
           "isActive": true
         }
       }
@@ -2124,13 +2080,6 @@
         "risk": "Scope creep into other phases; inventing framework content — refuse both. Dual-tree risk — finish move in this card.",
         "activity": [
           {
-            "at": "2026-11-27T15:44:35.468Z",
-            "message": "Moved to Completed · Status → Completed — Hex lemo/ scaffold + relocate Phase 2 RAG + app DB",
-            "kind": "updated",
-            "taskId": "4.1",
-            "title": "Hex lemo/ scaffold + relocate Phase 2 RAG + app DB"
-          },
-          {
             "at": "",
             "message": "2026-11-27 15:44 — Status reset — task 4.2 started",
             "kind": "updated"
@@ -2156,13 +2105,79 @@
             "kind": "updated"
           }
         ],
-        "activityPeek": "Moved to Completed · Status → Completed — Hex lemo/ scaffold + relocate Phase 2 RAG + app DB",
+        "activityPeek": "2026-11-27 — Task created / prior refine",
         "lastUpdated": "2026-11-27T15:44:34.758Z",
         "sourcePath": "backlog-lemo/pro/tasks/completed/task-4.1.md",
         "timeSpent": {
           "agentMs": 59152,
           "humanMs": 0,
           "combinedMs": 59152,
+          "isActive": false
+        }
+      },
+      {
+        "id": "4.2",
+        "title": "MCP stdio tools health/search/explain",
+        "status": "completed",
+        "column": "completed",
+        "priority": "high",
+        "owner": "Dev Team",
+        "description": "Speckit T013–T017. HealthReport use case; MCP tools delegate to use cases only; stdio server; Inspector smoke procedure stub in docs.",
+        "descriptionPeek": "Speckit T013–T017. HealthReport use case; MCP tools delegate to use cases only;…",
+        "dependencies": [
+          "4.1"
+        ],
+        "dependencyCount": 1,
+        "acceptanceCriteria": [
+          "`health` / `search_framework` / `explain_topic` implemented",
+          "Handlers call use cases only (no direct DB)",
+          "Cloud disclosure on health",
+          "Stdio server entrypoint exists",
+          "Inspector smoke doc stub present"
+        ],
+        "notes": "Subtask · US2 · SC-001 Inspector required at 4.4",
+        "risk": "Scope creep into other phases; inventing framework content — refuse both.",
+        "activity": [
+          {
+            "at": "2026-11-27T15:48:17.704Z",
+            "message": "Moved to Completed · Status → Completed — MCP stdio tools health/search/explain",
+            "kind": "updated",
+            "taskId": "4.2",
+            "title": "MCP stdio tools health/search/explain"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 15:48 — Status reset — task 4.3 started",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 — Implemented health/search/explain MCP stdio; T013–T017; Inspector stub",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 15:44 — 2026-11-27 — awp next: 4.1 done; start MCP stdio tools T013–T017",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T013–T017)",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 — Task created / prior refine",
+            "kind": "updated"
+          }
+        ],
+        "activityPeek": "Moved to Completed · Status → Completed — MCP stdio tools health/search/explain",
+        "lastUpdated": "2026-11-27T15:48:16.980Z",
+        "sourcePath": "backlog-lemo/pro/tasks/completed/task-4.2.md",
+        "timeSpent": {
+          "agentMs": 222251,
+          "humanMs": 0,
+          "combinedMs": 222251,
           "isActive": false
         }
       }
@@ -2205,50 +2220,6 @@
       "activityPeek": "2026-11-27 — Task created / prior refine",
       "lastUpdated": "2026-11-27T15:39:45.651Z",
       "sourcePath": "backlog-lemo/pro/tasks/planned/task-4.0.md",
-      "timeSpent": {
-        "agentMs": 0,
-        "humanMs": 0,
-        "combinedMs": 0,
-        "isActive": false
-      }
-    },
-    "4.3": {
-      "id": "4.3",
-      "title": "Capability catalogue registry + CI/health match",
-      "status": "pending",
-      "column": "planned",
-      "priority": "high",
-      "owner": "Dev Team",
-      "description": "Speckit T020–T025. Catalogue from live tool registry; resource URI; pytest match; health `catalogue_match`; prompt; docs alignment.",
-      "descriptionPeek": "Speckit T020–T025. Catalogue from live tool registry; resource URI; pytest matc…",
-      "dependencies": [
-        "4.2"
-      ],
-      "dependencyCount": 1,
-      "acceptanceCriteria": [
-        "Catalogue generated from registry",
-        "Resource `lemo://docs/capability-catalogue` served",
-        "CI test fails on drift",
-        "Health `catalogue_match` degraded/error on drift",
-        "Docs + cloud disclosure aligned"
-      ],
-      "notes": "Subtask · US3 · clarify: CI + health",
-      "risk": "Scope creep into other phases; inventing framework content — refuse both.",
-      "activity": [
-        {
-          "at": "",
-          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T020–T025)",
-          "kind": "updated"
-        },
-        {
-          "at": "",
-          "message": "2026-11-27 — Task created / prior refine",
-          "kind": "updated"
-        }
-      ],
-      "activityPeek": "2026-11-27 — Task created / prior refine",
-      "lastUpdated": "2026-11-27T15:39:59.487Z",
-      "sourcePath": "backlog-lemo/pro/tasks/planned/task-4.3.md",
       "timeSpent": {
         "agentMs": 0,
         "humanMs": 0,
@@ -2985,37 +2956,37 @@
         "isActive": false
       }
     },
-    "4.2": {
-      "id": "4.2",
-      "title": "MCP stdio tools health/search/explain",
+    "4.3": {
+      "id": "4.3",
+      "title": "Capability catalogue registry + CI/health match",
       "status": "in_progress",
       "column": "inProgress",
       "priority": "high",
       "owner": "Dev Team",
-      "description": "Speckit T013–T017. HealthReport use case; MCP tools delegate to use cases only; stdio server; Inspector smoke procedure stub in docs.",
-      "descriptionPeek": "Speckit T013–T017. HealthReport use case; MCP tools delegate to use cases only;…",
+      "description": "Speckit T020–T025. Catalogue from live tool registry; resource URI; pytest match; health `catalogue_match`; prompt; docs alignment.",
+      "descriptionPeek": "Speckit T020–T025. Catalogue from live tool registry; resource URI; pytest matc…",
       "dependencies": [
-        "4.1"
+        "4.2"
       ],
       "dependencyCount": 1,
       "acceptanceCriteria": [
-        "`health` / `search_framework` / `explain_topic` implemented",
-        "Handlers call use cases only (no direct DB)",
-        "Cloud disclosure on health",
-        "Stdio server entrypoint exists",
-        "Inspector smoke doc stub present"
+        "Catalogue generated from registry",
+        "Resource `lemo://docs/capability-catalogue` served",
+        "CI test fails on drift",
+        "Health `catalogue_match` degraded/error on drift",
+        "Docs + cloud disclosure aligned"
       ],
-      "notes": "Subtask · US2 · SC-001 Inspector required at 4.4",
+      "notes": "Subtask · US3 · clarify: CI + health",
       "risk": "Scope creep into other phases; inventing framework content — refuse both.",
       "activity": [
         {
           "at": "",
-          "message": "2026-11-27 15:44 — 2026-11-27 — awp next: 4.1 done; start MCP stdio tools T013–T017",
+          "message": "2026-11-27 15:48 — 2026-11-27 — awp next: 4.2 MCP tools shipped; start catalogue registry CI+health T020–T025",
           "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T013–T017)",
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T020–T025)",
           "kind": "updated"
         },
         {
@@ -3025,12 +2996,12 @@
         }
       ],
       "activityPeek": "2026-11-27 — Task created / prior refine",
-      "lastUpdated": "2026-11-27T15:44:34.755Z",
-      "sourcePath": "backlog-lemo/pro/tasks/planned/task-4.2.md",
+      "lastUpdated": "2026-11-27T15:48:16.979Z",
+      "sourcePath": "backlog-lemo/pro/tasks/planned/task-4.3.md",
       "timeSpent": {
-        "agentMs": 212,
+        "agentMs": 224,
         "humanMs": 0,
-        "combinedMs": 212,
+        "combinedMs": 224,
         "isActive": true
       }
     },
@@ -4233,13 +4204,6 @@
       "risk": "Scope creep into other phases; inventing framework content — refuse both. Dual-tree risk — finish move in this card.",
       "activity": [
         {
-          "at": "2026-11-27T15:44:35.468Z",
-          "message": "Moved to Completed · Status → Completed — Hex lemo/ scaffold + relocate Phase 2 RAG + app DB",
-          "kind": "updated",
-          "taskId": "4.1",
-          "title": "Hex lemo/ scaffold + relocate Phase 2 RAG + app DB"
-        },
-        {
           "at": "",
           "message": "2026-11-27 15:44 — Status reset — task 4.2 started",
           "kind": "updated"
@@ -4265,7 +4229,7 @@
           "kind": "updated"
         }
       ],
-      "activityPeek": "Moved to Completed · Status → Completed — Hex lemo/ scaffold + relocate Phase 2 RAG + app DB",
+      "activityPeek": "2026-11-27 — Task created / prior refine",
       "lastUpdated": "2026-11-27T15:44:34.758Z",
       "sourcePath": "backlog-lemo/pro/tasks/completed/task-4.1.md",
       "timeSpent": {
@@ -4274,9 +4238,93 @@
         "combinedMs": 59152,
         "isActive": false
       }
+    },
+    "4.2": {
+      "id": "4.2",
+      "title": "MCP stdio tools health/search/explain",
+      "status": "completed",
+      "column": "completed",
+      "priority": "high",
+      "owner": "Dev Team",
+      "description": "Speckit T013–T017. HealthReport use case; MCP tools delegate to use cases only; stdio server; Inspector smoke procedure stub in docs.",
+      "descriptionPeek": "Speckit T013–T017. HealthReport use case; MCP tools delegate to use cases only;…",
+      "dependencies": [
+        "4.1"
+      ],
+      "dependencyCount": 1,
+      "acceptanceCriteria": [
+        "`health` / `search_framework` / `explain_topic` implemented",
+        "Handlers call use cases only (no direct DB)",
+        "Cloud disclosure on health",
+        "Stdio server entrypoint exists",
+        "Inspector smoke doc stub present"
+      ],
+      "notes": "Subtask · US2 · SC-001 Inspector required at 4.4",
+      "risk": "Scope creep into other phases; inventing framework content — refuse both.",
+      "activity": [
+        {
+          "at": "2026-11-27T15:48:17.704Z",
+          "message": "Moved to Completed · Status → Completed — MCP stdio tools health/search/explain",
+          "kind": "updated",
+          "taskId": "4.2",
+          "title": "MCP stdio tools health/search/explain"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 15:48 — Status reset — task 4.3 started",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 — Implemented health/search/explain MCP stdio; T013–T017; Inspector stub",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 15:44 — 2026-11-27 — awp next: 4.1 done; start MCP stdio tools T013–T017",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T013–T017)",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 — Task created / prior refine",
+          "kind": "updated"
+        }
+      ],
+      "activityPeek": "Moved to Completed · Status → Completed — MCP stdio tools health/search/explain",
+      "lastUpdated": "2026-11-27T15:48:16.980Z",
+      "sourcePath": "backlog-lemo/pro/tasks/completed/task-4.2.md",
+      "timeSpent": {
+        "agentMs": 222251,
+        "humanMs": 0,
+        "combinedMs": 222251,
+        "isActive": false
+      }
     }
   },
   "recentEvents": [
+    {
+      "at": "2026-11-27T15:48:17.704Z",
+      "taskId": "4.2",
+      "path": "task-4.2.md",
+      "type": "moved",
+      "kind": "moved",
+      "title": "MCP stdio tools health/search/explain",
+      "message": "Moved to Completed · Status → Completed — MCP stdio tools health/search/explain"
+    },
+    {
+      "at": "2026-11-27T15:48:11.190Z",
+      "taskId": "4.2",
+      "path": "task-4.2.md",
+      "type": "updated",
+      "kind": "updated",
+      "title": "MCP stdio tools health/search/explain",
+      "message": "Updated — MCP stdio tools health/search/explain"
+    },
     {
       "at": "2026-11-27T15:44:35.467Z",
       "taskId": "4.1",
@@ -5024,11 +5072,10 @@
   ],
   "boardHealth": {
     "inProgressIds": [
-      "4.2"
+      "4.3"
     ],
     "pendingPlannedIds": [
       "4.0",
-      "4.3",
       "4.4",
       "5.0",
       "5.1",
@@ -5070,19 +5117,20 @@
       "3.2",
       "3.3",
       "3.4",
-      "4.1"
+      "4.1",
+      "4.2"
     ],
     "warnings": []
   },
   "_warnings": [],
   "timeDashboard": {
-    "agentMs": 10531983,
+    "agentMs": 10754246,
     "humanMs": 61913,
-    "combinedMs": 10593896,
-    "updatedAt": "2026-11-27T15:44:35.470Z",
-    "taskCount": 14,
+    "combinedMs": 10816159,
+    "updatedAt": "2026-11-27T15:48:17.722Z",
+    "taskCount": 15,
     "activeTaskIds": [
-      "4.2"
+      "4.3"
     ]
   },
   "appRun": {
@@ -5095,9 +5143,9 @@
     "oneLiner": "npm install && npm run dev"
   },
   "boardProgress": {
-    "completed": 23,
+    "completed": 24,
     "total": 43,
-    "remaining": 20,
-    "percent": 53
+    "remaining": 19,
+    "percent": 56
   }
 }

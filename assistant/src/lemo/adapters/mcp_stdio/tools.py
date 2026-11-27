@@ -4,8 +4,9 @@ from __future__ import annotations
 
 from typing import Any
 
+from lemo.adapters.mcp_stdio.catalogue import registry_names
 from lemo.application.explain import ExplainService
-from lemo.application.health import HealthService, IMPLEMENTED_TOOLS
+from lemo.application.health import HealthService
 from lemo.application.retrieval.search import RetrievalService
 
 
@@ -24,7 +25,7 @@ class McpToolHandlers:
         self.explain = explain
 
     def tool_names(self) -> tuple[str, ...]:
-        return IMPLEMENTED_TOOLS
+        return tuple(sorted(registry_names()))
 
     def health_tool(self) -> dict[str, Any]:
         return self.health.report().to_dict()
