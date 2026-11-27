@@ -2,7 +2,7 @@
   "meta": {
     "name": "lemo",
     "type": "pro",
-    "generatedAt": "2026-11-27T17:37:35.910Z",
+    "generatedAt": "2026-11-27T17:37:49.640Z",
     "sourcePath": "backlog-lemo/pro"
   },
   "config": {
@@ -56,57 +56,7 @@
   "columns": {
     "unplanned": [],
     "planned": [],
-    "inProgress": [
-      {
-        "id": "7.0",
-        "title": "Phase 6: Packaging, security, diagnostics, QA hardening",
-        "status": "in_progress",
-        "column": "inProgress",
-        "priority": "high",
-        "owner": "Dev Team",
-        "description": "Parent for Speckit `007-packaging-ops-qa`. Complete when 7.1–7.5 done.\nClarify: release tags only; content-hash local-mod; Desktop MCP document-only; confidential MCP redacted; pytest eval ship gate.",
-        "descriptionPeek": "Parent for Speckit `007-packaging-ops-qa`. Complete when 7.1–7.5 done. Clarify:…",
-        "dependencies": [
-          "6.0"
-        ],
-        "dependencyCount": 1,
-        "acceptanceCriteria": [
-          "Subtasks 7.1–7.5 complete",
-          "Docker + non-Docker documented/runnable; Desktop document-only",
-          "eval suite (pytest gate) + diagnostics + tag-pinned updates demonstrable",
-          "confidential redacted on MCP; no silent overwrite of local mods",
-          "no framework/presentation diffs"
-        ],
-        "notes": "Parent · Phase 6",
-        "risk": "Scope creep into other phases; inventing framework content — refuse both.",
-        "activity": [
-          {
-            "at": "",
-            "message": "2026-11-27 17:37 — 2026-11-27 — 7.5 committed d4ddd53 (OQ SC ADR-0006); start parent Phase 6 close",
-            "kind": "updated"
-          },
-          {
-            "at": "",
-            "message": "2026-11-27 — Aligned to Speckit tasks refresh (post-clarify plan/tasks)",
-            "kind": "updated"
-          },
-          {
-            "at": "",
-            "message": "2026-11-27 — Task created / prior refine",
-            "kind": "updated"
-          }
-        ],
-        "activityPeek": "2026-11-27 — Task created / prior refine",
-        "lastUpdated": "2026-11-27T17:37:35.696Z",
-        "sourcePath": "backlog-lemo/pro/tasks/planned/task-7.0.md",
-        "timeSpent": {
-          "agentMs": 33832,
-          "humanMs": 0,
-          "combinedMs": 33832,
-          "isActive": true
-        }
-      }
-    ],
+    "inProgress": [],
     "completed": [
       {
         "id": "1.0",
@@ -2151,6 +2101,72 @@
         }
       },
       {
+        "id": "7.0",
+        "title": "Phase 6: Packaging, security, diagnostics, QA hardening",
+        "status": "completed",
+        "column": "completed",
+        "priority": "high",
+        "owner": "Dev Team",
+        "description": "Parent for Speckit `007-packaging-ops-qa`. Complete when 7.1–7.5 done.\nClarify: release tags only; content-hash local-mod; Desktop MCP document-only; confidential MCP redacted; pytest eval ship gate.",
+        "descriptionPeek": "Parent for Speckit `007-packaging-ops-qa`. Complete when 7.1–7.5 done. Clarify:…",
+        "dependencies": [
+          "6.0"
+        ],
+        "dependencyCount": 1,
+        "acceptanceCriteria": [
+          "Subtasks 7.1–7.5 complete",
+          "Docker + non-Docker documented/runnable; Desktop document-only",
+          "eval suite (pytest gate) + diagnostics + tag-pinned updates demonstrable",
+          "confidential redacted on MCP; no silent overwrite of local mods",
+          "no framework/presentation diffs"
+        ],
+        "notes": "Parent · Phase 6",
+        "risk": "Scope creep into other phases; inventing framework content — refuse both.",
+        "activity": [
+          {
+            "at": "2026-11-27T17:37:49.776Z",
+            "message": "Updated — Phase 6: Packaging, security, diagnostics, QA hardening",
+            "kind": "updated",
+            "taskId": "7.0",
+            "title": "Phase 6: Packaging, security, diagnostics, QA hardening"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 17:37 — 2026-11-27 — Phase 6 closed; commit 3502d21; 007 shipped",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 17:37 — Phase 6 parent close; children 7.1–7.5 shipped (873b0db…d4ddd53)",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 17:37 — 2026-11-27 — 7.5 committed d4ddd53 (OQ SC ADR-0006); start parent Phase 6 close",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (post-clarify plan/tasks)",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 — Task created / prior refine",
+            "kind": "updated"
+          }
+        ],
+        "activityPeek": "Updated — Phase 6: Packaging, security, diagnostics, QA hardening",
+        "lastUpdated": "2026-11-27T17:37:49.418Z",
+        "sourcePath": "backlog-lemo/pro/tasks/completed/task-7.0.md",
+        "timeSpent": {
+          "agentMs": 47326,
+          "humanMs": 0,
+          "combinedMs": 47326,
+          "isActive": false
+        }
+      },
+      {
         "id": "7.1",
         "title": "Scaffold + Docker/Compose with RO framework mounts",
         "status": "completed",
@@ -2407,13 +2423,6 @@
         "risk": "Scope creep into other phases; inventing framework content — refuse both.",
         "activity": [
           {
-            "at": "2026-11-27T17:37:36.056Z",
-            "message": "Updated — OPEN-QUESTIONS + SC verify + Phase 6 close",
-            "kind": "updated",
-            "taskId": "7.5",
-            "title": "OPEN-QUESTIONS + SC verify + Phase 6 close"
-          },
-          {
             "at": "",
             "message": "2026-11-27 17:37 — Status reset — task 7.0 started",
             "kind": "updated"
@@ -2439,7 +2448,7 @@
             "kind": "updated"
           }
         ],
-        "activityPeek": "Updated — OPEN-QUESTIONS + SC verify + Phase 6 close",
+        "activityPeek": "2026-11-27 — Task created / prior refine",
         "lastUpdated": "2026-11-27T17:37:35.696Z",
         "sourcePath": "backlog-lemo/pro/tasks/completed/task-7.5.md",
         "timeSpent": {
@@ -2452,55 +2461,6 @@
     ]
   },
   "tasks": {
-    "7.0": {
-      "id": "7.0",
-      "title": "Phase 6: Packaging, security, diagnostics, QA hardening",
-      "status": "in_progress",
-      "column": "inProgress",
-      "priority": "high",
-      "owner": "Dev Team",
-      "description": "Parent for Speckit `007-packaging-ops-qa`. Complete when 7.1–7.5 done.\nClarify: release tags only; content-hash local-mod; Desktop MCP document-only; confidential MCP redacted; pytest eval ship gate.",
-      "descriptionPeek": "Parent for Speckit `007-packaging-ops-qa`. Complete when 7.1–7.5 done. Clarify:…",
-      "dependencies": [
-        "6.0"
-      ],
-      "dependencyCount": 1,
-      "acceptanceCriteria": [
-        "Subtasks 7.1–7.5 complete",
-        "Docker + non-Docker documented/runnable; Desktop document-only",
-        "eval suite (pytest gate) + diagnostics + tag-pinned updates demonstrable",
-        "confidential redacted on MCP; no silent overwrite of local mods",
-        "no framework/presentation diffs"
-      ],
-      "notes": "Parent · Phase 6",
-      "risk": "Scope creep into other phases; inventing framework content — refuse both.",
-      "activity": [
-        {
-          "at": "",
-          "message": "2026-11-27 17:37 — 2026-11-27 — 7.5 committed d4ddd53 (OQ SC ADR-0006); start parent Phase 6 close",
-          "kind": "updated"
-        },
-        {
-          "at": "",
-          "message": "2026-11-27 — Aligned to Speckit tasks refresh (post-clarify plan/tasks)",
-          "kind": "updated"
-        },
-        {
-          "at": "",
-          "message": "2026-11-27 — Task created / prior refine",
-          "kind": "updated"
-        }
-      ],
-      "activityPeek": "2026-11-27 — Task created / prior refine",
-      "lastUpdated": "2026-11-27T17:37:35.696Z",
-      "sourcePath": "backlog-lemo/pro/tasks/planned/task-7.0.md",
-      "timeSpent": {
-        "agentMs": 33832,
-        "humanMs": 0,
-        "combinedMs": 33832,
-        "isActive": true
-      }
-    },
     "1.0": {
       "id": "1.0",
       "title": "Phase 0: Speckit + AWP init under assistant/; constitution and boundaries",
@@ -4543,6 +4503,72 @@
         "isActive": false
       }
     },
+    "7.0": {
+      "id": "7.0",
+      "title": "Phase 6: Packaging, security, diagnostics, QA hardening",
+      "status": "completed",
+      "column": "completed",
+      "priority": "high",
+      "owner": "Dev Team",
+      "description": "Parent for Speckit `007-packaging-ops-qa`. Complete when 7.1–7.5 done.\nClarify: release tags only; content-hash local-mod; Desktop MCP document-only; confidential MCP redacted; pytest eval ship gate.",
+      "descriptionPeek": "Parent for Speckit `007-packaging-ops-qa`. Complete when 7.1–7.5 done. Clarify:…",
+      "dependencies": [
+        "6.0"
+      ],
+      "dependencyCount": 1,
+      "acceptanceCriteria": [
+        "Subtasks 7.1–7.5 complete",
+        "Docker + non-Docker documented/runnable; Desktop document-only",
+        "eval suite (pytest gate) + diagnostics + tag-pinned updates demonstrable",
+        "confidential redacted on MCP; no silent overwrite of local mods",
+        "no framework/presentation diffs"
+      ],
+      "notes": "Parent · Phase 6",
+      "risk": "Scope creep into other phases; inventing framework content — refuse both.",
+      "activity": [
+        {
+          "at": "2026-11-27T17:37:49.776Z",
+          "message": "Updated — Phase 6: Packaging, security, diagnostics, QA hardening",
+          "kind": "updated",
+          "taskId": "7.0",
+          "title": "Phase 6: Packaging, security, diagnostics, QA hardening"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 17:37 — 2026-11-27 — Phase 6 closed; commit 3502d21; 007 shipped",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 17:37 — Phase 6 parent close; children 7.1–7.5 shipped (873b0db…d4ddd53)",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 17:37 — 2026-11-27 — 7.5 committed d4ddd53 (OQ SC ADR-0006); start parent Phase 6 close",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (post-clarify plan/tasks)",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 — Task created / prior refine",
+          "kind": "updated"
+        }
+      ],
+      "activityPeek": "Updated — Phase 6: Packaging, security, diagnostics, QA hardening",
+      "lastUpdated": "2026-11-27T17:37:49.418Z",
+      "sourcePath": "backlog-lemo/pro/tasks/completed/task-7.0.md",
+      "timeSpent": {
+        "agentMs": 47326,
+        "humanMs": 0,
+        "combinedMs": 47326,
+        "isActive": false
+      }
+    },
     "7.1": {
       "id": "7.1",
       "title": "Scaffold + Docker/Compose with RO framework mounts",
@@ -4800,13 +4826,6 @@
       "risk": "Scope creep into other phases; inventing framework content — refuse both.",
       "activity": [
         {
-          "at": "2026-11-27T17:37:36.056Z",
-          "message": "Updated — OPEN-QUESTIONS + SC verify + Phase 6 close",
-          "kind": "updated",
-          "taskId": "7.5",
-          "title": "OPEN-QUESTIONS + SC verify + Phase 6 close"
-        },
-        {
           "at": "",
           "message": "2026-11-27 17:37 — Status reset — task 7.0 started",
           "kind": "updated"
@@ -4832,7 +4851,7 @@
           "kind": "updated"
         }
       ],
-      "activityPeek": "Updated — OPEN-QUESTIONS + SC verify + Phase 6 close",
+      "activityPeek": "2026-11-27 — Task created / prior refine",
       "lastUpdated": "2026-11-27T17:37:35.696Z",
       "sourcePath": "backlog-lemo/pro/tasks/completed/task-7.5.md",
       "timeSpent": {
@@ -4844,6 +4863,33 @@
     }
   },
   "recentEvents": [
+    {
+      "at": "2026-11-27T17:37:49.776Z",
+      "taskId": "7.0",
+      "path": "task-7.0.md",
+      "type": "updated",
+      "kind": "updated",
+      "title": "Phase 6: Packaging, security, diagnostics, QA hardening",
+      "message": "Updated — Phase 6: Packaging, security, diagnostics, QA hardening"
+    },
+    {
+      "at": "2026-11-27T17:37:49.551Z",
+      "taskId": "7.0",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "Phase 6: Packaging, security, diagnostics, QA hardening",
+      "message": "Moved to Completed · Status → Completed — Phase 6: Packaging, security, diagnostics, QA hardening"
+    },
+    {
+      "at": "2026-11-27T17:37:46.267Z",
+      "taskId": "7.0",
+      "path": "task-7.0.md",
+      "type": "updated",
+      "kind": "updated",
+      "title": "Phase 6: Packaging, security, diagnostics, QA hardening",
+      "message": "Updated — Phase 6: Packaging, security, diagnostics, QA hardening"
+    },
     {
       "at": "2026-11-27T17:37:36.056Z",
       "taskId": "7.5",
@@ -5715,39 +5761,10 @@
       "kind": "status",
       "title": "Phase 2: Ingest, hybrid RAG, grounding and abstention",
       "message": "Status → Completed — Phase 2: Ingest, hybrid RAG, grounding and abstention"
-    },
-    {
-      "at": "2026-11-27T15:05:21.074Z",
-      "taskId": "3.3",
-      "path": "task-3.3.md",
-      "type": "moved",
-      "kind": "moved",
-      "title": "Grounding covered/partial/abstain + CLI ground",
-      "message": "Moved to Completed · Status → Completed — Grounding covered/partial/abstain + CLI ground"
-    },
-    {
-      "at": "2026-11-27T15:05:17.638Z",
-      "taskId": "3.3",
-      "path": "task-3.3.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Grounding covered/partial/abstain + CLI ground",
-      "message": "Updated — Grounding covered/partial/abstain + CLI ground"
-    },
-    {
-      "at": "2026-11-27T15:05:09.049Z",
-      "taskId": "3.2",
-      "path": "task-3.2.md",
-      "type": "moved",
-      "kind": "moved",
-      "title": "Hybrid RRF retrieval + CLI search",
-      "message": "Moved to Completed · Status → Completed — Hybrid RRF retrieval + CLI search"
     }
   ],
   "boardHealth": {
-    "inProgressIds": [
-      "7.0"
-    ],
+    "inProgressIds": [],
     "pendingPlannedIds": [],
     "completedIds": [
       "1.0",
@@ -5787,6 +5804,7 @@
       "6.2",
       "6.3",
       "6.4",
+      "7.0",
       "7.1",
       "7.2",
       "7.3",
@@ -5797,14 +5815,12 @@
   },
   "_warnings": [],
   "timeDashboard": {
-    "agentMs": 13629674,
+    "agentMs": 13643168,
     "humanMs": 456649,
-    "combinedMs": 14086323,
-    "updatedAt": "2026-11-27T17:37:36.057Z",
+    "combinedMs": 14099817,
+    "updatedAt": "2026-11-27T17:37:49.777Z",
     "taskCount": 33,
-    "activeTaskIds": [
-      "7.0"
-    ]
+    "activeTaskIds": []
   },
   "appRun": {
     "hasPackageJson": false,
@@ -5816,9 +5832,9 @@
     "oneLiner": "npm install && npm run dev"
   },
   "boardProgress": {
-    "completed": 42,
+    "completed": 43,
     "total": 43,
-    "remaining": 1,
-    "percent": 98
+    "remaining": 0,
+    "percent": 100
   }
 }
