@@ -2,7 +2,7 @@
   "meta": {
     "name": "lemo",
     "type": "pro",
-    "generatedAt": "2026-11-27T16:50:26.757Z",
+    "generatedAt": "2026-11-27T16:50:35.688Z",
     "sourcePath": "backlog-lemo/pro"
   },
   "config": {
@@ -528,73 +528,7 @@
         }
       }
     ],
-    "inProgress": [
-      {
-        "id": "5.0",
-        "title": "Phase 4: Knowledge catalogue and skills discovery",
-        "status": "in_progress",
-        "column": "inProgress",
-        "priority": "high",
-        "owner": "Dev Team",
-        "description": "Parent for Speckit `005-catalogue-skills`. Complete when 5.1–5.4 done.\nClarify: curated skills; JSON+optional SQLite; MANIFEST/`002` rebuild; `type`+`manifest_kind`; Workflow deferred.",
-        "descriptionPeek": "Parent for Speckit `005-catalogue-skills`. Complete when 5.1–5.4 done. Clarify:…",
-        "dependencies": [
-          "4.0"
-        ],
-        "dependencyCount": 1,
-        "acceptanceCriteria": [
-          "Subtasks 5.1–5.4 complete",
-          "browse/related + skills discover demonstrable",
-          "inferred labelled; skills curated with framework_refs",
-          "no framework/presentation diffs"
-        ],
-        "notes": "Parent · Phase 4",
-        "risk": "Scope creep into other phases; inventing framework content — refuse both.",
-        "activity": [
-          {
-            "at": "2026-11-27T16:50:26.937Z",
-            "message": "Updated — Phase 4: Knowledge catalogue and skills discovery",
-            "kind": "updated",
-            "taskId": "5.0",
-            "title": "Phase 4: Knowledge catalogue and skills discovery"
-          },
-          {
-            "at": "",
-            "message": "2026-11-27 17:56 — Phase 4 parent complete; children 5.1–5.4 shipped (9ed4121, dbeecfb, 12736f9, 72141ab)",
-            "kind": "updated"
-          },
-          {
-            "at": "",
-            "message": "2026-11-27 16:50 — 5.4 committed 72141ab; start Phase 4 parent rollup 5.0",
-            "kind": "updated"
-          },
-          {
-            "at": "",
-            "message": "2026-11-27 16:13 — Task started (backlog_sync)",
-            "kind": "updated"
-          },
-          {
-            "at": "",
-            "message": "2026-11-27 — Aligned to Speckit tasks refresh (post-clarify plan/tasks)",
-            "kind": "updated"
-          },
-          {
-            "at": "",
-            "message": "2026-11-27 — Task created / prior refine",
-            "kind": "updated"
-          }
-        ],
-        "activityPeek": "Updated — Phase 4: Knowledge catalogue and skills discovery",
-        "lastUpdated": "2026-11-27T16:50:26.530Z",
-        "sourcePath": "backlog-lemo/pro/tasks/planned/task-5.0.md",
-        "timeSpent": {
-          "agentMs": 24942,
-          "humanMs": 0,
-          "combinedMs": 24942,
-          "isActive": true
-        }
-      }
-    ],
+    "inProgress": [],
     "completed": [
       {
         "id": "1.0",
@@ -2062,6 +1996,71 @@
         }
       },
       {
+        "id": "5.0",
+        "title": "Phase 4: Knowledge catalogue and skills discovery",
+        "status": "completed",
+        "column": "completed",
+        "priority": "high",
+        "owner": "Dev Team",
+        "description": "Parent for Speckit `005-catalogue-skills`. Complete when 5.1–5.4 done.\nClarify: curated skills; JSON+optional SQLite; MANIFEST/`002` rebuild; `type`+`manifest_kind`; Workflow deferred.",
+        "descriptionPeek": "Parent for Speckit `005-catalogue-skills`. Complete when 5.1–5.4 done. Clarify:…",
+        "dependencies": [
+          "4.0"
+        ],
+        "dependencyCount": 1,
+        "acceptanceCriteria": [
+          "Subtasks 5.1–5.4 complete",
+          "browse/related + skills discover demonstrable",
+          "inferred labelled; skills curated with framework_refs",
+          "no framework/presentation diffs"
+        ],
+        "notes": "Parent · Phase 4",
+        "risk": "Scope creep into other phases; inventing framework content — refuse both.",
+        "activity": [
+          {
+            "at": "2026-11-27T16:50:35.838Z",
+            "message": "Updated — Phase 4: Knowledge catalogue and skills discovery",
+            "kind": "updated",
+            "taskId": "5.0",
+            "title": "Phase 4: Knowledge catalogue and skills discovery"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 17:56 — Phase 4 parent complete; children 5.1–5.4 shipped (9ed4121, dbeecfb, 12736f9, 72141ab)",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 16:50 — 5.4 committed 72141ab; start Phase 4 parent rollup 5.0",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 16:13 — Task started (backlog_sync)",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (post-clarify plan/tasks)",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 — Task created / prior refine",
+            "kind": "updated"
+          }
+        ],
+        "activityPeek": "Updated — Phase 4: Knowledge catalogue and skills discovery",
+        "lastUpdated": "2026-11-27T16:50:35.473Z",
+        "sourcePath": "backlog-lemo/pro/tasks/completed/task-5.0.md",
+        "timeSpent": {
+          "agentMs": 33619,
+          "humanMs": 0,
+          "combinedMs": 33619,
+          "isActive": false
+        }
+      },
+      {
         "id": "5.1",
         "title": "Catalogue scaffold + rebuild concepts/relationships",
         "status": "completed",
@@ -2766,71 +2765,6 @@
         "humanMs": 0,
         "combinedMs": 0,
         "isActive": false
-      }
-    },
-    "5.0": {
-      "id": "5.0",
-      "title": "Phase 4: Knowledge catalogue and skills discovery",
-      "status": "in_progress",
-      "column": "inProgress",
-      "priority": "high",
-      "owner": "Dev Team",
-      "description": "Parent for Speckit `005-catalogue-skills`. Complete when 5.1–5.4 done.\nClarify: curated skills; JSON+optional SQLite; MANIFEST/`002` rebuild; `type`+`manifest_kind`; Workflow deferred.",
-      "descriptionPeek": "Parent for Speckit `005-catalogue-skills`. Complete when 5.1–5.4 done. Clarify:…",
-      "dependencies": [
-        "4.0"
-      ],
-      "dependencyCount": 1,
-      "acceptanceCriteria": [
-        "Subtasks 5.1–5.4 complete",
-        "browse/related + skills discover demonstrable",
-        "inferred labelled; skills curated with framework_refs",
-        "no framework/presentation diffs"
-      ],
-      "notes": "Parent · Phase 4",
-      "risk": "Scope creep into other phases; inventing framework content — refuse both.",
-      "activity": [
-        {
-          "at": "2026-11-27T16:50:26.937Z",
-          "message": "Updated — Phase 4: Knowledge catalogue and skills discovery",
-          "kind": "updated",
-          "taskId": "5.0",
-          "title": "Phase 4: Knowledge catalogue and skills discovery"
-        },
-        {
-          "at": "",
-          "message": "2026-11-27 17:56 — Phase 4 parent complete; children 5.1–5.4 shipped (9ed4121, dbeecfb, 12736f9, 72141ab)",
-          "kind": "updated"
-        },
-        {
-          "at": "",
-          "message": "2026-11-27 16:50 — 5.4 committed 72141ab; start Phase 4 parent rollup 5.0",
-          "kind": "updated"
-        },
-        {
-          "at": "",
-          "message": "2026-11-27 16:13 — Task started (backlog_sync)",
-          "kind": "updated"
-        },
-        {
-          "at": "",
-          "message": "2026-11-27 — Aligned to Speckit tasks refresh (post-clarify plan/tasks)",
-          "kind": "updated"
-        },
-        {
-          "at": "",
-          "message": "2026-11-27 — Task created / prior refine",
-          "kind": "updated"
-        }
-      ],
-      "activityPeek": "Updated — Phase 4: Knowledge catalogue and skills discovery",
-      "lastUpdated": "2026-11-27T16:50:26.530Z",
-      "sourcePath": "backlog-lemo/pro/tasks/planned/task-5.0.md",
-      "timeSpent": {
-        "agentMs": 24942,
-        "humanMs": 0,
-        "combinedMs": 24942,
-        "isActive": true
       }
     },
     "1.0": {
@@ -4298,6 +4232,71 @@
         "isActive": false
       }
     },
+    "5.0": {
+      "id": "5.0",
+      "title": "Phase 4: Knowledge catalogue and skills discovery",
+      "status": "completed",
+      "column": "completed",
+      "priority": "high",
+      "owner": "Dev Team",
+      "description": "Parent for Speckit `005-catalogue-skills`. Complete when 5.1–5.4 done.\nClarify: curated skills; JSON+optional SQLite; MANIFEST/`002` rebuild; `type`+`manifest_kind`; Workflow deferred.",
+      "descriptionPeek": "Parent for Speckit `005-catalogue-skills`. Complete when 5.1–5.4 done. Clarify:…",
+      "dependencies": [
+        "4.0"
+      ],
+      "dependencyCount": 1,
+      "acceptanceCriteria": [
+        "Subtasks 5.1–5.4 complete",
+        "browse/related + skills discover demonstrable",
+        "inferred labelled; skills curated with framework_refs",
+        "no framework/presentation diffs"
+      ],
+      "notes": "Parent · Phase 4",
+      "risk": "Scope creep into other phases; inventing framework content — refuse both.",
+      "activity": [
+        {
+          "at": "2026-11-27T16:50:35.838Z",
+          "message": "Updated — Phase 4: Knowledge catalogue and skills discovery",
+          "kind": "updated",
+          "taskId": "5.0",
+          "title": "Phase 4: Knowledge catalogue and skills discovery"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 17:56 — Phase 4 parent complete; children 5.1–5.4 shipped (9ed4121, dbeecfb, 12736f9, 72141ab)",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 16:50 — 5.4 committed 72141ab; start Phase 4 parent rollup 5.0",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 16:13 — Task started (backlog_sync)",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (post-clarify plan/tasks)",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 — Task created / prior refine",
+          "kind": "updated"
+        }
+      ],
+      "activityPeek": "Updated — Phase 4: Knowledge catalogue and skills discovery",
+      "lastUpdated": "2026-11-27T16:50:35.473Z",
+      "sourcePath": "backlog-lemo/pro/tasks/completed/task-5.0.md",
+      "timeSpent": {
+        "agentMs": 33619,
+        "humanMs": 0,
+        "combinedMs": 33619,
+        "isActive": false
+      }
+    },
     "5.1": {
       "id": "5.1",
       "title": "Catalogue scaffold + rebuild concepts/relationships",
@@ -4533,6 +4532,24 @@
     }
   },
   "recentEvents": [
+    {
+      "at": "2026-11-27T16:50:35.838Z",
+      "taskId": "5.0",
+      "path": "task-5.0.md",
+      "type": "updated",
+      "kind": "updated",
+      "title": "Phase 4: Knowledge catalogue and skills discovery",
+      "message": "Updated — Phase 4: Knowledge catalogue and skills discovery"
+    },
+    {
+      "at": "2026-11-27T16:50:35.614Z",
+      "taskId": "5.0",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "Phase 4: Knowledge catalogue and skills discovery",
+      "message": "Moved to Completed · Status → Completed — Phase 4: Knowledge catalogue and skills discovery"
+    },
     {
       "at": "2026-11-27T16:50:26.937Z",
       "taskId": "5.0",
@@ -5413,30 +5430,10 @@
       "kind": "updated",
       "title": "Phase 6: Packaging, security, diagnostics, QA hardening",
       "message": "Updated — Phase 6: Packaging, security, diagnostics, QA hardening"
-    },
-    {
-      "at": "2026-11-27T12:42:38.926Z",
-      "taskId": "6.3",
-      "path": "task-6.3.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "MCP generate/validate + refuse unsupported + no framework writes",
-      "message": "Updated — MCP generate/validate + refuse unsupported + no framework writes"
-    },
-    {
-      "at": "2026-11-27T12:42:37.469Z",
-      "taskId": "6.3",
-      "path": "task-6.3.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "MCP generate/validate + refuse unsupported + no framework writes",
-      "message": "Updated — MCP generate/validate + refuse unsupported + no framework writes"
     }
   ],
   "boardHealth": {
-    "inProgressIds": [
-      "5.0"
-    ],
+    "inProgressIds": [],
     "pendingPlannedIds": [
       "6.0",
       "6.1",
@@ -5478,23 +5475,27 @@
       "4.2",
       "4.3",
       "4.4",
+      "5.0",
       "5.1",
       "5.2",
       "5.3",
       "5.4"
     ],
-    "warnings": []
+    "warnings": [
+      "No task In Progress — set `# Status: [~] In Progress` on the active task (e.g. task-6.0.md) or call backlog_sync with startTaskId"
+    ],
+    "suggestedNextTaskId": "6.0"
   },
-  "_warnings": [],
+  "_warnings": [
+    "No task In Progress — set `# Status: [~] In Progress` on the active task (e.g. task-6.0.md) or call backlog_sync with startTaskId"
+  ],
   "timeDashboard": {
-    "agentMs": 12913463,
+    "agentMs": 12922140,
     "humanMs": 366079,
-    "combinedMs": 13279542,
-    "updatedAt": "2026-11-27T16:50:26.938Z",
+    "combinedMs": 13288219,
+    "updatedAt": "2026-11-27T16:50:35.839Z",
     "taskCount": 22,
-    "activeTaskIds": [
-      "5.0"
-    ]
+    "activeTaskIds": []
   },
   "appRun": {
     "hasPackageJson": false,
@@ -5506,9 +5507,9 @@
     "oneLiner": "npm install && npm run dev"
   },
   "boardProgress": {
-    "completed": 31,
+    "completed": 32,
     "total": 43,
-    "remaining": 12,
-    "percent": 72
+    "remaining": 11,
+    "percent": 74
   }
 }
