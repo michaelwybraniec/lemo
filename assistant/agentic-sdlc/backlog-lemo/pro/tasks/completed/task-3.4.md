@@ -1,6 +1,6 @@
 # Task ID: 3.4
 # Title: Eval gate + ADR-0001 + OQ + verify/handoff
-# Status: [~] In Progress
+# Status: [x] Completed
 # Priority: high
 # Owner: Dev Team
 # Estimated Effort: 3h
@@ -51,6 +51,7 @@ Subtask · polish · clarify: ADR only after eval fixtures pass
 ## Sub-tasks
 
 ## Activity
+- 2026-11-27 15:06 — 2026-11-27 — Phase 2 card closed
 - 2026-11-27 — awp next: eval green; ADR-0001; OQ/SC; feature.json → 004
 - 2026-11-27 15:05 — 2026-11-27 — awp next: 3.3 grounding done; start eval/ADR/OQ T030–T035
 - 2026-11-27 — Aligned to Speckit tasks refresh (T030–T035 + ADR gate)
