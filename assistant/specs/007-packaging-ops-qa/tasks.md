@@ -21,7 +21,7 @@
 | T030–T038 | **7.3** | done |
 | T040–T045 | **7.4** | done |
 | T050–T056 | **7.5** | done |
-| Parent rollup | **7.0** | closing |
+| Parent rollup | **7.0** | done |
 
 Detailed split:
 - **7.1** ← T004–T008, T010–T012 (deps, dirs, Docker/Compose RO framework)

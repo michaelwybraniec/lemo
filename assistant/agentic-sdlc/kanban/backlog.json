@@ -2,7 +2,7 @@
   "meta": {
     "name": "lemo",
     "type": "pro",
-    "generatedAt": "2026-11-27T17:36:26.761Z",
+    "generatedAt": "2026-11-27T17:37:35.910Z",
     "sourcePath": "backlog-lemo/pro"
   },
   "config": {
@@ -55,12 +55,13 @@
   },
   "columns": {
     "unplanned": [],
-    "planned": [
+    "planned": [],
+    "inProgress": [
       {
         "id": "7.0",
         "title": "Phase 6: Packaging, security, diagnostics, QA hardening",
-        "status": "pending",
-        "column": "planned",
+        "status": "in_progress",
+        "column": "inProgress",
         "priority": "high",
         "owner": "Dev Team",
         "description": "Parent for Speckit `007-packaging-ops-qa`. Complete when 7.1–7.5 done.\nClarify: release tags only; content-hash local-mod; Desktop MCP document-only; confidential MCP redacted; pytest eval ship gate.",
@@ -81,6 +82,11 @@
         "activity": [
           {
             "at": "",
+            "message": "2026-11-27 17:37 — 2026-11-27 — 7.5 committed d4ddd53 (OQ SC ADR-0006); start parent Phase 6 close",
+            "kind": "updated"
+          },
+          {
+            "at": "",
             "message": "2026-11-27 — Aligned to Speckit tasks refresh (post-clarify plan/tasks)",
             "kind": "updated"
           },
@@ -91,63 +97,12 @@
           }
         ],
         "activityPeek": "2026-11-27 — Task created / prior refine",
-        "lastUpdated": "2026-11-27T17:30:05.678Z",
+        "lastUpdated": "2026-11-27T17:37:35.696Z",
         "sourcePath": "backlog-lemo/pro/tasks/planned/task-7.0.md",
         "timeSpent": {
-          "agentMs": 33635,
+          "agentMs": 33832,
           "humanMs": 0,
-          "combinedMs": 33635,
-          "isActive": false
-        }
-      }
-    ],
-    "inProgress": [
-      {
-        "id": "7.5",
-        "title": "OPEN-QUESTIONS + SC verify + Phase 6 close",
-        "status": "in_progress",
-        "column": "inProgress",
-        "priority": "high",
-        "owner": "Dev Team",
-        "description": "Speckit T050–T056. Update OPEN-QUESTIONS 13–18; tick base.md §20 only with evidence; SC checklist; RO attest; optional ADR; SPECS/BASE-COVERAGE/`feature.json` close; mark parent 7.0 complete.",
-        "descriptionPeek": "Speckit T050–T056. Update OPEN-QUESTIONS 13–18; tick base.md §20 only with evid…",
-        "dependencies": [
-          "7.4"
-        ],
-        "dependencyCount": 1,
-        "acceptanceCriteria": [
-          "OPEN-QUESTIONS 13–18 updated from evidence",
-          "§20 ticks only where evidence exists",
-          "SC-001–SC-005 met",
-          "no framework/presentation diffs",
-          "Phase 6 / 7.0 closable"
-        ],
-        "notes": "Subtask · polish · handoff close program packaging track",
-        "risk": "Scope creep into other phases; inventing framework content — refuse both.",
-        "activity": [
-          {
-            "at": "",
-            "message": "2026-11-27 17:36 — 2026-11-27 — 7.4 committed e1430bc; start OQ SC Phase 6 close T050–T056",
-            "kind": "updated"
-          },
-          {
-            "at": "",
-            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T050–T056)",
-            "kind": "updated"
-          },
-          {
-            "at": "",
-            "message": "2026-11-27 — Task created / prior refine",
-            "kind": "updated"
-          }
-        ],
-        "activityPeek": "2026-11-27 — Task created / prior refine",
-        "lastUpdated": "2026-11-27T17:36:26.489Z",
-        "sourcePath": "backlog-lemo/pro/tasks/planned/task-7.5.md",
-        "timeSpent": {
-          "agentMs": 261,
-          "humanMs": 0,
-          "combinedMs": 261,
+          "combinedMs": 33832,
           "isActive": true
         }
       }
@@ -2393,13 +2348,6 @@
         "risk": "Scope creep into other phases; inventing framework content — refuse both.",
         "activity": [
           {
-            "at": "2026-11-27T17:36:26.889Z",
-            "message": "Updated — Eval pytest ship gate + catalogue + OS matrix + 15.6",
-            "kind": "updated",
-            "taskId": "7.4",
-            "title": "Eval pytest ship gate + catalogue + OS matrix + 15.6"
-          },
-          {
             "at": "",
             "message": "2026-11-27 17:36 — 2026-11-27 — 7.4 committed e1430bc; start OQ SC Phase 6 close T050–T056",
             "kind": "updated"
@@ -2425,13 +2373,79 @@
             "kind": "updated"
           }
         ],
-        "activityPeek": "Updated — Eval pytest ship gate + catalogue + OS matrix + 15.6",
+        "activityPeek": "2026-11-27 — Task created / prior refine",
         "lastUpdated": "2026-11-27T17:36:26.490Z",
         "sourcePath": "backlog-lemo/pro/tasks/completed/task-7.4.md",
         "timeSpent": {
           "agentMs": 30018,
           "humanMs": 0,
           "combinedMs": 30018,
+          "isActive": false
+        }
+      },
+      {
+        "id": "7.5",
+        "title": "OPEN-QUESTIONS + SC verify + Phase 6 close",
+        "status": "completed",
+        "column": "completed",
+        "priority": "high",
+        "owner": "Dev Team",
+        "description": "Speckit T050–T056. Update OPEN-QUESTIONS 13–18; tick base.md §20 only with evidence; SC checklist; RO attest; optional ADR; SPECS/BASE-COVERAGE/`feature.json` close; mark parent 7.0 complete.",
+        "descriptionPeek": "Speckit T050–T056. Update OPEN-QUESTIONS 13–18; tick base.md §20 only with evid…",
+        "dependencies": [
+          "7.4"
+        ],
+        "dependencyCount": 1,
+        "acceptanceCriteria": [
+          "OPEN-QUESTIONS 13–18 updated from evidence",
+          "§20 ticks only where evidence exists",
+          "SC-001–SC-005 met",
+          "no framework/presentation diffs",
+          "Phase 6 / 7.0 closable"
+        ],
+        "notes": "Subtask · polish · handoff close program packaging track",
+        "risk": "Scope creep into other phases; inventing framework content — refuse both.",
+        "activity": [
+          {
+            "at": "2026-11-27T17:37:36.056Z",
+            "message": "Updated — OPEN-QUESTIONS + SC verify + Phase 6 close",
+            "kind": "updated",
+            "taskId": "7.5",
+            "title": "OPEN-QUESTIONS + SC verify + Phase 6 close"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 17:37 — Status reset — task 7.0 started",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 17:37 — OQ 13–18, §20, SC checklist, ADR-0006, SPECS/BASE-COVERAGE/feature.json; T050–T056 evidence",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 17:36 — 2026-11-27 — 7.4 committed e1430bc; start OQ SC Phase 6 close T050–T056",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T050–T056)",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 — Task created / prior refine",
+            "kind": "updated"
+          }
+        ],
+        "activityPeek": "Updated — OPEN-QUESTIONS + SC verify + Phase 6 close",
+        "lastUpdated": "2026-11-27T17:37:35.696Z",
+        "sourcePath": "backlog-lemo/pro/tasks/completed/task-7.5.md",
+        "timeSpent": {
+          "agentMs": 69232,
+          "humanMs": 0,
+          "combinedMs": 69232,
           "isActive": false
         }
       }
@@ -2441,8 +2455,8 @@
     "7.0": {
       "id": "7.0",
       "title": "Phase 6: Packaging, security, diagnostics, QA hardening",
-      "status": "pending",
-      "column": "planned",
+      "status": "in_progress",
+      "column": "inProgress",
       "priority": "high",
       "owner": "Dev Team",
       "description": "Parent for Speckit `007-packaging-ops-qa`. Complete when 7.1–7.5 done.\nClarify: release tags only; content-hash local-mod; Desktop MCP document-only; confidential MCP redacted; pytest eval ship gate.",
@@ -2463,6 +2477,11 @@
       "activity": [
         {
           "at": "",
+          "message": "2026-11-27 17:37 — 2026-11-27 — 7.5 committed d4ddd53 (OQ SC ADR-0006); start parent Phase 6 close",
+          "kind": "updated"
+        },
+        {
+          "at": "",
           "message": "2026-11-27 — Aligned to Speckit tasks refresh (post-clarify plan/tasks)",
           "kind": "updated"
         },
@@ -2473,61 +2492,12 @@
         }
       ],
       "activityPeek": "2026-11-27 — Task created / prior refine",
-      "lastUpdated": "2026-11-27T17:30:05.678Z",
+      "lastUpdated": "2026-11-27T17:37:35.696Z",
       "sourcePath": "backlog-lemo/pro/tasks/planned/task-7.0.md",
       "timeSpent": {
-        "agentMs": 33635,
+        "agentMs": 33832,
         "humanMs": 0,
-        "combinedMs": 33635,
-        "isActive": false
-      }
-    },
-    "7.5": {
-      "id": "7.5",
-      "title": "OPEN-QUESTIONS + SC verify + Phase 6 close",
-      "status": "in_progress",
-      "column": "inProgress",
-      "priority": "high",
-      "owner": "Dev Team",
-      "description": "Speckit T050–T056. Update OPEN-QUESTIONS 13–18; tick base.md §20 only with evidence; SC checklist; RO attest; optional ADR; SPECS/BASE-COVERAGE/`feature.json` close; mark parent 7.0 complete.",
-      "descriptionPeek": "Speckit T050–T056. Update OPEN-QUESTIONS 13–18; tick base.md §20 only with evid…",
-      "dependencies": [
-        "7.4"
-      ],
-      "dependencyCount": 1,
-      "acceptanceCriteria": [
-        "OPEN-QUESTIONS 13–18 updated from evidence",
-        "§20 ticks only where evidence exists",
-        "SC-001–SC-005 met",
-        "no framework/presentation diffs",
-        "Phase 6 / 7.0 closable"
-      ],
-      "notes": "Subtask · polish · handoff close program packaging track",
-      "risk": "Scope creep into other phases; inventing framework content — refuse both.",
-      "activity": [
-        {
-          "at": "",
-          "message": "2026-11-27 17:36 — 2026-11-27 — 7.4 committed e1430bc; start OQ SC Phase 6 close T050–T056",
-          "kind": "updated"
-        },
-        {
-          "at": "",
-          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T050–T056)",
-          "kind": "updated"
-        },
-        {
-          "at": "",
-          "message": "2026-11-27 — Task created / prior refine",
-          "kind": "updated"
-        }
-      ],
-      "activityPeek": "2026-11-27 — Task created / prior refine",
-      "lastUpdated": "2026-11-27T17:36:26.489Z",
-      "sourcePath": "backlog-lemo/pro/tasks/planned/task-7.5.md",
-      "timeSpent": {
-        "agentMs": 261,
-        "humanMs": 0,
-        "combinedMs": 261,
+        "combinedMs": 33832,
         "isActive": true
       }
     },
@@ -4771,13 +4741,6 @@
       "risk": "Scope creep into other phases; inventing framework content — refuse both.",
       "activity": [
         {
-          "at": "2026-11-27T17:36:26.889Z",
-          "message": "Updated — Eval pytest ship gate + catalogue + OS matrix + 15.6",
-          "kind": "updated",
-          "taskId": "7.4",
-          "title": "Eval pytest ship gate + catalogue + OS matrix + 15.6"
-        },
-        {
           "at": "",
           "message": "2026-11-27 17:36 — 2026-11-27 — 7.4 committed e1430bc; start OQ SC Phase 6 close T050–T056",
           "kind": "updated"
@@ -4803,7 +4766,7 @@
           "kind": "updated"
         }
       ],
-      "activityPeek": "Updated — Eval pytest ship gate + catalogue + OS matrix + 15.6",
+      "activityPeek": "2026-11-27 — Task created / prior refine",
       "lastUpdated": "2026-11-27T17:36:26.490Z",
       "sourcePath": "backlog-lemo/pro/tasks/completed/task-7.4.md",
       "timeSpent": {
@@ -4812,9 +4775,111 @@
         "combinedMs": 30018,
         "isActive": false
       }
+    },
+    "7.5": {
+      "id": "7.5",
+      "title": "OPEN-QUESTIONS + SC verify + Phase 6 close",
+      "status": "completed",
+      "column": "completed",
+      "priority": "high",
+      "owner": "Dev Team",
+      "description": "Speckit T050–T056. Update OPEN-QUESTIONS 13–18; tick base.md §20 only with evidence; SC checklist; RO attest; optional ADR; SPECS/BASE-COVERAGE/`feature.json` close; mark parent 7.0 complete.",
+      "descriptionPeek": "Speckit T050–T056. Update OPEN-QUESTIONS 13–18; tick base.md §20 only with evid…",
+      "dependencies": [
+        "7.4"
+      ],
+      "dependencyCount": 1,
+      "acceptanceCriteria": [
+        "OPEN-QUESTIONS 13–18 updated from evidence",
+        "§20 ticks only where evidence exists",
+        "SC-001–SC-005 met",
+        "no framework/presentation diffs",
+        "Phase 6 / 7.0 closable"
+      ],
+      "notes": "Subtask · polish · handoff close program packaging track",
+      "risk": "Scope creep into other phases; inventing framework content — refuse both.",
+      "activity": [
+        {
+          "at": "2026-11-27T17:37:36.056Z",
+          "message": "Updated — OPEN-QUESTIONS + SC verify + Phase 6 close",
+          "kind": "updated",
+          "taskId": "7.5",
+          "title": "OPEN-QUESTIONS + SC verify + Phase 6 close"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 17:37 — Status reset — task 7.0 started",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 17:37 — OQ 13–18, §20, SC checklist, ADR-0006, SPECS/BASE-COVERAGE/feature.json; T050–T056 evidence",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 17:36 — 2026-11-27 — 7.4 committed e1430bc; start OQ SC Phase 6 close T050–T056",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T050–T056)",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 — Task created / prior refine",
+          "kind": "updated"
+        }
+      ],
+      "activityPeek": "Updated — OPEN-QUESTIONS + SC verify + Phase 6 close",
+      "lastUpdated": "2026-11-27T17:37:35.696Z",
+      "sourcePath": "backlog-lemo/pro/tasks/completed/task-7.5.md",
+      "timeSpent": {
+        "agentMs": 69232,
+        "humanMs": 0,
+        "combinedMs": 69232,
+        "isActive": false
+      }
     }
   },
   "recentEvents": [
+    {
+      "at": "2026-11-27T17:37:36.056Z",
+      "taskId": "7.5",
+      "path": "task-7.5.md",
+      "type": "updated",
+      "kind": "updated",
+      "title": "OPEN-QUESTIONS + SC verify + Phase 6 close",
+      "message": "Updated — OPEN-QUESTIONS + SC verify + Phase 6 close"
+    },
+    {
+      "at": "2026-11-27T17:37:35.859Z",
+      "taskId": "7.0",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "Phase 6: Packaging, security, diagnostics, QA hardening",
+      "message": "Moved to In Progress · Status → In Progress — Phase 6: Packaging, security, diagnostics, QA hardening"
+    },
+    {
+      "at": "2026-11-27T17:37:35.859Z",
+      "taskId": "7.5",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "OPEN-QUESTIONS + SC verify + Phase 6 close",
+      "message": "Moved to Completed · Status → Completed — OPEN-QUESTIONS + SC verify + Phase 6 close"
+    },
+    {
+      "at": "2026-11-27T17:37:30.834Z",
+      "taskId": "7.5",
+      "path": "task-7.5.md",
+      "type": "updated",
+      "kind": "updated",
+      "title": "OPEN-QUESTIONS + SC verify + Phase 6 close",
+      "message": "Updated — OPEN-QUESTIONS + SC verify + Phase 6 close"
+    },
     {
       "at": "2026-11-27T17:36:26.888Z",
       "taskId": "7.4",
@@ -5677,51 +5742,13 @@
       "kind": "moved",
       "title": "Hybrid RRF retrieval + CLI search",
       "message": "Moved to Completed · Status → Completed — Hybrid RRF retrieval + CLI search"
-    },
-    {
-      "at": "2026-11-27T15:05:05.133Z",
-      "taskId": "3.2",
-      "path": "task-3.2.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Hybrid RRF retrieval + CLI search",
-      "message": "Updated — Hybrid RRF retrieval + CLI search"
-    },
-    {
-      "at": "2026-11-27T15:04:55.388Z",
-      "taskId": "3.1",
-      "path": "task-3.1.md",
-      "type": "moved",
-      "kind": "moved",
-      "title": "Foundation + ingest pipeline + CLI ingest",
-      "message": "Moved to Completed · Status → Completed — Foundation + ingest pipeline + CLI ingest"
-    },
-    {
-      "at": "2026-11-27T15:04:43.870Z",
-      "taskId": "3.1",
-      "path": "task-3.1.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Foundation + ingest pipeline + CLI ingest",
-      "message": "Updated — Foundation + ingest pipeline + CLI ingest"
-    },
-    {
-      "at": "2026-11-27T15:00:09.214Z",
-      "taskId": "3.1",
-      "path": "task-3.1.md",
-      "type": "moved",
-      "kind": "moved",
-      "title": "Foundation + ingest pipeline + CLI ingest",
-      "message": "Moved to In Progress · Status → In Progress — Foundation + ingest pipeline + CLI ingest"
     }
   ],
   "boardHealth": {
     "inProgressIds": [
-      "7.5"
-    ],
-    "pendingPlannedIds": [
       "7.0"
     ],
+    "pendingPlannedIds": [],
     "completedIds": [
       "1.0",
       "1.1",
@@ -5763,19 +5790,20 @@
       "7.1",
       "7.2",
       "7.3",
-      "7.4"
+      "7.4",
+      "7.5"
     ],
     "warnings": []
   },
   "_warnings": [],
   "timeDashboard": {
-    "agentMs": 13560506,
+    "agentMs": 13629674,
     "humanMs": 456649,
-    "combinedMs": 14017155,
-    "updatedAt": "2026-11-27T17:36:26.889Z",
+    "combinedMs": 14086323,
+    "updatedAt": "2026-11-27T17:37:36.057Z",
     "taskCount": 33,
     "activeTaskIds": [
-      "7.5"
+      "7.0"
     ]
   },
   "appRun": {
@@ -5788,9 +5816,9 @@
     "oneLiner": "npm install && npm run dev"
   },
   "boardProgress": {
-    "completed": 41,
+    "completed": 42,
     "total": 43,
-    "remaining": 2,
-    "percent": 95
+    "remaining": 1,
+    "percent": 98
   }
 }

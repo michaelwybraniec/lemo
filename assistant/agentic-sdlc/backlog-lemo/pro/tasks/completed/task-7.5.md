@@ -1,6 +1,6 @@
 # Task ID: 7.5
 # Title: OPEN-QUESTIONS + SC verify + Phase 6 close
-# Status: [~] In Progress
+# Status: [x] Completed
 # Priority: high
 # Owner: Dev Team
 # Estimated Effort: 2h
@@ -49,6 +49,8 @@ Subtask · polish · handoff close program packaging track
 ## Sub-tasks
 
 ## Activity
+- 2026-11-27 17:37 — 2026-11-27 — 7.5 committed d4ddd53 (OQ SC ADR-0006); start parent Phase 6 close
+- 2026-11-27 17:37 — Status reset — task 7.0 started
 - 2026-11-27 17:37 — OQ 13–18, §20, SC checklist, ADR-0006, SPECS/BASE-COVERAGE/feature.json; T050–T056 evidence
 - 2026-11-27 17:36 — 2026-11-27 — 7.4 committed e1430bc; start OQ SC Phase 6 close T050–T056
 - 2026-11-27 — Aligned to Speckit tasks refresh (T050–T056)
