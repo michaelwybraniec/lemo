@@ -2,7 +2,7 @@
   "meta": {
     "name": "lemo",
     "type": "pro",
-    "generatedAt": "2026-11-27T17:34:15.912Z",
+    "generatedAt": "2026-11-27T17:35:56.735Z",
     "sourcePath": "backlog-lemo/pro"
   },
   "config": {
@@ -101,50 +101,6 @@
         }
       },
       {
-        "id": "7.4",
-        "title": "Eval pytest ship gate + catalogue + OS matrix + 15.6",
-        "status": "pending",
-        "column": "planned",
-        "priority": "high",
-        "owner": "Dev Team",
-        "description": "Speckit T040–T045. Expand seeded eval (retrieval/grounding/abstain/deliverable/security) as **pytest ship gate**; align MCP catalogue; OS smoke matrix; document 15.6 + cloud disclosure; security/eval docs.",
-        "descriptionPeek": "Speckit T040–T045. Expand seeded eval (retrieval/grounding/abstain/deliverable/…",
-        "dependencies": [
-          "7.3"
-        ],
-        "dependencyCount": 1,
-        "acceptanceCriteria": [
-          "eval covers retrieval/grounding/abstain/deliverable/security (pytest gate)",
-          "capability catalogue matches live server",
-          "OS matrix recorded from smoke notes",
-          "15.6 + cloud disclosure documented",
-          "human inferred-edge review not required for ship"
-        ],
-        "notes": "Subtask · US3 · clarify: pytest eval gate",
-        "risk": "Scope creep into other phases; inventing framework content — refuse both.",
-        "activity": [
-          {
-            "at": "",
-            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T040–T045)",
-            "kind": "updated"
-          },
-          {
-            "at": "",
-            "message": "2026-11-27 — Task created / prior refine",
-            "kind": "updated"
-          }
-        ],
-        "activityPeek": "2026-11-27 — Task created / prior refine",
-        "lastUpdated": "2026-11-27T17:30:22.810Z",
-        "sourcePath": "backlog-lemo/pro/tasks/planned/task-7.4.md",
-        "timeSpent": {
-          "agentMs": 0,
-          "humanMs": 0,
-          "combinedMs": 0,
-          "isActive": false
-        }
-      },
-      {
         "id": "7.5",
         "title": "OPEN-QUESTIONS + SC verify + Phase 6 close",
         "status": "pending",
@@ -191,36 +147,36 @@
     ],
     "inProgress": [
       {
-        "id": "7.3",
-        "title": "Security + content-hash local-mod + diagnostics + tag updates",
+        "id": "7.4",
+        "title": "Eval pytest ship gate + catalogue + OS matrix + 15.6",
         "status": "in_progress",
         "column": "inProgress",
         "priority": "high",
         "owner": "Dev Team",
-        "description": "Speckit T030–T038. RO allowlist + secret scrub; content-hash inventory vs pinned **release tag** manifest; DiagnosticReport + MCP; UpdatePreview never silent-overwrite; confidential MCP redaction; security tests.",
-        "descriptionPeek": "Speckit T030–T038. RO allowlist + secret scrub; content-hash inventory vs pinne…",
+        "description": "Speckit T040–T045. Expand seeded eval (retrieval/grounding/abstain/deliverable/security) as **pytest ship gate**; align MCP catalogue; OS smoke matrix; document 15.6 + cloud disclosure; security/eval docs.",
+        "descriptionPeek": "Speckit T040–T045. Expand seeded eval (retrieval/grounding/abstain/deliverable/…",
         "dependencies": [
-          "7.2"
+          "7.3"
         ],
         "dependencyCount": 1,
         "acceptanceCriteria": [
-          "content-hash local-mod (no git required)",
-          "updates from release tags only; no silent overwrite",
-          "diagnostics includes versions + local-mod",
-          "secrets not logged; framework RO enforced",
-          "confidential MCP redacted (id/type/sensitivity only)"
+          "eval covers retrieval/grounding/abstain/deliverable/security (pytest gate)",
+          "capability catalogue matches live server",
+          "OS matrix recorded from smoke notes",
+          "15.6 + cloud disclosure documented",
+          "human inferred-edge review not required for ship"
         ],
-        "notes": "Subtask · US2 · clarify: tags-only; content-hash; confidential redact",
+        "notes": "Subtask · US3 · clarify: pytest eval gate",
         "risk": "Scope creep into other phases; inventing framework content — refuse both.",
         "activity": [
           {
             "at": "",
-            "message": "2026-11-27 17:34 — 2026-11-27 — 7.2 committed 257940a; start security/diagnostics/updates T030–T038",
+            "message": "2026-11-27 17:35 — 2026-11-27 — 7.3 committed abea917; start eval suite + docs T040–T045",
             "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T030–T038)",
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T040–T045)",
             "kind": "updated"
           },
           {
@@ -230,12 +186,12 @@
           }
         ],
         "activityPeek": "2026-11-27 — Task created / prior refine",
-        "lastUpdated": "2026-11-27T17:34:15.645Z",
-        "sourcePath": "backlog-lemo/pro/tasks/planned/task-7.3.md",
+        "lastUpdated": "2026-11-27T17:35:56.385Z",
+        "sourcePath": "backlog-lemo/pro/tasks/planned/task-7.4.md",
         "timeSpent": {
-          "agentMs": 265,
+          "agentMs": 258,
           "humanMs": 0,
-          "combinedMs": 265,
+          "combinedMs": 258,
           "isActive": true
         }
       }
@@ -2363,13 +2319,6 @@
         "risk": "Scope creep into other phases; inventing framework content — refuse both.",
         "activity": [
           {
-            "at": "2026-11-27T17:34:16.044Z",
-            "message": "Updated — Native install scripts + document-only Desktop MCP",
-            "kind": "updated",
-            "taskId": "7.2",
-            "title": "Native install scripts + document-only Desktop MCP"
-          },
-          {
             "at": "",
             "message": "2026-11-27 17:34 — 2026-11-27 — 7.2 committed 257940a; start security/diagnostics/updates T030–T038",
             "kind": "updated"
@@ -2395,13 +2344,79 @@
             "kind": "updated"
           }
         ],
-        "activityPeek": "Updated — Native install scripts + document-only Desktop MCP",
+        "activityPeek": "2026-11-27 — Task created / prior refine",
         "lastUpdated": "2026-11-27T17:34:15.646Z",
         "sourcePath": "backlog-lemo/pro/tasks/completed/task-7.2.md",
         "timeSpent": {
           "agentMs": 45485,
           "humanMs": 0,
           "combinedMs": 45485,
+          "isActive": false
+        }
+      },
+      {
+        "id": "7.3",
+        "title": "Security + content-hash local-mod + diagnostics + tag updates",
+        "status": "completed",
+        "column": "completed",
+        "priority": "high",
+        "owner": "Dev Team",
+        "description": "Speckit T030–T038. RO allowlist + secret scrub; content-hash inventory vs pinned **release tag** manifest; DiagnosticReport + MCP; UpdatePreview never silent-overwrite; confidential MCP redaction; security tests.",
+        "descriptionPeek": "Speckit T030–T038. RO allowlist + secret scrub; content-hash inventory vs pinne…",
+        "dependencies": [
+          "7.2"
+        ],
+        "dependencyCount": 1,
+        "acceptanceCriteria": [
+          "content-hash local-mod (no git required)",
+          "updates from release tags only; no silent overwrite",
+          "diagnostics includes versions + local-mod",
+          "secrets not logged; framework RO enforced",
+          "confidential MCP redacted (id/type/sensitivity only)"
+        ],
+        "notes": "Subtask · US2 · clarify: tags-only; content-hash; confidential redact",
+        "risk": "Scope creep into other phases; inventing framework content — refuse both.",
+        "activity": [
+          {
+            "at": "2026-11-27T17:35:56.867Z",
+            "message": "Updated — Security + content-hash local-mod + diagnostics + tag updates",
+            "kind": "updated",
+            "taskId": "7.3",
+            "title": "Security + content-hash local-mod + diagnostics + tag updates"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 17:35 — 2026-11-27 — 7.3 committed abea917; start eval suite + docs T040–T045",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 17:35 — Status reset — task 7.4 started",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 17:34 — 2026-11-27 — 7.2 committed 257940a; start security/diagnostics/updates T030–T038",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T030–T038)",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-27 — Task created / prior refine",
+            "kind": "updated"
+          }
+        ],
+        "activityPeek": "Updated — Security + content-hash local-mod + diagnostics + tag updates",
+        "lastUpdated": "2026-11-27T17:35:56.385Z",
+        "sourcePath": "backlog-lemo/pro/tasks/completed/task-7.3.md",
+        "timeSpent": {
+          "agentMs": 100830,
+          "humanMs": 0,
+          "combinedMs": 100830,
           "isActive": false
         }
       }
@@ -2452,50 +2467,6 @@
         "isActive": false
       }
     },
-    "7.4": {
-      "id": "7.4",
-      "title": "Eval pytest ship gate + catalogue + OS matrix + 15.6",
-      "status": "pending",
-      "column": "planned",
-      "priority": "high",
-      "owner": "Dev Team",
-      "description": "Speckit T040–T045. Expand seeded eval (retrieval/grounding/abstain/deliverable/security) as **pytest ship gate**; align MCP catalogue; OS smoke matrix; document 15.6 + cloud disclosure; security/eval docs.",
-      "descriptionPeek": "Speckit T040–T045. Expand seeded eval (retrieval/grounding/abstain/deliverable/…",
-      "dependencies": [
-        "7.3"
-      ],
-      "dependencyCount": 1,
-      "acceptanceCriteria": [
-        "eval covers retrieval/grounding/abstain/deliverable/security (pytest gate)",
-        "capability catalogue matches live server",
-        "OS matrix recorded from smoke notes",
-        "15.6 + cloud disclosure documented",
-        "human inferred-edge review not required for ship"
-      ],
-      "notes": "Subtask · US3 · clarify: pytest eval gate",
-      "risk": "Scope creep into other phases; inventing framework content — refuse both.",
-      "activity": [
-        {
-          "at": "",
-          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T040–T045)",
-          "kind": "updated"
-        },
-        {
-          "at": "",
-          "message": "2026-11-27 — Task created / prior refine",
-          "kind": "updated"
-        }
-      ],
-      "activityPeek": "2026-11-27 — Task created / prior refine",
-      "lastUpdated": "2026-11-27T17:30:22.810Z",
-      "sourcePath": "backlog-lemo/pro/tasks/planned/task-7.4.md",
-      "timeSpent": {
-        "agentMs": 0,
-        "humanMs": 0,
-        "combinedMs": 0,
-        "isActive": false
-      }
-    },
     "7.5": {
       "id": "7.5",
       "title": "OPEN-QUESTIONS + SC verify + Phase 6 close",
@@ -2540,37 +2511,37 @@
         "isActive": false
       }
     },
-    "7.3": {
-      "id": "7.3",
-      "title": "Security + content-hash local-mod + diagnostics + tag updates",
+    "7.4": {
+      "id": "7.4",
+      "title": "Eval pytest ship gate + catalogue + OS matrix + 15.6",
       "status": "in_progress",
       "column": "inProgress",
       "priority": "high",
       "owner": "Dev Team",
-      "description": "Speckit T030–T038. RO allowlist + secret scrub; content-hash inventory vs pinned **release tag** manifest; DiagnosticReport + MCP; UpdatePreview never silent-overwrite; confidential MCP redaction; security tests.",
-      "descriptionPeek": "Speckit T030–T038. RO allowlist + secret scrub; content-hash inventory vs pinne…",
+      "description": "Speckit T040–T045. Expand seeded eval (retrieval/grounding/abstain/deliverable/security) as **pytest ship gate**; align MCP catalogue; OS smoke matrix; document 15.6 + cloud disclosure; security/eval docs.",
+      "descriptionPeek": "Speckit T040–T045. Expand seeded eval (retrieval/grounding/abstain/deliverable/…",
       "dependencies": [
-        "7.2"
+        "7.3"
       ],
       "dependencyCount": 1,
       "acceptanceCriteria": [
-        "content-hash local-mod (no git required)",
-        "updates from release tags only; no silent overwrite",
-        "diagnostics includes versions + local-mod",
-        "secrets not logged; framework RO enforced",
-        "confidential MCP redacted (id/type/sensitivity only)"
+        "eval covers retrieval/grounding/abstain/deliverable/security (pytest gate)",
+        "capability catalogue matches live server",
+        "OS matrix recorded from smoke notes",
+        "15.6 + cloud disclosure documented",
+        "human inferred-edge review not required for ship"
       ],
-      "notes": "Subtask · US2 · clarify: tags-only; content-hash; confidential redact",
+      "notes": "Subtask · US3 · clarify: pytest eval gate",
       "risk": "Scope creep into other phases; inventing framework content — refuse both.",
       "activity": [
         {
           "at": "",
-          "message": "2026-11-27 17:34 — 2026-11-27 — 7.2 committed 257940a; start security/diagnostics/updates T030–T038",
+          "message": "2026-11-27 17:35 — 2026-11-27 — 7.3 committed abea917; start eval suite + docs T040–T045",
           "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T030–T038)",
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T040–T045)",
           "kind": "updated"
         },
         {
@@ -2580,12 +2551,12 @@
         }
       ],
       "activityPeek": "2026-11-27 — Task created / prior refine",
-      "lastUpdated": "2026-11-27T17:34:15.645Z",
-      "sourcePath": "backlog-lemo/pro/tasks/planned/task-7.3.md",
+      "lastUpdated": "2026-11-27T17:35:56.385Z",
+      "sourcePath": "backlog-lemo/pro/tasks/planned/task-7.4.md",
       "timeSpent": {
-        "agentMs": 265,
+        "agentMs": 258,
         "humanMs": 0,
-        "combinedMs": 265,
+        "combinedMs": 258,
         "isActive": true
       }
     },
@@ -4711,13 +4682,6 @@
       "risk": "Scope creep into other phases; inventing framework content — refuse both.",
       "activity": [
         {
-          "at": "2026-11-27T17:34:16.044Z",
-          "message": "Updated — Native install scripts + document-only Desktop MCP",
-          "kind": "updated",
-          "taskId": "7.2",
-          "title": "Native install scripts + document-only Desktop MCP"
-        },
-        {
           "at": "",
           "message": "2026-11-27 17:34 — 2026-11-27 — 7.2 committed 257940a; start security/diagnostics/updates T030–T038",
           "kind": "updated"
@@ -4743,7 +4707,7 @@
           "kind": "updated"
         }
       ],
-      "activityPeek": "Updated — Native install scripts + document-only Desktop MCP",
+      "activityPeek": "2026-11-27 — Task created / prior refine",
       "lastUpdated": "2026-11-27T17:34:15.646Z",
       "sourcePath": "backlog-lemo/pro/tasks/completed/task-7.2.md",
       "timeSpent": {
@@ -4752,9 +4716,102 @@
         "combinedMs": 45485,
         "isActive": false
       }
+    },
+    "7.3": {
+      "id": "7.3",
+      "title": "Security + content-hash local-mod + diagnostics + tag updates",
+      "status": "completed",
+      "column": "completed",
+      "priority": "high",
+      "owner": "Dev Team",
+      "description": "Speckit T030–T038. RO allowlist + secret scrub; content-hash inventory vs pinned **release tag** manifest; DiagnosticReport + MCP; UpdatePreview never silent-overwrite; confidential MCP redaction; security tests.",
+      "descriptionPeek": "Speckit T030–T038. RO allowlist + secret scrub; content-hash inventory vs pinne…",
+      "dependencies": [
+        "7.2"
+      ],
+      "dependencyCount": 1,
+      "acceptanceCriteria": [
+        "content-hash local-mod (no git required)",
+        "updates from release tags only; no silent overwrite",
+        "diagnostics includes versions + local-mod",
+        "secrets not logged; framework RO enforced",
+        "confidential MCP redacted (id/type/sensitivity only)"
+      ],
+      "notes": "Subtask · US2 · clarify: tags-only; content-hash; confidential redact",
+      "risk": "Scope creep into other phases; inventing framework content — refuse both.",
+      "activity": [
+        {
+          "at": "2026-11-27T17:35:56.867Z",
+          "message": "Updated — Security + content-hash local-mod + diagnostics + tag updates",
+          "kind": "updated",
+          "taskId": "7.3",
+          "title": "Security + content-hash local-mod + diagnostics + tag updates"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 17:35 — 2026-11-27 — 7.3 committed abea917; start eval suite + docs T040–T045",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 17:35 — Status reset — task 7.4 started",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 17:34 — 2026-11-27 — 7.2 committed 257940a; start security/diagnostics/updates T030–T038",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T030–T038)",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-27 — Task created / prior refine",
+          "kind": "updated"
+        }
+      ],
+      "activityPeek": "Updated — Security + content-hash local-mod + diagnostics + tag updates",
+      "lastUpdated": "2026-11-27T17:35:56.385Z",
+      "sourcePath": "backlog-lemo/pro/tasks/completed/task-7.3.md",
+      "timeSpent": {
+        "agentMs": 100830,
+        "humanMs": 0,
+        "combinedMs": 100830,
+        "isActive": false
+      }
     }
   },
   "recentEvents": [
+    {
+      "at": "2026-11-27T17:35:56.867Z",
+      "taskId": "7.3",
+      "path": "task-7.3.md",
+      "type": "updated",
+      "kind": "updated",
+      "title": "Security + content-hash local-mod + diagnostics + tag updates",
+      "message": "Updated — Security + content-hash local-mod + diagnostics + tag updates"
+    },
+    {
+      "at": "2026-11-27T17:35:56.609Z",
+      "taskId": "7.4",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "Eval pytest ship gate + catalogue + OS matrix + 15.6",
+      "message": "Moved to In Progress · Status → In Progress — Eval pytest ship gate + catalogue + OS matrix + 15.6"
+    },
+    {
+      "at": "2026-11-27T17:35:56.609Z",
+      "taskId": "7.3",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "Security + content-hash local-mod + diagnostics + tag updates",
+      "message": "Moved to Completed · Status → Completed — Security + content-hash local-mod + diagnostics + tag updates"
+    },
     {
       "at": "2026-11-27T17:34:16.044Z",
       "taskId": "7.2",
@@ -5626,42 +5683,14 @@
       "kind": "updated",
       "title": "Hybrid RRF retrieval + CLI search",
       "message": "Title updated — Hybrid RRF retrieval + CLI search"
-    },
-    {
-      "at": "2026-11-27T14:59:15.012Z",
-      "taskId": "3.1",
-      "path": "task-3.1.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Foundation + ingest pipeline + CLI ingest",
-      "message": "Title updated — Foundation + ingest pipeline + CLI ingest"
-    },
-    {
-      "at": "2026-11-27T14:59:08.871Z",
-      "taskId": "3.0",
-      "path": "task-3.0.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Phase 2: Ingest, hybrid RAG, grounding and abstention",
-      "message": "Updated — Phase 2: Ingest, hybrid RAG, grounding and abstention"
-    },
-    {
-      "at": "2026-11-27T14:49:44.871Z",
-      "taskId": "2.0",
-      "path": "task-2.0.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Phase 1: Framework inspection; explicit vs implicit relationships",
-      "message": "Updated — Phase 1: Framework inspection; explicit vs implicit relationships"
     }
   ],
   "boardHealth": {
     "inProgressIds": [
-      "7.3"
+      "7.4"
     ],
     "pendingPlannedIds": [
       "7.0",
-      "7.4",
       "7.5"
     ],
     "completedIds": [
@@ -5703,19 +5732,20 @@
       "6.3",
       "6.4",
       "7.1",
-      "7.2"
+      "7.2",
+      "7.3"
     ],
     "warnings": []
   },
   "_warnings": [],
   "timeDashboard": {
-    "agentMs": 13429662,
+    "agentMs": 13530485,
     "humanMs": 456649,
-    "combinedMs": 13886311,
-    "updatedAt": "2026-11-27T17:34:16.045Z",
-    "taskCount": 31,
+    "combinedMs": 13987134,
+    "updatedAt": "2026-11-27T17:35:56.868Z",
+    "taskCount": 32,
     "activeTaskIds": [
-      "7.3"
+      "7.4"
     ]
   },
   "appRun": {
@@ -5728,9 +5758,9 @@
     "oneLiner": "npm install && npm run dev"
   },
   "boardProgress": {
-    "completed": 39,
+    "completed": 40,
     "total": 43,
-    "remaining": 4,
-    "percent": 91
+    "remaining": 3,
+    "percent": 93
   }
 }

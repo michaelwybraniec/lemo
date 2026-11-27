@@ -1,6 +1,6 @@
 # Task ID: 7.3
 # Title: Security + content-hash local-mod + diagnostics + tag updates
-# Status: [~] In Progress
+# Status: [x] Completed
 # Priority: high
 # Owner: Dev Team
 # Estimated Effort: 4h
@@ -49,6 +49,8 @@ Subtask · US2 · clarify: tags-only; content-hash; confidential redact
 ## Sub-tasks
 
 ## Activity
+- 2026-11-27 17:35 — 2026-11-27 — 7.3 committed abea917; start eval suite + docs T040–T045
+- 2026-11-27 17:35 — Status reset — task 7.4 started
 - 2026-11-27 17:34 — 2026-11-27 — 7.2 committed 257940a; start security/diagnostics/updates T030–T038
 - 2026-11-27 — Aligned to Speckit tasks refresh (T030–T038)
 - 2026-11-27 — Task created / prior refine

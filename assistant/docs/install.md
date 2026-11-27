@@ -96,13 +96,13 @@ On Windows, point `command` at `assistant\.venv\Scripts\lemo-mcp.exe` (or `pytho
 
 ## OS smoke matrix
 
-| OS | Docker | Native | Notes |
-|----|--------|--------|-------|
-| macOS 13+ | Compose | `install-macos.sh` | Recorded at ship smoke |
-| Ubuntu 22.04+/Debian | Compose | `install-linux.sh` | Recorded at ship smoke |
-| Windows 10/11 | Compose (WSL2 preferred) | `install-windows.ps1` | Exact minors from smoke only |
+| OS | Docker | Native | Notes (2026-11-27) |
+|----|--------|--------|--------------------|
+| macOS 13+ (arm64 Darwin) | `docker compose -f docker/compose.yaml config` OK | scripts present | Compose config validated on contributor Mac |
+| Ubuntu 22.04+/Debian | Compose documented | `install-linux.sh` | Native script parity; Engine smoke when available |
+| Windows 10/11 | WSL2 preferred for Docker | `install-windows.ps1` | Prefer WSL2; PowerShell script document-only Desktop |
 
-Do not invent untested version strings — fill notes when smoke runs (AWP 7.4).
+Exact Docker Desktop / Engine minors: record here only after a real smoke on that host — do not invent.
 
 ## Security & updates (pointers)
 

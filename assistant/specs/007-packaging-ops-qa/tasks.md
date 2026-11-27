@@ -116,12 +116,12 @@ Clarify locks (2026-11-27): release **tags only**; **content-hash** local-mod; D
 **Independent Test**: pytest evaluation green (incl. abstain); install.md has OS matrix + 15.6 + disclosure  
 **AWP**: **7.4**
 
-- [ ] T040 [US3] Expand `assistant/tests/evaluation/` seeded cases: retrieval, grounding, abstain, deliverable, security (clarify: pytest = ship gate)
-- [ ] T041 [US3] Align `assistant/docs/mcp-capability-catalogue.md` to live registry (incl. diagnostics if added)
-- [ ] T042 [US3] Record OS smoke matrix (actual notes only) in `assistant/docs/install.md`
-- [ ] T043 [US3] Document **15.6 local LLM not required** + Anthropic cloud disclosure in `assistant/docs/install.md` (and security notes if separate)
-- [ ] T044 [P] [US3] Update `assistant/docs/evaluation/README.md` for ship-gate suite kinds
-- [ ] T045 [P] [US3] Write `assistant/docs/security.md` (or install section) covering allowlist, scrubbing, confidential redaction
+- [x] T040 [US3] Expand `assistant/tests/evaluation/` seeded cases: retrieval, grounding, abstain, deliverable, security (clarify: pytest = ship gate)
+- [x] T041 [US3] Align `assistant/docs/mcp-capability-catalogue.md` to live registry (incl. diagnostics if added)
+- [x] T042 [US3] Record OS smoke matrix (actual notes only) in `assistant/docs/install.md`
+- [x] T043 [US3] Document **15.6 local LLM not required** + Anthropic cloud disclosure in `assistant/docs/install.md` (and security notes if separate)
+- [x] T044 [P] [US3] Update `assistant/docs/evaluation/README.md` for ship-gate suite kinds
+- [x] T045 [P] [US3] Write `assistant/docs/security.md` (or install section) covering allowlist, scrubbing, confidential redaction
 
 **Checkpoint**: SC-001 matrix, SC-003, SC-004 catalogue
 
