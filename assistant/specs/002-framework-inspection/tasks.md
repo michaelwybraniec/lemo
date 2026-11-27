@@ -22,8 +22,8 @@
 | T009 | **2.4** | done |
 | T010, T011 | **2.5** | done |
 | T012, T013, T014 | **2.6** | done |
-| T015, T016, T017, T018 | **2.7** | done (await SC-006) |
-| T019 | **2.7** | blocked — human acceptance |
+| T015, T016, T017, T018, T019 | **2.7** | done |
+| T020, T021 | polish | done |
 | Parent rollup | **2.0** | when children done |
 
 Detailed AWP split used by backlog:
@@ -97,7 +97,7 @@ Detailed AWP split used by backlog:
 **AWP**: **2.7**
 
 - [x] T018 [US3] Confirm `assistant/docs/framework-inspection.md` links `assistant/base.md` and does not claim `003`–`007` product work is done; update `specs/002-framework-inspection/checklists/requirements.md` SC boxes when met — AWP **2.7**
-- [ ] T019 [US3] Obtain **human acceptance** of `assistant/docs/framework-inspection.md`; record in AWP task Activity (or checklist); only then mark AWP Phase 1 complete and set `assistant/.specify/feature.json` to `specs/003-rag-grounding` — AWP **2.7** (FR-P1-007 / SC-006)
+- [x] T019 [US3] Obtain **human acceptance** of `assistant/docs/framework-inspection.md`; record in AWP task Activity (or checklist); only then mark AWP Phase 1 complete and set `assistant/.specify/feature.json` to `specs/003-rag-grounding` — AWP **2.7** (FR-P1-007 / SC-006)
 
 **Checkpoint**: Phase 1 exit + human gate satisfied
 
@@ -105,8 +105,8 @@ Detailed AWP split used by backlog:
 
 ## Phase 6: Polish & Cross-Cutting
 
-- [ ] T020 [P] Run `assistant/specs/002-framework-inspection/quickstart.md` verify commands
-- [ ] T021 [P] Spot-check ≥3 inventory paths exist under `framework/` and MANIFEST kind counts match `assistant/docs/framework-inventory/manifest-summary.md`
+- [x] T020 [P] Run `assistant/specs/002-framework-inspection/quickstart.md` verify commands
+- [x] T021 [P] Spot-check ≥3 inventory paths exist under `framework/` and MANIFEST kind counts match `assistant/docs/framework-inventory/manifest-summary.md`
 
 ---
 

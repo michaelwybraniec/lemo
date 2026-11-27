@@ -1,7 +1,8 @@
 # Framework inspection report (Lemo Phase 1)
 
-**Status:** Awaiting human acceptance (AWP **2.7** / Speckit `002` SC-006)  
+**Status:** Accepted (AWP Phase 1 / Speckit `002` complete)  
 **Date:** 2026-11-27  
+**Accepted:** 2026-11-27 (human — chat confirmation)  
 **Framework root:** `framework/` (monorepo checkout)  
 **Canonical design:** [`../base.md`](../base.md) (`assistant/base.md`)  
 **Spec:** `assistant/specs/002-framework-inspection/`
@@ -188,4 +189,4 @@ git diff --stat -- framework presentation
 
 Meeting SC-001–SC-005 alone is **not** sufficient to advance `.specify/feature.json` to `003` or to start AWP `3.1`.
 
-**Acceptance record:** _pending human confirmation (chat “accepted” or checklist sign-off)._
+**Acceptance record:** **Accepted** 2026-11-27 (human confirmation in chat). Speckit `002` / AWP Phase 1 closed; `feature.json` may advance to `specs/003-rag-grounding`.

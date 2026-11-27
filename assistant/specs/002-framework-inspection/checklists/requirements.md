@@ -19,7 +19,7 @@
 - [x] SC-003: zero writes to framework/ or presentation/
 - [x] SC-004: framework-inventory artifacts present (incl. required tree.json)
 - [x] SC-005: handoffs to 003 and 005 explicit
-- [ ] SC-006: human acceptance recorded before 003 / AWP 3.x
+- [x] SC-006: human acceptance recorded before 003 / AWP 3.x (2026-11-27)
 - [x] OPEN-QUESTIONS notes updated for observed 3.x/4.x (§20 ticks only when fully evidenced)
 - [x] Contract sections 1–10 all present in report
 
