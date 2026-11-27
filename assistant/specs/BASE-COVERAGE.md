@@ -17,8 +17,8 @@
 | §5 Framework-only answers | `003` | **policy table 5.1–5.4** + locked abstain | **shipped** (GroundingPort + eval 2026-11-27) |
 | §6 Retrieval / RAG | `003` | **options + defaults 6.1–6.8**; ADR-0001 | **shipped** (ingest/RRF/CLI; 6.1–6.2 via ADR; 6.3–6.8 provisional) |
 | §7 Skills | `005` | curated skills + discover | **shipped** 2026-11-27 (`skills.json` + `skills_discover`) |
-| §8 Capabilities | `006` | **enable/refuse matrix** | pending |
-| §9 Deliverables | `006` | shared fields + discovery; **9.12** no external PM | pending |
+| §8 Capabilities | `006` | curated matrix (clarify 2026-11-27); evidence-gated enable | pending ship (AWP 6.1–6.4) |
+| §9 Deliverables | `006` | GapAnalysis E2E only; MD/Mermaid; INDEX append-only; **9.12** no PM | pending ship (AWP 6.1–6.4) |
 | §10 MCP | `004` (+`005`/`006` ext) | **tools v0+005**; **10.6** live catalogue; **10.7** MCP vs files | **shipped** v0+catalogue/skills (004/005); deliverables tools → `006`; Desktop matrix → `007` |
 | §11 Hex architecture | `004` | package layout | **shipped** 2026-11-27 (ADR-0002 + domain import lint) |
 | §12 Local stores | `003`/`004`/`007` | Chroma+FTS+app sqlite v0 | **partial** (index + `lemo-app.sqlite`); retention → `007` |

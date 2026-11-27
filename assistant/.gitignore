@@ -4,8 +4,14 @@ data/index/
 **/__pycache__/
 *.pyc
 .pytest_cache/
+.coverage
+htmlcov/
 .venv/
 
 # App/ops DB (004)
 data/lemo-app.sqlite
 data/lemo-app.sqlite-*
+
+# Deliverable exports (006) — keep INDEX template optional; ignore generated files
+outputs/**
+!outputs/.gitkeep

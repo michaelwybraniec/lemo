@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "capabilities": [
+    {
+      "id": "search_explain",
+      "title": "Framework search and explanation",
+      "enabled": true,
+      "evidence_refs": [
+        {"path": "overview/when-to-reach.md", "note": "003/004 shipped tools"}
+      ],
+      "deliverable_types": [],
+      "mcp_tool": "search_framework"
+    },
+    {
+      "id": "catalogue_browse",
+      "title": "Catalogue browse and related",
+      "enabled": true,
+      "evidence_refs": [
+        {"path": "assistant/data/catalogue/concepts.json", "note": "005 shipped"}
+      ],
+      "deliverable_types": [],
+      "mcp_tool": "catalogue_browse"
+    },
+    {
+      "id": "skills_discover",
+      "title": "Curated skills discovery",
+      "enabled": true,
+      "evidence_refs": [
+        {"path": "assistant/data/catalogue/skills.json", "note": "005 shipped"}
+      ],
+      "deliverable_types": [],
+      "mcp_tool": "skills_discover"
+    },
+    {
+      "id": "gap_analysis",
+      "title": "Gap analysis",
+      "enabled": true,
+      "evidence_refs": [
+        {
+          "path": "templates/current-state-assessment.md",
+          "manifest_id": null,
+          "note": "Framework template supports current-state / gap framing"
+        },
+        {
+          "path": "part-07-implementation-and-roadmap/phases/01-understand-current-state.md",
+          "note": "Phase 01 understand current state"
+        }
+      ],
+      "deliverable_types": ["gap_analysis"],
+      "mcp_tool": "generate_deliverable"
+    },
+    {
+      "id": "maturity_assessment",
+      "title": "Maturity assessment",
+      "enabled": false,
+      "refuse_reason": "framework has no assessment criteria for X — criteria not enabled in curated matrix",
+      "evidence_refs": [],
+      "deliverable_types": ["assessment"]
+    },
+    {
+      "id": "raci",
+      "title": "RACI / responsibility views",
+      "enabled": false,
+      "refuse_reason": "framework has insufficient role evidence for RACI",
+      "evidence_refs": [],
+      "deliverable_types": []
+    },
+    {
+      "id": "action_plan",
+      "title": "Improvement roadmap / action plan",
+      "enabled": false,
+      "refuse_reason": "ActionPlan E2E deferred — refuse until evidence unlock (006 clarify)",
+      "evidence_refs": [
+        {
+          "path": "part-07-implementation-and-roadmap/phases/02-establish-strategic-alignment.md",
+          "note": "planning content exists but generate not E2E in v1"
+        }
+      ],
+      "deliverable_types": ["action_plan"]
+    }
+  ]
+}

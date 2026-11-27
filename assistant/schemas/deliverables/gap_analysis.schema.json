@@ -1,0 +1,122 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "assistant/schemas/deliverables/gap_analysis.schema.json",
+  "title": "GapAnalysisReport",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "type",
+    "title",
+    "created_at",
+    "framework_version",
+    "sensitivity",
+    "generator_version",
+    "sources",
+    "body"
+  ],
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "type": { "const": "gap_analysis" },
+    "title": { "type": "string", "minLength": 1 },
+    "created_at": { "type": "string", "format": "date-time" },
+    "framework_version": { "type": "string" },
+    "framework_commit": { "type": ["string", "null"] },
+    "sensitivity": {
+      "type": "string",
+      "enum": ["public", "internal", "confidential"]
+    },
+    "generator_version": { "type": "string" },
+    "claims_kind_summary": {
+      "type": "object",
+      "additionalProperties": { "type": "integer", "minimum": 0 }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["path"],
+        "properties": {
+          "path": { "type": "string" },
+          "heading_path": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "chunk_id": { "type": ["string", "null"] },
+          "manifest_id": { "type": ["string", "null"] }
+        },
+        "additionalProperties": false
+      }
+    },
+    "body": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["situation", "gaps", "covered", "recommendations"],
+      "properties": {
+        "situation": { "type": "string" },
+        "in_scope_concepts": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "gaps": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/gapItem" }
+        },
+        "covered": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/coveredItem" }
+        },
+        "recommendations": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/recItem" }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "gapItem": {
+      "type": "object",
+      "required": ["description", "framework_refs"],
+      "properties": {
+        "description": { "type": "string" },
+        "framework_refs": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "severity": {
+          "type": "string",
+          "enum": ["low", "medium", "high"]
+        }
+      },
+      "additionalProperties": false
+    },
+    "coveredItem": {
+      "type": "object",
+      "required": ["description", "framework_refs"],
+      "properties": {
+        "description": { "type": "string" },
+        "framework_refs": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      },
+      "additionalProperties": false
+    },
+    "recItem": {
+      "type": "object",
+      "required": ["text", "kind", "framework_refs"],
+      "properties": {
+        "text": { "type": "string" },
+        "kind": {
+          "type": "string",
+          "enum": ["framework_recommendation", "synthesis"]
+        },
+        "framework_refs": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

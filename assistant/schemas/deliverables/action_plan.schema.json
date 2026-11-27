@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "assistant/schemas/deliverables/action_plan.schema.json",
+  "title": "ActionPlan (stub — not E2E in 006 v1)",
+  "type": "object",
+  "additionalProperties": true,
+  "required": ["id", "type", "title", "sensitivity", "body"],
+  "properties": {
+    "id": { "type": "string" },
+    "type": { "const": "action_plan" },
+    "title": { "type": "string" },
+    "sensitivity": {
+      "type": "string",
+      "enum": ["public", "internal", "confidential"]
+    },
+    "body": { "type": "object" }
+  },
+  "description": "Stub only — generate_deliverable must refuse action_plan in 006 v1"
+}
