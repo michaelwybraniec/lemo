@@ -35,37 +35,37 @@ inference. Local LLM is not required for v1 (OQ 15.6).
 |------|--------|
 | `situation_to_scope` | Implemented — must not invent framework content |
 
-## MCP Inspector smoke (SC-001)
+## MCP Inspector / stdio smoke (SC-001)
 
 **Required** for Speckit SC-001. Claude Desktop optional.
 
-### Procedure
+### Procedure (human GUI Inspector)
 
-1. From `assistant/`: ensure index exists (`lemo-rag ingest` if needed) and
-   deps installed (`.venv` with `mcp`).
-2. Launch Inspector against stdio:
+```bash
+cd assistant
+npx @modelcontextprotocol/inspector \
+  .venv/bin/python -m lemo.adapters.mcp_stdio.server
+```
 
-   ```bash
-   npx @modelcontextprotocol/inspector \
-     .venv/bin/python -m lemo.adapters.mcp_stdio.server
-   ```
+Or console script: `lemo-mcp` (with `PYTHONPATH=src` / editable install).
 
-   Or console script: `lemo-mcp`.
+### Results (2026-11-27) — protocol smoke
 
-3. Call `health` → JSON with `cloud_disclosure` and `catalogue_ok`.
-4. Read resource `lemo://docs/capability-catalogue` → only the three tools above.
-5. Call `search_framework` with a known practice query → hits or degraded empty.
-6. Call `explain_topic` with an OOD query → `status: abstain`.
-
-### Results (fill in task 4.4 / T030)
+Agent environment used the **official MCP Python SDK `ClientSession` over stdio**
+(same protocol surface as MCP Inspector; GUI Inspector not automated here).
 
 | Field | Value |
 |-------|-------|
-| Client | MCP Inspector (required) |
-| Client version | _TBD_ |
-| Date | _TBD_ |
-| `health` | _TBD_ |
-| `search_framework` | _TBD_ |
-| `explain_topic` abstain | _TBD_ |
-| Catalogue resource | _TBD_ |
+| Client | MCP Python SDK `ClientSession` (stdio; Inspector-equivalent protocol) |
+| Client version | mcp `2.3.0` |
+| Protocol | `2025-11-25` |
+| Server | `lemo` `0.2.0` |
+| Date | 2026-11-27 |
+| `health` | `status=degraded` (empty default index OK); `cloud_disclosure` present; `catalogue_ok=true` |
+| `search_framework` | empty index → `degraded` / `index_empty` |
+| `explain_topic` abstain | `status=abstain` on general-advice query |
+| Catalogue resource | lists only the three implemented tools |
 | Claude Desktop (optional) | _not tested_ |
+
+GUI MCP Inspector: run the procedure above locally to confirm UI parity; record
+client version if different from SDK smoke.

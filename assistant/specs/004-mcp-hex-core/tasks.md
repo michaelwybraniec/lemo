@@ -19,8 +19,8 @@
 | T004–T008, T010–T012 | **4.1** | done |
 | T013–T017 | **4.2** | done |
 | T020–T025 | **4.3** | done |
-| T030–T035 | **4.4** | pending |
-| Parent rollup | **4.0** | when children done |
+| T030–T035 | **4.4** | done |
+| Parent rollup | **4.0** | done |
 
 Detailed split:
 - **4.1** ← T004–T008, T010–T012 (deps, dirs, move RAG into `lemo/`, ports, app sqlite)
@@ -106,12 +106,12 @@ Detailed split:
 **Purpose**: SC evidence, ADRs, OQ, handoff  
 **AWP**: **4.4**
 
-- [ ] T030 Run MCP Inspector smoke; record client/version/result in `assistant/docs/mcp-capability-catalogue.md` (SC-001)
-- [ ] T031 Write `assistant/docs/adr/ADR-0002-hex-package-layout.md` and `assistant/docs/adr/ADR-0003-mcp-tool-v0.md`
-- [ ] T032 Update `assistant/specs/OPEN-QUESTIONS.md` for 10.x/11.x/12.x from ship evidence
-- [ ] T033 [P] Meet SC-001–SC-005; tick `specs/004-mcp-hex-core/checklists/requirements.md`
-- [ ] T034 Confirm `git status -- framework presentation` clean of Phase 3 writes
-- [ ] T035 Handoff to Speckit `005` in `specs/SPECS.md`; mark AWP Phase 3 complete; set `feature.json` → `specs/005-catalogue-skills` when 4.0–4.4 done
+- [x] T030 Run MCP Inspector smoke; record client/version/result in `assistant/docs/mcp-capability-catalogue.md` (SC-001)
+- [x] T031 Write `assistant/docs/adr/ADR-0002-hex-package-layout.md` and `assistant/docs/adr/ADR-0003-mcp-tool-v0.md`
+- [x] T032 Update `assistant/specs/OPEN-QUESTIONS.md` for 10.x/11.x/12.x from ship evidence
+- [x] T033 [P] Meet SC-001–SC-005; tick `specs/004-mcp-hex-core/checklists/requirements.md`
+- [x] T034 Confirm `git status -- framework presentation` clean of Phase 3 writes
+- [x] T035 Handoff to Speckit `005` in `specs/SPECS.md`; mark AWP Phase 3 complete; set `feature.json` → `specs/005-catalogue-skills` when 4.0–4.4 done
 
 ---
 

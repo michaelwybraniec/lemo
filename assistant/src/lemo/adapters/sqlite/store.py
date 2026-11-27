@@ -17,7 +17,8 @@ class IndexStore:
         self.root.mkdir(parents=True, exist_ok=True)
         (self.root / "chroma").mkdir(exist_ok=True)
         self.db_path = self.root / "lemo.sqlite"
-        self.conn = sqlite3.connect(self.db_path)
+        # MCP stdio may invoke tools on worker threads (SDK default).
+        self.conn = sqlite3.connect(self.db_path, check_same_thread=False)
         self.conn.row_factory = sqlite3.Row
         self._init_schema()
 

@@ -23,12 +23,12 @@ Status values: `open` | `provisional` (default chosen; confirm at ship) | `block
 | 9.2–9.4 | Shared fields + JSON Schemas | `006` | 6.1 | provisional | Shared provenance fields + per-type schema under `assistant/schemas/deliverables/` |
 | 9.5–9.11 | Human formats + agent export discovery | `006` | 6.2–6.4 | provisional | MD/Mermaid; INDEX.json + `lemo://outputs/index` |
 | 9.12 | External backlog / PM write-back boundary | `006` | 6.2–6.3 | **resolved (policy)** | Generation + export only; no external backlog/PM maintenance — locked in §19 + `006` research |
-| 10.1–10.4 | MCP tools/resources/prompts/templates | `004` (+`005`/`006` extend) | 4.x | provisional | v0 tool set in `004` contract |
-| 10.5, 10.8 | Client compatibility | `004`/`007` | 4.2 / 7.4 | provisional | Primary: Claude Desktop stdio; document tested matrix at ship |
-| 10.6 | Capability catalogue vs live server defs | `004` | 4.3 | provisional | Catalogue generated/validated from live tool registry; SC-004: catalogue matches live tools only |
+| 10.1–10.4 | MCP tools/resources/prompts/templates | `004` (+`005`/`006` extend) | 4.x | provisional | **v0 shipped 2026-11-27** — health/search/explain + resources + `situation_to_scope` (ADR-0003). Further tools in `005`/`006`. |
+| 10.5, 10.8 | Client compatibility | `004`/`007` | 4.2 / 7.4 | provisional | **Stdio protocol smoke 2026-11-27** (mcp SDK 2.3.0 ClientSession). Claude Desktop optional; full matrix in `007`. |
+| 10.6 | Capability catalogue vs live server defs | `004` | 4.3 | provisional | **Confirmed by ship** — registry generator + CI + health `catalogue_match` (SC-004). |
 | 10.7 | MCP vs local exported files for agents | `004`/`006` | 4.3 / 6.3–6.4 | provisional | Interactive/live → MCP; durable artifacts → `outputs/` + INDEX / `lemo://outputs/index` |
-| 11.1–11.6 | Hex boundaries / ports / DI | `004` | 4.1 | provisional | Package layout in `004` plan |
-| 12.1–12.6 | SQLite records / retention | `004`/`007` | 4.1 / 7.3 | provisional | Skeleton in `004`; retention defaults in `007` |
+| 11.1–11.6 | Hex boundaries / ports / DI | `004` | 4.1 | provisional | **Confirmed by ship** — `lemo/` layout + ADR-0002 + domain import lint (SC-002). |
+| 12.1–12.6 | SQLite records / retention | `004`/`007` | 4.1 / 7.3 | provisional | **App DB skeleton shipped** (`lemo-app.sqlite` / `app_meta`); retention defaults remain `007`. |
 | 13.1–13.7 | GitHub release / local update / conflicts | `007` | 7.3 | provisional | User-chosen updates; never silent overwrite |
 | 13.3–13.5 / 16.3–16.5 | Local customisation detection + conflict + visibility | `007` | 7.3 | provisional | LocalModification model + diagnostics fields; confirm at ship |
 | 14.1–14.9 | Docker + per-OS install | `007` | 7.1–7.2 | provisional | Docker preferred; first-class non-Docker; Win/macOS/Linux |

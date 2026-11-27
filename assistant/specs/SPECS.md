@@ -10,8 +10,8 @@
 | 0 | [`001-lemo-full-product`](./001-lemo-full-product/) | **Excellent** (program) | n/a |
 | 1 | [`002-framework-inspection`](./002-framework-inspection/) | **Excellent** | **shipped** 2026-11-27 |
 | 2 | [`003-rag-grounding`](./003-rag-grounding/) | **Excellent** | **shipped** 2026-11-27 (AWP 3.1–3.4; ADR-0001) |
-| 3 | [`004-mcp-hex-core`](./004-mcp-hex-core/) | **Excellent** | **next** (after 003) |
-| 4 | [`005-catalogue-skills`](./005-catalogue-skills/) | **Excellent** (content gated on 002) | after 004 |
+| 3 | [`004-mcp-hex-core`](./004-mcp-hex-core/) | **Excellent** | **shipped** 2026-11-27 (AWP 4.1–4.4; ADR-0002/0003) |
+| 4 | [`005-catalogue-skills`](./005-catalogue-skills/) | **Excellent** (content gated on 002) | **next** (after 004) |
 | 5 | [`006-capabilities-deliverables`](./006-capabilities-deliverables/) | **Excellent** (evidence-gated) | after 005 |
 | 6 | [`007-packaging-ops-qa`](./007-packaging-ops-qa/) | **Excellent** | after 006 |
 
@@ -25,4 +25,6 @@
 
 **Handoff 003→004:** Ingest/RRF/grounding ports + CLI under `assistant/src/`; index `assistant/data/index/`; eval in `assistant/tests/evaluation/` + `docs/evaluation/`; ADR-0001. Next: Speckit `004` / AWP **4.1**.
 
-**Active now:** Speckit `004-mcp-hex-core` · next AWP **`4.1`**.
+**Handoff 004→005:** Hex package `assistant/src/lemo/`; MCP stdio tools health/search/explain; catalogue registry CI+health; ADR-0002/0003; Inspector/stdio smoke in `docs/mcp-capability-catalogue.md`. Next: Speckit `005-catalogue-skills` / AWP **5.1**.
+
+**Active now:** Speckit `005-catalogue-skills` · next AWP **`5.1`** (parent **5.0**).

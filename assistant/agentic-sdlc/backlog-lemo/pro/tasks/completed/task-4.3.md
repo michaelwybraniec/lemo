@@ -1,6 +1,6 @@
 # Task ID: 4.3
 # Title: Capability catalogue registry + CI/health match
-# Status: [~] In Progress
+# Status: [x] Completed
 # Priority: high
 # Owner: Dev Team
 # Estimated Effort: 3h
@@ -49,6 +49,8 @@ Subtask · US3 · clarify: CI + health
 ## Sub-tasks
 
 ## Activity
+- 2026-11-27 15:50 — 2026-11-27 — awp next: 4.3 catalogue done; start Inspector/ADR/handoff T030–T035
+- 2026-11-27 15:50 — Status reset — task 4.4 started
 - 2026-11-27 — Implemented catalogue registry, resource, prompt, drift tests T020–T025
 - 2026-11-27 15:48 — 2026-11-27 — awp next: 4.2 MCP tools shipped; start catalogue registry CI+health T020–T025
 - 2026-11-27 — Aligned to Speckit tasks refresh (T020–T025)
