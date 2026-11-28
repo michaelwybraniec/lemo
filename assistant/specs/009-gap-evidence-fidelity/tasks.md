@@ -22,7 +22,7 @@
 | T020–T027 | **9.2** US2 covered vs framework context | **done** |
 | T030–T037 | **9.3** US3 depth-2 allowlist | **done** |
 | T040–T046 | **9.4** US4 version + in-scope concepts | **done** |
-| T050–T056 | **9.5** US5 local-only applicability | queued |
+| T050–T056 | **9.5** US5 local-only applicability | **done** |
 | T060–T064 | **9.6** US6 operator docs | queued |
 | T070–T074 | polish / SPECS close | after US6 |
 
@@ -171,16 +171,16 @@ Clarify locks (2026-11-28): allowlist depth ≤ 2; no new deliverable type; Dock
 
 ### Tests
 
-- [ ] T050 [P] [US5] Unit tests for local-only heuristic in `assistant/tests/repo_evidence/test_applicability.py`
-- [ ] T051 [P] [US5] Generate test: local_only_tool + Dim 12/Phase 5 situation → applicability out_of_scope in `assistant/tests/deliverables/test_applicability.py`
-- [ ] T052 [P] [US5] Generate test: production-shaped fixture/situation does not get blanket Dim 12 N/A in `assistant/tests/deliverables/test_applicability.py`
+- [x] T050 [P] [US5] Unit tests for local-only heuristic in `assistant/tests/repo_evidence/test_applicability.py`
+- [x] T051 [P] [US5] Generate test: local_only_tool + Dim 12/Phase 5 situation → applicability out_of_scope in `assistant/tests/deliverables/test_applicability.py`
+- [x] T052 [P] [US5] Generate test: production-shaped fixture/situation does not get blanket Dim 12 N/A in `assistant/tests/deliverables/test_applicability.py`
 
 ### Implementation
 
-- [ ] T053 [US5] Implement applicability helper in `assistant/src/lemo/application/repo_evidence/applicability.py` (`scope`, `status` enum `in_scope|unknown|out_of_scope`, `reason`, optional `framework_refs`) per `data-model.md`
-- [ ] T054 [US5] Wire applicability into `_generate_gap_analysis` in `assistant/src/lemo/application/deliverables/service.py`; suppress packaging/Dim 12 false gaps when Dim 12/Phase 5 out_of_scope
-- [ ] T055 [US5] Render applicability section in `_render_gap_md` in `assistant/src/lemo/application/deliverables/service.py`
-- [ ] T056 [US5] Run `quickstart.md` US5 validation
+- [x] T053 [US5] Implement applicability helper in `assistant/src/lemo/application/repo_evidence/applicability.py` (`scope`, `status` enum `in_scope|unknown|out_of_scope`, `reason`, optional `framework_refs`) per `data-model.md`
+- [x] T054 [US5] Wire applicability into `_generate_gap_analysis` in `assistant/src/lemo/application/deliverables/service.py`; suppress packaging/Dim 12 false gaps when Dim 12/Phase 5 out_of_scope
+- [x] T055 [US5] Render applicability section in `_render_gap_md` in `assistant/src/lemo/application/deliverables/service.py`
+- [x] T056 [US5] Run `quickstart.md` US5 validation
 
 **Checkpoint**: SC-005 demonstrable
 

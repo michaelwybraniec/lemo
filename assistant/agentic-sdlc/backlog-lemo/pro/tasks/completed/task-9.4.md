@@ -1,6 +1,6 @@
 # Task ID: 9.4
 # Title: US4 — Framework version + in-scope concepts
-# Status: [~] In Progress
+# Status: [x] Completed
 # Priority: medium
 # Owner: Dev Team
 # Estimated Effort: 2h
@@ -30,6 +30,8 @@ Read MANIFEST only; no invent version.
 - specs/009 US4 · research R4–R5
 
 ## Activity
+- 2026-11-28 16:53 — 9.4 done 3749b65; start 9.5 local-only applicability
+- 2026-11-28 16:53 — Status reset — task 9.5 started
 - 2026-11-28 16:53 — 9.3 done 3f7ea86; start 9.4 version + concepts
 - 2026-11-28 — Queued
 

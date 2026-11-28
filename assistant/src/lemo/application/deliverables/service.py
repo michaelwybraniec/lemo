@@ -15,6 +15,10 @@ from lemo.application.deliverables.provenance import (
     derive_in_scope_concepts,
     read_framework_version,
 )
+from lemo.application.repo_evidence.applicability import (
+    assess_applicability,
+    dim12_or_phase5_out_of_scope,
+)
 from lemo.application.repo_evidence.gap_synth import synthesize_from_local_evidence
 from lemo.application.repo_evidence.url_detect import (
     detect_remote_repo_url,
@@ -138,6 +142,24 @@ class DeliverableService:
                 local_evidence
             )
 
+        applicability = assess_applicability(situation, local_evidence)
+        if dim12_or_phase5_out_of_scope(applicability):
+            # Suppress any residual packaging/Dim12 noise (009 US5)
+            local_gaps = [
+                g
+                for g in local_gaps
+                if not (
+                    (
+                        "docker" in (g.get("description") or "").lower()
+                        or "compose" in (g.get("description") or "").lower()
+                    )
+                    and any(
+                        "12-technical" in r or "dimensions/12" in r
+                        for r in (g.get("framework_refs") or [])
+                    )
+                )
+            ]
+
         # 009 US2: covered = repo-backed only; retrieval → framework_context
         covered = list(local_covered)
         framework_context: list[dict[str, Any]] = []
@@ -220,6 +242,7 @@ class DeliverableService:
             "covered": covered,
             "framework_context": framework_context,
             "recommendations": recommendations,
+            "applicability": applicability,
         }
         if resolved_repo is not None:
             body["repo_path"] = resolved_repo
@@ -364,6 +387,15 @@ class DeliverableService:
         for item in body.get("framework_context") or []:
             refs = ", ".join(item.get("framework_refs") or [])
             lines.append(f"- {item.get('description')} _(refs: {refs})_")
+        if body.get("applicability"):
+            lines.extend(["", "## Applicability", ""])
+            for item in body.get("applicability") or []:
+                refs = ", ".join(item.get("framework_refs") or [])
+                ref_s = f" _(refs: {refs})_" if refs else ""
+                lines.append(
+                    f"- **{item.get('scope')}** — `{item.get('status')}`: "
+                    f"{item.get('reason')}{ref_s}"
+                )
         lines.extend(["", "## Gaps", ""])
         for item in body.get("gaps") or []:
             refs = ", ".join(item.get("framework_refs") or [])

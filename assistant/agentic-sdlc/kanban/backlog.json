@@ -2,7 +2,7 @@
   "meta": {
     "name": "lemo",
     "type": "pro",
-    "generatedAt": "2026-11-28T16:53:25.157Z",
+    "generatedAt": "2026-11-28T16:53:56.585Z",
     "sourcePath": "backlog-lemo/pro"
   },
   "config": {
@@ -57,44 +57,6 @@
     "unplanned": [],
     "planned": [
       {
-        "id": "9.5",
-        "title": "US5 — Local-only applicability (Dim 12 / Phase 5 N/A)",
-        "status": "pending",
-        "column": "planned",
-        "priority": "medium",
-        "owner": "Dev Team",
-        "description": "Applicability marks; local-only → out_of_scope for Dim 12 / Phase 5; suppress false packaging gaps.",
-        "descriptionPeek": "Applicability marks; local-only → out_of_scope for Dim 12 / Phase 5; suppress f…",
-        "dependencies": [
-          "9.1"
-        ],
-        "dependencyCount": 1,
-        "acceptanceCriteria": [
-          "body.applicability with enum statuses",
-          "local_only_tool fixture → out_of_scope",
-          "production-shaped case not blanket N/A",
-          "markdown renders applicability"
-        ],
-        "notes": "",
-        "risk": "",
-        "activity": [
-          {
-            "at": "",
-            "message": "2026-11-28 — Queued",
-            "kind": "updated"
-          }
-        ],
-        "activityPeek": "2026-11-28 — Queued",
-        "lastUpdated": "2026-11-28T16:50:40.288Z",
-        "sourcePath": "backlog-lemo/pro/tasks/planned/task-9.5.md",
-        "timeSpent": {
-          "agentMs": 0,
-          "humanMs": 0,
-          "combinedMs": 0,
-          "isActive": false
-        }
-      },
-      {
         "id": "9.6",
         "title": "US6 — Operator docs + SPECS close for 009",
         "status": "pending",
@@ -136,36 +98,37 @@
     ],
     "inProgress": [
       {
-        "id": "9.4",
-        "title": "US4 — Framework version + in-scope concepts",
+        "id": "9.5",
+        "title": "US5 — Local-only applicability (Dim 12 / Phase 5 N/A)",
         "status": "in_progress",
         "column": "inProgress",
         "priority": "medium",
         "owner": "Dev Team",
-        "description": "framework_version from MANIFEST (options override); derive in_scope_concepts from situation + hits.",
-        "descriptionPeek": "framework_version from MANIFEST (options override); derive in_scope_concepts fr…",
+        "description": "Applicability marks; local-only → out_of_scope for Dim 12 / Phase 5; suppress false packaging gaps.",
+        "descriptionPeek": "Applicability marks; local-only → out_of_scope for Dim 12 / Phase 5; suppress f…",
         "dependencies": [
-          "9.2"
+          "9.1"
         ],
         "dependencyCount": 1,
         "acceptanceCriteria": [
-          "version ≠ unknown when MANIFEST readable",
-          "concepts non-empty for Phase 1 / Dim 12 situation",
-          "options.framework_version overrides"
+          "body.applicability with enum statuses",
+          "local_only_tool fixture → out_of_scope",
+          "production-shaped case not blanket N/A",
+          "markdown renders applicability"
         ],
         "notes": "",
         "risk": "",
         "activity": [
           {
-            "at": "2026-11-28T16:53:25.297Z",
-            "message": "Moved to In Progress · Status → In Progress — US4 — Framework version + in-scope concepts",
+            "at": "2026-11-28T16:53:56.711Z",
+            "message": "Moved to In Progress · Status → In Progress — US5 — Local-only applicability (Dim 12 / Phase 5 N/A)",
             "kind": "updated",
-            "taskId": "9.4",
-            "title": "US4 — Framework version + in-scope concepts"
+            "taskId": "9.5",
+            "title": "US5 — Local-only applicability (Dim 12 / Phase 5 N/A)"
           },
           {
             "at": "",
-            "message": "2026-11-28 16:53 — 9.3 done 3f7ea86; start 9.4 version + concepts",
+            "message": "2026-11-28 16:53 — 9.4 done 3749b65; start 9.5 local-only applicability",
             "kind": "updated"
           },
           {
@@ -174,9 +137,9 @@
             "kind": "updated"
           }
         ],
-        "activityPeek": "Moved to In Progress · Status → In Progress — US4 — Framework version + in-scope concepts",
-        "lastUpdated": "2026-11-28T16:53:25.142Z",
-        "sourcePath": "backlog-lemo/pro/tasks/planned/task-9.4.md",
+        "activityPeek": "Moved to In Progress · Status → In Progress — US5 — Local-only applicability (Dim 12 / Phase 5 N/A)",
+        "lastUpdated": "2026-11-28T16:53:56.580Z",
+        "sourcePath": "backlog-lemo/pro/tasks/planned/task-9.5.md",
         "timeSpent": {
           "agentMs": 0,
           "humanMs": 0,
@@ -3125,13 +3088,6 @@
         "risk": "",
         "activity": [
           {
-            "at": "2026-11-28T16:53:25.297Z",
-            "message": "Moved to Completed · Status → Completed — US3 — Depth-2 allowlisted local evidence",
-            "kind": "updated",
-            "taskId": "9.3",
-            "title": "US3 — Depth-2 allowlisted local evidence"
-          },
-          {
             "at": "",
             "message": "2026-11-28 16:53 — 9.3 done 3f7ea86; start 9.4 version + concepts",
             "kind": "updated"
@@ -3152,7 +3108,7 @@
             "kind": "updated"
           }
         ],
-        "activityPeek": "Moved to Completed · Status → Completed — US3 — Depth-2 allowlisted local evidence",
+        "activityPeek": "2026-11-28 — Queued",
         "lastUpdated": "2026-11-28T16:53:25.142Z",
         "sourcePath": "backlog-lemo/pro/tasks/completed/task-9.3.md",
         "timeSpent": {
@@ -3161,48 +3117,69 @@
           "combinedMs": 36919,
           "isActive": false
         }
+      },
+      {
+        "id": "9.4",
+        "title": "US4 — Framework version + in-scope concepts",
+        "status": "completed",
+        "column": "completed",
+        "priority": "medium",
+        "owner": "Dev Team",
+        "description": "framework_version from MANIFEST (options override); derive in_scope_concepts from situation + hits.",
+        "descriptionPeek": "framework_version from MANIFEST (options override); derive in_scope_concepts fr…",
+        "dependencies": [
+          "9.2"
+        ],
+        "dependencyCount": 1,
+        "acceptanceCriteria": [
+          "version ≠ unknown when MANIFEST readable",
+          "concepts non-empty for Phase 1 / Dim 12 situation",
+          "options.framework_version overrides"
+        ],
+        "notes": "",
+        "risk": "",
+        "activity": [
+          {
+            "at": "2026-11-28T16:53:56.711Z",
+            "message": "Moved to Completed · Status → Completed — US4 — Framework version + in-scope concepts",
+            "kind": "updated",
+            "taskId": "9.4",
+            "title": "US4 — Framework version + in-scope concepts"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 16:53 — 9.4 done 3749b65; start 9.5 local-only applicability",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 16:53 — Status reset — task 9.5 started",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 16:53 — 9.3 done 3f7ea86; start 9.4 version + concepts",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 — Queued",
+            "kind": "updated"
+          }
+        ],
+        "activityPeek": "Moved to Completed · Status → Completed — US4 — Framework version + in-scope concepts",
+        "lastUpdated": "2026-11-28T16:53:56.580Z",
+        "sourcePath": "backlog-lemo/pro/tasks/completed/task-9.4.md",
+        "timeSpent": {
+          "agentMs": 31415,
+          "humanMs": 0,
+          "combinedMs": 31415,
+          "isActive": false
+        }
       }
     ]
   },
   "tasks": {
-    "9.5": {
-      "id": "9.5",
-      "title": "US5 — Local-only applicability (Dim 12 / Phase 5 N/A)",
-      "status": "pending",
-      "column": "planned",
-      "priority": "medium",
-      "owner": "Dev Team",
-      "description": "Applicability marks; local-only → out_of_scope for Dim 12 / Phase 5; suppress false packaging gaps.",
-      "descriptionPeek": "Applicability marks; local-only → out_of_scope for Dim 12 / Phase 5; suppress f…",
-      "dependencies": [
-        "9.1"
-      ],
-      "dependencyCount": 1,
-      "acceptanceCriteria": [
-        "body.applicability with enum statuses",
-        "local_only_tool fixture → out_of_scope",
-        "production-shaped case not blanket N/A",
-        "markdown renders applicability"
-      ],
-      "notes": "",
-      "risk": "",
-      "activity": [
-        {
-          "at": "",
-          "message": "2026-11-28 — Queued",
-          "kind": "updated"
-        }
-      ],
-      "activityPeek": "2026-11-28 — Queued",
-      "lastUpdated": "2026-11-28T16:50:40.288Z",
-      "sourcePath": "backlog-lemo/pro/tasks/planned/task-9.5.md",
-      "timeSpent": {
-        "agentMs": 0,
-        "humanMs": 0,
-        "combinedMs": 0,
-        "isActive": false
-      }
-    },
     "9.6": {
       "id": "9.6",
       "title": "US6 — Operator docs + SPECS close for 009",
@@ -3242,37 +3219,38 @@
         "isActive": false
       }
     },
-    "9.4": {
-      "id": "9.4",
-      "title": "US4 — Framework version + in-scope concepts",
+    "9.5": {
+      "id": "9.5",
+      "title": "US5 — Local-only applicability (Dim 12 / Phase 5 N/A)",
       "status": "in_progress",
       "column": "inProgress",
       "priority": "medium",
       "owner": "Dev Team",
-      "description": "framework_version from MANIFEST (options override); derive in_scope_concepts from situation + hits.",
-      "descriptionPeek": "framework_version from MANIFEST (options override); derive in_scope_concepts fr…",
+      "description": "Applicability marks; local-only → out_of_scope for Dim 12 / Phase 5; suppress false packaging gaps.",
+      "descriptionPeek": "Applicability marks; local-only → out_of_scope for Dim 12 / Phase 5; suppress f…",
       "dependencies": [
-        "9.2"
+        "9.1"
       ],
       "dependencyCount": 1,
       "acceptanceCriteria": [
-        "version ≠ unknown when MANIFEST readable",
-        "concepts non-empty for Phase 1 / Dim 12 situation",
-        "options.framework_version overrides"
+        "body.applicability with enum statuses",
+        "local_only_tool fixture → out_of_scope",
+        "production-shaped case not blanket N/A",
+        "markdown renders applicability"
       ],
       "notes": "",
       "risk": "",
       "activity": [
         {
-          "at": "2026-11-28T16:53:25.297Z",
-          "message": "Moved to In Progress · Status → In Progress — US4 — Framework version + in-scope concepts",
+          "at": "2026-11-28T16:53:56.711Z",
+          "message": "Moved to In Progress · Status → In Progress — US5 — Local-only applicability (Dim 12 / Phase 5 N/A)",
           "kind": "updated",
-          "taskId": "9.4",
-          "title": "US4 — Framework version + in-scope concepts"
+          "taskId": "9.5",
+          "title": "US5 — Local-only applicability (Dim 12 / Phase 5 N/A)"
         },
         {
           "at": "",
-          "message": "2026-11-28 16:53 — 9.3 done 3f7ea86; start 9.4 version + concepts",
+          "message": "2026-11-28 16:53 — 9.4 done 3749b65; start 9.5 local-only applicability",
           "kind": "updated"
         },
         {
@@ -3281,9 +3259,9 @@
           "kind": "updated"
         }
       ],
-      "activityPeek": "Moved to In Progress · Status → In Progress — US4 — Framework version + in-scope concepts",
-      "lastUpdated": "2026-11-28T16:53:25.142Z",
-      "sourcePath": "backlog-lemo/pro/tasks/planned/task-9.4.md",
+      "activityPeek": "Moved to In Progress · Status → In Progress — US5 — Local-only applicability (Dim 12 / Phase 5 N/A)",
+      "lastUpdated": "2026-11-28T16:53:56.580Z",
+      "sourcePath": "backlog-lemo/pro/tasks/planned/task-9.5.md",
       "timeSpent": {
         "agentMs": 0,
         "humanMs": 0,
@@ -6230,13 +6208,6 @@
       "risk": "",
       "activity": [
         {
-          "at": "2026-11-28T16:53:25.297Z",
-          "message": "Moved to Completed · Status → Completed — US3 — Depth-2 allowlisted local evidence",
-          "kind": "updated",
-          "taskId": "9.3",
-          "title": "US3 — Depth-2 allowlisted local evidence"
-        },
-        {
           "at": "",
           "message": "2026-11-28 16:53 — 9.3 done 3f7ea86; start 9.4 version + concepts",
           "kind": "updated"
@@ -6257,7 +6228,7 @@
           "kind": "updated"
         }
       ],
-      "activityPeek": "Moved to Completed · Status → Completed — US3 — Depth-2 allowlisted local evidence",
+      "activityPeek": "2026-11-28 — Queued",
       "lastUpdated": "2026-11-28T16:53:25.142Z",
       "sourcePath": "backlog-lemo/pro/tasks/completed/task-9.3.md",
       "timeSpent": {
@@ -6266,9 +6237,86 @@
         "combinedMs": 36919,
         "isActive": false
       }
+    },
+    "9.4": {
+      "id": "9.4",
+      "title": "US4 — Framework version + in-scope concepts",
+      "status": "completed",
+      "column": "completed",
+      "priority": "medium",
+      "owner": "Dev Team",
+      "description": "framework_version from MANIFEST (options override); derive in_scope_concepts from situation + hits.",
+      "descriptionPeek": "framework_version from MANIFEST (options override); derive in_scope_concepts fr…",
+      "dependencies": [
+        "9.2"
+      ],
+      "dependencyCount": 1,
+      "acceptanceCriteria": [
+        "version ≠ unknown when MANIFEST readable",
+        "concepts non-empty for Phase 1 / Dim 12 situation",
+        "options.framework_version overrides"
+      ],
+      "notes": "",
+      "risk": "",
+      "activity": [
+        {
+          "at": "2026-11-28T16:53:56.711Z",
+          "message": "Moved to Completed · Status → Completed — US4 — Framework version + in-scope concepts",
+          "kind": "updated",
+          "taskId": "9.4",
+          "title": "US4 — Framework version + in-scope concepts"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 16:53 — 9.4 done 3749b65; start 9.5 local-only applicability",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 16:53 — Status reset — task 9.5 started",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 16:53 — 9.3 done 3f7ea86; start 9.4 version + concepts",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 — Queued",
+          "kind": "updated"
+        }
+      ],
+      "activityPeek": "Moved to Completed · Status → Completed — US4 — Framework version + in-scope concepts",
+      "lastUpdated": "2026-11-28T16:53:56.580Z",
+      "sourcePath": "backlog-lemo/pro/tasks/completed/task-9.4.md",
+      "timeSpent": {
+        "agentMs": 31415,
+        "humanMs": 0,
+        "combinedMs": 31415,
+        "isActive": false
+      }
     }
   },
   "recentEvents": [
+    {
+      "at": "2026-11-28T16:53:56.711Z",
+      "taskId": "9.5",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "US5 — Local-only applicability (Dim 12 / Phase 5 N/A)",
+      "message": "Moved to In Progress · Status → In Progress — US5 — Local-only applicability (Dim 12 / Phase 5 N/A)"
+    },
+    {
+      "at": "2026-11-28T16:53:56.711Z",
+      "taskId": "9.4",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "US4 — Framework version + in-scope concepts",
+      "message": "Moved to Completed · Status → Completed — US4 — Framework version + in-scope concepts"
+    },
     {
       "at": "2026-11-28T16:53:25.297Z",
       "taskId": "9.4",
@@ -7150,32 +7198,13 @@
       "kind": "updated",
       "title": "Browse / related + MCP catalogue tools",
       "message": "Updated — Browse / related + MCP catalogue tools"
-    },
-    {
-      "at": "2026-11-27T16:45:29.437Z",
-      "taskId": "5.3",
-      "path": "",
-      "type": "moved",
-      "kind": "moved",
-      "title": "Curated skills + NL discover + MCP",
-      "message": "Moved to In Progress · Status → In Progress — Curated skills + NL discover + MCP"
-    },
-    {
-      "at": "2026-11-27T16:45:29.437Z",
-      "taskId": "5.2",
-      "path": "",
-      "type": "moved",
-      "kind": "moved",
-      "title": "Browse / related + MCP catalogue tools",
-      "message": "Moved to Completed · Status → Completed — Browse / related + MCP catalogue tools"
     }
   ],
   "boardHealth": {
     "inProgressIds": [
-      "9.4"
+      "9.5"
     ],
     "pendingPlannedIds": [
-      "9.5",
       "9.6"
     ],
     "completedIds": [
@@ -7232,19 +7261,20 @@
       "9.0",
       "9.1",
       "9.2",
-      "9.3"
+      "9.3",
+      "9.4"
     ],
     "warnings": []
   },
   "_warnings": [],
   "timeDashboard": {
-    "agentMs": 14073223,
+    "agentMs": 14104638,
     "humanMs": 456649,
-    "combinedMs": 14529872,
-    "updatedAt": "2026-11-28T16:53:25.297Z",
-    "taskCount": 45,
+    "combinedMs": 14561287,
+    "updatedAt": "2026-11-28T16:53:56.712Z",
+    "taskCount": 46,
     "activeTaskIds": [
-      "9.4"
+      "9.5"
     ]
   },
   "appRun": {
@@ -7257,9 +7287,9 @@
     "oneLiner": "npm install && npm run dev"
   },
   "boardProgress": {
-    "completed": 54,
+    "completed": 55,
     "total": 57,
-    "remaining": 3,
-    "percent": 95
+    "remaining": 2,
+    "percent": 96
   }
 }

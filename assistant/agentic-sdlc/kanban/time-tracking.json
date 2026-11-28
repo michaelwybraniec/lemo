@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T16:53:25.297Z",
+  "updatedAt": "2026-11-28T16:53:56.712Z",
   "active": {
-    "9.4": {
-      "startedAt": "2026-11-28T16:53:25.297Z",
+    "9.5": {
+      "startedAt": "2026-11-28T16:53:56.712Z",
       "actor": "agent",
-      "title": "US4 — Framework version + in-scope concepts"
+      "title": "US5 — Local-only applicability (Dim 12 / Phase 5 N/A)"
     }
   },
   "tasks": {
@@ -830,6 +830,24 @@
           "taskId": "9.4",
           "title": "US4 — Framework version + in-scope concepts",
           "startedAt": "2026-11-28T16:53:25.297Z",
+          "endedAt": "2026-11-28T16:53:56.712Z",
+          "actor": "agent"
+        }
+      ],
+      "totalsMs": {
+        "agent": 31415,
+        "human": 0,
+        "combined": 31415
+      }
+    },
+    "9.5": {
+      "taskId": "9.5",
+      "title": "US5 — Local-only applicability (Dim 12 / Phase 5 N/A)",
+      "sessions": [
+        {
+          "taskId": "9.5",
+          "title": "US5 — Local-only applicability (Dim 12 / Phase 5 N/A)",
+          "startedAt": "2026-11-28T16:53:56.712Z",
           "endedAt": null,
           "actor": "agent"
         }
@@ -842,8 +860,8 @@
     }
   },
   "summary": {
-    "agentMs": 14073223,
+    "agentMs": 14104638,
     "humanMs": 456649,
-    "combinedMs": 14529872
+    "combinedMs": 14561287
   }
 }
