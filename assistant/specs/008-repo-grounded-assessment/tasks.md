@@ -17,8 +17,8 @@
 | Speckit | AWP card | Status |
 |---------|----------|--------|
 | T001–T003 | define | **done** (specify+plan 2026-11-28) |
-| T004–T008 | **8.0** foundation | in progress |
-| T010–T016 | **8.1** US1 refuse remote URL | planned — **MVP start** |
+| T004–T008 | **8.0** foundation | **done** |
+| T010–T016 | **8.1** US1 refuse remote URL | **done** |
 | T020–T028 | **8.2** US2 `repo_path` | planned |
 | T030–T034 | **8.3** US3 skill | planned |
 | T040–T043 | **8.4** US4 docs | planned |
@@ -72,16 +72,16 @@ Clarify locks (2026-11-28): local absolute `repo_path` only; refuse bare remote 
 
 ### Tests
 
-- [ ] T010 [P] [US1] Unit tests for URL detection in `assistant/tests/deliverables/test_url_detect.py`
-- [ ] T011 [P] [US1] DeliverableService refuse test (GitHub URL in situation, no `repo_path`) in `assistant/tests/deliverables/test_remote_url_refuse.py`
-- [ ] T012 [P] [US1] Assert refuse does not append INDEX in `assistant/tests/deliverables/test_remote_url_refuse.py` (or sibling)
+- [x] T010 [P] [US1] Unit tests for URL detection in `assistant/tests/deliverables/test_url_detect.py`
+- [x] T011 [P] [US1] DeliverableService refuse test (GitHub URL in situation, no `repo_path`) in `assistant/tests/deliverables/test_remote_url_refuse.py`
+- [x] T012 [P] [US1] Assert refuse does not append INDEX in `assistant/tests/deliverables/test_remote_url_refuse.py` (or sibling)
 
 ### Implementation
 
-- [ ] T013 [US1] Wire URL detection + refuse into `DeliverableService.generate` / `_generate_gap_analysis` in `assistant/src/lemo/application/deliverables/service.py` (prefer local path when both URL and valid path — skip refuse)
-- [ ] T014 [US1] Ensure MCP tool path passes through refuse payload unchanged in `assistant/src/lemo/adapters/mcp_stdio/tools.py` (smoke if needed)
-- [ ] T015 [US1] Add eval/ship-gate case for remote-URL refuse in `assistant/tests/evaluation/` (lightweight)
-- [ ] T016 [US1] Run `quickstart.md` US1 validation; tick acceptance scenarios in this file when green
+- [x] T013 [US1] Wire URL detection + refuse into `DeliverableService.generate` / `_generate_gap_analysis` in `assistant/src/lemo/application/deliverables/service.py` (prefer local path when both URL and valid path — skip refuse)
+- [x] T014 [US1] Ensure MCP tool path passes through refuse payload unchanged in `assistant/src/lemo/adapters/mcp_stdio/tools.py` (smoke if needed)
+- [x] T015 [US1] Add eval/ship-gate case for remote-URL refuse in `assistant/tests/evaluation/` (lightweight)
+- [x] T016 [US1] Run `quickstart.md` US1 validation; tick acceptance scenarios in this file when green
 
 **Checkpoint**: SC-001 demonstrable — **STOP here and validate before US2**
 

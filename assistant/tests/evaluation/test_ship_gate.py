@@ -48,6 +48,14 @@ def test_ship_gate_retrieval_grounding_abstain(tmp_path: Path) -> None:
         )
         assert ok["deliverable"]["type"] == "gap_analysis"
         assert ok["validation"]["ok"] is True
+
+        # 008 US1 — remote URL without local path refuses
+        remote = svc.generate(
+            type="gap_analysis",
+            situation="Assess https://github.com/example/repo for markets",
+            options={"write": True},
+        )
+        assert remote["code"] == "remote_repo_url_without_path"
     finally:
         app.retrieval.close()
         app.app_db.close()

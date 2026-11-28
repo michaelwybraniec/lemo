@@ -10,9 +10,17 @@ from typing import Any
 
 from lemo.adapters.outputs_fs.store import OutputsFsStore
 from lemo.application.capabilities.service import CapabilityService
+from lemo.application.repo_evidence.url_detect import (
+    detect_remote_repo_url,
+    has_usable_repo_path,
+)
 from lemo.application.retrieval.paths import ASSISTANT_ROOT
 from lemo.application.retrieval.search import RetrievalService
 from lemo.domain.deliverables.models import E2E_TYPES, Deliverable, ValidationResult
+from lemo.domain.deliverables.refuse import (
+    REMOTE_REPO_URL_WITHOUT_PATH,
+    refuse_payload,
+)
 from lemo.domain.grounding.policy import GroundingService
 
 GENERATOR_VERSION = "deliverables-v0"
@@ -56,6 +64,13 @@ class DeliverableService:
                 "message": f"Type not enabled in curated matrix: {type}",
             }
         if type == "gap_analysis":
+            detected = detect_remote_repo_url(situation, options)
+            if detected and not has_usable_repo_path(options):
+                return refuse_payload(
+                    code=REMOTE_REPO_URL_WITHOUT_PATH,
+                    type=type,
+                    detected_url=detected,
+                )
             return self._generate_gap_analysis(situation, options)
         return {"code": "unsupported_type", "type": type, "message": "Unknown type"}
 
