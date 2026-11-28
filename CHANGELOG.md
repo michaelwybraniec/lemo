@@ -10,6 +10,7 @@ Assistant/runtime changes that matter to operators are listed under the same hea
 - JointJS / `presentation/` hierarchy viewer removed; shape lives in root README only.
 - Lemo assistant (`assistant/`): Apache-2.0 + NOTICE, CONTRIBUTING, brand assets, architecture docs, native install scripts (print MCP snippet; no Desktop autoconfig write), security note.
 - MCP product surface: framework search/explain, catalogue, skills, capabilities, GapAnalysis generate/validate; Docker Compose RO mounts; eval ship gate.
+- After rename to the `lemo` repo: point Cursor/Desktop MCP `command` at `assistant/.venv/bin/lemo-mcp` and `LEMO_FRAMEWORK_PATH` at `framework/` under this checkout; recreate `.venv` if shebangs still reference an old path (e.g. `one-front-framework`).
 
 ## 2.1 — Operability pack
 
