@@ -1,13 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T16:11:09.087Z",
-  "active": {
-    "8.5": {
-      "startedAt": "2026-11-28T16:11:09.087Z",
-      "actor": "agent",
-      "title": "US5 — Market/adoption framing bounds (abstain)"
-    }
-  },
+  "updatedAt": "2026-11-28T16:11:56.693Z",
+  "active": {},
   "tasks": {
     "2.0": {
       "taskId": "2.0",
@@ -722,20 +716,20 @@
           "taskId": "8.5",
           "title": "US5 — Market/adoption framing bounds (abstain)",
           "startedAt": "2026-11-28T16:11:09.087Z",
-          "endedAt": null,
+          "endedAt": "2026-11-28T16:11:56.693Z",
           "actor": "agent"
         }
       ],
       "totalsMs": {
-        "agent": 0,
+        "agent": 47606,
         "human": 0,
-        "combined": 0
+        "combined": 47606
       }
     }
   },
   "summary": {
-    "agentMs": 13858793,
+    "agentMs": 13906399,
     "humanMs": 456649,
-    "combinedMs": 14315442
+    "combinedMs": 14363048
   }
 }

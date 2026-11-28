@@ -1,6 +1,13 @@
 {
   "events": [
     {
+      "at": "2026-11-28T16:11:56.692Z",
+      "kind": "moved",
+      "taskId": "8.5",
+      "title": "US5 — Market/adoption framing bounds (abstain)",
+      "message": "Moved to Completed · Status → Completed — US5 — Market/adoption framing bounds (abstain)"
+    },
+    {
       "at": "2026-11-28T16:11:09.087Z",
       "kind": "moved",
       "taskId": "8.5",

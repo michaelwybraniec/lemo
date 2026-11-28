@@ -2,7 +2,7 @@
   "meta": {
     "name": "lemo",
     "type": "pro",
-    "generatedAt": "2026-11-28T16:11:08.947Z",
+    "generatedAt": "2026-11-28T16:11:56.530Z",
     "sourcePath": "backlog-lemo/pro"
   },
   "config": {
@@ -56,58 +56,7 @@
   "columns": {
     "unplanned": [],
     "planned": [],
-    "inProgress": [
-      {
-        "id": "8.5",
-        "title": "US5 — Market/adoption framing bounds (abstain)",
-        "status": "in_progress",
-        "column": "inProgress",
-        "priority": "medium",
-        "owner": "Dev Team",
-        "description": "Tighten gap_analysis synthesis for market-heavy situations with weak framework hits — abstain/partial; eval fixtures; UX pointer.",
-        "descriptionPeek": "Tighten gap_analysis synthesis for market-heavy situations with weak framework …",
-        "dependencies": [
-          "8.2"
-        ],
-        "dependencyCount": 1,
-        "acceptanceCriteria": [
-          "Market-only weak retrieval → abstain-style recommendation",
-          "Framework-covered dims still cite sources when hits exist",
-          "Eval fixtures + product-ux pointer",
-          "Speckit T050–T054 done"
-        ],
-        "notes": "",
-        "risk": "",
-        "activity": [
-          {
-            "at": "2026-11-28T16:11:09.087Z",
-            "message": "Moved to In Progress · Status → In Progress — US5 — Market/adoption framing bounds (abstain)",
-            "kind": "updated",
-            "taskId": "8.5",
-            "title": "US5 — Market/adoption framing bounds (abstain)"
-          },
-          {
-            "at": "",
-            "message": "2026-11-28 16:11 — 8.4 done f74f563; start 8.5 market abstain",
-            "kind": "updated"
-          },
-          {
-            "at": "",
-            "message": "2026-11-28 — Task created",
-            "kind": "updated"
-          }
-        ],
-        "activityPeek": "Moved to In Progress · Status → In Progress — US5 — Market/adoption framing bounds (abstain)",
-        "lastUpdated": "2026-11-28T16:11:08.936Z",
-        "sourcePath": "backlog-lemo/pro/tasks/planned/task-8.5.md",
-        "timeSpent": {
-          "agentMs": 1,
-          "humanMs": 0,
-          "combinedMs": 1,
-          "isActive": true
-        }
-      }
-    ],
+    "inProgress": [],
     "completed": [
       {
         "id": "1.0",
@@ -2741,13 +2690,6 @@
         "risk": "",
         "activity": [
           {
-            "at": "2026-11-28T16:11:09.087Z",
-            "message": "Moved to Completed · Status → Completed — US4 — Operator docs for share-a-repo flow",
-            "kind": "updated",
-            "taskId": "8.4",
-            "title": "US4 — Operator docs for share-a-repo flow"
-          },
-          {
             "at": "",
             "message": "2026-11-28 16:11 — 8.4 done f74f563; start 8.5 market abstain",
             "kind": "updated"
@@ -2768,7 +2710,7 @@
             "kind": "updated"
           }
         ],
-        "activityPeek": "Moved to Completed · Status → Completed — US4 — Operator docs for share-a-repo flow",
+        "activityPeek": "2026-11-28 — Task created",
         "lastUpdated": "2026-11-28T16:11:08.936Z",
         "sourcePath": "backlog-lemo/pro/tasks/completed/task-8.4.md",
         "timeSpent": {
@@ -2777,60 +2719,65 @@
           "combinedMs": 22588,
           "isActive": false
         }
+      },
+      {
+        "id": "8.5",
+        "title": "US5 — Market/adoption framing bounds (abstain)",
+        "status": "completed",
+        "column": "completed",
+        "priority": "medium",
+        "owner": "Dev Team",
+        "description": "Tighten gap_analysis synthesis for market-heavy situations with weak framework hits — abstain/partial; eval fixtures; UX pointer.",
+        "descriptionPeek": "Tighten gap_analysis synthesis for market-heavy situations with weak framework …",
+        "dependencies": [
+          "8.2"
+        ],
+        "dependencyCount": 1,
+        "acceptanceCriteria": [
+          "Market-only weak retrieval → abstain-style recommendation",
+          "Framework-covered dims still cite sources when hits exist",
+          "Eval fixtures + product-ux pointer",
+          "Speckit T050–T054 done"
+        ],
+        "notes": "",
+        "risk": "",
+        "activity": [
+          {
+            "at": "2026-11-28T16:11:56.692Z",
+            "message": "Moved to Completed · Status → Completed — US5 — Market/adoption framing bounds (abstain)",
+            "kind": "updated",
+            "taskId": "8.5",
+            "title": "US5 — Market/adoption framing bounds (abstain)"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 16:11 — 8.5 done 25262fe; Phase 7 / Speckit 008 US1-US5 closed",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 16:11 — 8.4 done f74f563; start 8.5 market abstain",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 — Task created",
+            "kind": "updated"
+          }
+        ],
+        "activityPeek": "Moved to Completed · Status → Completed — US5 — Market/adoption framing bounds (abstain)",
+        "lastUpdated": "2026-11-28T16:11:56.525Z",
+        "sourcePath": "backlog-lemo/pro/tasks/completed/task-8.5.md",
+        "timeSpent": {
+          "agentMs": 47606,
+          "humanMs": 0,
+          "combinedMs": 47606,
+          "isActive": false
+        }
       }
     ]
   },
   "tasks": {
-    "8.5": {
-      "id": "8.5",
-      "title": "US5 — Market/adoption framing bounds (abstain)",
-      "status": "in_progress",
-      "column": "inProgress",
-      "priority": "medium",
-      "owner": "Dev Team",
-      "description": "Tighten gap_analysis synthesis for market-heavy situations with weak framework hits — abstain/partial; eval fixtures; UX pointer.",
-      "descriptionPeek": "Tighten gap_analysis synthesis for market-heavy situations with weak framework …",
-      "dependencies": [
-        "8.2"
-      ],
-      "dependencyCount": 1,
-      "acceptanceCriteria": [
-        "Market-only weak retrieval → abstain-style recommendation",
-        "Framework-covered dims still cite sources when hits exist",
-        "Eval fixtures + product-ux pointer",
-        "Speckit T050–T054 done"
-      ],
-      "notes": "",
-      "risk": "",
-      "activity": [
-        {
-          "at": "2026-11-28T16:11:09.087Z",
-          "message": "Moved to In Progress · Status → In Progress — US5 — Market/adoption framing bounds (abstain)",
-          "kind": "updated",
-          "taskId": "8.5",
-          "title": "US5 — Market/adoption framing bounds (abstain)"
-        },
-        {
-          "at": "",
-          "message": "2026-11-28 16:11 — 8.4 done f74f563; start 8.5 market abstain",
-          "kind": "updated"
-        },
-        {
-          "at": "",
-          "message": "2026-11-28 — Task created",
-          "kind": "updated"
-        }
-      ],
-      "activityPeek": "Moved to In Progress · Status → In Progress — US5 — Market/adoption framing bounds (abstain)",
-      "lastUpdated": "2026-11-28T16:11:08.936Z",
-      "sourcePath": "backlog-lemo/pro/tasks/planned/task-8.5.md",
-      "timeSpent": {
-        "agentMs": 1,
-        "humanMs": 0,
-        "combinedMs": 1,
-        "isActive": true
-      }
-    },
     "1.0": {
       "id": "1.0",
       "title": "Phase 0: Speckit + AWP init under assistant/; constitution and boundaries",
@@ -5463,13 +5410,6 @@
       "risk": "",
       "activity": [
         {
-          "at": "2026-11-28T16:11:09.087Z",
-          "message": "Moved to Completed · Status → Completed — US4 — Operator docs for share-a-repo flow",
-          "kind": "updated",
-          "taskId": "8.4",
-          "title": "US4 — Operator docs for share-a-repo flow"
-        },
-        {
           "at": "",
           "message": "2026-11-28 16:11 — 8.4 done f74f563; start 8.5 market abstain",
           "kind": "updated"
@@ -5490,7 +5430,7 @@
           "kind": "updated"
         }
       ],
-      "activityPeek": "Moved to Completed · Status → Completed — US4 — Operator docs for share-a-repo flow",
+      "activityPeek": "2026-11-28 — Task created",
       "lastUpdated": "2026-11-28T16:11:08.936Z",
       "sourcePath": "backlog-lemo/pro/tasks/completed/task-8.4.md",
       "timeSpent": {
@@ -5499,9 +5439,73 @@
         "combinedMs": 22588,
         "isActive": false
       }
+    },
+    "8.5": {
+      "id": "8.5",
+      "title": "US5 — Market/adoption framing bounds (abstain)",
+      "status": "completed",
+      "column": "completed",
+      "priority": "medium",
+      "owner": "Dev Team",
+      "description": "Tighten gap_analysis synthesis for market-heavy situations with weak framework hits — abstain/partial; eval fixtures; UX pointer.",
+      "descriptionPeek": "Tighten gap_analysis synthesis for market-heavy situations with weak framework …",
+      "dependencies": [
+        "8.2"
+      ],
+      "dependencyCount": 1,
+      "acceptanceCriteria": [
+        "Market-only weak retrieval → abstain-style recommendation",
+        "Framework-covered dims still cite sources when hits exist",
+        "Eval fixtures + product-ux pointer",
+        "Speckit T050–T054 done"
+      ],
+      "notes": "",
+      "risk": "",
+      "activity": [
+        {
+          "at": "2026-11-28T16:11:56.692Z",
+          "message": "Moved to Completed · Status → Completed — US5 — Market/adoption framing bounds (abstain)",
+          "kind": "updated",
+          "taskId": "8.5",
+          "title": "US5 — Market/adoption framing bounds (abstain)"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 16:11 — 8.5 done 25262fe; Phase 7 / Speckit 008 US1-US5 closed",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 16:11 — 8.4 done f74f563; start 8.5 market abstain",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 — Task created",
+          "kind": "updated"
+        }
+      ],
+      "activityPeek": "Moved to Completed · Status → Completed — US5 — Market/adoption framing bounds (abstain)",
+      "lastUpdated": "2026-11-28T16:11:56.525Z",
+      "sourcePath": "backlog-lemo/pro/tasks/completed/task-8.5.md",
+      "timeSpent": {
+        "agentMs": 47606,
+        "humanMs": 0,
+        "combinedMs": 47606,
+        "isActive": false
+      }
     }
   },
   "recentEvents": [
+    {
+      "at": "2026-11-28T16:11:56.692Z",
+      "taskId": "8.5",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "US5 — Market/adoption framing bounds (abstain)",
+      "message": "Moved to Completed · Status → Completed — US5 — Market/adoption framing bounds (abstain)"
+    },
     {
       "at": "2026-11-28T16:11:09.087Z",
       "taskId": "8.5",
@@ -6391,21 +6395,10 @@
       "kind": "moved",
       "title": "Phase 3: Hexagonal core and MCP stdio",
       "message": "Moved to In Progress · Status → In Progress — Phase 3: Hexagonal core and MCP stdio"
-    },
-    {
-      "at": "2026-11-27T15:50:15.931Z",
-      "taskId": "4.3",
-      "path": "task-4.3.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Capability catalogue registry + CI/health match",
-      "message": "Updated — Capability catalogue registry + CI/health match"
     }
   ],
   "boardHealth": {
-    "inProgressIds": [
-      "8.5"
-    ],
+    "inProgressIds": [],
     "pendingPlannedIds": [],
     "completedIds": [
       "1.0",
@@ -6455,20 +6448,19 @@
       "8.1",
       "8.2",
       "8.3",
-      "8.4"
+      "8.4",
+      "8.5"
     ],
     "warnings": []
   },
   "_warnings": [],
   "timeDashboard": {
-    "agentMs": 13858794,
+    "agentMs": 13906399,
     "humanMs": 456649,
-    "combinedMs": 14315443,
-    "updatedAt": "2026-11-28T16:11:09.087Z",
+    "combinedMs": 14363048,
+    "updatedAt": "2026-11-28T16:11:56.693Z",
     "taskCount": 39,
-    "activeTaskIds": [
-      "8.5"
-    ]
+    "activeTaskIds": []
   },
   "appRun": {
     "hasPackageJson": false,
@@ -6480,9 +6472,9 @@
     "oneLiner": "npm install && npm run dev"
   },
   "boardProgress": {
-    "completed": 48,
+    "completed": 49,
     "total": 49,
-    "remaining": 1,
-    "percent": 98
+    "remaining": 0,
+    "percent": 100
   }
 }
