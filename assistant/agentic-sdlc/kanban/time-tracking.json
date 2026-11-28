@@ -1,7 +1,13 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T21:57:56.979Z",
-  "active": {},
+  "updatedAt": "2026-11-28T22:11:58.984Z",
+  "active": {
+    "12.2": {
+      "startedAt": "2026-11-28T22:11:58.984Z",
+      "actor": "agent",
+      "title": "US2 — SkillEntry contract fields + validate + discover prompt"
+    }
+  },
   "tasks": {
     "2.0": {
       "taskId": "2.0",
@@ -923,11 +929,47 @@
         "human": 0,
         "combined": 105983
       }
+    },
+    "12.1": {
+      "taskId": "12.1",
+      "title": "US1 — Three-mode Spec→Skill→Tools contract docs",
+      "sessions": [
+        {
+          "taskId": "12.1",
+          "title": "US1 — Three-mode Spec→Skill→Tools contract docs",
+          "startedAt": "2026-11-28T22:11:08.597Z",
+          "endedAt": "2026-11-28T22:11:58.984Z",
+          "actor": "agent"
+        }
+      ],
+      "totalsMs": {
+        "agent": 50387,
+        "human": 0,
+        "combined": 50387
+      }
+    },
+    "12.2": {
+      "taskId": "12.2",
+      "title": "US2 — SkillEntry contract fields + validate + discover prompt",
+      "sessions": [
+        {
+          "taskId": "12.2",
+          "title": "US2 — SkillEntry contract fields + validate + discover prompt",
+          "startedAt": "2026-11-28T22:11:58.984Z",
+          "endedAt": null,
+          "actor": "agent"
+        }
+      ],
+      "totalsMs": {
+        "agent": 0,
+        "human": 0,
+        "combined": 0
+      }
     }
   },
   "summary": {
-    "agentMs": 14370158,
+    "agentMs": 14420545,
     "humanMs": 456649,
-    "combinedMs": 14826807
+    "combinedMs": 14877194
   }
 }

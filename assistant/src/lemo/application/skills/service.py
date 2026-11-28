@@ -7,6 +7,7 @@ from pathlib import Path
 
 from lemo.adapters.catalogue_json.store import CatalogueJsonStore
 from lemo.application.retrieval.search import RetrievalService
+from lemo.application.skills.tool_allowlist import assert_tools_allowed
 from lemo.domain.catalogue.models import SkillEntry
 
 _TOKEN = re.compile(r"[a-z0-9]{3,}", re.I)
@@ -48,6 +49,33 @@ class SkillsService:
                 return False, "invalid_skill: each framework_ref needs path or manifest_id"
         if entry.evidence_only is not True:
             return False, "evidence_only must be true for v1"
+        tool_names = list(entry.required_tools) + list(entry.optional_tools) + list(
+            entry.forbidden_tools
+        )
+        try:
+            assert_tools_allowed(tool_names)
+        except ValueError as exc:
+            return False, str(exc)
+        overlap = set(entry.required_tools) & set(entry.forbidden_tools)
+        if overlap:
+            return False, f"invalid_skill_tools: required∩forbidden {sorted(overlap)}"
+        return True, None
+
+    def validate_ship_set(self, entry: SkillEntry) -> tuple[bool, str | None]:
+        """Stricter Domain ship-set gate (012); not used for thin load-catalogue filter."""
+        ok, err = self.validate(entry)
+        if not ok:
+            return ok, err
+        if not entry.steps:
+            return False, "invalid_skill: ship-set requires non-empty steps"
+        if not (entry.implements_user_spec_slice or "").strip():
+            return False, "invalid_skill: ship-set requires implements_user_spec_slice"
+        if not (entry.success_outcome or "").strip():
+            return False, "invalid_skill: ship-set requires success_outcome"
+        if not (entry.success_trajectory or "").strip():
+            return False, "invalid_skill: ship-set requires success_trajectory"
+        if entry.recovery is None or entry.recovery == "" or entry.recovery == []:
+            return False, "invalid_skill: ship-set requires recovery"
         return True, None
 
     def load_catalogue(self, path: str | Path | None = None) -> list[SkillEntry]:

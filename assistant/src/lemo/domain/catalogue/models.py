@@ -87,12 +87,43 @@ class SkillEntry:
     outputs: list[str] = field(default_factory=list)
     prerequisites: list[str] = field(default_factory=list)
     steps: list[str] = field(default_factory=list)
+    # 012 portable contract (defaults keep thin legacy entries loadable)
+    implements_user_spec_slice: str | None = None
+    template_ref: str | None = None
+    required_tools: list[str] = field(default_factory=list)
+    optional_tools: list[str] = field(default_factory=list)
+    forbidden_tools: list[str] = field(default_factory=list)
+    success_outcome: str | None = None
+    success_trajectory: str | None = None
+    recovery: list[dict[str, str]] | str | None = None
+    export_path: str | None = None
 
     def to_dict(self) -> dict[str, Any]:
         return asdict(self)
 
     @classmethod
     def from_dict(cls, data: dict[str, Any]) -> SkillEntry:
+        recovery_raw = data.get("recovery")
+        recovery: list[dict[str, str]] | str | None
+        if recovery_raw is None:
+            recovery = None
+        elif isinstance(recovery_raw, str):
+            recovery = recovery_raw
+        elif isinstance(recovery_raw, list):
+            recovery = []
+            for item in recovery_raw:
+                if isinstance(item, dict):
+                    recovery.append(
+                        {
+                            "failure": str(item.get("failure") or ""),
+                            "fix": str(item.get("fix") or ""),
+                        }
+                    )
+                else:
+                    recovery.append({"failure": str(item), "fix": ""})
+        else:
+            recovery = str(recovery_raw)
+
         return cls(
             id=data["id"],
             title=data["title"],
@@ -104,6 +135,15 @@ class SkillEntry:
             outputs=list(data.get("outputs") or []),
             prerequisites=list(data.get("prerequisites") or []),
             steps=list(data.get("steps") or []),
+            implements_user_spec_slice=data.get("implements_user_spec_slice"),
+            template_ref=data.get("template_ref"),
+            required_tools=list(data.get("required_tools") or []),
+            optional_tools=list(data.get("optional_tools") or []),
+            forbidden_tools=list(data.get("forbidden_tools") or []),
+            success_outcome=data.get("success_outcome"),
+            success_trajectory=data.get("success_trajectory"),
+            recovery=recovery,
+            export_path=data.get("export_path"),
         )
 
 

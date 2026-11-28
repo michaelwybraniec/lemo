@@ -2,7 +2,7 @@
   "meta": {
     "name": "lemo",
     "type": "pro",
-    "generatedAt": "2026-11-28T21:57:56.831Z",
+    "generatedAt": "2026-11-28T22:11:58.789Z",
     "sourcePath": "backlog-lemo/pro"
   },
   "config": {
@@ -56,86 +56,6 @@
   "columns": {
     "unplanned": [],
     "planned": [
-      {
-        "id": "12.1",
-        "title": "US1 — Three-mode Spec→Skill→Tools contract docs",
-        "status": "pending",
-        "column": "planned",
-        "priority": "high",
-        "owner": "Dev Team",
-        "description": "Expand skills-catalogue.md with Spec→Skill→Tools and three modes (MCP / no-tools / symbiosis); complete ADR-0008 Accepted (D1–D8 incl. MCP Builder); cross-link mcp-capability-catalogue; SC-001 checklist + doc test; OQ 7.6 status in OPEN-QUESTIONS (no base.md rewrite).",
-        "descriptionPeek": "Expand skills-catalogue.md with Spec→Skill→Tools and three modes (MCP / no-tool…",
-        "dependencies": [
-          "12.0"
-        ],
-        "dependencyCount": 1,
-        "acceptanceCriteria": [
-          "skills-catalogue.md states three modes + Spec→Skill→Tools + offline first-class + skills ≠ MCP tools + symbiosis",
-          "ADR-0008 Accepted with research decisions",
-          "mcp-capability-catalogue cross-link; no run_skill",
-          "SC-001 doc test green",
-          "OQ 7.6 tracker note",
-          "quickstart US1 updated"
-        ],
-        "notes": "",
-        "risk": "Skipping contract fields or inventing skills breaks portable Spec→Skill→Tools promise and Client `011` US3 handoff.",
-        "activity": [
-          {
-            "at": "",
-            "message": "2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)",
-            "kind": "updated"
-          }
-        ],
-        "activityPeek": "2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)",
-        "lastUpdated": "2026-11-28T21:47:30.954Z",
-        "sourcePath": "backlog-lemo/pro/tasks/planned/task-12.1.md",
-        "timeSpent": {
-          "agentMs": 0,
-          "humanMs": 0,
-          "combinedMs": 0,
-          "isActive": false
-        }
-      },
-      {
-        "id": "12.2",
-        "title": "US2 — SkillEntry contract fields + validate + discover prompt",
-        "status": "pending",
-        "column": "planned",
-        "priority": "high",
-        "owner": "Dev Team",
-        "description": "Extend SkillEntry (slice, tool policy, success outcome/trajectory, recovery, export_path); validate + allowlist + required∩forbidden; validate_ship_set separate from load validate; discover/MCP payload passes fields; update DISCOVER_SKILLS_FOR_SITUATION prompt; tests for offline-valid, invent-id, bad tools, ship incompleteness.",
-        "descriptionPeek": "Extend SkillEntry (slice, tool policy, success outcome/trajectory, recovery, ex…",
-        "dependencies": [
-          "12.1"
-        ],
-        "dependencyCount": 1,
-        "acceptanceCriteria": [
-          "SkillEntry fields + from_dict/to_dict per data-model.md",
-          "validate enforces allowlist + invalid_skill_tools; empty required_tools OK",
-          "validate_ship_set requires steps + slice + success + recovery",
-          "discover ⊆ curated; serializes new fields; never invents ids",
-          "MCP prompt updated for steps / optional tools / offline",
-          "skills-catalogue field table + quickstart US2"
-        ],
-        "notes": "",
-        "risk": "Skipping contract fields or inventing skills breaks portable Spec→Skill→Tools promise and Client `011` US3 handoff.",
-        "activity": [
-          {
-            "at": "",
-            "message": "2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)",
-            "kind": "updated"
-          }
-        ],
-        "activityPeek": "2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)",
-        "lastUpdated": "2026-11-28T21:47:30.957Z",
-        "sourcePath": "backlog-lemo/pro/tasks/planned/task-12.2.md",
-        "timeSpent": {
-          "agentMs": 0,
-          "humanMs": 0,
-          "combinedMs": 0,
-          "isActive": false
-        }
-      },
       {
         "id": "12.3",
         "title": "US3 — Domain ship-set upgrade + spine skills",
@@ -332,7 +252,60 @@
         }
       }
     ],
-    "inProgress": [],
+    "inProgress": [
+      {
+        "id": "12.2",
+        "title": "US2 — SkillEntry contract fields + validate + discover prompt",
+        "status": "in_progress",
+        "column": "inProgress",
+        "priority": "high",
+        "owner": "Dev Team",
+        "description": "Extend SkillEntry (slice, tool policy, success outcome/trajectory, recovery, export_path); validate + allowlist + required∩forbidden; validate_ship_set separate from load validate; discover/MCP payload passes fields; update DISCOVER_SKILLS_FOR_SITUATION prompt; tests for offline-valid, invent-id, bad tools, ship incompleteness.",
+        "descriptionPeek": "Extend SkillEntry (slice, tool policy, success outcome/trajectory, recovery, ex…",
+        "dependencies": [
+          "12.1"
+        ],
+        "dependencyCount": 1,
+        "acceptanceCriteria": [
+          "SkillEntry fields + from_dict/to_dict per data-model.md",
+          "validate enforces allowlist + invalid_skill_tools; empty required_tools OK",
+          "validate_ship_set requires steps + slice + success + recovery",
+          "discover ⊆ curated; serializes new fields; never invents ids",
+          "MCP prompt updated for steps / optional tools / offline",
+          "skills-catalogue field table + quickstart US2"
+        ],
+        "notes": "",
+        "risk": "Skipping contract fields or inventing skills breaks portable Spec→Skill→Tools promise and Client `011` US3 handoff.",
+        "activity": [
+          {
+            "at": "2026-11-28T22:11:58.983Z",
+            "message": "Moved to In Progress · Status → In Progress — US2 — SkillEntry contract fields + validate + discover prompt",
+            "kind": "updated",
+            "taskId": "12.2",
+            "title": "US2 — SkillEntry contract fields + validate + discover prompt"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 22:11 — 12.1 done 1159408; start 12.2 SkillEntry contract fields + validate",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)",
+            "kind": "updated"
+          }
+        ],
+        "activityPeek": "Moved to In Progress · Status → In Progress — US2 — SkillEntry contract fields + validate + discover prompt",
+        "lastUpdated": "2026-11-28T22:11:58.765Z",
+        "sourcePath": "backlog-lemo/pro/tasks/planned/task-12.2.md",
+        "timeSpent": {
+          "agentMs": 0,
+          "humanMs": 0,
+          "combinedMs": 0,
+          "isActive": true
+        }
+      }
+    ],
     "completed": [
       {
         "id": "1.0",
@@ -780,13 +753,6 @@
         "risk": "Skipping contract fields or inventing skills breaks portable Spec→Skill→Tools promise and Client `011` US3 handoff.",
         "activity": [
           {
-            "at": "2026-11-28T21:57:56.975Z",
-            "message": "Moved to Completed · Status → Completed — Foundation — tool allowlist, ADR stub, no run_skill guard",
-            "kind": "updated",
-            "taskId": "12.0",
-            "title": "Foundation — tool allowlist, ADR stub, no run_skill guard"
-          },
-          {
             "at": "",
             "message": "2026-11-28 21:57 — 12.0 done c94a421 — allowlist, ADR-0008 stub, no run_skill tests; next 12.1",
             "kind": "updated"
@@ -802,13 +768,75 @@
             "kind": "updated"
           }
         ],
-        "activityPeek": "Moved to Completed · Status → Completed — Foundation — tool allowlist, ADR stub, no run_skill guard",
+        "activityPeek": "2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)",
         "lastUpdated": "2026-11-28T21:57:56.807Z",
         "sourcePath": "backlog-lemo/pro/tasks/completed/task-12.0.md",
         "timeSpent": {
           "agentMs": 105983,
           "humanMs": 0,
           "combinedMs": 105983,
+          "isActive": false
+        }
+      },
+      {
+        "id": "12.1",
+        "title": "US1 — Three-mode Spec→Skill→Tools contract docs",
+        "status": "completed",
+        "column": "completed",
+        "priority": "high",
+        "owner": "Dev Team",
+        "description": "Expand skills-catalogue.md with Spec→Skill→Tools and three modes (MCP / no-tools / symbiosis); complete ADR-0008 Accepted (D1–D8 incl. MCP Builder); cross-link mcp-capability-catalogue; SC-001 checklist + doc test; OQ 7.6 status in OPEN-QUESTIONS (no base.md rewrite).",
+        "descriptionPeek": "Expand skills-catalogue.md with Spec→Skill→Tools and three modes (MCP / no-tool…",
+        "dependencies": [
+          "12.0"
+        ],
+        "dependencyCount": 1,
+        "acceptanceCriteria": [
+          "skills-catalogue.md states three modes + Spec→Skill→Tools + offline first-class + skills ≠ MCP tools + symbiosis",
+          "ADR-0008 Accepted with research decisions",
+          "mcp-capability-catalogue cross-link; no run_skill",
+          "SC-001 doc test green",
+          "OQ 7.6 tracker note",
+          "quickstart US1 updated"
+        ],
+        "notes": "",
+        "risk": "Skipping contract fields or inventing skills breaks portable Spec→Skill→Tools promise and Client `011` US3 handoff.",
+        "activity": [
+          {
+            "at": "2026-11-28T22:11:58.983Z",
+            "message": "Moved to Completed · Status → Completed — US1 — Three-mode Spec→Skill→Tools contract docs",
+            "kind": "updated",
+            "taskId": "12.1",
+            "title": "US1 — Three-mode Spec→Skill→Tools contract docs"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 22:11 — 12.1 done 1159408; start 12.2 SkillEntry contract fields + validate",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 22:11 — Status reset — task 12.2 started",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 22:11 — awp auto 12.1-12.7: start 12.1 US1 three-mode contract docs",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)",
+            "kind": "updated"
+          }
+        ],
+        "activityPeek": "Moved to Completed · Status → Completed — US1 — Three-mode Spec→Skill→Tools contract docs",
+        "lastUpdated": "2026-11-28T22:11:58.766Z",
+        "sourcePath": "backlog-lemo/pro/tasks/completed/task-12.1.md",
+        "timeSpent": {
+          "agentMs": 50387,
+          "humanMs": 0,
+          "combinedMs": 50387,
           "isActive": false
         }
       },
@@ -3610,86 +3638,6 @@
     ]
   },
   "tasks": {
-    "12.1": {
-      "id": "12.1",
-      "title": "US1 — Three-mode Spec→Skill→Tools contract docs",
-      "status": "pending",
-      "column": "planned",
-      "priority": "high",
-      "owner": "Dev Team",
-      "description": "Expand skills-catalogue.md with Spec→Skill→Tools and three modes (MCP / no-tools / symbiosis); complete ADR-0008 Accepted (D1–D8 incl. MCP Builder); cross-link mcp-capability-catalogue; SC-001 checklist + doc test; OQ 7.6 status in OPEN-QUESTIONS (no base.md rewrite).",
-      "descriptionPeek": "Expand skills-catalogue.md with Spec→Skill→Tools and three modes (MCP / no-tool…",
-      "dependencies": [
-        "12.0"
-      ],
-      "dependencyCount": 1,
-      "acceptanceCriteria": [
-        "skills-catalogue.md states three modes + Spec→Skill→Tools + offline first-class + skills ≠ MCP tools + symbiosis",
-        "ADR-0008 Accepted with research decisions",
-        "mcp-capability-catalogue cross-link; no run_skill",
-        "SC-001 doc test green",
-        "OQ 7.6 tracker note",
-        "quickstart US1 updated"
-      ],
-      "notes": "",
-      "risk": "Skipping contract fields or inventing skills breaks portable Spec→Skill→Tools promise and Client `011` US3 handoff.",
-      "activity": [
-        {
-          "at": "",
-          "message": "2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)",
-          "kind": "updated"
-        }
-      ],
-      "activityPeek": "2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)",
-      "lastUpdated": "2026-11-28T21:47:30.954Z",
-      "sourcePath": "backlog-lemo/pro/tasks/planned/task-12.1.md",
-      "timeSpent": {
-        "agentMs": 0,
-        "humanMs": 0,
-        "combinedMs": 0,
-        "isActive": false
-      }
-    },
-    "12.2": {
-      "id": "12.2",
-      "title": "US2 — SkillEntry contract fields + validate + discover prompt",
-      "status": "pending",
-      "column": "planned",
-      "priority": "high",
-      "owner": "Dev Team",
-      "description": "Extend SkillEntry (slice, tool policy, success outcome/trajectory, recovery, export_path); validate + allowlist + required∩forbidden; validate_ship_set separate from load validate; discover/MCP payload passes fields; update DISCOVER_SKILLS_FOR_SITUATION prompt; tests for offline-valid, invent-id, bad tools, ship incompleteness.",
-      "descriptionPeek": "Extend SkillEntry (slice, tool policy, success outcome/trajectory, recovery, ex…",
-      "dependencies": [
-        "12.1"
-      ],
-      "dependencyCount": 1,
-      "acceptanceCriteria": [
-        "SkillEntry fields + from_dict/to_dict per data-model.md",
-        "validate enforces allowlist + invalid_skill_tools; empty required_tools OK",
-        "validate_ship_set requires steps + slice + success + recovery",
-        "discover ⊆ curated; serializes new fields; never invents ids",
-        "MCP prompt updated for steps / optional tools / offline",
-        "skills-catalogue field table + quickstart US2"
-      ],
-      "notes": "",
-      "risk": "Skipping contract fields or inventing skills breaks portable Spec→Skill→Tools promise and Client `011` US3 handoff.",
-      "activity": [
-        {
-          "at": "",
-          "message": "2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)",
-          "kind": "updated"
-        }
-      ],
-      "activityPeek": "2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)",
-      "lastUpdated": "2026-11-28T21:47:30.957Z",
-      "sourcePath": "backlog-lemo/pro/tasks/planned/task-12.2.md",
-      "timeSpent": {
-        "agentMs": 0,
-        "humanMs": 0,
-        "combinedMs": 0,
-        "isActive": false
-      }
-    },
     "12.3": {
       "id": "12.3",
       "title": "US3 — Domain ship-set upgrade + spine skills",
@@ -3883,6 +3831,58 @@
         "humanMs": 0,
         "combinedMs": 0,
         "isActive": false
+      }
+    },
+    "12.2": {
+      "id": "12.2",
+      "title": "US2 — SkillEntry contract fields + validate + discover prompt",
+      "status": "in_progress",
+      "column": "inProgress",
+      "priority": "high",
+      "owner": "Dev Team",
+      "description": "Extend SkillEntry (slice, tool policy, success outcome/trajectory, recovery, export_path); validate + allowlist + required∩forbidden; validate_ship_set separate from load validate; discover/MCP payload passes fields; update DISCOVER_SKILLS_FOR_SITUATION prompt; tests for offline-valid, invent-id, bad tools, ship incompleteness.",
+      "descriptionPeek": "Extend SkillEntry (slice, tool policy, success outcome/trajectory, recovery, ex…",
+      "dependencies": [
+        "12.1"
+      ],
+      "dependencyCount": 1,
+      "acceptanceCriteria": [
+        "SkillEntry fields + from_dict/to_dict per data-model.md",
+        "validate enforces allowlist + invalid_skill_tools; empty required_tools OK",
+        "validate_ship_set requires steps + slice + success + recovery",
+        "discover ⊆ curated; serializes new fields; never invents ids",
+        "MCP prompt updated for steps / optional tools / offline",
+        "skills-catalogue field table + quickstart US2"
+      ],
+      "notes": "",
+      "risk": "Skipping contract fields or inventing skills breaks portable Spec→Skill→Tools promise and Client `011` US3 handoff.",
+      "activity": [
+        {
+          "at": "2026-11-28T22:11:58.983Z",
+          "message": "Moved to In Progress · Status → In Progress — US2 — SkillEntry contract fields + validate + discover prompt",
+          "kind": "updated",
+          "taskId": "12.2",
+          "title": "US2 — SkillEntry contract fields + validate + discover prompt"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 22:11 — 12.1 done 1159408; start 12.2 SkillEntry contract fields + validate",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)",
+          "kind": "updated"
+        }
+      ],
+      "activityPeek": "Moved to In Progress · Status → In Progress — US2 — SkillEntry contract fields + validate + discover prompt",
+      "lastUpdated": "2026-11-28T22:11:58.765Z",
+      "sourcePath": "backlog-lemo/pro/tasks/planned/task-12.2.md",
+      "timeSpent": {
+        "agentMs": 0,
+        "humanMs": 0,
+        "combinedMs": 0,
+        "isActive": true
       }
     },
     "1.0": {
@@ -4331,13 +4331,6 @@
       "risk": "Skipping contract fields or inventing skills breaks portable Spec→Skill→Tools promise and Client `011` US3 handoff.",
       "activity": [
         {
-          "at": "2026-11-28T21:57:56.975Z",
-          "message": "Moved to Completed · Status → Completed — Foundation — tool allowlist, ADR stub, no run_skill guard",
-          "kind": "updated",
-          "taskId": "12.0",
-          "title": "Foundation — tool allowlist, ADR stub, no run_skill guard"
-        },
-        {
           "at": "",
           "message": "2026-11-28 21:57 — 12.0 done c94a421 — allowlist, ADR-0008 stub, no run_skill tests; next 12.1",
           "kind": "updated"
@@ -4353,13 +4346,75 @@
           "kind": "updated"
         }
       ],
-      "activityPeek": "Moved to Completed · Status → Completed — Foundation — tool allowlist, ADR stub, no run_skill guard",
+      "activityPeek": "2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)",
       "lastUpdated": "2026-11-28T21:57:56.807Z",
       "sourcePath": "backlog-lemo/pro/tasks/completed/task-12.0.md",
       "timeSpent": {
         "agentMs": 105983,
         "humanMs": 0,
         "combinedMs": 105983,
+        "isActive": false
+      }
+    },
+    "12.1": {
+      "id": "12.1",
+      "title": "US1 — Three-mode Spec→Skill→Tools contract docs",
+      "status": "completed",
+      "column": "completed",
+      "priority": "high",
+      "owner": "Dev Team",
+      "description": "Expand skills-catalogue.md with Spec→Skill→Tools and three modes (MCP / no-tools / symbiosis); complete ADR-0008 Accepted (D1–D8 incl. MCP Builder); cross-link mcp-capability-catalogue; SC-001 checklist + doc test; OQ 7.6 status in OPEN-QUESTIONS (no base.md rewrite).",
+      "descriptionPeek": "Expand skills-catalogue.md with Spec→Skill→Tools and three modes (MCP / no-tool…",
+      "dependencies": [
+        "12.0"
+      ],
+      "dependencyCount": 1,
+      "acceptanceCriteria": [
+        "skills-catalogue.md states three modes + Spec→Skill→Tools + offline first-class + skills ≠ MCP tools + symbiosis",
+        "ADR-0008 Accepted with research decisions",
+        "mcp-capability-catalogue cross-link; no run_skill",
+        "SC-001 doc test green",
+        "OQ 7.6 tracker note",
+        "quickstart US1 updated"
+      ],
+      "notes": "",
+      "risk": "Skipping contract fields or inventing skills breaks portable Spec→Skill→Tools promise and Client `011` US3 handoff.",
+      "activity": [
+        {
+          "at": "2026-11-28T22:11:58.983Z",
+          "message": "Moved to Completed · Status → Completed — US1 — Three-mode Spec→Skill→Tools contract docs",
+          "kind": "updated",
+          "taskId": "12.1",
+          "title": "US1 — Three-mode Spec→Skill→Tools contract docs"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 22:11 — 12.1 done 1159408; start 12.2 SkillEntry contract fields + validate",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 22:11 — Status reset — task 12.2 started",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 22:11 — awp auto 12.1-12.7: start 12.1 US1 three-mode contract docs",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)",
+          "kind": "updated"
+        }
+      ],
+      "activityPeek": "Moved to Completed · Status → Completed — US1 — Three-mode Spec→Skill→Tools contract docs",
+      "lastUpdated": "2026-11-28T22:11:58.766Z",
+      "sourcePath": "backlog-lemo/pro/tasks/completed/task-12.1.md",
+      "timeSpent": {
+        "agentMs": 50387,
+        "humanMs": 0,
+        "combinedMs": 50387,
         "isActive": false
       }
     },
@@ -7161,6 +7216,33 @@
   },
   "recentEvents": [
     {
+      "at": "2026-11-28T22:11:58.983Z",
+      "taskId": "12.2",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "US2 — SkillEntry contract fields + validate + discover prompt",
+      "message": "Moved to In Progress · Status → In Progress — US2 — SkillEntry contract fields + validate + discover prompt"
+    },
+    {
+      "at": "2026-11-28T22:11:58.983Z",
+      "taskId": "12.1",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "US1 — Three-mode Spec→Skill→Tools contract docs",
+      "message": "Moved to Completed · Status → Completed — US1 — Three-mode Spec→Skill→Tools contract docs"
+    },
+    {
+      "at": "2026-11-28T22:11:08.594Z",
+      "taskId": "12.1",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "US1 — Three-mode Spec→Skill→Tools contract docs",
+      "message": "Moved to In Progress · Status → In Progress — US1 — Three-mode Spec→Skill→Tools contract docs"
+    },
+    {
       "at": "2026-11-28T21:57:56.975Z",
       "taskId": "12.0",
       "path": "",
@@ -8032,40 +8114,13 @@
       "kind": "moved",
       "title": "Scaffold + curated matrix + GapAnalysis schema",
       "message": "Moved to Completed · Status → Completed — Scaffold + curated matrix + GapAnalysis schema"
-    },
-    {
-      "at": "2026-11-27T17:12:46.823Z",
-      "taskId": "6.1",
-      "path": "task-6.1.md",
-      "type": "moved",
-      "kind": "moved",
-      "title": "Scaffold + curated matrix + GapAnalysis schema",
-      "message": "Moved to In Progress · Status → In Progress — Scaffold + curated matrix + GapAnalysis schema"
-    },
-    {
-      "at": "2026-11-27T17:11:45.822Z",
-      "taskId": "6.0",
-      "path": "",
-      "type": "moved",
-      "kind": "moved",
-      "title": "Phase 5: Application capabilities and deliverables",
-      "message": "Moved to Planned — Phase 5: Application capabilities and deliverables"
-    },
-    {
-      "at": "2026-11-27T17:11:39.554Z",
-      "taskId": "6.4",
-      "path": "task-6.4.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "INDEX append-only + docs + OQ + handoff",
-      "message": "Title updated — INDEX append-only + docs + OQ + handoff"
     }
   ],
   "boardHealth": {
-    "inProgressIds": [],
+    "inProgressIds": [
+      "12.2"
+    ],
     "pendingPlannedIds": [
-      "12.1",
-      "12.2",
       "12.3",
       "12.4",
       "12.5",
@@ -8083,6 +8138,7 @@
       "1.7",
       "1.8",
       "12.0",
+      "12.1",
       "2.0",
       "2.1",
       "2.2",
@@ -8134,21 +8190,18 @@
       "9.8",
       "9.9"
     ],
-    "warnings": [
-      "No task In Progress — next executable is 12.1. Call backlog_sync with startTaskId: \"12.1\" (or set `# Status: [~] In Progress`)"
-    ],
-    "suggestedNextTaskId": "12.1"
+    "warnings": []
   },
-  "_warnings": [
-    "No task In Progress — next executable is 12.1. Call backlog_sync with startTaskId: \"12.1\" (or set `# Status: [~] In Progress`)"
-  ],
+  "_warnings": [],
   "timeDashboard": {
-    "agentMs": 14370158,
+    "agentMs": 14420545,
     "humanMs": 456649,
-    "combinedMs": 14826807,
-    "updatedAt": "2026-11-28T21:57:56.979Z",
-    "taskCount": 50,
-    "activeTaskIds": []
+    "combinedMs": 14877194,
+    "updatedAt": "2026-11-28T22:11:58.984Z",
+    "taskCount": 52,
+    "activeTaskIds": [
+      "12.2"
+    ]
   },
   "appRun": {
     "hasPackageJson": false,
@@ -8160,9 +8213,9 @@
     "oneLiner": "npm install && npm run dev"
   },
   "boardProgress": {
-    "completed": 60,
+    "completed": 61,
     "total": 67,
-    "remaining": 7,
-    "percent": 90
+    "remaining": 6,
+    "percent": 91
   }
 }

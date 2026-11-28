@@ -1,6 +1,27 @@
 {
   "events": [
     {
+      "at": "2026-11-28T22:11:58.983Z",
+      "kind": "moved",
+      "taskId": "12.2",
+      "title": "US2 — SkillEntry contract fields + validate + discover prompt",
+      "message": "Moved to In Progress · Status → In Progress — US2 — SkillEntry contract fields + validate + discover prompt"
+    },
+    {
+      "at": "2026-11-28T22:11:58.983Z",
+      "kind": "moved",
+      "taskId": "12.1",
+      "title": "US1 — Three-mode Spec→Skill→Tools contract docs",
+      "message": "Moved to Completed · Status → Completed — US1 — Three-mode Spec→Skill→Tools contract docs"
+    },
+    {
+      "at": "2026-11-28T22:11:08.594Z",
+      "kind": "moved",
+      "taskId": "12.1",
+      "title": "US1 — Three-mode Spec→Skill→Tools contract docs",
+      "message": "Moved to In Progress · Status → In Progress — US1 — Three-mode Spec→Skill→Tools contract docs"
+    },
+    {
       "at": "2026-11-28T21:57:56.975Z",
       "kind": "moved",
       "taskId": "12.0",

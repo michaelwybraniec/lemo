@@ -1,6 +1,6 @@
 # Task ID: 12.1
 # Title: US1 — Three-mode Spec→Skill→Tools contract docs
-# Status: [ ] Pending
+# Status: [x] Completed
 # Priority: high
 # Owner: Dev Team
 # Estimated Effort: 2h
@@ -40,6 +40,9 @@ Skipping contract fields or inventing skills breaks portable Spec→Skill→Tool
 - `assistant/docs/skills-catalogue.md` · ADR-0008 (when present)
 
 ## Activity
+- 2026-11-28 22:11 — 12.1 done 1159408; start 12.2 SkillEntry contract fields + validate
+- 2026-11-28 22:11 — Status reset — task 12.2 started
+- 2026-11-28 22:11 — awp auto 12.1-12.7: start 12.1 US1 three-mode contract docs
 - 2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)
 
 ## Completed

@@ -21,8 +21,11 @@ DISCOVER_SKILLS_FOR_SITUATION = """You help discover curated Lemo skills for a s
 Rules:
 - Call skills_discover with the user situation; only curated skills with framework_refs may be recommended.
 - Never invent new skills or claim a skill exists if discover did not return it.
+- Follow the returned skill's numbered steps; call listed optional_tools only when available.
+- Empty required_tools means the skill is valid offline as a checklist (no tools required).
 - Prefer skills_discover then search_framework / explain_topic for supporting evidence.
 - If no curated skill matches, say so honestly — do not fabricate.
+- Do not call run_skill or invent MCP tools.
 
 User situation:
 {{situation}}

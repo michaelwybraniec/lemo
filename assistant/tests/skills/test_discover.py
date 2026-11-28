@@ -74,6 +74,35 @@ def test_discover_never_creates_from_empty_situation(tmp_path: Path) -> None:
     assert svc.discover("completely unrelated quantum potatoes") == []
 
 
+def test_discover_serializes_contract_fields_when_present(tmp_path: Path) -> None:
+    store_dir = tmp_path / "catalogue"
+    store_dir.mkdir()
+    skills = [
+        {
+            "id": "skill-agentic",
+            "title": "Agentic SDLC adoption",
+            "purpose": "Scope agentic delivery",
+            "situations": ["adopting agentic SDLC"],
+            "framework_refs": [{"path": "part-03-engineering-operating-model/07-agentic-sdlc.md"}],
+            "evidence_only": True,
+            "implements_user_spec_slice": "Adopt agentic SDLC slice",
+            "required_tools": [],
+            "optional_tools": ["search_framework"],
+            "steps": ["Interpret", "Propose"],
+        }
+    ]
+    (store_dir / "skills.json").write_text(json.dumps(skills), encoding="utf-8")
+    (store_dir / "concepts.json").write_text("[]", encoding="utf-8")
+    (store_dir / "relationships.json").write_text("[]", encoding="utf-8")
+    svc = SkillsService(store=CatalogueJsonStore(store_dir))
+    found = svc.discover("adopting agentic SDLC")
+    assert found
+    d = found[0].to_dict()
+    assert d["implements_user_spec_slice"] == "Adopt agentic SDLC slice"
+    assert d["required_tools"] == []
+    assert "search_framework" in d["optional_tools"]
+
+
 def test_discover_default_catalogue_ids_are_curated() -> None:
     svc = SkillsService()
     curated = {s.id for s in svc.list()}
