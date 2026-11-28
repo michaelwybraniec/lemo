@@ -44,6 +44,7 @@ rejected on load/validate (`tests/skills/test_validate.py`).
 | `skill-agentic-sdlc-adoption` | Agentic SDLC adoption scoping | adopting agentic SDLC; AI agents into delivery |
 | `skill-twelve-dimensions-scan` | Twelve dimensions organisational scan | organisational readiness; dimension assessment |
 | `skill-implementation-roadmap-phase` | Implementation roadmap phase selection | implementation roadmap; phased transformation |
+| `skill-codebase-current-state` | Codebase / product current-state assessment | assess codebase; local repo readiness; market readiness with `repo_path` |
 
 Full refs and steps live in `skills.json`. Adding a skill = PR to that file with
 evidence-backed `framework_refs` only.

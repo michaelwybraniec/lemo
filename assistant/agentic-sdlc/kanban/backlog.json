@@ -2,7 +2,7 @@
   "meta": {
     "name": "lemo",
     "type": "pro",
-    "generatedAt": "2026-11-28T16:08:49.462Z",
+    "generatedAt": "2026-11-28T16:10:18.552Z",
     "sourcePath": "backlog-lemo/pro"
   },
   "config": {
@@ -56,44 +56,6 @@
   "columns": {
     "unplanned": [],
     "planned": [
-      {
-        "id": "8.3",
-        "title": "US3 — Curated codebase current-state skill",
-        "status": "pending",
-        "column": "planned",
-        "priority": "medium",
-        "owner": "Dev Team",
-        "description": "Add skill-codebase-current-state to skills.json with Phase 01 + twelve-dimensions refs; discover test; docs/skills-catalogue.md.",
-        "descriptionPeek": "Add skill-codebase-current-state to skills.json with Phase 01 + twelve-dimensio…",
-        "dependencies": [
-          "8.0"
-        ],
-        "dependencyCount": 1,
-        "acceptanceCriteria": [
-          "Skill in skills.json with non-empty framework_refs",
-          "Discover ranks skill",
-          "skills-catalogue.md updated",
-          "Speckit T030–T034 done"
-        ],
-        "notes": "",
-        "risk": "",
-        "activity": [
-          {
-            "at": "",
-            "message": "2026-11-28 — Task created",
-            "kind": "updated"
-          }
-        ],
-        "activityPeek": "2026-11-28 — Task created",
-        "lastUpdated": "2026-11-28T16:07:06.370Z",
-        "sourcePath": "backlog-lemo/pro/tasks/planned/task-8.3.md",
-        "timeSpent": {
-          "agentMs": 0,
-          "humanMs": 0,
-          "combinedMs": 0,
-          "isActive": false
-        }
-      },
       {
         "id": "8.4",
         "title": "US4 — Operator docs for share-a-repo flow",
@@ -175,38 +137,37 @@
     ],
     "inProgress": [
       {
-        "id": "8.2",
-        "title": "US2 — Local repo_path thin evidence on gap_analysis",
+        "id": "8.3",
+        "title": "US3 — Curated codebase current-state skill",
         "status": "in_progress",
         "column": "inProgress",
-        "priority": "high",
+        "priority": "medium",
         "owner": "Dev Team",
-        "description": "RepoEvidenceService: resolve absolute dir, root allowlist reads, LocalEvidenceRef; integrate into gap_analysis body; RO attest; fixture mini_repo.",
-        "descriptionPeek": "RepoEvidenceService: resolve absolute dir, root allowlist reads, LocalEvidenceR…",
+        "description": "Add skill-codebase-current-state to skills.json with Phase 01 + twelve-dimensions refs; discover test; docs/skills-catalogue.md.",
+        "descriptionPeek": "Add skill-codebase-current-state to skills.json with Phase 01 + twelve-dimensio…",
         "dependencies": [
-          "8.1"
+          "8.0"
         ],
         "dependencyCount": 1,
         "acceptanceCriteria": [
-          "options.repo_path absolute dir works; missing → repo_path_missing",
-          "body.local_evidence populated from allowlist",
-          "framework sources remain framework-only",
-          "Fixture unchanged after generate",
-          "Speckit T020–T028 done"
+          "Skill in skills.json with non-empty framework_refs",
+          "Discover ranks skill",
+          "skills-catalogue.md updated",
+          "Speckit T030–T034 done"
         ],
         "notes": "",
         "risk": "",
         "activity": [
           {
-            "at": "2026-11-28T16:08:49.627Z",
-            "message": "Moved to In Progress · Status → In Progress — US2 — Local repo_path thin evidence on gap_analysis",
+            "at": "2026-11-28T16:10:18.702Z",
+            "message": "Moved to In Progress · Status → In Progress — US3 — Curated codebase current-state skill",
             "kind": "updated",
-            "taskId": "8.2",
-            "title": "US2 — Local repo_path thin evidence on gap_analysis"
+            "taskId": "8.3",
+            "title": "US3 — Curated codebase current-state skill"
           },
           {
             "at": "",
-            "message": "2026-11-28 16:08 — 8.1 done 2340fd7; start 8.2 repo_path evidence",
+            "message": "2026-11-28 16:10 — 8.2 done 696547d; start 8.3 codebase skill",
             "kind": "updated"
           },
           {
@@ -215,13 +176,13 @@
             "kind": "updated"
           }
         ],
-        "activityPeek": "Moved to In Progress · Status → In Progress — US2 — Local repo_path thin evidence on gap_analysis",
-        "lastUpdated": "2026-11-28T16:08:49.444Z",
-        "sourcePath": "backlog-lemo/pro/tasks/planned/task-8.2.md",
+        "activityPeek": "Moved to In Progress · Status → In Progress — US3 — Curated codebase current-state skill",
+        "lastUpdated": "2026-11-28T16:10:18.541Z",
+        "sourcePath": "backlog-lemo/pro/tasks/planned/task-8.3.md",
         "timeSpent": {
-          "agentMs": 1,
+          "agentMs": 0,
           "humanMs": 0,
-          "combinedMs": 1,
+          "combinedMs": 0,
           "isActive": true
         }
       }
@@ -2697,13 +2658,6 @@
         "risk": "",
         "activity": [
           {
-            "at": "2026-11-28T16:08:49.627Z",
-            "message": "Moved to Completed · Status → Completed — US1 — Refuse bare remote repo URLs on gap_analysis",
-            "kind": "updated",
-            "taskId": "8.1",
-            "title": "US1 — Refuse bare remote repo URLs on gap_analysis"
-          },
-          {
             "at": "",
             "message": "2026-11-28 16:08 — 8.1 done 2340fd7; start 8.2 repo_path evidence",
             "kind": "updated"
@@ -2724,7 +2678,7 @@
             "kind": "updated"
           }
         ],
-        "activityPeek": "Moved to Completed · Status → Completed — US1 — Refuse bare remote repo URLs on gap_analysis",
+        "activityPeek": "2026-11-28 — Task created",
         "lastUpdated": "2026-11-28T16:08:49.445Z",
         "sourcePath": "backlog-lemo/pro/tasks/completed/task-8.1.md",
         "timeSpent": {
@@ -2733,48 +2687,71 @@
           "combinedMs": 35894,
           "isActive": false
         }
+      },
+      {
+        "id": "8.2",
+        "title": "US2 — Local repo_path thin evidence on gap_analysis",
+        "status": "completed",
+        "column": "completed",
+        "priority": "high",
+        "owner": "Dev Team",
+        "description": "RepoEvidenceService: resolve absolute dir, root allowlist reads, LocalEvidenceRef; integrate into gap_analysis body; RO attest; fixture mini_repo.",
+        "descriptionPeek": "RepoEvidenceService: resolve absolute dir, root allowlist reads, LocalEvidenceR…",
+        "dependencies": [
+          "8.1"
+        ],
+        "dependencyCount": 1,
+        "acceptanceCriteria": [
+          "options.repo_path absolute dir works; missing → repo_path_missing",
+          "body.local_evidence populated from allowlist",
+          "framework sources remain framework-only",
+          "Fixture unchanged after generate",
+          "Speckit T020–T028 done"
+        ],
+        "notes": "",
+        "risk": "",
+        "activity": [
+          {
+            "at": "2026-11-28T16:10:18.702Z",
+            "message": "Moved to Completed · Status → Completed — US2 — Local repo_path thin evidence on gap_analysis",
+            "kind": "updated",
+            "taskId": "8.2",
+            "title": "US2 — Local repo_path thin evidence on gap_analysis"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 16:10 — 8.2 done 696547d; start 8.3 codebase skill",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 16:10 — Status reset — task 8.3 started",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 16:08 — 8.1 done 2340fd7; start 8.2 repo_path evidence",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 — Task created",
+            "kind": "updated"
+          }
+        ],
+        "activityPeek": "Moved to Completed · Status → Completed — US2 — Local repo_path thin evidence on gap_analysis",
+        "lastUpdated": "2026-11-28T16:10:18.541Z",
+        "sourcePath": "backlog-lemo/pro/tasks/completed/task-8.2.md",
+        "timeSpent": {
+          "agentMs": 89075,
+          "humanMs": 0,
+          "combinedMs": 89075,
+          "isActive": false
+        }
       }
     ]
   },
   "tasks": {
-    "8.3": {
-      "id": "8.3",
-      "title": "US3 — Curated codebase current-state skill",
-      "status": "pending",
-      "column": "planned",
-      "priority": "medium",
-      "owner": "Dev Team",
-      "description": "Add skill-codebase-current-state to skills.json with Phase 01 + twelve-dimensions refs; discover test; docs/skills-catalogue.md.",
-      "descriptionPeek": "Add skill-codebase-current-state to skills.json with Phase 01 + twelve-dimensio…",
-      "dependencies": [
-        "8.0"
-      ],
-      "dependencyCount": 1,
-      "acceptanceCriteria": [
-        "Skill in skills.json with non-empty framework_refs",
-        "Discover ranks skill",
-        "skills-catalogue.md updated",
-        "Speckit T030–T034 done"
-      ],
-      "notes": "",
-      "risk": "",
-      "activity": [
-        {
-          "at": "",
-          "message": "2026-11-28 — Task created",
-          "kind": "updated"
-        }
-      ],
-      "activityPeek": "2026-11-28 — Task created",
-      "lastUpdated": "2026-11-28T16:07:06.370Z",
-      "sourcePath": "backlog-lemo/pro/tasks/planned/task-8.3.md",
-      "timeSpent": {
-        "agentMs": 0,
-        "humanMs": 0,
-        "combinedMs": 0,
-        "isActive": false
-      }
-    },
     "8.4": {
       "id": "8.4",
       "title": "US4 — Operator docs for share-a-repo flow",
@@ -2853,39 +2830,38 @@
         "isActive": false
       }
     },
-    "8.2": {
-      "id": "8.2",
-      "title": "US2 — Local repo_path thin evidence on gap_analysis",
+    "8.3": {
+      "id": "8.3",
+      "title": "US3 — Curated codebase current-state skill",
       "status": "in_progress",
       "column": "inProgress",
-      "priority": "high",
+      "priority": "medium",
       "owner": "Dev Team",
-      "description": "RepoEvidenceService: resolve absolute dir, root allowlist reads, LocalEvidenceRef; integrate into gap_analysis body; RO attest; fixture mini_repo.",
-      "descriptionPeek": "RepoEvidenceService: resolve absolute dir, root allowlist reads, LocalEvidenceR…",
+      "description": "Add skill-codebase-current-state to skills.json with Phase 01 + twelve-dimensions refs; discover test; docs/skills-catalogue.md.",
+      "descriptionPeek": "Add skill-codebase-current-state to skills.json with Phase 01 + twelve-dimensio…",
       "dependencies": [
-        "8.1"
+        "8.0"
       ],
       "dependencyCount": 1,
       "acceptanceCriteria": [
-        "options.repo_path absolute dir works; missing → repo_path_missing",
-        "body.local_evidence populated from allowlist",
-        "framework sources remain framework-only",
-        "Fixture unchanged after generate",
-        "Speckit T020–T028 done"
+        "Skill in skills.json with non-empty framework_refs",
+        "Discover ranks skill",
+        "skills-catalogue.md updated",
+        "Speckit T030–T034 done"
       ],
       "notes": "",
       "risk": "",
       "activity": [
         {
-          "at": "2026-11-28T16:08:49.627Z",
-          "message": "Moved to In Progress · Status → In Progress — US2 — Local repo_path thin evidence on gap_analysis",
+          "at": "2026-11-28T16:10:18.702Z",
+          "message": "Moved to In Progress · Status → In Progress — US3 — Curated codebase current-state skill",
           "kind": "updated",
-          "taskId": "8.2",
-          "title": "US2 — Local repo_path thin evidence on gap_analysis"
+          "taskId": "8.3",
+          "title": "US3 — Curated codebase current-state skill"
         },
         {
           "at": "",
-          "message": "2026-11-28 16:08 — 8.1 done 2340fd7; start 8.2 repo_path evidence",
+          "message": "2026-11-28 16:10 — 8.2 done 696547d; start 8.3 codebase skill",
           "kind": "updated"
         },
         {
@@ -2894,13 +2870,13 @@
           "kind": "updated"
         }
       ],
-      "activityPeek": "Moved to In Progress · Status → In Progress — US2 — Local repo_path thin evidence on gap_analysis",
-      "lastUpdated": "2026-11-28T16:08:49.444Z",
-      "sourcePath": "backlog-lemo/pro/tasks/planned/task-8.2.md",
+      "activityPeek": "Moved to In Progress · Status → In Progress — US3 — Curated codebase current-state skill",
+      "lastUpdated": "2026-11-28T16:10:18.541Z",
+      "sourcePath": "backlog-lemo/pro/tasks/planned/task-8.3.md",
       "timeSpent": {
-        "agentMs": 1,
+        "agentMs": 0,
         "humanMs": 0,
-        "combinedMs": 1,
+        "combinedMs": 0,
         "isActive": true
       }
     },
@@ -5374,13 +5350,6 @@
       "risk": "",
       "activity": [
         {
-          "at": "2026-11-28T16:08:49.627Z",
-          "message": "Moved to Completed · Status → Completed — US1 — Refuse bare remote repo URLs on gap_analysis",
-          "kind": "updated",
-          "taskId": "8.1",
-          "title": "US1 — Refuse bare remote repo URLs on gap_analysis"
-        },
-        {
           "at": "",
           "message": "2026-11-28 16:08 — 8.1 done 2340fd7; start 8.2 repo_path evidence",
           "kind": "updated"
@@ -5401,7 +5370,7 @@
           "kind": "updated"
         }
       ],
-      "activityPeek": "Moved to Completed · Status → Completed — US1 — Refuse bare remote repo URLs on gap_analysis",
+      "activityPeek": "2026-11-28 — Task created",
       "lastUpdated": "2026-11-28T16:08:49.445Z",
       "sourcePath": "backlog-lemo/pro/tasks/completed/task-8.1.md",
       "timeSpent": {
@@ -5410,9 +5379,88 @@
         "combinedMs": 35894,
         "isActive": false
       }
+    },
+    "8.2": {
+      "id": "8.2",
+      "title": "US2 — Local repo_path thin evidence on gap_analysis",
+      "status": "completed",
+      "column": "completed",
+      "priority": "high",
+      "owner": "Dev Team",
+      "description": "RepoEvidenceService: resolve absolute dir, root allowlist reads, LocalEvidenceRef; integrate into gap_analysis body; RO attest; fixture mini_repo.",
+      "descriptionPeek": "RepoEvidenceService: resolve absolute dir, root allowlist reads, LocalEvidenceR…",
+      "dependencies": [
+        "8.1"
+      ],
+      "dependencyCount": 1,
+      "acceptanceCriteria": [
+        "options.repo_path absolute dir works; missing → repo_path_missing",
+        "body.local_evidence populated from allowlist",
+        "framework sources remain framework-only",
+        "Fixture unchanged after generate",
+        "Speckit T020–T028 done"
+      ],
+      "notes": "",
+      "risk": "",
+      "activity": [
+        {
+          "at": "2026-11-28T16:10:18.702Z",
+          "message": "Moved to Completed · Status → Completed — US2 — Local repo_path thin evidence on gap_analysis",
+          "kind": "updated",
+          "taskId": "8.2",
+          "title": "US2 — Local repo_path thin evidence on gap_analysis"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 16:10 — 8.2 done 696547d; start 8.3 codebase skill",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 16:10 — Status reset — task 8.3 started",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 16:08 — 8.1 done 2340fd7; start 8.2 repo_path evidence",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 — Task created",
+          "kind": "updated"
+        }
+      ],
+      "activityPeek": "Moved to Completed · Status → Completed — US2 — Local repo_path thin evidence on gap_analysis",
+      "lastUpdated": "2026-11-28T16:10:18.541Z",
+      "sourcePath": "backlog-lemo/pro/tasks/completed/task-8.2.md",
+      "timeSpent": {
+        "agentMs": 89075,
+        "humanMs": 0,
+        "combinedMs": 89075,
+        "isActive": false
+      }
     }
   },
   "recentEvents": [
+    {
+      "at": "2026-11-28T16:10:18.702Z",
+      "taskId": "8.3",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "US3 — Curated codebase current-state skill",
+      "message": "Moved to In Progress · Status → In Progress — US3 — Curated codebase current-state skill"
+    },
+    {
+      "at": "2026-11-28T16:10:18.702Z",
+      "taskId": "8.2",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "US2 — Local repo_path thin evidence on gap_analysis",
+      "message": "Moved to Completed · Status → Completed — US2 — Local repo_path thin evidence on gap_analysis"
+    },
     {
       "at": "2026-11-28T16:08:49.627Z",
       "taskId": "8.2",
@@ -6293,32 +6341,13 @@
       "kind": "moved",
       "title": "MCP stdio tools health/search/explain",
       "message": "Moved to Completed · Status → Completed — MCP stdio tools health/search/explain"
-    },
-    {
-      "at": "2026-11-27T15:48:11.190Z",
-      "taskId": "4.2",
-      "path": "task-4.2.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "MCP stdio tools health/search/explain",
-      "message": "Updated — MCP stdio tools health/search/explain"
-    },
-    {
-      "at": "2026-11-27T15:44:35.467Z",
-      "taskId": "4.1",
-      "path": "task-4.1.md",
-      "type": "moved",
-      "kind": "moved",
-      "title": "Hex lemo/ scaffold + relocate Phase 2 RAG + app DB",
-      "message": "Moved to Completed · Status → Completed — Hex lemo/ scaffold + relocate Phase 2 RAG + app DB"
     }
   ],
   "boardHealth": {
     "inProgressIds": [
-      "8.2"
+      "8.3"
     ],
     "pendingPlannedIds": [
-      "8.3",
       "8.4",
       "8.5"
     ],
@@ -6367,19 +6396,20 @@
       "7.4",
       "7.5",
       "8.0",
-      "8.1"
+      "8.1",
+      "8.2"
     ],
     "warnings": []
   },
   "_warnings": [],
   "timeDashboard": {
-    "agentMs": 13719335,
+    "agentMs": 13808409,
     "humanMs": 456649,
-    "combinedMs": 14175984,
-    "updatedAt": "2026-11-28T16:08:49.628Z",
-    "taskCount": 36,
+    "combinedMs": 14265058,
+    "updatedAt": "2026-11-28T16:10:18.703Z",
+    "taskCount": 37,
     "activeTaskIds": [
-      "8.2"
+      "8.3"
     ]
   },
   "appRun": {
@@ -6392,9 +6422,9 @@
     "oneLiner": "npm install && npm run dev"
   },
   "boardProgress": {
-    "completed": 45,
+    "completed": 46,
     "total": 49,
-    "remaining": 4,
-    "percent": 92
+    "remaining": 3,
+    "percent": 94
   }
 }

@@ -80,5 +80,46 @@
       "Match situation to documented phases",
       "Return only phases with framework evidence"
     ]
+  },
+  {
+    "id": "skill-codebase-current-state",
+    "title": "Codebase / product current-state assessment",
+    "purpose": "Map a local product or codebase readiness ask to Phase 1 current-state and relevant Twelve Dimensions (including business alignment when evidenced).",
+    "situations": [
+      "assess codebase",
+      "product current state",
+      "local repo readiness",
+      "assess local product codebase for market readiness",
+      "share a repo for gap analysis"
+    ],
+    "framework_refs": [
+      {
+        "path": "part-07-implementation-and-roadmap/phases/01-understand-current-state.md",
+        "manifest_id": "phase-01"
+      },
+      {
+        "path": "part-02-organizational-and-management/04-twelve-dimensions.md",
+        "manifest_id": "sec-04"
+      },
+      {
+        "path": "part-02-organizational-and-management/dimensions/09-business-alignment.md",
+        "manifest_id": "dim-09"
+      }
+    ],
+    "evidence_only": true,
+    "inputs": [
+      "situation description",
+      "optional local repo_path / product summary"
+    ],
+    "outputs": [
+      "Phase 1 / dimensions scope",
+      "framework refs for gap_analysis"
+    ],
+    "prerequisites": [],
+    "steps": [
+      "Interpret the ask against Phase 1 current-state",
+      "Identify relevant dimensions with framework evidence",
+      "Prefer local repo_path over remote URLs for product signals"
+    ]
   }
 ]

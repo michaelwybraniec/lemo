@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T16:08:49.628Z",
+  "updatedAt": "2026-11-28T16:10:18.703Z",
   "active": {
-    "8.2": {
-      "startedAt": "2026-11-28T16:08:49.628Z",
+    "8.3": {
+      "startedAt": "2026-11-28T16:10:18.703Z",
       "actor": "agent",
-      "title": "US2 — Local repo_path thin evidence on gap_analysis"
+      "title": "US3 — Curated codebase current-state skill"
     }
   },
   "tasks": {
@@ -668,6 +668,24 @@
           "taskId": "8.2",
           "title": "US2 — Local repo_path thin evidence on gap_analysis",
           "startedAt": "2026-11-28T16:08:49.628Z",
+          "endedAt": "2026-11-28T16:10:18.703Z",
+          "actor": "agent"
+        }
+      ],
+      "totalsMs": {
+        "agent": 89075,
+        "human": 0,
+        "combined": 89075
+      }
+    },
+    "8.3": {
+      "taskId": "8.3",
+      "title": "US3 — Curated codebase current-state skill",
+      "sessions": [
+        {
+          "taskId": "8.3",
+          "title": "US3 — Curated codebase current-state skill",
+          "startedAt": "2026-11-28T16:10:18.703Z",
           "endedAt": null,
           "actor": "agent"
         }
@@ -680,8 +698,8 @@
     }
   },
   "summary": {
-    "agentMs": 13719334,
+    "agentMs": 13808409,
     "humanMs": 456649,
-    "combinedMs": 14175983
+    "combinedMs": 14265058
   }
 }

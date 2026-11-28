@@ -1,6 +1,20 @@
 {
   "events": [
     {
+      "at": "2026-11-28T16:10:18.702Z",
+      "kind": "moved",
+      "taskId": "8.3",
+      "title": "US3 — Curated codebase current-state skill",
+      "message": "Moved to In Progress · Status → In Progress — US3 — Curated codebase current-state skill"
+    },
+    {
+      "at": "2026-11-28T16:10:18.702Z",
+      "kind": "moved",
+      "taskId": "8.2",
+      "title": "US2 — Local repo_path thin evidence on gap_analysis",
+      "message": "Moved to Completed · Status → Completed — US2 — Local repo_path thin evidence on gap_analysis"
+    },
+    {
       "at": "2026-11-28T16:08:49.627Z",
       "kind": "moved",
       "taskId": "8.2",

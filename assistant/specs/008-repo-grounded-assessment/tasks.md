@@ -20,7 +20,7 @@
 | T004–T008 | **8.0** foundation | **done** |
 | T010–T016 | **8.1** US1 refuse remote URL | **done** |
 | T020–T028 | **8.2** US2 `repo_path` | **done** |
-| T030–T034 | **8.3** US3 skill | planned |
+| T030–T034 | **8.3** US3 skill | **done** |
 | T040–T043 | **8.4** US4 docs | planned |
 | T050–T054 | **8.5** US5 market bounds | planned |
 | — | US6 remote fetch | **deferred** (backlog only) |
@@ -119,11 +119,11 @@ Clarify locks (2026-11-28): local absolute `repo_path` only; refuse bare remote 
 **Independent Test**: `skills_discover` ranks skill for codebase-assessment situation  
 **AWP**: **8.3**
 
-- [ ] T030 [P] [US3] Add SkillEntry to `assistant/data/catalogue/skills.json` (`skill-codebase-current-state`; refs Phase 01 + twelve-dimensions; optional Dim 09) per research R8
-- [ ] T031 [P] [US3] Discover/load test in `assistant/tests/skills/test_codebase_skill.py` (reject empty `framework_refs` still enforced)
-- [ ] T032 [US3] Update `assistant/docs/skills-catalogue.md` with the new skill
-- [ ] T033 [US3] Run `quickstart.md` US3 validation
-- [ ] T034 [US3] Confirm catalogue CI/health still green if skill load is part of health
+- [x] T030 [P] [US3] Add SkillEntry to `assistant/data/catalogue/skills.json` (`skill-codebase-current-state`; refs Phase 01 + twelve-dimensions; optional Dim 09) per research R8
+- [x] T031 [P] [US3] Discover/load test in `assistant/tests/skills/test_codebase_skill.py` (reject empty `framework_refs` still enforced)
+- [x] T032 [US3] Update `assistant/docs/skills-catalogue.md` with the new skill
+- [x] T033 [US3] Run `quickstart.md` US3 validation
+- [x] T034 [US3] Confirm catalogue CI/health still green if skill load is part of health
 
 **Checkpoint**: SC-003 demonstrable
 
