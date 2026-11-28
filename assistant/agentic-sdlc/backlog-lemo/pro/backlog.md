@@ -12,10 +12,7 @@
 
 ## Planned Tasks
 
-### Phase 7 follow-on
-- [ ] [Task 8.7: Local-evidence → concrete gaps](tasks/planned/task-8.7.md)
-
-*US6 remote fetch remains deferred.*
+*None — Phase 7 follow-on **8.7** completed. US6 remote fetch remains deferred.*
 
 ## Unplanned Tasks
 
@@ -79,6 +76,7 @@
 - [x] [Task 8.3: US3 — Codebase current-state skill](tasks/completed/task-8.3.md)
 - [x] [Task 8.4: US4 — Operator docs](tasks/completed/task-8.4.md)
 - [x] [Task 8.5: US5 — Market framing bounds](tasks/completed/task-8.5.md)
+- [x] [Task 8.7: Local-evidence → concrete gaps](tasks/completed/task-8.7.md)
 
 ---
 
