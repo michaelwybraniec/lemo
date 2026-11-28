@@ -1,6 +1,6 @@
 # Task ID: 9.0
 # Title: Foundation — gap fidelity schema, fixtures, mapping stub
-# Status: [~] In Progress
+# Status: [x] Completed
 # Priority: high
 # Owner: Dev Team
 # Estimated Effort: 2h
@@ -35,6 +35,8 @@ No remote fetch; no framework writes; fixtures under assistant/tests only.
 - contracts/gap-evidence-fidelity.md · data-model.md
 
 ## Activity
+- 2026-11-28 16:51 — 9.0 done d417512; start 9.1 Dim mapping
+- 2026-11-28 16:51 — Status reset — task 9.1 started
 - 2026-11-28 16:50 — awp auto 9.0-9.6: start 9.0 foundation
 - 2026-11-28 — Task created for Phase 8 / Speckit 009
 

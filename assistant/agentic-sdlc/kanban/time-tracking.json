@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T16:50:47.078Z",
+  "updatedAt": "2026-11-28T16:51:32.623Z",
   "active": {
-    "9.0": {
-      "startedAt": "2026-11-28T16:50:47.078Z",
+    "9.1": {
+      "startedAt": "2026-11-28T16:51:32.623Z",
       "actor": "agent",
-      "title": "Foundation — gap fidelity schema, fixtures, mapping stub"
+      "title": "US1 — Correct Dimension / packaging mapping"
     }
   },
   "tasks": {
@@ -758,6 +758,24 @@
           "taskId": "9.0",
           "title": "Foundation — gap fidelity schema, fixtures, mapping stub",
           "startedAt": "2026-11-28T16:50:47.078Z",
+          "endedAt": "2026-11-28T16:51:32.623Z",
+          "actor": "agent"
+        }
+      ],
+      "totalsMs": {
+        "agent": 45545,
+        "human": 0,
+        "combined": 45545
+      }
+    },
+    "9.1": {
+      "taskId": "9.1",
+      "title": "US1 — Correct Dimension / packaging mapping",
+      "sessions": [
+        {
+          "taskId": "9.1",
+          "title": "US1 — Correct Dimension / packaging mapping",
+          "startedAt": "2026-11-28T16:51:32.623Z",
           "endedAt": null,
           "actor": "agent"
         }
@@ -770,8 +788,8 @@
     }
   },
   "summary": {
-    "agentMs": 13915004,
+    "agentMs": 13960549,
     "humanMs": 456649,
-    "combinedMs": 14371653
+    "combinedMs": 14417198
   }
 }

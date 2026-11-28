@@ -1,6 +1,6 @@
 # Task ID: 9.1
 # Title: US1 — Correct Dimension / packaging mapping
-# Status: [ ] Pending
+# Status: [~] In Progress
 # Priority: high
 # Owner: Dev Team
 # Estimated Effort: 2h
@@ -30,6 +30,7 @@ Read-only; no invent.
 - specs/009-gap-evidence-fidelity US1 · research R1
 
 ## Activity
+- 2026-11-28 16:51 — 9.0 done d417512; start 9.1 Dim mapping
 - 2026-11-28 — Queued
 
 ## Completed

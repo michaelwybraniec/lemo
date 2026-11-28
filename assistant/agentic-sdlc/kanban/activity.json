@@ -1,6 +1,20 @@
 {
   "events": [
     {
+      "at": "2026-11-28T16:51:32.623Z",
+      "kind": "moved",
+      "taskId": "9.1",
+      "title": "US1 — Correct Dimension / packaging mapping",
+      "message": "Moved to In Progress · Status → In Progress — US1 — Correct Dimension / packaging mapping"
+    },
+    {
+      "at": "2026-11-28T16:51:32.623Z",
+      "kind": "moved",
+      "taskId": "9.0",
+      "title": "Foundation — gap fidelity schema, fixtures, mapping stub",
+      "message": "Moved to Completed · Status → Completed — Foundation — gap fidelity schema, fixtures, mapping stub"
+    },
+    {
       "at": "2026-11-28T16:50:47.076Z",
       "kind": "added",
       "taskId": "9.1",
