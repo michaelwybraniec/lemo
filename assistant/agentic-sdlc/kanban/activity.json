@@ -1,6 +1,55 @@
 {
   "events": [
     {
+      "at": "2026-11-28T16:50:47.076Z",
+      "kind": "added",
+      "taskId": "9.1",
+      "title": "US1 — Correct Dimension / packaging mapping",
+      "message": "Added to Planned · US1 — Correct Dimension / packaging mapping"
+    },
+    {
+      "at": "2026-11-28T16:50:47.076Z",
+      "kind": "added",
+      "taskId": "9.2",
+      "title": "US2 — Split repo-covered vs framework context",
+      "message": "Added to Planned · US2 — Split repo-covered vs framework context"
+    },
+    {
+      "at": "2026-11-28T16:50:47.076Z",
+      "kind": "added",
+      "taskId": "9.3",
+      "title": "US3 — Depth-2 allowlisted local evidence",
+      "message": "Added to Planned · US3 — Depth-2 allowlisted local evidence"
+    },
+    {
+      "at": "2026-11-28T16:50:47.076Z",
+      "kind": "added",
+      "taskId": "9.4",
+      "title": "US4 — Framework version + in-scope concepts",
+      "message": "Added to Planned · US4 — Framework version + in-scope concepts"
+    },
+    {
+      "at": "2026-11-28T16:50:47.076Z",
+      "kind": "added",
+      "taskId": "9.5",
+      "title": "US5 — Local-only applicability (Dim 12 / Phase 5 N/A)",
+      "message": "Added to Planned · US5 — Local-only applicability (Dim 12 / Phase 5 N/A)"
+    },
+    {
+      "at": "2026-11-28T16:50:47.076Z",
+      "kind": "added",
+      "taskId": "9.6",
+      "title": "US6 — Operator docs + SPECS close for 009",
+      "message": "Added to Planned · US6 — Operator docs + SPECS close for 009"
+    },
+    {
+      "at": "2026-11-28T16:50:47.076Z",
+      "kind": "added",
+      "taskId": "9.0",
+      "title": "Foundation — gap fidelity schema, fixtures, mapping stub",
+      "message": "Added to In Progress · Foundation — gap fidelity schema, fixtures, mapping stub"
+    },
+    {
       "at": "2026-11-28T16:21:02.713Z",
       "kind": "moved",
       "taskId": "8.7",

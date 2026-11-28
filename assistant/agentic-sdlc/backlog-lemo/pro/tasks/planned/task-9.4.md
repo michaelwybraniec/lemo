@@ -1,0 +1,36 @@
+# Task ID: 9.4
+# Title: US4 — Framework version + in-scope concepts
+# Status: [ ] Pending
+# Priority: medium
+# Owner: Dev Team
+# Estimated Effort: 2h
+# Source: Speckit 009 T040–T046
+
+## Description
+framework_version from MANIFEST (options override); derive in_scope_concepts from situation + hits.
+
+## Dependencies
+- [ ] Task ID: 9.2
+
+## Testing Instructions
+quickstart US4; test_framework_version.py; test_in_scope_concepts.py
+
+## Security Review
+Read MANIFEST only; no invent version.
+
+## Acceptance Criteria
+- [ ] version ≠ unknown when MANIFEST readable
+- [ ] concepts non-empty for Phase 1 / Dim 12 situation
+- [ ] options.framework_version overrides
+
+## Definition of Done
+- [ ] Acceptance + tests; commit feat(lemo 9.4); Kanban Completed
+
+## Speckit / design references
+- specs/009 US4 · research R4–R5
+
+## Activity
+- 2026-11-28 — Queued
+
+## Completed
+[ ] Pending

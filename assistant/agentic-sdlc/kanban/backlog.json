@@ -2,7 +2,7 @@
   "meta": {
     "name": "lemo",
     "type": "pro",
-    "generatedAt": "2026-11-28T16:21:02.526Z",
+    "generatedAt": "2026-11-28T16:50:46.917Z",
     "sourcePath": "backlog-lemo/pro"
   },
   "config": {
@@ -55,8 +55,327 @@
   },
   "columns": {
     "unplanned": [],
-    "planned": [],
-    "inProgress": [],
+    "planned": [
+      {
+        "id": "9.1",
+        "title": "US1 — Correct Dimension / packaging mapping",
+        "status": "pending",
+        "column": "planned",
+        "priority": "high",
+        "owner": "Dev Team",
+        "description": "Remove Docker/compose → Dimension 12 false gaps from gap_synth. Dim 12 only for ownership/monitoring/severity/recover or abstain.",
+        "descriptionPeek": "Remove Docker/compose → Dimension 12 false gaps from gap_synth. Dim 12 only for…",
+        "dependencies": [
+          "9.0"
+        ],
+        "dependencyCount": 1,
+        "acceptanceCriteria": [
+          "No gap pairs packaging absence with Dim 12 refs",
+          "Recommendations do not claim Dockerfile closes Dim 12",
+          "Tests green; quickstart US1"
+        ],
+        "notes": "",
+        "risk": "",
+        "activity": [
+          {
+            "at": "2026-11-28T16:50:47.076Z",
+            "message": "Added to Planned · US1 — Correct Dimension / packaging mapping",
+            "kind": "updated",
+            "taskId": "9.1",
+            "title": "US1 — Correct Dimension / packaging mapping"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 — Queued",
+            "kind": "updated"
+          }
+        ],
+        "activityPeek": "Added to Planned · US1 — Correct Dimension / packaging mapping",
+        "lastUpdated": "2026-11-28T16:50:40.273Z",
+        "sourcePath": "backlog-lemo/pro/tasks/planned/task-9.1.md",
+        "timeSpent": {
+          "agentMs": 0,
+          "humanMs": 0,
+          "combinedMs": 0,
+          "isActive": false
+        }
+      },
+      {
+        "id": "9.2",
+        "title": "US2 — Split repo-covered vs framework context",
+        "status": "pending",
+        "column": "planned",
+        "priority": "high",
+        "owner": "Dev Team",
+        "description": "body.covered = repo-backed only; retrieval → framework_context; markdown distinct sections; local_evidence_paths on covered.",
+        "descriptionPeek": "body.covered = repo-backed only; retrieval → framework_context; markdown distin…",
+        "dependencies": [
+          "9.1"
+        ],
+        "dependencyCount": 1,
+        "acceptanceCriteria": [
+          "framework_context populated from hits",
+          "covered has no scorecard dump text",
+          "markdown sections distinct; validate_deliverable OK"
+        ],
+        "notes": "",
+        "risk": "",
+        "activity": [
+          {
+            "at": "2026-11-28T16:50:47.076Z",
+            "message": "Added to Planned · US2 — Split repo-covered vs framework context",
+            "kind": "updated",
+            "taskId": "9.2",
+            "title": "US2 — Split repo-covered vs framework context"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 — Queued",
+            "kind": "updated"
+          }
+        ],
+        "activityPeek": "Added to Planned · US2 — Split repo-covered vs framework context",
+        "lastUpdated": "2026-11-28T16:50:40.277Z",
+        "sourcePath": "backlog-lemo/pro/tasks/planned/task-9.2.md",
+        "timeSpent": {
+          "agentMs": 0,
+          "humanMs": 0,
+          "combinedMs": 0,
+          "isActive": false
+        }
+      },
+      {
+        "id": "9.3",
+        "title": "US3 — Depth-2 allowlisted local evidence",
+        "status": "pending",
+        "column": "planned",
+        "priority": "high",
+        "owner": "Dev Team",
+        "description": "Collect allowlisted basenames at depth 0..2; skip heavy dirs; nested compose visible from mono root.",
+        "descriptionPeek": "Collect allowlisted basenames at depth 0..2; skip heavy dirs; nested compose vi…",
+        "dependencies": [
+          "9.0"
+        ],
+        "dependencyCount": 1,
+        "acceptanceCriteria": [
+          "Nested allowlisted files in local_evidence",
+          "Skip node_modules/.git/venv etc.",
+          "RO attest; quickstart US3"
+        ],
+        "notes": "",
+        "risk": "",
+        "activity": [
+          {
+            "at": "2026-11-28T16:50:47.076Z",
+            "message": "Added to Planned · US3 — Depth-2 allowlisted local evidence",
+            "kind": "updated",
+            "taskId": "9.3",
+            "title": "US3 — Depth-2 allowlisted local evidence"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 — Queued",
+            "kind": "updated"
+          }
+        ],
+        "activityPeek": "Added to Planned · US3 — Depth-2 allowlisted local evidence",
+        "lastUpdated": "2026-11-28T16:50:40.281Z",
+        "sourcePath": "backlog-lemo/pro/tasks/planned/task-9.3.md",
+        "timeSpent": {
+          "agentMs": 0,
+          "humanMs": 0,
+          "combinedMs": 0,
+          "isActive": false
+        }
+      },
+      {
+        "id": "9.4",
+        "title": "US4 — Framework version + in-scope concepts",
+        "status": "pending",
+        "column": "planned",
+        "priority": "medium",
+        "owner": "Dev Team",
+        "description": "framework_version from MANIFEST (options override); derive in_scope_concepts from situation + hits.",
+        "descriptionPeek": "framework_version from MANIFEST (options override); derive in_scope_concepts fr…",
+        "dependencies": [
+          "9.2"
+        ],
+        "dependencyCount": 1,
+        "acceptanceCriteria": [
+          "version ≠ unknown when MANIFEST readable",
+          "concepts non-empty for Phase 1 / Dim 12 situation",
+          "options.framework_version overrides"
+        ],
+        "notes": "",
+        "risk": "",
+        "activity": [
+          {
+            "at": "2026-11-28T16:50:47.076Z",
+            "message": "Added to Planned · US4 — Framework version + in-scope concepts",
+            "kind": "updated",
+            "taskId": "9.4",
+            "title": "US4 — Framework version + in-scope concepts"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 — Queued",
+            "kind": "updated"
+          }
+        ],
+        "activityPeek": "Added to Planned · US4 — Framework version + in-scope concepts",
+        "lastUpdated": "2026-11-28T16:50:40.284Z",
+        "sourcePath": "backlog-lemo/pro/tasks/planned/task-9.4.md",
+        "timeSpent": {
+          "agentMs": 0,
+          "humanMs": 0,
+          "combinedMs": 0,
+          "isActive": false
+        }
+      },
+      {
+        "id": "9.5",
+        "title": "US5 — Local-only applicability (Dim 12 / Phase 5 N/A)",
+        "status": "pending",
+        "column": "planned",
+        "priority": "medium",
+        "owner": "Dev Team",
+        "description": "Applicability marks; local-only → out_of_scope for Dim 12 / Phase 5; suppress false packaging gaps.",
+        "descriptionPeek": "Applicability marks; local-only → out_of_scope for Dim 12 / Phase 5; suppress f…",
+        "dependencies": [
+          "9.1"
+        ],
+        "dependencyCount": 1,
+        "acceptanceCriteria": [
+          "body.applicability with enum statuses",
+          "local_only_tool fixture → out_of_scope",
+          "production-shaped case not blanket N/A",
+          "markdown renders applicability"
+        ],
+        "notes": "",
+        "risk": "",
+        "activity": [
+          {
+            "at": "2026-11-28T16:50:47.076Z",
+            "message": "Added to Planned · US5 — Local-only applicability (Dim 12 / Phase 5 N/A)",
+            "kind": "updated",
+            "taskId": "9.5",
+            "title": "US5 — Local-only applicability (Dim 12 / Phase 5 N/A)"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 — Queued",
+            "kind": "updated"
+          }
+        ],
+        "activityPeek": "Added to Planned · US5 — Local-only applicability (Dim 12 / Phase 5 N/A)",
+        "lastUpdated": "2026-11-28T16:50:40.288Z",
+        "sourcePath": "backlog-lemo/pro/tasks/planned/task-9.5.md",
+        "timeSpent": {
+          "agentMs": 0,
+          "humanMs": 0,
+          "combinedMs": 0,
+          "isActive": false
+        }
+      },
+      {
+        "id": "9.6",
+        "title": "US6 — Operator docs + SPECS close for 009",
+        "status": "pending",
+        "column": "planned",
+        "priority": "medium",
+        "owner": "Dev Team",
+        "description": "Docs for evidence depth, covered vs context, Dim 12 mapping, local-only N/A; CHANGELOG; SPECS.md handoff; focused pytest regression.",
+        "descriptionPeek": "Docs for evidence depth, covered vs context, Dim 12 mapping, local-only N/A; CH…",
+        "dependencies": [
+          "9.5"
+        ],
+        "dependencyCount": 1,
+        "acceptanceCriteria": [
+          "install.md + README fidelity notes",
+          "mcp-capability-catalogue updated",
+          "CHANGELOG Unreleased bullet",
+          "SPECS.md 009 status + Active now",
+          "Focused tests green"
+        ],
+        "notes": "",
+        "risk": "",
+        "activity": [
+          {
+            "at": "2026-11-28T16:50:47.076Z",
+            "message": "Added to Planned · US6 — Operator docs + SPECS close for 009",
+            "kind": "updated",
+            "taskId": "9.6",
+            "title": "US6 — Operator docs + SPECS close for 009"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 — Queued",
+            "kind": "updated"
+          }
+        ],
+        "activityPeek": "Added to Planned · US6 — Operator docs + SPECS close for 009",
+        "lastUpdated": "2026-11-28T16:50:40.291Z",
+        "sourcePath": "backlog-lemo/pro/tasks/planned/task-9.6.md",
+        "timeSpent": {
+          "agentMs": 0,
+          "humanMs": 0,
+          "combinedMs": 0,
+          "isActive": false
+        }
+      }
+    ],
+    "inProgress": [
+      {
+        "id": "9.0",
+        "title": "Foundation — gap fidelity schema, fixtures, mapping stub",
+        "status": "in_progress",
+        "column": "inProgress",
+        "priority": "high",
+        "owner": "Dev Team",
+        "description": "Speckit T004–T009. Confirm 008 shipped; extend gap_analysis schema (framework_context, applicability, coveredItem.local_evidence_paths); Dim-mapping stub module; fixtures mono_nested + local_only_tool; catalogue stub notes.",
+        "descriptionPeek": "Speckit T004–T009. Confirm 008 shipped; extend gap_analysis schema (framework_c…",
+        "dependencies": [
+          "8.7"
+        ],
+        "dependencyCount": 1,
+        "acceptanceCriteria": [
+          "gap_analysis.schema.json additive body fields per data-model.md",
+          "mapping.py (or gap_synth helpers) documents packaging ≠ Dim 12",
+          "fixtures mono_nested + local_only_tool present",
+          "mcp-capability-catalogue.md stub for 009"
+        ],
+        "notes": "",
+        "risk": "",
+        "activity": [
+          {
+            "at": "2026-11-28T16:50:47.076Z",
+            "message": "Added to In Progress · Foundation — gap fidelity schema, fixtures, mapping stub",
+            "kind": "updated",
+            "taskId": "9.0",
+            "title": "Foundation — gap fidelity schema, fixtures, mapping stub"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 16:50 — awp auto 9.0-9.6: start 9.0 foundation",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 — Task created for Phase 8 / Speckit 009",
+            "kind": "updated"
+          }
+        ],
+        "activityPeek": "Added to In Progress · Foundation — gap fidelity schema, fixtures, mapping stub",
+        "lastUpdated": "2026-11-28T16:50:46.884Z",
+        "sourcePath": "backlog-lemo/pro/tasks/planned/task-9.0.md",
+        "timeSpent": {
+          "agentMs": 1,
+          "humanMs": 0,
+          "combinedMs": 1,
+          "isActive": true
+        }
+      }
+    ],
     "completed": [
       {
         "id": "1.0",
@@ -2793,13 +3112,6 @@
         "risk": "",
         "activity": [
           {
-            "at": "2026-11-28T16:21:02.713Z",
-            "message": "Moved to Completed · Status → Completed — Local-evidence → concrete Phase 1 / Dimensions gaps",
-            "kind": "updated",
-            "taskId": "8.7",
-            "title": "Local-evidence → concrete Phase 1 / Dimensions gaps"
-          },
-          {
             "at": "",
             "message": "2026-11-28 16:21 — 8.7 local-evidence gap synth shipped",
             "kind": "updated"
@@ -2815,7 +3127,7 @@
             "kind": "updated"
           }
         ],
-        "activityPeek": "Moved to Completed · Status → Completed — Local-evidence → concrete Phase 1 / Dimensions gaps",
+        "activityPeek": "2026-11-28 — Queued after thin gap_analysis usability review",
         "lastUpdated": "2026-11-28T16:21:02.521Z",
         "sourcePath": "backlog-lemo/pro/tasks/completed/task-8.7.md",
         "timeSpent": {
@@ -2828,6 +3140,323 @@
     ]
   },
   "tasks": {
+    "9.1": {
+      "id": "9.1",
+      "title": "US1 — Correct Dimension / packaging mapping",
+      "status": "pending",
+      "column": "planned",
+      "priority": "high",
+      "owner": "Dev Team",
+      "description": "Remove Docker/compose → Dimension 12 false gaps from gap_synth. Dim 12 only for ownership/monitoring/severity/recover or abstain.",
+      "descriptionPeek": "Remove Docker/compose → Dimension 12 false gaps from gap_synth. Dim 12 only for…",
+      "dependencies": [
+        "9.0"
+      ],
+      "dependencyCount": 1,
+      "acceptanceCriteria": [
+        "No gap pairs packaging absence with Dim 12 refs",
+        "Recommendations do not claim Dockerfile closes Dim 12",
+        "Tests green; quickstart US1"
+      ],
+      "notes": "",
+      "risk": "",
+      "activity": [
+        {
+          "at": "2026-11-28T16:50:47.076Z",
+          "message": "Added to Planned · US1 — Correct Dimension / packaging mapping",
+          "kind": "updated",
+          "taskId": "9.1",
+          "title": "US1 — Correct Dimension / packaging mapping"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 — Queued",
+          "kind": "updated"
+        }
+      ],
+      "activityPeek": "Added to Planned · US1 — Correct Dimension / packaging mapping",
+      "lastUpdated": "2026-11-28T16:50:40.273Z",
+      "sourcePath": "backlog-lemo/pro/tasks/planned/task-9.1.md",
+      "timeSpent": {
+        "agentMs": 0,
+        "humanMs": 0,
+        "combinedMs": 0,
+        "isActive": false
+      }
+    },
+    "9.2": {
+      "id": "9.2",
+      "title": "US2 — Split repo-covered vs framework context",
+      "status": "pending",
+      "column": "planned",
+      "priority": "high",
+      "owner": "Dev Team",
+      "description": "body.covered = repo-backed only; retrieval → framework_context; markdown distinct sections; local_evidence_paths on covered.",
+      "descriptionPeek": "body.covered = repo-backed only; retrieval → framework_context; markdown distin…",
+      "dependencies": [
+        "9.1"
+      ],
+      "dependencyCount": 1,
+      "acceptanceCriteria": [
+        "framework_context populated from hits",
+        "covered has no scorecard dump text",
+        "markdown sections distinct; validate_deliverable OK"
+      ],
+      "notes": "",
+      "risk": "",
+      "activity": [
+        {
+          "at": "2026-11-28T16:50:47.076Z",
+          "message": "Added to Planned · US2 — Split repo-covered vs framework context",
+          "kind": "updated",
+          "taskId": "9.2",
+          "title": "US2 — Split repo-covered vs framework context"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 — Queued",
+          "kind": "updated"
+        }
+      ],
+      "activityPeek": "Added to Planned · US2 — Split repo-covered vs framework context",
+      "lastUpdated": "2026-11-28T16:50:40.277Z",
+      "sourcePath": "backlog-lemo/pro/tasks/planned/task-9.2.md",
+      "timeSpent": {
+        "agentMs": 0,
+        "humanMs": 0,
+        "combinedMs": 0,
+        "isActive": false
+      }
+    },
+    "9.3": {
+      "id": "9.3",
+      "title": "US3 — Depth-2 allowlisted local evidence",
+      "status": "pending",
+      "column": "planned",
+      "priority": "high",
+      "owner": "Dev Team",
+      "description": "Collect allowlisted basenames at depth 0..2; skip heavy dirs; nested compose visible from mono root.",
+      "descriptionPeek": "Collect allowlisted basenames at depth 0..2; skip heavy dirs; nested compose vi…",
+      "dependencies": [
+        "9.0"
+      ],
+      "dependencyCount": 1,
+      "acceptanceCriteria": [
+        "Nested allowlisted files in local_evidence",
+        "Skip node_modules/.git/venv etc.",
+        "RO attest; quickstart US3"
+      ],
+      "notes": "",
+      "risk": "",
+      "activity": [
+        {
+          "at": "2026-11-28T16:50:47.076Z",
+          "message": "Added to Planned · US3 — Depth-2 allowlisted local evidence",
+          "kind": "updated",
+          "taskId": "9.3",
+          "title": "US3 — Depth-2 allowlisted local evidence"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 — Queued",
+          "kind": "updated"
+        }
+      ],
+      "activityPeek": "Added to Planned · US3 — Depth-2 allowlisted local evidence",
+      "lastUpdated": "2026-11-28T16:50:40.281Z",
+      "sourcePath": "backlog-lemo/pro/tasks/planned/task-9.3.md",
+      "timeSpent": {
+        "agentMs": 0,
+        "humanMs": 0,
+        "combinedMs": 0,
+        "isActive": false
+      }
+    },
+    "9.4": {
+      "id": "9.4",
+      "title": "US4 — Framework version + in-scope concepts",
+      "status": "pending",
+      "column": "planned",
+      "priority": "medium",
+      "owner": "Dev Team",
+      "description": "framework_version from MANIFEST (options override); derive in_scope_concepts from situation + hits.",
+      "descriptionPeek": "framework_version from MANIFEST (options override); derive in_scope_concepts fr…",
+      "dependencies": [
+        "9.2"
+      ],
+      "dependencyCount": 1,
+      "acceptanceCriteria": [
+        "version ≠ unknown when MANIFEST readable",
+        "concepts non-empty for Phase 1 / Dim 12 situation",
+        "options.framework_version overrides"
+      ],
+      "notes": "",
+      "risk": "",
+      "activity": [
+        {
+          "at": "2026-11-28T16:50:47.076Z",
+          "message": "Added to Planned · US4 — Framework version + in-scope concepts",
+          "kind": "updated",
+          "taskId": "9.4",
+          "title": "US4 — Framework version + in-scope concepts"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 — Queued",
+          "kind": "updated"
+        }
+      ],
+      "activityPeek": "Added to Planned · US4 — Framework version + in-scope concepts",
+      "lastUpdated": "2026-11-28T16:50:40.284Z",
+      "sourcePath": "backlog-lemo/pro/tasks/planned/task-9.4.md",
+      "timeSpent": {
+        "agentMs": 0,
+        "humanMs": 0,
+        "combinedMs": 0,
+        "isActive": false
+      }
+    },
+    "9.5": {
+      "id": "9.5",
+      "title": "US5 — Local-only applicability (Dim 12 / Phase 5 N/A)",
+      "status": "pending",
+      "column": "planned",
+      "priority": "medium",
+      "owner": "Dev Team",
+      "description": "Applicability marks; local-only → out_of_scope for Dim 12 / Phase 5; suppress false packaging gaps.",
+      "descriptionPeek": "Applicability marks; local-only → out_of_scope for Dim 12 / Phase 5; suppress f…",
+      "dependencies": [
+        "9.1"
+      ],
+      "dependencyCount": 1,
+      "acceptanceCriteria": [
+        "body.applicability with enum statuses",
+        "local_only_tool fixture → out_of_scope",
+        "production-shaped case not blanket N/A",
+        "markdown renders applicability"
+      ],
+      "notes": "",
+      "risk": "",
+      "activity": [
+        {
+          "at": "2026-11-28T16:50:47.076Z",
+          "message": "Added to Planned · US5 — Local-only applicability (Dim 12 / Phase 5 N/A)",
+          "kind": "updated",
+          "taskId": "9.5",
+          "title": "US5 — Local-only applicability (Dim 12 / Phase 5 N/A)"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 — Queued",
+          "kind": "updated"
+        }
+      ],
+      "activityPeek": "Added to Planned · US5 — Local-only applicability (Dim 12 / Phase 5 N/A)",
+      "lastUpdated": "2026-11-28T16:50:40.288Z",
+      "sourcePath": "backlog-lemo/pro/tasks/planned/task-9.5.md",
+      "timeSpent": {
+        "agentMs": 0,
+        "humanMs": 0,
+        "combinedMs": 0,
+        "isActive": false
+      }
+    },
+    "9.6": {
+      "id": "9.6",
+      "title": "US6 — Operator docs + SPECS close for 009",
+      "status": "pending",
+      "column": "planned",
+      "priority": "medium",
+      "owner": "Dev Team",
+      "description": "Docs for evidence depth, covered vs context, Dim 12 mapping, local-only N/A; CHANGELOG; SPECS.md handoff; focused pytest regression.",
+      "descriptionPeek": "Docs for evidence depth, covered vs context, Dim 12 mapping, local-only N/A; CH…",
+      "dependencies": [
+        "9.5"
+      ],
+      "dependencyCount": 1,
+      "acceptanceCriteria": [
+        "install.md + README fidelity notes",
+        "mcp-capability-catalogue updated",
+        "CHANGELOG Unreleased bullet",
+        "SPECS.md 009 status + Active now",
+        "Focused tests green"
+      ],
+      "notes": "",
+      "risk": "",
+      "activity": [
+        {
+          "at": "2026-11-28T16:50:47.076Z",
+          "message": "Added to Planned · US6 — Operator docs + SPECS close for 009",
+          "kind": "updated",
+          "taskId": "9.6",
+          "title": "US6 — Operator docs + SPECS close for 009"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 — Queued",
+          "kind": "updated"
+        }
+      ],
+      "activityPeek": "Added to Planned · US6 — Operator docs + SPECS close for 009",
+      "lastUpdated": "2026-11-28T16:50:40.291Z",
+      "sourcePath": "backlog-lemo/pro/tasks/planned/task-9.6.md",
+      "timeSpent": {
+        "agentMs": 0,
+        "humanMs": 0,
+        "combinedMs": 0,
+        "isActive": false
+      }
+    },
+    "9.0": {
+      "id": "9.0",
+      "title": "Foundation — gap fidelity schema, fixtures, mapping stub",
+      "status": "in_progress",
+      "column": "inProgress",
+      "priority": "high",
+      "owner": "Dev Team",
+      "description": "Speckit T004–T009. Confirm 008 shipped; extend gap_analysis schema (framework_context, applicability, coveredItem.local_evidence_paths); Dim-mapping stub module; fixtures mono_nested + local_only_tool; catalogue stub notes.",
+      "descriptionPeek": "Speckit T004–T009. Confirm 008 shipped; extend gap_analysis schema (framework_c…",
+      "dependencies": [
+        "8.7"
+      ],
+      "dependencyCount": 1,
+      "acceptanceCriteria": [
+        "gap_analysis.schema.json additive body fields per data-model.md",
+        "mapping.py (or gap_synth helpers) documents packaging ≠ Dim 12",
+        "fixtures mono_nested + local_only_tool present",
+        "mcp-capability-catalogue.md stub for 009"
+      ],
+      "notes": "",
+      "risk": "",
+      "activity": [
+        {
+          "at": "2026-11-28T16:50:47.076Z",
+          "message": "Added to In Progress · Foundation — gap fidelity schema, fixtures, mapping stub",
+          "kind": "updated",
+          "taskId": "9.0",
+          "title": "Foundation — gap fidelity schema, fixtures, mapping stub"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 16:50 — awp auto 9.0-9.6: start 9.0 foundation",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 — Task created for Phase 8 / Speckit 009",
+          "kind": "updated"
+        }
+      ],
+      "activityPeek": "Added to In Progress · Foundation — gap fidelity schema, fixtures, mapping stub",
+      "lastUpdated": "2026-11-28T16:50:46.884Z",
+      "sourcePath": "backlog-lemo/pro/tasks/planned/task-9.0.md",
+      "timeSpent": {
+        "agentMs": 1,
+        "humanMs": 0,
+        "combinedMs": 1,
+        "isActive": true
+      }
+    },
     "1.0": {
       "id": "1.0",
       "title": "Phase 0: Speckit + AWP init under assistant/; constitution and boundaries",
@@ -5563,13 +6192,6 @@
       "risk": "",
       "activity": [
         {
-          "at": "2026-11-28T16:21:02.713Z",
-          "message": "Moved to Completed · Status → Completed — Local-evidence → concrete Phase 1 / Dimensions gaps",
-          "kind": "updated",
-          "taskId": "8.7",
-          "title": "Local-evidence → concrete Phase 1 / Dimensions gaps"
-        },
-        {
           "at": "",
           "message": "2026-11-28 16:21 — 8.7 local-evidence gap synth shipped",
           "kind": "updated"
@@ -5585,7 +6207,7 @@
           "kind": "updated"
         }
       ],
-      "activityPeek": "Moved to Completed · Status → Completed — Local-evidence → concrete Phase 1 / Dimensions gaps",
+      "activityPeek": "2026-11-28 — Queued after thin gap_analysis usability review",
       "lastUpdated": "2026-11-28T16:21:02.521Z",
       "sourcePath": "backlog-lemo/pro/tasks/completed/task-8.7.md",
       "timeSpent": {
@@ -5597,6 +6219,69 @@
     }
   },
   "recentEvents": [
+    {
+      "at": "2026-11-28T16:50:47.076Z",
+      "taskId": "9.1",
+      "path": "",
+      "type": "added",
+      "kind": "added",
+      "title": "US1 — Correct Dimension / packaging mapping",
+      "message": "Added to Planned · US1 — Correct Dimension / packaging mapping"
+    },
+    {
+      "at": "2026-11-28T16:50:47.076Z",
+      "taskId": "9.2",
+      "path": "",
+      "type": "added",
+      "kind": "added",
+      "title": "US2 — Split repo-covered vs framework context",
+      "message": "Added to Planned · US2 — Split repo-covered vs framework context"
+    },
+    {
+      "at": "2026-11-28T16:50:47.076Z",
+      "taskId": "9.3",
+      "path": "",
+      "type": "added",
+      "kind": "added",
+      "title": "US3 — Depth-2 allowlisted local evidence",
+      "message": "Added to Planned · US3 — Depth-2 allowlisted local evidence"
+    },
+    {
+      "at": "2026-11-28T16:50:47.076Z",
+      "taskId": "9.4",
+      "path": "",
+      "type": "added",
+      "kind": "added",
+      "title": "US4 — Framework version + in-scope concepts",
+      "message": "Added to Planned · US4 — Framework version + in-scope concepts"
+    },
+    {
+      "at": "2026-11-28T16:50:47.076Z",
+      "taskId": "9.5",
+      "path": "",
+      "type": "added",
+      "kind": "added",
+      "title": "US5 — Local-only applicability (Dim 12 / Phase 5 N/A)",
+      "message": "Added to Planned · US5 — Local-only applicability (Dim 12 / Phase 5 N/A)"
+    },
+    {
+      "at": "2026-11-28T16:50:47.076Z",
+      "taskId": "9.6",
+      "path": "",
+      "type": "added",
+      "kind": "added",
+      "title": "US6 — Operator docs + SPECS close for 009",
+      "message": "Added to Planned · US6 — Operator docs + SPECS close for 009"
+    },
+    {
+      "at": "2026-11-28T16:50:47.076Z",
+      "taskId": "9.0",
+      "path": "",
+      "type": "added",
+      "kind": "added",
+      "title": "Foundation — gap fidelity schema, fixtures, mapping stub",
+      "message": "Added to In Progress · Foundation — gap fidelity schema, fixtures, mapping stub"
+    },
     {
       "at": "2026-11-28T16:21:02.713Z",
       "taskId": "8.7",
@@ -6432,74 +7117,20 @@
       "kind": "moved",
       "title": "Phase 4: Knowledge catalogue and skills discovery",
       "message": "Moved to In Progress · Status → In Progress — Phase 4: Knowledge catalogue and skills discovery"
-    },
-    {
-      "at": "2026-11-27T16:13:35.999Z",
-      "taskId": "5.4",
-      "path": "task-5.4.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Skills docs §4.4 + OQ + verify/handoff",
-      "message": "Updated — Skills docs §4.4 + OQ + verify/handoff"
-    },
-    {
-      "at": "2026-11-27T16:13:27.208Z",
-      "taskId": "5.3",
-      "path": "task-5.3.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Curated skills + NL discover + MCP",
-      "message": "Title updated — Curated skills + NL discover + MCP"
-    },
-    {
-      "at": "2026-11-27T16:13:18.977Z",
-      "taskId": "5.2",
-      "path": "task-5.2.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Browse / related + MCP catalogue tools",
-      "message": "Title updated — Browse / related + MCP catalogue tools"
-    },
-    {
-      "at": "2026-11-27T16:13:12.603Z",
-      "taskId": "5.1",
-      "path": "task-5.1.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Catalogue scaffold + rebuild concepts/relationships",
-      "message": "Title updated — Catalogue scaffold + rebuild concepts/relationships"
-    },
-    {
-      "at": "2026-11-27T16:13:10.527Z",
-      "taskId": "5.0",
-      "path": "task-5.0.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Phase 4: Knowledge catalogue and skills discovery",
-      "message": "Updated — Phase 4: Knowledge catalogue and skills discovery"
-    },
-    {
-      "at": "2026-11-27T16:13:09.743Z",
-      "taskId": "5.0",
-      "path": "task-5.0.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Phase 4: Knowledge catalogue and skills discovery",
-      "message": "Updated — Phase 4: Knowledge catalogue and skills discovery"
-    },
-    {
-      "at": "2026-11-27T15:53:01.648Z",
-      "taskId": "4.0",
-      "path": "task-4.0.md",
-      "type": "moved",
-      "kind": "moved",
-      "title": "Phase 3: Hexagonal core and MCP stdio",
-      "message": "Moved to Completed · Status → Completed — Phase 3: Hexagonal core and MCP stdio"
     }
   ],
   "boardHealth": {
-    "inProgressIds": [],
-    "pendingPlannedIds": [],
+    "inProgressIds": [
+      "9.0"
+    ],
+    "pendingPlannedIds": [
+      "9.1",
+      "9.2",
+      "9.3",
+      "9.4",
+      "9.5",
+      "9.6"
+    ],
     "completedIds": [
       "1.0",
       "1.1",
@@ -6556,12 +7187,14 @@
   },
   "_warnings": [],
   "timeDashboard": {
-    "agentMs": 13915004,
+    "agentMs": 13915005,
     "humanMs": 456649,
-    "combinedMs": 14371653,
-    "updatedAt": "2026-11-28T16:21:02.713Z",
-    "taskCount": 40,
-    "activeTaskIds": []
+    "combinedMs": 14371654,
+    "updatedAt": "2026-11-28T16:50:47.078Z",
+    "taskCount": 41,
+    "activeTaskIds": [
+      "9.0"
+    ]
   },
   "appRun": {
     "hasPackageJson": false,
@@ -6574,8 +7207,8 @@
   },
   "boardProgress": {
     "completed": 50,
-    "total": 50,
-    "remaining": 0,
-    "percent": 100
+    "total": 57,
+    "remaining": 7,
+    "percent": 88
   }
 }

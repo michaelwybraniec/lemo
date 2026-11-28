@@ -8,11 +8,19 @@
 - **OQ tracker:** [`../../../specs/OPEN-QUESTIONS.md`](../../../specs/OPEN-QUESTIONS.md)
 - Phase mapping: AWP Task 2 → Speckit `002`, … Task 7 → `007` (Task 1 = Phase 0, **completed**)
 - **Ship complete through Phase 6 (2026-11-27):** Parents `1.0`–`7.0` under `tasks/completed/`. Speckit `001`–`007` shipped.
-- **Active (2026-11-28):** Phase 7 / Speckit `008-repo-grounded-assessment` — AWP `8.0`–`8.5` (US6 deferred).
+- **Active (2026-11-28):** Phase 8 / Speckit `009-gap-evidence-fidelity` — AWP `9.0`–`9.6` (awp auto).
+- Phase 7 / Speckit `008` shipped (`8.0`–`8.5`, `8.7`; US6 deferred).
 
 ## Planned Tasks
 
-*None — Phase 7 follow-on **8.7** completed. US6 remote fetch remains deferred.*
+### Phase 8 — Speckit `009` (cards 9.0–9.6)
+- [ ] [Task 9.0: Foundation — schema / fixtures / mapping stub](tasks/planned/task-9.0.md)
+- [ ] [Task 9.1: US1 — Dim / packaging mapping](tasks/planned/task-9.1.md)
+- [ ] [Task 9.2: US2 — Covered vs framework context](tasks/planned/task-9.2.md)
+- [ ] [Task 9.3: US3 — Depth-2 allowlist](tasks/planned/task-9.3.md)
+- [ ] [Task 9.4: US4 — Framework version + concepts](tasks/planned/task-9.4.md)
+- [ ] [Task 9.5: US5 — Local-only applicability](tasks/planned/task-9.5.md)
+- [ ] [Task 9.6: US6 — Docs + SPECS close](tasks/planned/task-9.6.md)
 
 ## Unplanned Tasks
 

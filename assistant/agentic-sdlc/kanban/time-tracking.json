@@ -1,7 +1,13 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T16:21:02.713Z",
-  "active": {},
+  "updatedAt": "2026-11-28T16:50:47.078Z",
+  "active": {
+    "9.0": {
+      "startedAt": "2026-11-28T16:50:47.078Z",
+      "actor": "agent",
+      "title": "Foundation — gap fidelity schema, fixtures, mapping stub"
+    }
+  },
   "tasks": {
     "2.0": {
       "taskId": "2.0",
@@ -742,6 +748,24 @@
         "agent": 8605,
         "human": 0,
         "combined": 8605
+      }
+    },
+    "9.0": {
+      "taskId": "9.0",
+      "title": "Foundation — gap fidelity schema, fixtures, mapping stub",
+      "sessions": [
+        {
+          "taskId": "9.0",
+          "title": "Foundation — gap fidelity schema, fixtures, mapping stub",
+          "startedAt": "2026-11-28T16:50:47.078Z",
+          "endedAt": null,
+          "actor": "agent"
+        }
+      ],
+      "totalsMs": {
+        "agent": 0,
+        "human": 0,
+        "combined": 0
       }
     }
   },

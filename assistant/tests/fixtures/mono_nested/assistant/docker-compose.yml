@@ -1,0 +1,4 @@
+services:
+  app:
+    image: example:local
+    command: ["sleep", "infinity"]
