@@ -134,19 +134,20 @@ class DeliverableService:
                 local_evidence
             )
 
-        # Prefer local product covered signals; add selective framework hits (skip glossary noise)
+        # 009 US2: covered = repo-backed only; retrieval → framework_context
         covered = list(local_covered)
+        framework_context: list[dict[str, Any]] = []
         for h in hits:
             path = getattr(h, "path", "") or ""
             if "glossary" in path:
                 continue
-            covered.append(
+            framework_context.append(
                 {
                     "description": (h.text or "")[:240],
                     "framework_refs": [path],
                 }
             )
-            if len(covered) >= 5:
+            if len(framework_context) >= 5:
                 break
 
         gaps: list[dict[str, Any]] = list(local_gaps)
@@ -206,6 +207,7 @@ class DeliverableService:
             "in_scope_concepts": list(options.get("in_scope_concepts") or []),
             "gaps": gaps,
             "covered": covered,
+            "framework_context": framework_context,
             "recommendations": recommendations,
         }
         if resolved_repo is not None:
@@ -330,10 +332,16 @@ class DeliverableService:
             "",
             body.get("situation") or "",
             "",
-            "## Covered",
+            "## Covered (repo)",
             "",
         ]
         for item in body.get("covered") or []:
+            refs = ", ".join(item.get("framework_refs") or [])
+            lep = item.get("local_evidence_paths") or []
+            lep_s = f" _(evidence: {', '.join(lep)})_" if lep else ""
+            lines.append(f"- {item.get('description')} _(refs: {refs})_{lep_s}")
+        lines.extend(["", "## Framework context", ""])
+        for item in body.get("framework_context") or []:
             refs = ", ".join(item.get("framework_refs") or [])
             lines.append(f"- {item.get('description')} _(refs: {refs})_")
         lines.extend(["", "## Gaps", ""])

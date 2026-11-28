@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T16:51:32.623Z",
+  "updatedAt": "2026-11-28T16:52:18.295Z",
   "active": {
-    "9.1": {
-      "startedAt": "2026-11-28T16:51:32.623Z",
+    "9.2": {
+      "startedAt": "2026-11-28T16:52:18.295Z",
       "actor": "agent",
-      "title": "US1 — Correct Dimension / packaging mapping"
+      "title": "US2 — Split repo-covered vs framework context"
     }
   },
   "tasks": {
@@ -776,6 +776,24 @@
           "taskId": "9.1",
           "title": "US1 — Correct Dimension / packaging mapping",
           "startedAt": "2026-11-28T16:51:32.623Z",
+          "endedAt": "2026-11-28T16:52:18.295Z",
+          "actor": "agent"
+        }
+      ],
+      "totalsMs": {
+        "agent": 45672,
+        "human": 0,
+        "combined": 45672
+      }
+    },
+    "9.2": {
+      "taskId": "9.2",
+      "title": "US2 — Split repo-covered vs framework context",
+      "sessions": [
+        {
+          "taskId": "9.2",
+          "title": "US2 — Split repo-covered vs framework context",
+          "startedAt": "2026-11-28T16:52:18.295Z",
           "endedAt": null,
           "actor": "agent"
         }
@@ -788,8 +806,8 @@
     }
   },
   "summary": {
-    "agentMs": 13960549,
+    "agentMs": 14006221,
     "humanMs": 456649,
-    "combinedMs": 14417198
+    "combinedMs": 14462870
   }
 }

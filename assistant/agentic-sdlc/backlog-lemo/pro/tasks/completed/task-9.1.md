@@ -1,6 +1,6 @@
 # Task ID: 9.1
 # Title: US1 — Correct Dimension / packaging mapping
-# Status: [~] In Progress
+# Status: [x] Completed
 # Priority: high
 # Owner: Dev Team
 # Estimated Effort: 2h
@@ -30,6 +30,8 @@ Read-only; no invent.
 - specs/009-gap-evidence-fidelity US1 · research R1
 
 ## Activity
+- 2026-11-28 16:52 — 9.1 done c32c89a; start 9.2 covered vs framework_context
+- 2026-11-28 16:52 — Status reset — task 9.2 started
 - 2026-11-28 16:51 — 9.0 done d417512; start 9.1 Dim mapping
 - 2026-11-28 — Queued
 

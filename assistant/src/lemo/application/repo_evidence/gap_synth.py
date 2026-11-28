@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import re
+from pathlib import Path
 from typing import Any
 
 # Framework paths — must stay within indexed framework Markdown
@@ -51,6 +52,9 @@ def synthesize_from_local_evidence(
                     + (f" — stack: {', '.join(stack_bits)}" if stack_bits else "")
                 ),
                 "framework_refs": [REF_PHASE_01, REF_TPL],
+                "local_evidence_paths": [
+                    p for p in by_path if p.lower().endswith("package.json") or p.lower() == "package.json"
+                ] or ["package.json"],
             }
         )
         scripts = pkg.get("scripts") or {}
@@ -62,6 +66,9 @@ def synthesize_from_local_evidence(
                         "Root scripts include quality gates: " + ", ".join(quality)
                     ),
                     "framework_refs": [REF_DIM_08, REF_PHASE_03],
+                    "local_evidence_paths": [
+                        p for p in by_path if "package.json" in p.lower()
+                    ] or ["package.json"],
                 }
             )
     elif has_nuxt_config:
@@ -69,6 +76,9 @@ def synthesize_from_local_evidence(
             {
                 "description": "Nuxt config present at repo root (manifest not in allowlist hit)",
                 "framework_refs": [REF_PHASE_01],
+                "local_evidence_paths": [
+                    p for p in by_path if "nuxt.config" in p.lower()
+                ],
             }
         )
 
@@ -77,6 +87,9 @@ def synthesize_from_local_evidence(
             {
                 "description": "README present at repo root — baseline product documentation signal",
                 "framework_refs": [REF_PHASE_01, REF_TPL],
+                "local_evidence_paths": [
+                    p for p in by_path if Path(p).name.lower().startswith("readme")
+                ] or ["README.md"],
             }
         )
 

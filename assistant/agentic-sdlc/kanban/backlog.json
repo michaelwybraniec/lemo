@@ -2,7 +2,7 @@
   "meta": {
     "name": "lemo",
     "type": "pro",
-    "generatedAt": "2026-11-28T16:51:32.491Z",
+    "generatedAt": "2026-11-28T16:52:18.167Z",
     "sourcePath": "backlog-lemo/pro"
   },
   "config": {
@@ -56,43 +56,6 @@
   "columns": {
     "unplanned": [],
     "planned": [
-      {
-        "id": "9.2",
-        "title": "US2 — Split repo-covered vs framework context",
-        "status": "pending",
-        "column": "planned",
-        "priority": "high",
-        "owner": "Dev Team",
-        "description": "body.covered = repo-backed only; retrieval → framework_context; markdown distinct sections; local_evidence_paths on covered.",
-        "descriptionPeek": "body.covered = repo-backed only; retrieval → framework_context; markdown distin…",
-        "dependencies": [
-          "9.1"
-        ],
-        "dependencyCount": 1,
-        "acceptanceCriteria": [
-          "framework_context populated from hits",
-          "covered has no scorecard dump text",
-          "markdown sections distinct; validate_deliverable OK"
-        ],
-        "notes": "",
-        "risk": "",
-        "activity": [
-          {
-            "at": "",
-            "message": "2026-11-28 — Queued",
-            "kind": "updated"
-          }
-        ],
-        "activityPeek": "2026-11-28 — Queued",
-        "lastUpdated": "2026-11-28T16:50:40.277Z",
-        "sourcePath": "backlog-lemo/pro/tasks/planned/task-9.2.md",
-        "timeSpent": {
-          "agentMs": 0,
-          "humanMs": 0,
-          "combinedMs": 0,
-          "isActive": false
-        }
-      },
       {
         "id": "9.3",
         "title": "US3 — Depth-2 allowlisted local evidence",
@@ -247,36 +210,36 @@
     ],
     "inProgress": [
       {
-        "id": "9.1",
-        "title": "US1 — Correct Dimension / packaging mapping",
+        "id": "9.2",
+        "title": "US2 — Split repo-covered vs framework context",
         "status": "in_progress",
         "column": "inProgress",
         "priority": "high",
         "owner": "Dev Team",
-        "description": "Remove Docker/compose → Dimension 12 false gaps from gap_synth. Dim 12 only for ownership/monitoring/severity/recover or abstain.",
-        "descriptionPeek": "Remove Docker/compose → Dimension 12 false gaps from gap_synth. Dim 12 only for…",
+        "description": "body.covered = repo-backed only; retrieval → framework_context; markdown distinct sections; local_evidence_paths on covered.",
+        "descriptionPeek": "body.covered = repo-backed only; retrieval → framework_context; markdown distin…",
         "dependencies": [
-          "9.0"
+          "9.1"
         ],
         "dependencyCount": 1,
         "acceptanceCriteria": [
-          "No gap pairs packaging absence with Dim 12 refs",
-          "Recommendations do not claim Dockerfile closes Dim 12",
-          "Tests green; quickstart US1"
+          "framework_context populated from hits",
+          "covered has no scorecard dump text",
+          "markdown sections distinct; validate_deliverable OK"
         ],
         "notes": "",
         "risk": "",
         "activity": [
           {
-            "at": "2026-11-28T16:51:32.623Z",
-            "message": "Moved to In Progress · Status → In Progress — US1 — Correct Dimension / packaging mapping",
+            "at": "2026-11-28T16:52:18.294Z",
+            "message": "Moved to In Progress · Status → In Progress — US2 — Split repo-covered vs framework context",
             "kind": "updated",
-            "taskId": "9.1",
-            "title": "US1 — Correct Dimension / packaging mapping"
+            "taskId": "9.2",
+            "title": "US2 — Split repo-covered vs framework context"
           },
           {
             "at": "",
-            "message": "2026-11-28 16:51 — 9.0 done d417512; start 9.1 Dim mapping",
+            "message": "2026-11-28 16:52 — 9.1 done c32c89a; start 9.2 covered vs framework_context",
             "kind": "updated"
           },
           {
@@ -285,9 +248,9 @@
             "kind": "updated"
           }
         ],
-        "activityPeek": "Moved to In Progress · Status → In Progress — US1 — Correct Dimension / packaging mapping",
-        "lastUpdated": "2026-11-28T16:51:32.479Z",
-        "sourcePath": "backlog-lemo/pro/tasks/planned/task-9.1.md",
+        "activityPeek": "Moved to In Progress · Status → In Progress — US2 — Split repo-covered vs framework context",
+        "lastUpdated": "2026-11-28T16:52:18.155Z",
+        "sourcePath": "backlog-lemo/pro/tasks/planned/task-9.2.md",
         "timeSpent": {
           "agentMs": 0,
           "humanMs": 0,
@@ -3080,13 +3043,6 @@
         "risk": "",
         "activity": [
           {
-            "at": "2026-11-28T16:51:32.623Z",
-            "message": "Moved to Completed · Status → Completed — Foundation — gap fidelity schema, fixtures, mapping stub",
-            "kind": "updated",
-            "taskId": "9.0",
-            "title": "Foundation — gap fidelity schema, fixtures, mapping stub"
-          },
-          {
             "at": "",
             "message": "2026-11-28 16:51 — 9.0 done d417512; start 9.1 Dim mapping",
             "kind": "updated"
@@ -3107,7 +3063,7 @@
             "kind": "updated"
           }
         ],
-        "activityPeek": "Moved to Completed · Status → Completed — Foundation — gap fidelity schema, fixtures, mapping stub",
+        "activityPeek": "2026-11-28 — Task created for Phase 8 / Speckit 009",
         "lastUpdated": "2026-11-28T16:51:32.479Z",
         "sourcePath": "backlog-lemo/pro/tasks/completed/task-9.0.md",
         "timeSpent": {
@@ -3116,47 +3072,69 @@
           "combinedMs": 45545,
           "isActive": false
         }
+      },
+      {
+        "id": "9.1",
+        "title": "US1 — Correct Dimension / packaging mapping",
+        "status": "completed",
+        "column": "completed",
+        "priority": "high",
+        "owner": "Dev Team",
+        "description": "Remove Docker/compose → Dimension 12 false gaps from gap_synth. Dim 12 only for ownership/monitoring/severity/recover or abstain.",
+        "descriptionPeek": "Remove Docker/compose → Dimension 12 false gaps from gap_synth. Dim 12 only for…",
+        "dependencies": [
+          "9.0"
+        ],
+        "dependencyCount": 1,
+        "acceptanceCriteria": [
+          "No gap pairs packaging absence with Dim 12 refs",
+          "Recommendations do not claim Dockerfile closes Dim 12",
+          "Tests green; quickstart US1"
+        ],
+        "notes": "",
+        "risk": "",
+        "activity": [
+          {
+            "at": "2026-11-28T16:52:18.294Z",
+            "message": "Moved to Completed · Status → Completed — US1 — Correct Dimension / packaging mapping",
+            "kind": "updated",
+            "taskId": "9.1",
+            "title": "US1 — Correct Dimension / packaging mapping"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 16:52 — 9.1 done c32c89a; start 9.2 covered vs framework_context",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 16:52 — Status reset — task 9.2 started",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 16:51 — 9.0 done d417512; start 9.1 Dim mapping",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 — Queued",
+            "kind": "updated"
+          }
+        ],
+        "activityPeek": "Moved to Completed · Status → Completed — US1 — Correct Dimension / packaging mapping",
+        "lastUpdated": "2026-11-28T16:52:18.156Z",
+        "sourcePath": "backlog-lemo/pro/tasks/completed/task-9.1.md",
+        "timeSpent": {
+          "agentMs": 45672,
+          "humanMs": 0,
+          "combinedMs": 45672,
+          "isActive": false
+        }
       }
     ]
   },
   "tasks": {
-    "9.2": {
-      "id": "9.2",
-      "title": "US2 — Split repo-covered vs framework context",
-      "status": "pending",
-      "column": "planned",
-      "priority": "high",
-      "owner": "Dev Team",
-      "description": "body.covered = repo-backed only; retrieval → framework_context; markdown distinct sections; local_evidence_paths on covered.",
-      "descriptionPeek": "body.covered = repo-backed only; retrieval → framework_context; markdown distin…",
-      "dependencies": [
-        "9.1"
-      ],
-      "dependencyCount": 1,
-      "acceptanceCriteria": [
-        "framework_context populated from hits",
-        "covered has no scorecard dump text",
-        "markdown sections distinct; validate_deliverable OK"
-      ],
-      "notes": "",
-      "risk": "",
-      "activity": [
-        {
-          "at": "",
-          "message": "2026-11-28 — Queued",
-          "kind": "updated"
-        }
-      ],
-      "activityPeek": "2026-11-28 — Queued",
-      "lastUpdated": "2026-11-28T16:50:40.277Z",
-      "sourcePath": "backlog-lemo/pro/tasks/planned/task-9.2.md",
-      "timeSpent": {
-        "agentMs": 0,
-        "humanMs": 0,
-        "combinedMs": 0,
-        "isActive": false
-      }
-    },
     "9.3": {
       "id": "9.3",
       "title": "US3 — Depth-2 allowlisted local evidence",
@@ -3308,37 +3286,37 @@
         "isActive": false
       }
     },
-    "9.1": {
-      "id": "9.1",
-      "title": "US1 — Correct Dimension / packaging mapping",
+    "9.2": {
+      "id": "9.2",
+      "title": "US2 — Split repo-covered vs framework context",
       "status": "in_progress",
       "column": "inProgress",
       "priority": "high",
       "owner": "Dev Team",
-      "description": "Remove Docker/compose → Dimension 12 false gaps from gap_synth. Dim 12 only for ownership/monitoring/severity/recover or abstain.",
-      "descriptionPeek": "Remove Docker/compose → Dimension 12 false gaps from gap_synth. Dim 12 only for…",
+      "description": "body.covered = repo-backed only; retrieval → framework_context; markdown distinct sections; local_evidence_paths on covered.",
+      "descriptionPeek": "body.covered = repo-backed only; retrieval → framework_context; markdown distin…",
       "dependencies": [
-        "9.0"
+        "9.1"
       ],
       "dependencyCount": 1,
       "acceptanceCriteria": [
-        "No gap pairs packaging absence with Dim 12 refs",
-        "Recommendations do not claim Dockerfile closes Dim 12",
-        "Tests green; quickstart US1"
+        "framework_context populated from hits",
+        "covered has no scorecard dump text",
+        "markdown sections distinct; validate_deliverable OK"
       ],
       "notes": "",
       "risk": "",
       "activity": [
         {
-          "at": "2026-11-28T16:51:32.623Z",
-          "message": "Moved to In Progress · Status → In Progress — US1 — Correct Dimension / packaging mapping",
+          "at": "2026-11-28T16:52:18.294Z",
+          "message": "Moved to In Progress · Status → In Progress — US2 — Split repo-covered vs framework context",
           "kind": "updated",
-          "taskId": "9.1",
-          "title": "US1 — Correct Dimension / packaging mapping"
+          "taskId": "9.2",
+          "title": "US2 — Split repo-covered vs framework context"
         },
         {
           "at": "",
-          "message": "2026-11-28 16:51 — 9.0 done d417512; start 9.1 Dim mapping",
+          "message": "2026-11-28 16:52 — 9.1 done c32c89a; start 9.2 covered vs framework_context",
           "kind": "updated"
         },
         {
@@ -3347,9 +3325,9 @@
           "kind": "updated"
         }
       ],
-      "activityPeek": "Moved to In Progress · Status → In Progress — US1 — Correct Dimension / packaging mapping",
-      "lastUpdated": "2026-11-28T16:51:32.479Z",
-      "sourcePath": "backlog-lemo/pro/tasks/planned/task-9.1.md",
+      "activityPeek": "Moved to In Progress · Status → In Progress — US2 — Split repo-covered vs framework context",
+      "lastUpdated": "2026-11-28T16:52:18.155Z",
+      "sourcePath": "backlog-lemo/pro/tasks/planned/task-9.2.md",
       "timeSpent": {
         "agentMs": 0,
         "humanMs": 0,
@@ -6140,13 +6118,6 @@
       "risk": "",
       "activity": [
         {
-          "at": "2026-11-28T16:51:32.623Z",
-          "message": "Moved to Completed · Status → Completed — Foundation — gap fidelity schema, fixtures, mapping stub",
-          "kind": "updated",
-          "taskId": "9.0",
-          "title": "Foundation — gap fidelity schema, fixtures, mapping stub"
-        },
-        {
           "at": "",
           "message": "2026-11-28 16:51 — 9.0 done d417512; start 9.1 Dim mapping",
           "kind": "updated"
@@ -6167,7 +6138,7 @@
           "kind": "updated"
         }
       ],
-      "activityPeek": "Moved to Completed · Status → Completed — Foundation — gap fidelity schema, fixtures, mapping stub",
+      "activityPeek": "2026-11-28 — Task created for Phase 8 / Speckit 009",
       "lastUpdated": "2026-11-28T16:51:32.479Z",
       "sourcePath": "backlog-lemo/pro/tasks/completed/task-9.0.md",
       "timeSpent": {
@@ -6176,9 +6147,86 @@
         "combinedMs": 45545,
         "isActive": false
       }
+    },
+    "9.1": {
+      "id": "9.1",
+      "title": "US1 — Correct Dimension / packaging mapping",
+      "status": "completed",
+      "column": "completed",
+      "priority": "high",
+      "owner": "Dev Team",
+      "description": "Remove Docker/compose → Dimension 12 false gaps from gap_synth. Dim 12 only for ownership/monitoring/severity/recover or abstain.",
+      "descriptionPeek": "Remove Docker/compose → Dimension 12 false gaps from gap_synth. Dim 12 only for…",
+      "dependencies": [
+        "9.0"
+      ],
+      "dependencyCount": 1,
+      "acceptanceCriteria": [
+        "No gap pairs packaging absence with Dim 12 refs",
+        "Recommendations do not claim Dockerfile closes Dim 12",
+        "Tests green; quickstart US1"
+      ],
+      "notes": "",
+      "risk": "",
+      "activity": [
+        {
+          "at": "2026-11-28T16:52:18.294Z",
+          "message": "Moved to Completed · Status → Completed — US1 — Correct Dimension / packaging mapping",
+          "kind": "updated",
+          "taskId": "9.1",
+          "title": "US1 — Correct Dimension / packaging mapping"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 16:52 — 9.1 done c32c89a; start 9.2 covered vs framework_context",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 16:52 — Status reset — task 9.2 started",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 16:51 — 9.0 done d417512; start 9.1 Dim mapping",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 — Queued",
+          "kind": "updated"
+        }
+      ],
+      "activityPeek": "Moved to Completed · Status → Completed — US1 — Correct Dimension / packaging mapping",
+      "lastUpdated": "2026-11-28T16:52:18.156Z",
+      "sourcePath": "backlog-lemo/pro/tasks/completed/task-9.1.md",
+      "timeSpent": {
+        "agentMs": 45672,
+        "humanMs": 0,
+        "combinedMs": 45672,
+        "isActive": false
+      }
     }
   },
   "recentEvents": [
+    {
+      "at": "2026-11-28T16:52:18.294Z",
+      "taskId": "9.2",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "US2 — Split repo-covered vs framework context",
+      "message": "Moved to In Progress · Status → In Progress — US2 — Split repo-covered vs framework context"
+    },
+    {
+      "at": "2026-11-28T16:52:18.294Z",
+      "taskId": "9.1",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "US1 — Correct Dimension / packaging mapping",
+      "message": "Moved to Completed · Status → Completed — US1 — Correct Dimension / packaging mapping"
+    },
     {
       "at": "2026-11-28T16:51:32.623Z",
       "taskId": "9.1",
@@ -7059,32 +7107,13 @@
       "kind": "updated",
       "title": "Catalogue scaffold + rebuild concepts/relationships",
       "message": "Updated — Catalogue scaffold + rebuild concepts/relationships"
-    },
-    {
-      "at": "2026-11-27T16:14:31.131Z",
-      "taskId": "5.1",
-      "path": "",
-      "type": "moved",
-      "kind": "moved",
-      "title": "Catalogue scaffold + rebuild concepts/relationships",
-      "message": "Moved to In Progress · Status → In Progress — Catalogue scaffold + rebuild concepts/relationships"
-    },
-    {
-      "at": "2026-11-27T16:13:51.402Z",
-      "taskId": "5.0",
-      "path": "task-5.0.md",
-      "type": "moved",
-      "kind": "moved",
-      "title": "Phase 4: Knowledge catalogue and skills discovery",
-      "message": "Moved to Planned · Status → Pending — Phase 4: Knowledge catalogue and skills discovery"
     }
   ],
   "boardHealth": {
     "inProgressIds": [
-      "9.1"
+      "9.2"
     ],
     "pendingPlannedIds": [
-      "9.2",
       "9.3",
       "9.4",
       "9.5",
@@ -7141,19 +7170,20 @@
       "8.4",
       "8.5",
       "8.7",
-      "9.0"
+      "9.0",
+      "9.1"
     ],
     "warnings": []
   },
   "_warnings": [],
   "timeDashboard": {
-    "agentMs": 13960549,
+    "agentMs": 14006221,
     "humanMs": 456649,
-    "combinedMs": 14417198,
-    "updatedAt": "2026-11-28T16:51:32.623Z",
-    "taskCount": 42,
+    "combinedMs": 14462870,
+    "updatedAt": "2026-11-28T16:52:18.295Z",
+    "taskCount": 43,
     "activeTaskIds": [
-      "9.1"
+      "9.2"
     ]
   },
   "appRun": {
@@ -7166,9 +7196,9 @@
     "oneLiner": "npm install && npm run dev"
   },
   "boardProgress": {
-    "completed": 51,
+    "completed": 52,
     "total": 57,
-    "remaining": 6,
-    "percent": 89
+    "remaining": 5,
+    "percent": 91
   }
 }

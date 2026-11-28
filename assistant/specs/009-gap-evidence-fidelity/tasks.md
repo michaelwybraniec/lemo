@@ -19,7 +19,7 @@
 | T001–T003 | define | **done** (specify+plan 2026-11-28) |
 | T004–T009 | **9.0** foundation | **done** |
 | T010–T016 | **9.1** US1 Dim / packaging mapping | **done** |
-| T020–T027 | **9.2** US2 covered vs framework context | queued |
+| T020–T027 | **9.2** US2 covered vs framework context | **done** |
 | T030–T037 | **9.3** US3 depth-2 allowlist | queued |
 | T040–T046 | **9.4** US4 version + in-scope concepts | queued |
 | T050–T056 | **9.5** US5 local-only applicability | queued |
@@ -98,17 +98,17 @@ Clarify locks (2026-11-28): allowlist depth ≤ 2; no new deliverable type; Dock
 
 ### Tests
 
-- [ ] T020 [P] [US2] Test: generate puts retrieval excerpts in `framework_context`, not `covered`, in `assistant/tests/deliverables/test_framework_context.py`
-- [ ] T021 [P] [US2] Test: markdown export contains distinct Covered vs Framework context headings in `assistant/tests/deliverables/test_framework_context.py`
-- [ ] T022 [P] [US2] Test: repo-backed covered items may include `local_evidence_paths` when evidence exists in `assistant/tests/deliverables/test_framework_context.py`
+- [x] T020 [P] [US2] Test: generate puts retrieval excerpts in `framework_context`, not `covered`, in `assistant/tests/deliverables/test_framework_context.py`
+- [x] T021 [P] [US2] Test: markdown export contains distinct Covered vs Framework context headings in `assistant/tests/deliverables/test_framework_context.py`
+- [x] T022 [P] [US2] Test: repo-backed covered items may include `local_evidence_paths` when evidence exists in `assistant/tests/deliverables/test_framework_context.py`
 
 ### Implementation
 
-- [ ] T023 [US2] Stop appending retrieval hits into `covered` in `assistant/src/lemo/application/deliverables/service.py`; build `framework_context` (cap ≤5; skip glossary) per research R2
-- [ ] T024 [US2] Attach `local_evidence_paths` on synth covered items in `assistant/src/lemo/application/repo_evidence/gap_synth.py` when claiming product evidence
-- [ ] T025 [US2] Update `_render_gap_md` in `assistant/src/lemo/application/deliverables/service.py` for `## Covered (repo)` / `## Framework context` (or equivalent distinct headings)
-- [ ] T026 [US2] Ensure `validate_deliverable` accepts new body fields via updated schema in `assistant/schemas/deliverables/gap_analysis.schema.json`
-- [ ] T027 [US2] Run `quickstart.md` US2 validation
+- [x] T023 [US2] Stop appending retrieval hits into `covered` in `assistant/src/lemo/application/deliverables/service.py`; build `framework_context` (cap ≤5; skip glossary) per research R2
+- [x] T024 [US2] Attach `local_evidence_paths` on synth covered items in `assistant/src/lemo/application/repo_evidence/gap_synth.py` when claiming product evidence
+- [x] T025 [US2] Update `_render_gap_md` in `assistant/src/lemo/application/deliverables/service.py` for `## Covered (repo)` / `## Framework context` (or equivalent distinct headings)
+- [x] T026 [US2] Ensure `validate_deliverable` accepts new body fields via updated schema in `assistant/schemas/deliverables/gap_analysis.schema.json`
+- [x] T027 [US2] Run `quickstart.md` US2 validation
 
 **Checkpoint**: SC-002 demonstrable
 
