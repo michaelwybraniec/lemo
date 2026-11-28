@@ -1,6 +1,69 @@
 {
   "events": [
     {
+      "at": "2026-11-28T21:56:10.993Z",
+      "kind": "moved",
+      "taskId": "12.0",
+      "title": "Foundation — tool allowlist, ADR stub, no run_skill guard",
+      "message": "Moved to In Progress · Status → In Progress — Foundation — tool allowlist, ADR stub, no run_skill guard"
+    },
+    {
+      "at": "2026-11-28T21:47:51.191Z",
+      "kind": "added",
+      "taskId": "12.0",
+      "title": "Foundation — tool allowlist, ADR stub, no run_skill guard",
+      "message": "Added to Planned · Foundation — tool allowlist, ADR stub, no run_skill guard"
+    },
+    {
+      "at": "2026-11-28T21:47:51.191Z",
+      "kind": "added",
+      "taskId": "12.1",
+      "title": "US1 — Three-mode Spec→Skill→Tools contract docs",
+      "message": "Added to Planned · US1 — Three-mode Spec→Skill→Tools contract docs"
+    },
+    {
+      "at": "2026-11-28T21:47:51.191Z",
+      "kind": "added",
+      "taskId": "12.2",
+      "title": "US2 — SkillEntry contract fields + validate + discover prompt",
+      "message": "Added to Planned · US2 — SkillEntry contract fields + validate + discover prompt"
+    },
+    {
+      "at": "2026-11-28T21:47:51.191Z",
+      "kind": "added",
+      "taskId": "12.3",
+      "title": "US3 — Domain ship-set upgrade + spine skills",
+      "message": "Added to Planned · US3 — Domain ship-set upgrade + spine skills"
+    },
+    {
+      "at": "2026-11-28T21:47:51.191Z",
+      "kind": "added",
+      "taskId": "12.4",
+      "title": "US4 — Anthropic SKILL.md dual packaging + drift check",
+      "message": "Added to Planned · US4 — Anthropic SKILL.md dual packaging + drift check"
+    },
+    {
+      "at": "2026-11-28T21:47:51.191Z",
+      "kind": "added",
+      "taskId": "12.5",
+      "title": "US5 — Trajectory + MCP Builder–style read-only evals",
+      "message": "Added to Planned · US5 — Trajectory + MCP Builder–style read-only evals"
+    },
+    {
+      "at": "2026-11-28T21:47:51.191Z",
+      "kind": "added",
+      "taskId": "12.6",
+      "title": "US6 — Client invoke handoff for 011 US3",
+      "message": "Added to Planned · US6 — Client invoke handoff for 011 US3"
+    },
+    {
+      "at": "2026-11-28T21:47:51.191Z",
+      "kind": "added",
+      "taskId": "12.7",
+      "title": "Polish — SPECS, regressions, BASE-COVERAGE, close 012",
+      "message": "Added to Planned · Polish — SPECS, regressions, BASE-COVERAGE, close 012"
+    },
+    {
       "at": "2026-11-28T17:21:09.956Z",
       "kind": "moved",
       "taskId": "9.9",

@@ -8,14 +8,21 @@
 - **OQ tracker:** [`../../../specs/OPEN-QUESTIONS.md`](../../../specs/OPEN-QUESTIONS.md)
 - Phase mapping: AWP Task 2 → Speckit `002`, … Task 7 → `007` (Task 1 = Phase 0, **completed**)
 - **Ship complete through Phase 6 (2026-11-27):** Parents `1.0`–`7.0` under `tasks/completed/`. Speckit `001`–`007` shipped.
-- **Active (2026-11-28):** Speckit `010` next · Phase 8 / Speckit `009` shipped (`9.0`–`9.6`, **9.8**, **9.9**).
+- **Active (2026-11-28):** Phase 11 / Speckit `012` planned (`12.0`–`12.7`) — skills portable contract. Speckit `010`/`011` Client track separate. `008` US6 deferred.
+- Phase 8 / Speckit `009` shipped (`9.0`–`9.6`, **9.8**, **9.9**).
 - Phase 7 / Speckit `008` shipped (`8.0`–`8.5`, `8.7`; US6 deferred).
 
 ## Planned Tasks
 
-*None — Phase 8 follow-on **9.8**/**9.9** completed. Next: Speckit `010`. `008` US6 remote fetch remains deferred.*
-
-
+### Phase 11 — Speckit `012` (cards 12.0–12.7)
+- [ ] [Task 12.0: Foundation — allowlist / ADR stub / no run_skill](tasks/planned/task-12.0.md)
+- [ ] [Task 12.1: US1 — Three-mode contract docs](tasks/planned/task-12.1.md)
+- [ ] [Task 12.2: US2 — SkillEntry fields + validate](tasks/planned/task-12.2.md)
+- [ ] [Task 12.3: US3 — Domain ship-set + spine skills](tasks/planned/task-12.3.md)
+- [ ] [Task 12.4: US4 — Anthropic SKILL dual packaging](tasks/planned/task-12.4.md)
+- [ ] [Task 12.5: US5 — Trajectory + MCP read-only evals](tasks/planned/task-12.5.md)
+- [ ] [Task 12.6: US6 — Client invoke handoff for 011](tasks/planned/task-12.6.md)
+- [ ] [Task 12.7: Polish — SPECS / regressions / close 012](tasks/planned/task-12.7.md)
 
 ## Unplanned Tasks
 

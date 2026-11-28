@@ -141,6 +141,9 @@ Michael Wybraniec (ONE-FRONT.COM, OVERVIBING.COM)
 5. Phase 4: Knowledge catalogue and skills discovery
 6. Phase 5: Application capabilities and deliverables
 7. Phase 6: Packaging, security, diagnostics, QA hardening
+8. Phase 7–8: Repo-grounded assessment (`008`) + gap evidence fidelity (`009`) — shipped
+9. Phase 9–10: Client surface (`010`/`011`) — Client track
+10. Phase 11: Skills portable contract (`012`) — Spec→Skill→Tools, Anthropic dual packaging, evals (`12.0`–`12.7`)
 
 ## Technology
 

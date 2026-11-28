@@ -16,7 +16,9 @@
 | 6 | [`007-packaging-ops-qa`](./007-packaging-ops-qa/) | **Excellent** | **shipped** 2026-11-27 (AWP 7.1–7.5; ADR-0006) |
 | 7 | [`008-repo-grounded-assessment`](./008-repo-grounded-assessment/) | **Excellent** (define) | **shipped** 2026-11-28 (AWP **8.0**–**8.5**, **8.7** local-gap synth; US6 deferred) |
 | 8 | [`009-gap-evidence-fidelity`](./009-gap-evidence-fidelity/) | **Excellent** (define) | **shipped** 2026-11-28 (AWP **9.0**–**9.6**) |
-| 9 | [`010-lemo-client-surface`](./010-lemo-client-surface/) | **Excellent** (define + plan) | **plan complete** 2026-11-28 — `assistant/client/` + localhost HTTP; tasks next |
+| 9 | [`010-lemo-client-surface`](./010-lemo-client-surface/) | **Excellent** (define + plan + tasks) | **shipped (engineering)\*** 2026-11-28 — P0 contracts, unknowns/US11, FR-032 propose, first-paint, SC-002/041; \*journeys/skills depth + human SC-003/007/009 open; see VERIFICATION.md |
+| 10 | [`011-client-workspace-depth`](./011-client-workspace-depth/) | **Excellent** (specify + plan + tasks) | **shipped (engineering)** 2026-11-28 — remaining harden (evidence/orient gates, refuse fidelity, SC-010, scopeState); human SC open |
+| 11 | [`012-skills-portable-contract`](./012-skills-portable-contract/) | **Excellent** (specify + plan + tasks) | **define** 2026-11-28 — AWP cards `12.0`–`12.7` planned; next `awp next` / `12.0`; feeds `011` US3 |
 
 ## How to work
 
@@ -40,4 +42,12 @@
 
 **Handoff 008 complete:** Remote URL refuse; `options.repo_path` thin evidence; curated codebase skill; operator docs; market abstain bounds. US6 authenticated remote fetch remains deferred.
 
-**Active now:** Speckit `009` (fidelity) ship track · Speckit `010-lemo-client-surface` **plan complete** (`/speckit-tasks` next; AWP **10.0–10.7**) · `008` US6 remote fetch deferred.
+**Handoff 009→010:** Gap fidelity shipped; Client surface next for operator workspace UI.
+
+**Handoff 010 engineering ship\*.** Closed: P0 contracts, unknowns sanitize (US11), scope mega-cap + map `propose` soft-confirm (FR-032), first-paint, SC-002/041, SMOKE. Asterisk: journeys/skills still shallow; marketing full ship still needs human SC-007/003/009. See `010-lemo-client-surface/VERIFICATION.md`. `008` US6 deferred.
+
+**Handoff 010→011:** Speckit `011-client-workspace-depth` **shipped (engineering)** 2026-11-28 — remaining harden (evidence/orient gates, refuse→review, SC-010 journey/skill caps, Advance `scopeState`, Unknowns default-open). Human SC-007/003/009/001/006 confirmatory remain open. `008` US6 deferred.
+
+**Handoff 011↔012:** `012` owns skills contract, schema fields, Anthropic-shaped export, trajectory/MCP evals, and Client invoke handoff docs. `011` US3 Client micro-flow shipped against curated skills; deepen via `012` schema without inventing `run_skill` MCP.
+
+**Active now:** Ship **012** via AWP `12.0`+ · `011` engineering ship · `010` engineering\* (human SC open) · `008` US6 deferred.
