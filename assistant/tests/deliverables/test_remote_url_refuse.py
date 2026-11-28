@@ -48,6 +48,6 @@ def test_url_with_repo_path_does_not_refuse_for_url(tmp_path: Path) -> None:
             "framework_version": "test",
         },
     )
-    # Must not be remote_repo_url_without_path — may succeed without local evidence yet
+    # Must not be remote_repo_url_without_path — path validity is separate (8.2)
     assert result.get("code") != REMOTE_REPO_URL_WITHOUT_PATH
-    assert "deliverable" in result
+    assert result.get("code") == "repo_path_missing" or "deliverable" in result

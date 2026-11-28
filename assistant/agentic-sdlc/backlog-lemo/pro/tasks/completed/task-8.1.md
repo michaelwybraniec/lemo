@@ -1,6 +1,6 @@
 # Task ID: 8.1
 # Title: US1 — Refuse bare remote repo URLs on gap_analysis
-# Status: [ ] Pending
+# Status: [x] Completed
 # Priority: high
 # Owner: Dev Team
 # Estimated Effort: 3h
@@ -34,6 +34,9 @@ No network calls on refuse path.
 - US1 · SC-001 · FR-008-001
 
 ## Activity
+- 2026-11-28 16:08 — 8.1 done 2340fd7; start 8.2 repo_path evidence
+- 2026-11-28 16:08 — Status reset — task 8.2 started
+- 2026-11-28 16:08 — 8.0 done bb7ab7a; start 8.1 US1 refuse remote URL
 - 2026-11-28 — Task created
 
 ## Completed

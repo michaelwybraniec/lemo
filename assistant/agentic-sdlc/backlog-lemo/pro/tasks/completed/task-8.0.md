@@ -1,6 +1,6 @@
 # Task ID: 8.0
 # Title: Foundation — refuse codes, URL detect, gap schema local_evidence
-# Status: [ ] Pending
+# Status: [x] Completed
 # Priority: high
 # Owner: Dev Team
 # Estimated Effort: 2h
@@ -38,6 +38,9 @@ Schema break on existing exports — additive properties only.
 - contracts/repo-grounded-gap-analysis.md · data-model.md
 
 ## Activity
+- 2026-11-28 16:08 — 8.0 done bb7ab7a; start 8.1 US1 refuse remote URL
+- 2026-11-28 16:08 — Status reset — task 8.1 started
+- 2026-11-28 16:07 — awp next: start 8.0 foundation
 - 2026-11-28 — Task created for Phase 7 / Speckit 008
 
 ## Completed

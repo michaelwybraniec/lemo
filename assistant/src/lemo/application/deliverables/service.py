@@ -10,6 +10,7 @@ from typing import Any
 
 from lemo.adapters.outputs_fs.store import OutputsFsStore
 from lemo.application.capabilities.service import CapabilityService
+from lemo.application.repo_evidence.service import RepoEvidenceService
 from lemo.application.repo_evidence.url_detect import (
     detect_remote_repo_url,
     has_usable_repo_path,
@@ -36,12 +37,14 @@ class DeliverableService:
         grounding: GroundingService | None = None,
         outputs: OutputsFsStore | None = None,
         schema_dir: Path | None = None,
+        repo_evidence: RepoEvidenceService | None = None,
     ) -> None:
         self.capabilities = capabilities or CapabilityService()
         self.retrieval = retrieval
         self.grounding = grounding
         self.outputs = outputs or OutputsFsStore()
         self.schema_dir = schema_dir or (ASSISTANT_ROOT / "schemas" / "deliverables")
+        self.repo_evidence = repo_evidence or RepoEvidenceService()
 
     def generate(
         self,
@@ -77,6 +80,16 @@ class DeliverableService:
     def _generate_gap_analysis(
         self, situation: str, options: dict[str, Any]
     ) -> dict[str, Any]:
+        local_evidence: list[dict[str, Any]] = []
+        resolved_repo: str | None = None
+        if has_usable_repo_path(options):
+            bundle, refuse = self.repo_evidence.collect(str(options["repo_path"]).strip())
+            if refuse is not None:
+                return refuse
+            assert bundle is not None
+            resolved_repo = bundle.repo_path
+            local_evidence = [e.to_dict() for e in bundle.evidence]
+
         hits: list[Any] = []
         if self.retrieval is not None and situation.strip():
             try:
@@ -126,8 +139,30 @@ class DeliverableService:
                     "framework_refs": [],
                 }
             )
+        if local_evidence:
+            recommendations.append(
+                {
+                    "text": (
+                        "Incorporate local product signals from allowlisted repo files "
+                        f"({', '.join(e['path'] for e in local_evidence[:5])}) when scoping gaps"
+                    ),
+                    "kind": "synthesis",
+                    "framework_refs": [hits[0].path] if hits else [],
+                }
+            )
 
         now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        body: dict[str, Any] = {
+            "situation": situation.strip(),
+            "in_scope_concepts": list(options.get("in_scope_concepts") or []),
+            "gaps": gaps,
+            "covered": covered,
+            "recommendations": recommendations,
+        }
+        if resolved_repo is not None:
+            body["repo_path"] = resolved_repo
+            body["local_evidence"] = local_evidence
+
         deliverable = Deliverable(
             id=str(uuid.uuid4()),
             type="gap_analysis",
@@ -137,13 +172,7 @@ class DeliverableService:
             sensitivity=str(options.get("sensitivity") or "internal"),
             generator_version=GENERATOR_VERSION,
             sources=sources,
-            body={
-                "situation": situation.strip(),
-                "in_scope_concepts": list(options.get("in_scope_concepts") or []),
-                "gaps": gaps,
-                "covered": covered,
-                "recommendations": recommendations,
-            },
+            body=body,
             claims_kind_summary={
                 "synthesis": sum(
                     1 for r in recommendations if r["kind"] == "synthesis"

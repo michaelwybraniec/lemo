@@ -2,11 +2,11 @@
   "meta": {
     "name": "lemo",
     "type": "pro",
-    "generatedAt": "2026-11-27T18:08:56.222Z",
+    "generatedAt": "2026-11-28T16:08:49.462Z",
     "sourcePath": "backlog-lemo/pro"
   },
   "config": {
-    "appDir": "/Users/michaelwybraniec/Documents/GitHub/one-front-framework/assistant",
+    "appDir": "/Users/michaelwybraniec/Documents/GitHub/lemo/assistant",
     "backlogPath": "backlog-lemo/pro",
     "backlogName": "lemo",
     "projectType": "pro",
@@ -55,8 +55,177 @@
   },
   "columns": {
     "unplanned": [],
-    "planned": [],
-    "inProgress": [],
+    "planned": [
+      {
+        "id": "8.3",
+        "title": "US3 — Curated codebase current-state skill",
+        "status": "pending",
+        "column": "planned",
+        "priority": "medium",
+        "owner": "Dev Team",
+        "description": "Add skill-codebase-current-state to skills.json with Phase 01 + twelve-dimensions refs; discover test; docs/skills-catalogue.md.",
+        "descriptionPeek": "Add skill-codebase-current-state to skills.json with Phase 01 + twelve-dimensio…",
+        "dependencies": [
+          "8.0"
+        ],
+        "dependencyCount": 1,
+        "acceptanceCriteria": [
+          "Skill in skills.json with non-empty framework_refs",
+          "Discover ranks skill",
+          "skills-catalogue.md updated",
+          "Speckit T030–T034 done"
+        ],
+        "notes": "",
+        "risk": "",
+        "activity": [
+          {
+            "at": "",
+            "message": "2026-11-28 — Task created",
+            "kind": "updated"
+          }
+        ],
+        "activityPeek": "2026-11-28 — Task created",
+        "lastUpdated": "2026-11-28T16:07:06.370Z",
+        "sourcePath": "backlog-lemo/pro/tasks/planned/task-8.3.md",
+        "timeSpent": {
+          "agentMs": 0,
+          "humanMs": 0,
+          "combinedMs": 0,
+          "isActive": false
+        }
+      },
+      {
+        "id": "8.4",
+        "title": "US4 — Operator docs for share-a-repo flow",
+        "status": "pending",
+        "column": "planned",
+        "priority": "medium",
+        "owner": "Dev Team",
+        "description": "Document local repo_path example + URL refuse in install.md, README(s), CHANGELOG, mcp-capability-catalogue.",
+        "descriptionPeek": "Document local repo_path example + URL refuse in install.md, README(s), CHANGEL…",
+        "dependencies": [
+          "8.1",
+          "8.2"
+        ],
+        "dependencyCount": 2,
+        "acceptanceCriteria": [
+          "install.md MCP section has example",
+          "Root and/or assistant README pointer",
+          "CHANGELOG Unreleased note",
+          "Catalogue refuse codes match live",
+          "Speckit T040–T043 done"
+        ],
+        "notes": "",
+        "risk": "",
+        "activity": [
+          {
+            "at": "",
+            "message": "2026-11-28 — Task created",
+            "kind": "updated"
+          }
+        ],
+        "activityPeek": "2026-11-28 — Task created",
+        "lastUpdated": "2026-11-28T16:07:09.091Z",
+        "sourcePath": "backlog-lemo/pro/tasks/planned/task-8.4.md",
+        "timeSpent": {
+          "agentMs": 0,
+          "humanMs": 0,
+          "combinedMs": 0,
+          "isActive": false
+        }
+      },
+      {
+        "id": "8.5",
+        "title": "US5 — Market/adoption framing bounds (abstain)",
+        "status": "pending",
+        "column": "planned",
+        "priority": "medium",
+        "owner": "Dev Team",
+        "description": "Tighten gap_analysis synthesis for market-heavy situations with weak framework hits — abstain/partial; eval fixtures; UX pointer.",
+        "descriptionPeek": "Tighten gap_analysis synthesis for market-heavy situations with weak framework …",
+        "dependencies": [
+          "8.2"
+        ],
+        "dependencyCount": 1,
+        "acceptanceCriteria": [
+          "Market-only weak retrieval → abstain-style recommendation",
+          "Framework-covered dims still cite sources when hits exist",
+          "Eval fixtures + product-ux pointer",
+          "Speckit T050–T054 done"
+        ],
+        "notes": "",
+        "risk": "",
+        "activity": [
+          {
+            "at": "",
+            "message": "2026-11-28 — Task created",
+            "kind": "updated"
+          }
+        ],
+        "activityPeek": "2026-11-28 — Task created",
+        "lastUpdated": "2026-11-28T16:07:12.383Z",
+        "sourcePath": "backlog-lemo/pro/tasks/planned/task-8.5.md",
+        "timeSpent": {
+          "agentMs": 0,
+          "humanMs": 0,
+          "combinedMs": 0,
+          "isActive": false
+        }
+      }
+    ],
+    "inProgress": [
+      {
+        "id": "8.2",
+        "title": "US2 — Local repo_path thin evidence on gap_analysis",
+        "status": "in_progress",
+        "column": "inProgress",
+        "priority": "high",
+        "owner": "Dev Team",
+        "description": "RepoEvidenceService: resolve absolute dir, root allowlist reads, LocalEvidenceRef; integrate into gap_analysis body; RO attest; fixture mini_repo.",
+        "descriptionPeek": "RepoEvidenceService: resolve absolute dir, root allowlist reads, LocalEvidenceR…",
+        "dependencies": [
+          "8.1"
+        ],
+        "dependencyCount": 1,
+        "acceptanceCriteria": [
+          "options.repo_path absolute dir works; missing → repo_path_missing",
+          "body.local_evidence populated from allowlist",
+          "framework sources remain framework-only",
+          "Fixture unchanged after generate",
+          "Speckit T020–T028 done"
+        ],
+        "notes": "",
+        "risk": "",
+        "activity": [
+          {
+            "at": "2026-11-28T16:08:49.627Z",
+            "message": "Moved to In Progress · Status → In Progress — US2 — Local repo_path thin evidence on gap_analysis",
+            "kind": "updated",
+            "taskId": "8.2",
+            "title": "US2 — Local repo_path thin evidence on gap_analysis"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 16:08 — 8.1 done 2340fd7; start 8.2 repo_path evidence",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 — Task created",
+            "kind": "updated"
+          }
+        ],
+        "activityPeek": "Moved to In Progress · Status → In Progress — US2 — Local repo_path thin evidence on gap_analysis",
+        "lastUpdated": "2026-11-28T16:08:49.444Z",
+        "sourcePath": "backlog-lemo/pro/tasks/planned/task-8.2.md",
+        "timeSpent": {
+          "agentMs": 1,
+          "humanMs": 0,
+          "combinedMs": 1,
+          "isActive": true
+        }
+      }
+    ],
     "completed": [
       {
         "id": "1.0",
@@ -79,15 +248,18 @@
         "activity": [
           {
             "at": "",
-            "message": "2026-11-27 — Marked complete: prepare-all + deepen + OQ/UX docs present"
+            "message": "2026-11-27 — Marked complete: prepare-all + deepen + OQ/UX docs present",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 10:47 — Task created (user.md)"
+            "message": "2026-11-27 10:47 — Task created (user.md)",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Refined against Speckit + base.md"
+            "message": "2026-11-27 — Refined against Speckit + base.md",
+            "kind": "updated"
           }
         ],
         "activityPeek": "2026-11-27 — Refined against Speckit + base.md",
@@ -121,15 +293,18 @@
         "activity": [
           {
             "at": "",
-            "message": "2026-11-27 — Marked complete: prepare-all + deepen + OQ/UX docs present"
+            "message": "2026-11-27 — Marked complete: prepare-all + deepen + OQ/UX docs present",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 10:47 — Task created (user.md)"
+            "message": "2026-11-27 10:47 — Task created (user.md)",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Refined against Speckit + `assistant/base.md` (awp refine / prepare-all-specs)"
+            "message": "2026-11-27 — Refined against Speckit + `assistant/base.md` (awp refine / prepare-all-specs)",
+            "kind": "updated"
           }
         ],
         "activityPeek": "2026-11-27 — Refined against Speckit + `assistant/base.md` (awp refine / prepare-all-specs)",
@@ -165,15 +340,18 @@
         "activity": [
           {
             "at": "",
-            "message": "2026-11-27 — Marked complete: prepare-all + deepen + OQ/UX docs present"
+            "message": "2026-11-27 — Marked complete: prepare-all + deepen + OQ/UX docs present",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 10:47 — Task created (user.md)"
+            "message": "2026-11-27 10:47 — Task created (user.md)",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Refined against Speckit + `assistant/base.md` (awp refine / prepare-all-specs)"
+            "message": "2026-11-27 — Refined against Speckit + `assistant/base.md` (awp refine / prepare-all-specs)",
+            "kind": "updated"
           }
         ],
         "activityPeek": "2026-11-27 — Refined against Speckit + `assistant/base.md` (awp refine / prepare-all-specs)",
@@ -209,15 +387,18 @@
         "activity": [
           {
             "at": "",
-            "message": "2026-11-27 — Marked complete: prepare-all + deepen + OQ/UX docs present"
+            "message": "2026-11-27 — Marked complete: prepare-all + deepen + OQ/UX docs present",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 10:47 — Task created (user.md)"
+            "message": "2026-11-27 10:47 — Task created (user.md)",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Refined against Speckit + `assistant/base.md` (awp refine / prepare-all-specs)"
+            "message": "2026-11-27 — Refined against Speckit + `assistant/base.md` (awp refine / prepare-all-specs)",
+            "kind": "updated"
           }
         ],
         "activityPeek": "2026-11-27 — Refined against Speckit + `assistant/base.md` (awp refine / prepare-all-specs)",
@@ -253,15 +434,18 @@
         "activity": [
           {
             "at": "",
-            "message": "2026-11-27 — Marked complete: prepare-all + deepen + OQ/UX docs present"
+            "message": "2026-11-27 — Marked complete: prepare-all + deepen + OQ/UX docs present",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 10:47 — Task created (user.md)"
+            "message": "2026-11-27 10:47 — Task created (user.md)",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Refined against Speckit + `assistant/base.md` (awp refine / prepare-all-specs)"
+            "message": "2026-11-27 — Refined against Speckit + `assistant/base.md` (awp refine / prepare-all-specs)",
+            "kind": "updated"
           }
         ],
         "activityPeek": "2026-11-27 — Refined against Speckit + `assistant/base.md` (awp refine / prepare-all-specs)",
@@ -298,15 +482,18 @@
         "activity": [
           {
             "at": "",
-            "message": "2026-11-27 — Marked complete: prepare-all + deepen + OQ/UX docs present"
+            "message": "2026-11-27 — Marked complete: prepare-all + deepen + OQ/UX docs present",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 10:47 — Task created (user.md)"
+            "message": "2026-11-27 10:47 — Task created (user.md)",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Refined against Speckit + `assistant/base.md` (awp refine / prepare-all-specs)"
+            "message": "2026-11-27 — Refined against Speckit + `assistant/base.md` (awp refine / prepare-all-specs)",
+            "kind": "updated"
           }
         ],
         "activityPeek": "2026-11-27 — Refined against Speckit + `assistant/base.md` (awp refine / prepare-all-specs)",
@@ -343,15 +530,18 @@
         "activity": [
           {
             "at": "",
-            "message": "2026-11-27 — Marked complete: prepare-all + deepen + OQ/UX docs present"
+            "message": "2026-11-27 — Marked complete: prepare-all + deepen + OQ/UX docs present",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 10:47 — Task created (user.md)"
+            "message": "2026-11-27 10:47 — Task created (user.md)",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Refined against Speckit + `assistant/base.md` (awp refine / prepare-all-specs)"
+            "message": "2026-11-27 — Refined against Speckit + `assistant/base.md` (awp refine / prepare-all-specs)",
+            "kind": "updated"
           }
         ],
         "activityPeek": "2026-11-27 — Refined against Speckit + `assistant/base.md` (awp refine / prepare-all-specs)",
@@ -388,15 +578,18 @@
         "activity": [
           {
             "at": "",
-            "message": "2026-11-27 — Marked complete: prepare-all + deepen + OQ/UX docs present"
+            "message": "2026-11-27 — Marked complete: prepare-all + deepen + OQ/UX docs present",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 10:47 — Task created (user.md)"
+            "message": "2026-11-27 10:47 — Task created (user.md)",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Refined against Speckit + `assistant/base.md` (awp refine / prepare-all-specs)"
+            "message": "2026-11-27 — Refined against Speckit + `assistant/base.md` (awp refine / prepare-all-specs)",
+            "kind": "updated"
           }
         ],
         "activityPeek": "2026-11-27 — Refined against Speckit + `assistant/base.md` (awp refine / prepare-all-specs)",
@@ -433,15 +626,18 @@
         "activity": [
           {
             "at": "",
-            "message": "2026-11-27 — Marked complete: prepare-all + deepen + OQ/UX docs present"
+            "message": "2026-11-27 — Marked complete: prepare-all + deepen + OQ/UX docs present",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 10:47 — Task created (user.md)"
+            "message": "2026-11-27 10:47 — Task created (user.md)",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Refined against Speckit + `assistant/base.md` (awp refine / prepare-all-specs)"
+            "message": "2026-11-27 — Refined against Speckit + `assistant/base.md` (awp refine / prepare-all-specs)",
+            "kind": "updated"
           }
         ],
         "activityPeek": "2026-11-27 — Refined against Speckit + `assistant/base.md` (awp refine / prepare-all-specs)",
@@ -477,19 +673,23 @@
         "activity": [
           {
             "at": "",
-            "message": "2026-11-27 14:49 — 2026-11-27 — Phase 1 parent closed after 2.1–2.7 and human acceptance"
+            "message": "2026-11-27 14:49 — 2026-11-27 — Phase 1 parent closed after 2.1–2.7 and human acceptance",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Phase 1 complete: subtasks 2.1–2.7 done; report accepted; no framework/presentation writes."
+            "message": "2026-11-27 — Phase 1 complete: subtasks 2.1–2.7 done; report accepted; no framework/presentation writes.",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Task created / prior refine"
+            "message": "2026-11-27 — Task created / prior refine",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md"
+            "message": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md",
+            "kind": "updated"
           }
         ],
         "activityPeek": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md",
@@ -526,27 +726,28 @@
         "activity": [
           {
             "at": "",
-            "message": "2026-11-27 14:28 — awp next — 2.1 inventory complete; start 2.2 report skeleton (Speckit T007)"
+            "message": "2026-11-27 14:28 — Status reset — task 2.2 started",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 14:28 — Status reset — task 2.2 started"
+            "message": "2026-11-27 14:02 — awp start — Phase 1 ship begins (Speckit 002 T004–T006)",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 14:02 — awp start — Phase 1 ship begins (Speckit 002 T004–T006)"
+            "message": "2026-11-27 — Delivered `docs/framework-inventory/` (tree, MANIFEST summary, relations); commit `c7a05c8`; awaiting `awp next` → complete 2.1 / start 2.2",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Delivered `docs/framework-inventory/` (tree, MANIFEST summary, relations); commit `c7a05c8`; awaiting `awp next` → complete 2.1 / start 2.2"
+            "message": "2026-11-27 — Task created / prior refine",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Task created / prior refine"
-          },
-          {
-            "at": "",
-            "message": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md"
+            "message": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md",
+            "kind": "updated"
           }
         ],
         "activityPeek": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md",
@@ -582,27 +783,28 @@
         "activity": [
           {
             "at": "",
-            "message": "2026-11-27 14:30 — awp next through Phase 1 — start T008 explicit relationships"
+            "message": "2026-11-27 14:30 — Status reset — task 2.3 started",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 14:30 — Status reset — task 2.3 started"
+            "message": "2026-11-27 14:28 — awp next — 2.1 inventory complete; start 2.2 report skeleton (Speckit T007)",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 14:28 — awp next — 2.1 inventory complete; start 2.2 report skeleton (Speckit T007)"
+            "message": "2026-11-27 — Wrote `assistant/docs/framework-inspection.md` sections 1–2 + placeholders 3–10; Speckit T007 ticked",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Wrote `assistant/docs/framework-inspection.md` sections 1–2 + placeholders 3–10; Speckit T007 ticked"
+            "message": "2026-11-27 — Task created / prior refine",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Task created / prior refine"
-          },
-          {
-            "at": "",
-            "message": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md"
+            "message": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md",
+            "kind": "updated"
           }
         ],
         "activityPeek": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md",
@@ -638,23 +840,28 @@
         "activity": [
           {
             "at": "",
-            "message": "2026-11-27 14:31 — 2026-11-27 — awp next: T008 explicit §3 done; start T009 implicit §4"
+            "message": "2026-11-27 14:31 — 2026-11-27 — awp next: T008 explicit §3 done; start T009 implicit §4",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 14:31 — Status reset — task 2.4 started"
+            "message": "2026-11-27 14:31 — Status reset — task 2.4 started",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 14:30 — awp next through Phase 1 — start T008 explicit relationships"
+            "message": "2026-11-27 14:30 — awp next through Phase 1 — start T008 explicit relationships",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Task created / prior refine"
+            "message": "2026-11-27 — Task created / prior refine",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md"
+            "message": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md",
+            "kind": "updated"
           }
         ],
         "activityPeek": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md",
@@ -690,31 +897,28 @@
         "activity": [
           {
             "at": "",
-            "message": "2026-11-27 — awp next: T009 closed"
+            "message": "2026-11-27 14:32 — Status reset — task 2.5 started",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 14:32 — 2026-11-27 — awp next: T009 implicit §4 closed; start T010–T011 mixed + hybrid ID"
+            "message": "2026-11-27 — awp next: verified §4 Implicit (I1–I3 strict-useful) in framework-inspection.md (T009)",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 14:32 — Status reset — task 2.5 started"
+            "message": "2026-11-27 14:31 — 2026-11-27 — awp next: T008 explicit §3 done; start T009 implicit §4",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — awp next: verified §4 Implicit (I1–I3 strict-useful) in framework-inspection.md (T009)"
+            "message": "2026-11-27 — Task created / prior refine",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 14:31 — 2026-11-27 — awp next: T008 explicit §3 done; start T009 implicit §4"
-          },
-          {
-            "at": "",
-            "message": "2026-11-27 — Task created / prior refine"
-          },
-          {
-            "at": "",
-            "message": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md"
+            "message": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md",
+            "kind": "updated"
           }
         ],
         "activityPeek": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md",
@@ -751,27 +955,28 @@
         "activity": [
           {
             "at": "",
-            "message": "2026-11-27 14:32 — 2026-11-27 — awp next: T010–T011 closed; start T012–T014 attestation/handoffs"
+            "message": "2026-11-27 14:32 — Status reset — task 2.6 started",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 14:32 — Status reset — task 2.6 started"
+            "message": "2026-11-27 — awp next: verified §5 mixed + §6 hybrid ID (T010–T011)",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — awp next: verified §5 mixed + §6 hybrid ID (T010–T011)"
+            "message": "2026-11-27 14:32 — 2026-11-27 — awp next: T009 implicit §4 closed; start T010–T011 mixed + hybrid ID",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 14:32 — 2026-11-27 — awp next: T009 implicit §4 closed; start T010–T011 mixed + hybrid ID"
+            "message": "2026-11-27 — Task created / prior refine",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Task created / prior refine"
-          },
-          {
-            "at": "",
-            "message": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md"
+            "message": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md",
+            "kind": "updated"
           }
         ],
         "activityPeek": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md",
@@ -808,27 +1013,28 @@
         "activity": [
           {
             "at": "",
-            "message": "2026-11-27 14:32 — 2026-11-27 — awp next: T012–T014 closed; start T015–T019 design-context + acceptance gate"
+            "message": "2026-11-27 14:32 — Status reset — task 2.7 started",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 14:32 — Status reset — task 2.7 started"
+            "message": "2026-11-27 — awp next: verified §8–§10 + git RO (no framework/presentation diffs from inspection) T012–T014",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — awp next: verified §8–§10 + git RO (no framework/presentation diffs from inspection) T012–T014"
+            "message": "2026-11-27 14:32 — 2026-11-27 — awp next: T010–T011 closed; start T012–T014 attestation/handoffs",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 14:32 — 2026-11-27 — awp next: T010–T011 closed; start T012–T014 attestation/handoffs"
+            "message": "2026-11-27 — Task created / prior refine",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Task created / prior refine"
-          },
-          {
-            "at": "",
-            "message": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md"
+            "message": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md",
+            "kind": "updated"
           }
         ],
         "activityPeek": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md",
@@ -866,31 +1072,28 @@
         "activity": [
           {
             "at": "",
-            "message": "2026-11-27 14:49 — 2026-11-27 — SC-006 accepted; Phase 1 card closed"
+            "message": "2026-11-27 14:33 — 2026-11-27 — awaiting human acceptance of framework-inspection.md (SC-006 / T019) before Phase 1 close",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — human accepted framework-inspection.md (SC-006/T019). feature.json → specs/003-rag-grounding. T020/T021 verify OK."
+            "message": "2026-11-27 — awp next: T015–T018 done (OQ notes, §20 evidence ticks, deferred OQs, checklist SC-001–005). **Blocked on T019 / SC-006 human acceptance** — do not advance feature.json to 003.",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 14:33 — 2026-11-27 — awaiting human acceptance of framework-inspection.md (SC-006 / T019) before Phase 1 close"
+            "message": "2026-11-27 14:32 — 2026-11-27 — awp next: T012–T014 closed; start T015–T019 design-context + acceptance gate",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — awp next: T015–T018 done (OQ notes, §20 evidence ticks, deferred OQs, checklist SC-001–005). **Blocked on T019 / SC-006 human acceptance** — do not advance feature.json to 003."
+            "message": "2026-11-27 — Task created / prior refine",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 14:32 — 2026-11-27 — awp next: T012–T014 closed; start T015–T019 design-context + acceptance gate"
-          },
-          {
-            "at": "",
-            "message": "2026-11-27 — Task created / prior refine"
-          },
-          {
-            "at": "",
-            "message": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md"
+            "message": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md",
+            "kind": "updated"
           }
         ],
         "activityPeek": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md",
@@ -928,19 +1131,23 @@
         "activity": [
           {
             "at": "",
-            "message": "2026-11-27 15:06 — 2026-11-27 — Phase 2 parent closed after 3.1–3.4"
+            "message": "2026-11-27 15:06 — 2026-11-27 — Phase 2 parent closed after 3.1–3.4",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Phase 2 parent closed after 3.1–3.4"
+            "message": "2026-11-27 — Phase 2 parent closed after 3.1–3.4",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Aligned to Speckit tasks refresh (post-clarify plan/tasks)"
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (post-clarify plan/tasks)",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Task created / prior refine"
+            "message": "2026-11-27 — Task created / prior refine",
+            "kind": "updated"
           }
         ],
         "activityPeek": "2026-11-27 — Task created / prior refine",
@@ -979,27 +1186,28 @@
         "activity": [
           {
             "at": "",
-            "message": "2026-11-27 15:04 — 2026-11-27 — awp next: 3.1 ingest done; start RRF retrieval T016–T021"
+            "message": "2026-11-27 15:04 — Status reset — task 3.2 started",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 15:04 — Status reset — task 3.2 started"
+            "message": "2026-11-27 — awp next: ingest 375 chunks; pytest ingest smoke green",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — awp next: ingest 375 chunks; pytest ingest smoke green"
+            "message": "2026-11-27 15:00 — 2026-11-27 — awp next Phase 2: start foundation + ingest (T004–T015)",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 15:00 — 2026-11-27 — awp next Phase 2: start foundation + ingest (T004–T015)"
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T004–T015)",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T004–T015)"
-          },
-          {
-            "at": "",
-            "message": "2026-11-27 — Task created / prior refine"
+            "message": "2026-11-27 — Task created / prior refine",
+            "kind": "updated"
           }
         ],
         "activityPeek": "2026-11-27 — Task created / prior refine",
@@ -1038,23 +1246,28 @@
         "activity": [
           {
             "at": "",
-            "message": "2026-11-27 15:05 — 2026-11-27 — awp next: 3.2 RRF done; start grounding T022–T026"
+            "message": "2026-11-27 15:05 — 2026-11-27 — awp next: 3.2 RRF done; start grounding T022–T026",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 15:05 — Status reset — task 3.3 started"
+            "message": "2026-11-27 15:05 — Status reset — task 3.3 started",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 15:04 — 2026-11-27 — awp next: 3.1 ingest done; start RRF retrieval T016–T021"
+            "message": "2026-11-27 15:04 — 2026-11-27 — awp next: 3.1 ingest done; start RRF retrieval T016–T021",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T016–T021 + RRF)"
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T016–T021 + RRF)",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Task created / prior refine"
+            "message": "2026-11-27 — Task created / prior refine",
+            "kind": "updated"
           }
         ],
         "activityPeek": "2026-11-27 — Task created / prior refine",
@@ -1094,27 +1307,28 @@
         "activity": [
           {
             "at": "",
-            "message": "2026-11-27 15:05 — 2026-11-27 — awp next: 3.3 grounding done; start eval/ADR/OQ T030–T035"
+            "message": "2026-11-27 15:05 — Status reset — task 3.4 started",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 15:05 — Status reset — task 3.4 started"
+            "message": "2026-11-27 — awp next: grounding covered/partial/abstain fixtures green",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — awp next: grounding covered/partial/abstain fixtures green"
+            "message": "2026-11-27 15:05 — 2026-11-27 — awp next: 3.2 RRF done; start grounding T022–T026",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 15:05 — 2026-11-27 — awp next: 3.2 RRF done; start grounding T022–T026"
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T022–T026 + covered/partial)",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T022–T026 + covered/partial)"
-          },
-          {
-            "at": "",
-            "message": "2026-11-27 — Task created / prior refine"
+            "message": "2026-11-27 — Task created / prior refine",
+            "kind": "updated"
           }
         ],
         "activityPeek": "2026-11-27 — Task created / prior refine",
@@ -1153,23 +1367,28 @@
         "activity": [
           {
             "at": "",
-            "message": "2026-11-27 15:06 — 2026-11-27 — Phase 2 card closed"
+            "message": "2026-11-27 15:06 — 2026-11-27 — Phase 2 card closed",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — awp next: eval green; ADR-0001; OQ/SC; feature.json → 004"
+            "message": "2026-11-27 — awp next: eval green; ADR-0001; OQ/SC; feature.json → 004",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 15:05 — 2026-11-27 — awp next: 3.3 grounding done; start eval/ADR/OQ T030–T035"
+            "message": "2026-11-27 15:05 — 2026-11-27 — awp next: 3.3 grounding done; start eval/ADR/OQ T030–T035",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T030–T035 + ADR gate)"
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T030–T035 + ADR gate)",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Task created / prior refine"
+            "message": "2026-11-27 — Task created / prior refine",
+            "kind": "updated"
           }
         ],
         "activityPeek": "2026-11-27 — Task created / prior refine",
@@ -1206,19 +1425,23 @@
         "activity": [
           {
             "at": "",
-            "message": "2026-11-27 15:53 — 2026-11-27 — Phase 3 parent complete; children 4.1–4.4 shipped"
+            "message": "2026-11-27 15:53 — 2026-11-27 — Phase 3 parent complete; children 4.1–4.4 shipped",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Phase 3 parent complete after 4.1–4.4"
+            "message": "2026-11-27 — Phase 3 parent complete after 4.1–4.4",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Aligned to Speckit tasks refresh (post-clarify plan/tasks)"
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (post-clarify plan/tasks)",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Task created / prior refine"
+            "message": "2026-11-27 — Task created / prior refine",
+            "kind": "updated"
           }
         ],
         "activityPeek": "2026-11-27 — Task created / prior refine",
@@ -1257,27 +1480,28 @@
         "activity": [
           {
             "at": "",
-            "message": "2026-11-27 15:44 — 2026-11-27 — awp next: 4.1 done; start MCP stdio tools T013–T017"
+            "message": "2026-11-27 15:44 — Status reset — task 4.2 started",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 15:44 — Status reset — task 4.2 started"
+            "message": "2026-11-27 — awp next: lemo/ relocate + app_db + import lint; 12 tests green",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — awp next: lemo/ relocate + app_db + import lint; 12 tests green"
+            "message": "2026-11-27 15:43 — 2026-11-27 — awp next Phase 3: start lemo/ hex + relocate RAG (T004–T012)",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 15:43 — 2026-11-27 — awp next Phase 3: start lemo/ hex + relocate RAG (T004–T012)"
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T004–T012)",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T004–T012)"
-          },
-          {
-            "at": "",
-            "message": "2026-11-27 — Task created / prior refine"
+            "message": "2026-11-27 — Task created / prior refine",
+            "kind": "updated"
           }
         ],
         "activityPeek": "2026-11-27 — Task created / prior refine",
@@ -1315,27 +1539,28 @@
         "activity": [
           {
             "at": "",
-            "message": "2026-11-27 15:48 — 2026-11-27 — awp next: 4.2 MCP tools shipped; start catalogue registry CI+health T020–T025"
+            "message": "2026-11-27 15:48 — Status reset — task 4.3 started",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 15:48 — Status reset — task 4.3 started"
+            "message": "2026-11-27 — Implemented health/search/explain MCP stdio; T013–T017; Inspector stub",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Implemented health/search/explain MCP stdio; T013–T017; Inspector stub"
+            "message": "2026-11-27 15:44 — 2026-11-27 — awp next: 4.1 done; start MCP stdio tools T013–T017",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 15:44 — 2026-11-27 — awp next: 4.1 done; start MCP stdio tools T013–T017"
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T013–T017)",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T013–T017)"
-          },
-          {
-            "at": "",
-            "message": "2026-11-27 — Task created / prior refine"
+            "message": "2026-11-27 — Task created / prior refine",
+            "kind": "updated"
           }
         ],
         "activityPeek": "2026-11-27 — Task created / prior refine",
@@ -1373,27 +1598,28 @@
         "activity": [
           {
             "at": "",
-            "message": "2026-11-27 15:50 — 2026-11-27 — awp next: 4.3 catalogue done; start Inspector/ADR/handoff T030–T035"
+            "message": "2026-11-27 15:50 — Status reset — task 4.4 started",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 15:50 — Status reset — task 4.4 started"
+            "message": "2026-11-27 — Implemented catalogue registry, resource, prompt, drift tests T020–T025",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Implemented catalogue registry, resource, prompt, drift tests T020–T025"
+            "message": "2026-11-27 15:48 — 2026-11-27 — awp next: 4.2 MCP tools shipped; start catalogue registry CI+health T020–T025",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 15:48 — 2026-11-27 — awp next: 4.2 MCP tools shipped; start catalogue registry CI+health T020–T025"
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T020–T025)",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T020–T025)"
-          },
-          {
-            "at": "",
-            "message": "2026-11-27 — Task created / prior refine"
+            "message": "2026-11-27 — Task created / prior refine",
+            "kind": "updated"
           }
         ],
         "activityPeek": "2026-11-27 — Task created / prior refine",
@@ -1432,23 +1658,28 @@
         "activity": [
           {
             "at": "",
-            "message": "2026-11-27 15:52 — 2026-11-27 — awp next: 4.4 done; Phase 3 polish + 005 handoff"
+            "message": "2026-11-27 15:52 — 2026-11-27 — awp next: 4.4 done; Phase 3 polish + 005 handoff",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — SC-001 stdio smoke; ADR-0002/0003; OQ 10–12; handoff 005"
+            "message": "2026-11-27 — SC-001 stdio smoke; ADR-0002/0003; OQ 10–12; handoff 005",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 15:50 — 2026-11-27 — awp next: 4.3 catalogue done; start Inspector/ADR/handoff T030–T035"
+            "message": "2026-11-27 15:50 — 2026-11-27 — awp next: 4.3 catalogue done; start Inspector/ADR/handoff T030–T035",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T030–T035)"
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T030–T035)",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Task created / prior refine"
+            "message": "2026-11-27 — Task created / prior refine",
+            "kind": "updated"
           }
         ],
         "activityPeek": "2026-11-27 — Task created / prior refine",
@@ -1485,27 +1716,28 @@
         "activity": [
           {
             "at": "",
-            "message": "2026-11-27 16:50 — Phase 4 parent complete; children 5.1–5.4 shipped"
+            "message": "2026-11-27 17:56 — Phase 4 parent complete; children 5.1–5.4 shipped (9ed4121, dbeecfb, 12736f9, 72141ab)",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 17:56 — Phase 4 parent complete; children 5.1–5.4 shipped (9ed4121, dbeecfb, 12736f9, 72141ab)"
+            "message": "2026-11-27 16:50 — 5.4 committed 72141ab; start Phase 4 parent rollup 5.0",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 16:50 — 5.4 committed 72141ab; start Phase 4 parent rollup 5.0"
+            "message": "2026-11-27 16:13 — Task started (backlog_sync)",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 16:13 — Task started (backlog_sync)"
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (post-clarify plan/tasks)",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Aligned to Speckit tasks refresh (post-clarify plan/tasks)"
-          },
-          {
-            "at": "",
-            "message": "2026-11-27 — Task created / prior refine"
+            "message": "2026-11-27 — Task created / prior refine",
+            "kind": "updated"
           }
         ],
         "activityPeek": "2026-11-27 — Task created / prior refine",
@@ -1542,27 +1774,28 @@
         "activity": [
           {
             "at": "",
-            "message": "2026-11-27 16:16 — 2026-11-27 — awp next: 5.1 done; start browse/related MCP T020–T024"
+            "message": "2026-11-27 16:16 — Status reset — task 5.2 started",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 16:16 — Status reset — task 5.2 started"
+            "message": "2026-11-27 — Implemented rebuild + lemo catalogue scaffold T004–T013",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Implemented rebuild + lemo catalogue scaffold T004–T013"
+            "message": "2026-11-27 16:14 — 2026-11-27 — awp next: start 5.1 scaffold + rebuild T004–T013",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 16:14 — 2026-11-27 — awp next: start 5.1 scaffold + rebuild T004–T013"
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T004–T008, T010–T013)",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T004–T008, T010–T013)"
-          },
-          {
-            "at": "",
-            "message": "2026-11-27 — Task created / prior refine"
+            "message": "2026-11-27 — Task created / prior refine",
+            "kind": "updated"
           }
         ],
         "activityPeek": "2026-11-27 — Task created / prior refine",
@@ -1599,27 +1832,28 @@
         "activity": [
           {
             "at": "",
-            "message": "2026-11-27 17:55 — Hygiene: DoD/AC boxes aligned to Speckit ticks + completed status"
+            "message": "2026-11-27 16:45 — 2026-11-27 — awp next: 5.2 done; start curated skills + discover T030–T034",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 16:45 — 2026-11-27 — awp next: 5.2 done; start curated skills + discover T030–T034"
+            "message": "2026-11-27 16:45 — Status reset — task 5.3 started",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 16:45 — Status reset — task 5.3 started"
+            "message": "2026-11-27 16:16 — 2026-11-27 — awp next: 5.1 done; start browse/related MCP T020–T024",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 16:16 — 2026-11-27 — awp next: 5.1 done; start browse/related MCP T020–T024"
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T020–T024)",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T020–T024)"
-          },
-          {
-            "at": "",
-            "message": "2026-11-27 — Task created / prior refine"
+            "message": "2026-11-27 — Task created / prior refine",
+            "kind": "updated"
           }
         ],
         "activityPeek": "2026-11-27 — Task created / prior refine",
@@ -1656,27 +1890,28 @@
         "activity": [
           {
             "at": "",
-            "message": "2026-11-27 16:47 — 5.3 committed 12736f9; start docs §4.4 + OQ + handoff T040–T046"
+            "message": "2026-11-27 16:47 — Status reset — task 5.4 started",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 16:47 — Status reset — task 5.4 started"
+            "message": "2026-11-27 17:50 — Shipped curated skills.json + SkillsService + skills_discover MCP/prompt; pytest skills+mcp green",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 17:50 — Shipped curated skills.json + SkillsService + skills_discover MCP/prompt; pytest skills+mcp green"
+            "message": "2026-11-27 16:45 — 2026-11-27 — awp next: 5.2 done; start curated skills + discover T030–T034",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 16:45 — 2026-11-27 — awp next: 5.2 done; start curated skills + discover T030–T034"
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T030–T034)",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T030–T034)"
-          },
-          {
-            "at": "",
-            "message": "2026-11-27 — Task created / prior refine"
+            "message": "2026-11-27 — Task created / prior refine",
+            "kind": "updated"
           }
         ],
         "activityPeek": "2026-11-27 — Task created / prior refine",
@@ -1714,27 +1949,28 @@
         "activity": [
           {
             "at": "",
-            "message": "2026-11-27 16:50 — 5.4 committed 72141ab; start Phase 4 parent rollup 5.0"
+            "message": "2026-11-27 16:50 — Status reset — task 5.0 started",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 16:50 — Status reset — task 5.0 started"
+            "message": "2026-11-27 17:55 — Docs §4.4 + ADR-0004 + OQ/SC/handoff to 006; feature.json → 006",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 17:55 — Docs §4.4 + ADR-0004 + OQ/SC/handoff to 006; feature.json → 006"
+            "message": "2026-11-27 16:47 — 5.3 committed 12736f9; start docs §4.4 + OQ + handoff T040–T046",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 16:47 — 5.3 committed 12736f9; start docs §4.4 + OQ + handoff T040–T046"
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T040–T046)",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T040–T046)"
-          },
-          {
-            "at": "",
-            "message": "2026-11-27 — Task created / prior refine"
+            "message": "2026-11-27 — Task created / prior refine",
+            "kind": "updated"
           }
         ],
         "activityPeek": "2026-11-27 — Task created / prior refine",
@@ -1771,19 +2007,23 @@
         "activity": [
           {
             "at": "",
-            "message": "2026-11-27 17:18 — 2026-11-27 — Phase 5 complete; children 6.1–6.4 shipped"
+            "message": "2026-11-27 17:18 — 2026-11-27 — Phase 5 complete; children 6.1–6.4 shipped",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 18:30 — Phase 5 parent rollup; children 6.1–6.4 shipped (8c000d4, c78dad5, 895d3f7, 436512a)"
+            "message": "2026-11-27 18:30 — Phase 5 parent rollup; children 6.1–6.4 shipped (8c000d4, c78dad5, 895d3f7, 436512a)",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Aligned to Speckit tasks refresh (post-clarify plan/tasks)"
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (post-clarify plan/tasks)",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Task created / prior refine"
+            "message": "2026-11-27 — Task created / prior refine",
+            "kind": "updated"
           }
         ],
         "activityPeek": "2026-11-27 — Task created / prior refine",
@@ -1820,23 +2060,28 @@
         "activity": [
           {
             "at": "",
-            "message": "2026-11-27 17:14 — 6.1 committed 8c000d4; start GapAnalysis generate/validate/render T020–T025"
+            "message": "2026-11-27 17:14 — 6.1 committed 8c000d4; start GapAnalysis generate/validate/render T020–T025",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 17:14 — Status reset — task 6.2 started"
+            "message": "2026-11-27 17:14 — Status reset — task 6.2 started",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 17:12 — awp next Phase 5: start scaffold + curated matrix + GapAnalysis schema T004–T014"
+            "message": "2026-11-27 17:12 — awp next Phase 5: start scaffold + curated matrix + GapAnalysis schema T004–T014",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T004–T014)"
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T004–T014)",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Task created / prior refine"
+            "message": "2026-11-27 — Task created / prior refine",
+            "kind": "updated"
           }
         ],
         "activityPeek": "2026-11-27 — Task created / prior refine",
@@ -1873,23 +2118,28 @@
         "activity": [
           {
             "at": "",
-            "message": "2026-11-27 17:15 — 6.2 committed c78dad5; start MCP generate/validate/capability_list T030–T035"
+            "message": "2026-11-27 17:15 — 6.2 committed c78dad5; start MCP generate/validate/capability_list T030–T035",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 17:15 — Status reset — task 6.3 started"
+            "message": "2026-11-27 17:15 — Status reset — task 6.3 started",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 17:14 — 6.1 committed 8c000d4; start GapAnalysis generate/validate/render T020–T025"
+            "message": "2026-11-27 17:14 — 6.1 committed 8c000d4; start GapAnalysis generate/validate/render T020–T025",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T020–T025)"
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T020–T025)",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Task created / prior refine"
+            "message": "2026-11-27 — Task created / prior refine",
+            "kind": "updated"
           }
         ],
         "activityPeek": "2026-11-27 — Task created / prior refine",
@@ -1926,27 +2176,28 @@
         "activity": [
           {
             "at": "",
-            "message": "2026-11-27 17:17 — 2026-11-27 — 6.3 committed 895d3f7; start INDEX + docs + OQ + handoff T040–T047"
+            "message": "2026-11-27 17:17 — Status reset — task 6.4 started",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 17:17 — Status reset — task 6.4 started"
+            "message": "2026-11-27 18:15 — MCP tools + registry + tests green; Speckit T030–T035 ticked",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 18:15 — MCP tools + registry + tests green; Speckit T030–T035 ticked"
+            "message": "2026-11-27 17:15 — 6.2 committed c78dad5; start MCP generate/validate/capability_list T030–T035",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 17:15 — 6.2 committed c78dad5; start MCP generate/validate/capability_list T030–T035"
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T030–T035)",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T030–T035)"
-          },
-          {
-            "at": "",
-            "message": "2026-11-27 — Task created / prior refine"
+            "message": "2026-11-27 — Task created / prior refine",
+            "kind": "updated"
           }
         ],
         "activityPeek": "2026-11-27 — Task created / prior refine",
@@ -1984,27 +2235,28 @@
         "activity": [
           {
             "at": "",
-            "message": "2026-11-27 17:18 — 2026-11-27 — 6.4 committed 436512a; close Phase 5 parent 6.0"
+            "message": "2026-11-27 17:18 — Status reset — task 6.0 started",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 17:18 — Status reset — task 6.0 started"
+            "message": "2026-11-27 18:25 — INDEX/docs/ADR-0005/OQ/handoff ready; Speckit T040–T047 ticked",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 18:25 — INDEX/docs/ADR-0005/OQ/handoff ready; Speckit T040–T047 ticked"
+            "message": "2026-11-27 17:17 — 6.3 committed 895d3f7; start INDEX + docs + OQ + handoff T040–T047",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 17:17 — 6.3 committed 895d3f7; start INDEX + docs + OQ + handoff T040–T047"
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T040–T047)",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T040–T047)"
-          },
-          {
-            "at": "",
-            "message": "2026-11-27 — Task created / prior refine"
+            "message": "2026-11-27 — Task created / prior refine",
+            "kind": "updated"
           }
         ],
         "activityPeek": "2026-11-27 — Task created / prior refine",
@@ -2042,23 +2294,28 @@
         "activity": [
           {
             "at": "",
-            "message": "2026-11-27 17:37 — 2026-11-27 — Phase 6 closed; commit 3502d21; 007 shipped"
+            "message": "2026-11-27 17:37 — 2026-11-27 — Phase 6 closed; commit 3502d21; 007 shipped",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 17:37 — Phase 6 parent close; children 7.1–7.5 shipped (873b0db…d4ddd53)"
+            "message": "2026-11-27 17:37 — Phase 6 parent close; children 7.1–7.5 shipped (873b0db…d4ddd53)",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 17:37 — 2026-11-27 — 7.5 committed d4ddd53 (OQ SC ADR-0006); start parent Phase 6 close"
+            "message": "2026-11-27 17:37 — 2026-11-27 — 7.5 committed d4ddd53 (OQ SC ADR-0006); start parent Phase 6 close",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Aligned to Speckit tasks refresh (post-clarify plan/tasks)"
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (post-clarify plan/tasks)",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Task created / prior refine"
+            "message": "2026-11-27 — Task created / prior refine",
+            "kind": "updated"
           }
         ],
         "activityPeek": "2026-11-27 — Task created / prior refine",
@@ -2095,23 +2352,28 @@
         "activity": [
           {
             "at": "",
-            "message": "2026-11-27 17:33 — 2026-11-27 — 7.1 committed 873b0db; start native install + Desktop document-only T020–T024"
+            "message": "2026-11-27 17:33 — 2026-11-27 — 7.1 committed 873b0db; start native install + Desktop document-only T020–T024",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 17:33 — Status reset — task 7.2 started"
+            "message": "2026-11-27 17:33 — Status reset — task 7.2 started",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 17:31 — 2026-11-27 — awp next Phase 6: start Docker scaffold T004–T012"
+            "message": "2026-11-27 17:31 — 2026-11-27 — awp next Phase 6: start Docker scaffold T004–T012",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T004–T012)"
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T004–T012)",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Task created / prior refine"
+            "message": "2026-11-27 — Task created / prior refine",
+            "kind": "updated"
           }
         ],
         "activityPeek": "2026-11-27 — Task created / prior refine",
@@ -2147,23 +2409,28 @@
         "activity": [
           {
             "at": "",
-            "message": "2026-11-27 17:34 — 2026-11-27 — 7.2 committed 257940a; start security/diagnostics/updates T030–T038"
+            "message": "2026-11-27 17:34 — 2026-11-27 — 7.2 committed 257940a; start security/diagnostics/updates T030–T038",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 17:34 — Status reset — task 7.3 started"
+            "message": "2026-11-27 17:34 — Status reset — task 7.3 started",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 17:33 — 2026-11-27 — 7.1 committed 873b0db; start native install + Desktop document-only T020–T024"
+            "message": "2026-11-27 17:33 — 2026-11-27 — 7.1 committed 873b0db; start native install + Desktop document-only T020–T024",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T020–T024)"
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T020–T024)",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Task created / prior refine"
+            "message": "2026-11-27 — Task created / prior refine",
+            "kind": "updated"
           }
         ],
         "activityPeek": "2026-11-27 — Task created / prior refine",
@@ -2201,23 +2468,28 @@
         "activity": [
           {
             "at": "",
-            "message": "2026-11-27 17:35 — 2026-11-27 — 7.3 committed abea917; start eval suite + docs T040–T045"
+            "message": "2026-11-27 17:35 — 2026-11-27 — 7.3 committed abea917; start eval suite + docs T040–T045",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 17:35 — Status reset — task 7.4 started"
+            "message": "2026-11-27 17:35 — Status reset — task 7.4 started",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 17:34 — 2026-11-27 — 7.2 committed 257940a; start security/diagnostics/updates T030–T038"
+            "message": "2026-11-27 17:34 — 2026-11-27 — 7.2 committed 257940a; start security/diagnostics/updates T030–T038",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T030–T038)"
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T030–T038)",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Task created / prior refine"
+            "message": "2026-11-27 — Task created / prior refine",
+            "kind": "updated"
           }
         ],
         "activityPeek": "2026-11-27 — Task created / prior refine",
@@ -2255,23 +2527,28 @@
         "activity": [
           {
             "at": "",
-            "message": "2026-11-27 17:36 — 2026-11-27 — 7.4 committed e1430bc; start OQ SC Phase 6 close T050–T056"
+            "message": "2026-11-27 17:36 — 2026-11-27 — 7.4 committed e1430bc; start OQ SC Phase 6 close T050–T056",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 17:36 — Status reset — task 7.5 started"
+            "message": "2026-11-27 17:36 — Status reset — task 7.5 started",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 17:35 — 2026-11-27 — 7.3 committed abea917; start eval suite + docs T040–T045"
+            "message": "2026-11-27 17:35 — 2026-11-27 — 7.3 committed abea917; start eval suite + docs T040–T045",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T040–T045)"
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T040–T045)",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Task created / prior refine"
+            "message": "2026-11-27 — Task created / prior refine",
+            "kind": "updated"
           }
         ],
         "activityPeek": "2026-11-27 — Task created / prior refine",
@@ -2309,27 +2586,28 @@
         "activity": [
           {
             "at": "",
-            "message": "2026-11-27 17:37 — 2026-11-27 — 7.5 committed d4ddd53 (OQ SC ADR-0006); start parent Phase 6 close"
+            "message": "2026-11-27 17:37 — Status reset — task 7.0 started",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 17:37 — Status reset — task 7.0 started"
+            "message": "2026-11-27 17:37 — OQ 13–18, §20, SC checklist, ADR-0006, SPECS/BASE-COVERAGE/feature.json; T050–T056 evidence",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 17:37 — OQ 13–18, §20, SC checklist, ADR-0006, SPECS/BASE-COVERAGE/feature.json; T050–T056 evidence"
+            "message": "2026-11-27 17:36 — 2026-11-27 — 7.4 committed e1430bc; start OQ SC Phase 6 close T050–T056",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 17:36 — 2026-11-27 — 7.4 committed e1430bc; start OQ SC Phase 6 close T050–T056"
+            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T050–T056)",
+            "kind": "updated"
           },
           {
             "at": "",
-            "message": "2026-11-27 — Aligned to Speckit tasks refresh (T050–T056)"
-          },
-          {
-            "at": "",
-            "message": "2026-11-27 — Task created / prior refine"
+            "message": "2026-11-27 — Task created / prior refine",
+            "kind": "updated"
           }
         ],
         "activityPeek": "2026-11-27 — Task created / prior refine",
@@ -2341,10 +2619,291 @@
           "combinedMs": 69232,
           "isActive": false
         }
+      },
+      {
+        "id": "8.0",
+        "title": "Foundation — refuse codes, URL detect, gap schema local_evidence",
+        "status": "completed",
+        "column": "completed",
+        "priority": "high",
+        "owner": "Dev Team",
+        "description": "Speckit T004–T008. Confirm 006 shipped; add refuse code helpers; remote URL detection module; extend gap_analysis schema with optional body.local_evidence + body.repo_path; stub error codes in mcp-capability-catalogue.md.",
+        "descriptionPeek": "Speckit T004–T008. Confirm 006 shipped; add refuse code helpers; remote URL det…",
+        "dependencies": [
+          "7.0"
+        ],
+        "dependencyCount": 1,
+        "acceptanceCriteria": [
+          "Refuse code helpers present under domain",
+          "`application/repo_evidence/url_detect.py` detects github/gitlab/bitbucket/SSH",
+          "gap_analysis.schema.json body allows optional local_evidence + repo_path",
+          "mcp-capability-catalogue.md lists 008 refuse codes (stubs OK)"
+        ],
+        "notes": "",
+        "risk": "Schema break on existing exports — additive properties only.",
+        "activity": [
+          {
+            "at": "",
+            "message": "2026-11-28 16:08 — 8.0 done bb7ab7a; start 8.1 US1 refuse remote URL",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 16:08 — Status reset — task 8.1 started",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 16:07 — awp next: start 8.0 foundation",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 — Task created for Phase 7 / Speckit 008",
+            "kind": "updated"
+          }
+        ],
+        "activityPeek": "2026-11-28 — Task created for Phase 7 / Speckit 008",
+        "lastUpdated": "2026-11-28T16:08:13.568Z",
+        "sourcePath": "backlog-lemo/pro/tasks/completed/task-8.0.md",
+        "timeSpent": {
+          "agentMs": 40272,
+          "humanMs": 0,
+          "combinedMs": 40272,
+          "isActive": false
+        }
+      },
+      {
+        "id": "8.1",
+        "title": "US1 — Refuse bare remote repo URLs on gap_analysis",
+        "status": "completed",
+        "column": "completed",
+        "priority": "high",
+        "owner": "Dev Team",
+        "description": "Wire URL detection into DeliverableService: remote URL without usable repo_path → `remote_repo_url_without_path`; no INDEX append. Tests + quickstart US1.",
+        "descriptionPeek": "Wire URL detection into DeliverableService: remote URL without usable repo_path…",
+        "dependencies": [
+          "8.0"
+        ],
+        "dependencyCount": 1,
+        "acceptanceCriteria": [
+          "Refuse code when GitHub URL in situation and no repo_path",
+          "URL + valid repo_path does not refuse solely for URL (path may still fail in 8.2)",
+          "No INDEX append on refuse",
+          "Eval/ship-gate lightweight case",
+          "Speckit T010–T016 done"
+        ],
+        "notes": "",
+        "risk": "",
+        "activity": [
+          {
+            "at": "2026-11-28T16:08:49.627Z",
+            "message": "Moved to Completed · Status → Completed — US1 — Refuse bare remote repo URLs on gap_analysis",
+            "kind": "updated",
+            "taskId": "8.1",
+            "title": "US1 — Refuse bare remote repo URLs on gap_analysis"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 16:08 — 8.1 done 2340fd7; start 8.2 repo_path evidence",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 16:08 — Status reset — task 8.2 started",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 16:08 — 8.0 done bb7ab7a; start 8.1 US1 refuse remote URL",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 — Task created",
+            "kind": "updated"
+          }
+        ],
+        "activityPeek": "Moved to Completed · Status → Completed — US1 — Refuse bare remote repo URLs on gap_analysis",
+        "lastUpdated": "2026-11-28T16:08:49.445Z",
+        "sourcePath": "backlog-lemo/pro/tasks/completed/task-8.1.md",
+        "timeSpent": {
+          "agentMs": 35894,
+          "humanMs": 0,
+          "combinedMs": 35894,
+          "isActive": false
+        }
       }
     ]
   },
   "tasks": {
+    "8.3": {
+      "id": "8.3",
+      "title": "US3 — Curated codebase current-state skill",
+      "status": "pending",
+      "column": "planned",
+      "priority": "medium",
+      "owner": "Dev Team",
+      "description": "Add skill-codebase-current-state to skills.json with Phase 01 + twelve-dimensions refs; discover test; docs/skills-catalogue.md.",
+      "descriptionPeek": "Add skill-codebase-current-state to skills.json with Phase 01 + twelve-dimensio…",
+      "dependencies": [
+        "8.0"
+      ],
+      "dependencyCount": 1,
+      "acceptanceCriteria": [
+        "Skill in skills.json with non-empty framework_refs",
+        "Discover ranks skill",
+        "skills-catalogue.md updated",
+        "Speckit T030–T034 done"
+      ],
+      "notes": "",
+      "risk": "",
+      "activity": [
+        {
+          "at": "",
+          "message": "2026-11-28 — Task created",
+          "kind": "updated"
+        }
+      ],
+      "activityPeek": "2026-11-28 — Task created",
+      "lastUpdated": "2026-11-28T16:07:06.370Z",
+      "sourcePath": "backlog-lemo/pro/tasks/planned/task-8.3.md",
+      "timeSpent": {
+        "agentMs": 0,
+        "humanMs": 0,
+        "combinedMs": 0,
+        "isActive": false
+      }
+    },
+    "8.4": {
+      "id": "8.4",
+      "title": "US4 — Operator docs for share-a-repo flow",
+      "status": "pending",
+      "column": "planned",
+      "priority": "medium",
+      "owner": "Dev Team",
+      "description": "Document local repo_path example + URL refuse in install.md, README(s), CHANGELOG, mcp-capability-catalogue.",
+      "descriptionPeek": "Document local repo_path example + URL refuse in install.md, README(s), CHANGEL…",
+      "dependencies": [
+        "8.1",
+        "8.2"
+      ],
+      "dependencyCount": 2,
+      "acceptanceCriteria": [
+        "install.md MCP section has example",
+        "Root and/or assistant README pointer",
+        "CHANGELOG Unreleased note",
+        "Catalogue refuse codes match live",
+        "Speckit T040–T043 done"
+      ],
+      "notes": "",
+      "risk": "",
+      "activity": [
+        {
+          "at": "",
+          "message": "2026-11-28 — Task created",
+          "kind": "updated"
+        }
+      ],
+      "activityPeek": "2026-11-28 — Task created",
+      "lastUpdated": "2026-11-28T16:07:09.091Z",
+      "sourcePath": "backlog-lemo/pro/tasks/planned/task-8.4.md",
+      "timeSpent": {
+        "agentMs": 0,
+        "humanMs": 0,
+        "combinedMs": 0,
+        "isActive": false
+      }
+    },
+    "8.5": {
+      "id": "8.5",
+      "title": "US5 — Market/adoption framing bounds (abstain)",
+      "status": "pending",
+      "column": "planned",
+      "priority": "medium",
+      "owner": "Dev Team",
+      "description": "Tighten gap_analysis synthesis for market-heavy situations with weak framework hits — abstain/partial; eval fixtures; UX pointer.",
+      "descriptionPeek": "Tighten gap_analysis synthesis for market-heavy situations with weak framework …",
+      "dependencies": [
+        "8.2"
+      ],
+      "dependencyCount": 1,
+      "acceptanceCriteria": [
+        "Market-only weak retrieval → abstain-style recommendation",
+        "Framework-covered dims still cite sources when hits exist",
+        "Eval fixtures + product-ux pointer",
+        "Speckit T050–T054 done"
+      ],
+      "notes": "",
+      "risk": "",
+      "activity": [
+        {
+          "at": "",
+          "message": "2026-11-28 — Task created",
+          "kind": "updated"
+        }
+      ],
+      "activityPeek": "2026-11-28 — Task created",
+      "lastUpdated": "2026-11-28T16:07:12.383Z",
+      "sourcePath": "backlog-lemo/pro/tasks/planned/task-8.5.md",
+      "timeSpent": {
+        "agentMs": 0,
+        "humanMs": 0,
+        "combinedMs": 0,
+        "isActive": false
+      }
+    },
+    "8.2": {
+      "id": "8.2",
+      "title": "US2 — Local repo_path thin evidence on gap_analysis",
+      "status": "in_progress",
+      "column": "inProgress",
+      "priority": "high",
+      "owner": "Dev Team",
+      "description": "RepoEvidenceService: resolve absolute dir, root allowlist reads, LocalEvidenceRef; integrate into gap_analysis body; RO attest; fixture mini_repo.",
+      "descriptionPeek": "RepoEvidenceService: resolve absolute dir, root allowlist reads, LocalEvidenceR…",
+      "dependencies": [
+        "8.1"
+      ],
+      "dependencyCount": 1,
+      "acceptanceCriteria": [
+        "options.repo_path absolute dir works; missing → repo_path_missing",
+        "body.local_evidence populated from allowlist",
+        "framework sources remain framework-only",
+        "Fixture unchanged after generate",
+        "Speckit T020–T028 done"
+      ],
+      "notes": "",
+      "risk": "",
+      "activity": [
+        {
+          "at": "2026-11-28T16:08:49.627Z",
+          "message": "Moved to In Progress · Status → In Progress — US2 — Local repo_path thin evidence on gap_analysis",
+          "kind": "updated",
+          "taskId": "8.2",
+          "title": "US2 — Local repo_path thin evidence on gap_analysis"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 16:08 — 8.1 done 2340fd7; start 8.2 repo_path evidence",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 — Task created",
+          "kind": "updated"
+        }
+      ],
+      "activityPeek": "Moved to In Progress · Status → In Progress — US2 — Local repo_path thin evidence on gap_analysis",
+      "lastUpdated": "2026-11-28T16:08:49.444Z",
+      "sourcePath": "backlog-lemo/pro/tasks/planned/task-8.2.md",
+      "timeSpent": {
+        "agentMs": 1,
+        "humanMs": 0,
+        "combinedMs": 1,
+        "isActive": true
+      }
+    },
     "1.0": {
       "id": "1.0",
       "title": "Phase 0: Speckit + AWP init under assistant/; constitution and boundaries",
@@ -2366,15 +2925,18 @@
       "activity": [
         {
           "at": "",
-          "message": "2026-11-27 — Marked complete: prepare-all + deepen + OQ/UX docs present"
+          "message": "2026-11-27 — Marked complete: prepare-all + deepen + OQ/UX docs present",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 10:47 — Task created (user.md)"
+          "message": "2026-11-27 10:47 — Task created (user.md)",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Refined against Speckit + base.md"
+          "message": "2026-11-27 — Refined against Speckit + base.md",
+          "kind": "updated"
         }
       ],
       "activityPeek": "2026-11-27 — Refined against Speckit + base.md",
@@ -2408,15 +2970,18 @@
       "activity": [
         {
           "at": "",
-          "message": "2026-11-27 — Marked complete: prepare-all + deepen + OQ/UX docs present"
+          "message": "2026-11-27 — Marked complete: prepare-all + deepen + OQ/UX docs present",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 10:47 — Task created (user.md)"
+          "message": "2026-11-27 10:47 — Task created (user.md)",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Refined against Speckit + `assistant/base.md` (awp refine / prepare-all-specs)"
+          "message": "2026-11-27 — Refined against Speckit + `assistant/base.md` (awp refine / prepare-all-specs)",
+          "kind": "updated"
         }
       ],
       "activityPeek": "2026-11-27 — Refined against Speckit + `assistant/base.md` (awp refine / prepare-all-specs)",
@@ -2452,15 +3017,18 @@
       "activity": [
         {
           "at": "",
-          "message": "2026-11-27 — Marked complete: prepare-all + deepen + OQ/UX docs present"
+          "message": "2026-11-27 — Marked complete: prepare-all + deepen + OQ/UX docs present",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 10:47 — Task created (user.md)"
+          "message": "2026-11-27 10:47 — Task created (user.md)",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Refined against Speckit + `assistant/base.md` (awp refine / prepare-all-specs)"
+          "message": "2026-11-27 — Refined against Speckit + `assistant/base.md` (awp refine / prepare-all-specs)",
+          "kind": "updated"
         }
       ],
       "activityPeek": "2026-11-27 — Refined against Speckit + `assistant/base.md` (awp refine / prepare-all-specs)",
@@ -2496,15 +3064,18 @@
       "activity": [
         {
           "at": "",
-          "message": "2026-11-27 — Marked complete: prepare-all + deepen + OQ/UX docs present"
+          "message": "2026-11-27 — Marked complete: prepare-all + deepen + OQ/UX docs present",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 10:47 — Task created (user.md)"
+          "message": "2026-11-27 10:47 — Task created (user.md)",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Refined against Speckit + `assistant/base.md` (awp refine / prepare-all-specs)"
+          "message": "2026-11-27 — Refined against Speckit + `assistant/base.md` (awp refine / prepare-all-specs)",
+          "kind": "updated"
         }
       ],
       "activityPeek": "2026-11-27 — Refined against Speckit + `assistant/base.md` (awp refine / prepare-all-specs)",
@@ -2540,15 +3111,18 @@
       "activity": [
         {
           "at": "",
-          "message": "2026-11-27 — Marked complete: prepare-all + deepen + OQ/UX docs present"
+          "message": "2026-11-27 — Marked complete: prepare-all + deepen + OQ/UX docs present",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 10:47 — Task created (user.md)"
+          "message": "2026-11-27 10:47 — Task created (user.md)",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Refined against Speckit + `assistant/base.md` (awp refine / prepare-all-specs)"
+          "message": "2026-11-27 — Refined against Speckit + `assistant/base.md` (awp refine / prepare-all-specs)",
+          "kind": "updated"
         }
       ],
       "activityPeek": "2026-11-27 — Refined against Speckit + `assistant/base.md` (awp refine / prepare-all-specs)",
@@ -2585,15 +3159,18 @@
       "activity": [
         {
           "at": "",
-          "message": "2026-11-27 — Marked complete: prepare-all + deepen + OQ/UX docs present"
+          "message": "2026-11-27 — Marked complete: prepare-all + deepen + OQ/UX docs present",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 10:47 — Task created (user.md)"
+          "message": "2026-11-27 10:47 — Task created (user.md)",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Refined against Speckit + `assistant/base.md` (awp refine / prepare-all-specs)"
+          "message": "2026-11-27 — Refined against Speckit + `assistant/base.md` (awp refine / prepare-all-specs)",
+          "kind": "updated"
         }
       ],
       "activityPeek": "2026-11-27 — Refined against Speckit + `assistant/base.md` (awp refine / prepare-all-specs)",
@@ -2630,15 +3207,18 @@
       "activity": [
         {
           "at": "",
-          "message": "2026-11-27 — Marked complete: prepare-all + deepen + OQ/UX docs present"
+          "message": "2026-11-27 — Marked complete: prepare-all + deepen + OQ/UX docs present",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 10:47 — Task created (user.md)"
+          "message": "2026-11-27 10:47 — Task created (user.md)",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Refined against Speckit + `assistant/base.md` (awp refine / prepare-all-specs)"
+          "message": "2026-11-27 — Refined against Speckit + `assistant/base.md` (awp refine / prepare-all-specs)",
+          "kind": "updated"
         }
       ],
       "activityPeek": "2026-11-27 — Refined against Speckit + `assistant/base.md` (awp refine / prepare-all-specs)",
@@ -2675,15 +3255,18 @@
       "activity": [
         {
           "at": "",
-          "message": "2026-11-27 — Marked complete: prepare-all + deepen + OQ/UX docs present"
+          "message": "2026-11-27 — Marked complete: prepare-all + deepen + OQ/UX docs present",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 10:47 — Task created (user.md)"
+          "message": "2026-11-27 10:47 — Task created (user.md)",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Refined against Speckit + `assistant/base.md` (awp refine / prepare-all-specs)"
+          "message": "2026-11-27 — Refined against Speckit + `assistant/base.md` (awp refine / prepare-all-specs)",
+          "kind": "updated"
         }
       ],
       "activityPeek": "2026-11-27 — Refined against Speckit + `assistant/base.md` (awp refine / prepare-all-specs)",
@@ -2720,15 +3303,18 @@
       "activity": [
         {
           "at": "",
-          "message": "2026-11-27 — Marked complete: prepare-all + deepen + OQ/UX docs present"
+          "message": "2026-11-27 — Marked complete: prepare-all + deepen + OQ/UX docs present",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 10:47 — Task created (user.md)"
+          "message": "2026-11-27 10:47 — Task created (user.md)",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Refined against Speckit + `assistant/base.md` (awp refine / prepare-all-specs)"
+          "message": "2026-11-27 — Refined against Speckit + `assistant/base.md` (awp refine / prepare-all-specs)",
+          "kind": "updated"
         }
       ],
       "activityPeek": "2026-11-27 — Refined against Speckit + `assistant/base.md` (awp refine / prepare-all-specs)",
@@ -2764,19 +3350,23 @@
       "activity": [
         {
           "at": "",
-          "message": "2026-11-27 14:49 — 2026-11-27 — Phase 1 parent closed after 2.1–2.7 and human acceptance"
+          "message": "2026-11-27 14:49 — 2026-11-27 — Phase 1 parent closed after 2.1–2.7 and human acceptance",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Phase 1 complete: subtasks 2.1–2.7 done; report accepted; no framework/presentation writes."
+          "message": "2026-11-27 — Phase 1 complete: subtasks 2.1–2.7 done; report accepted; no framework/presentation writes.",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Task created / prior refine"
+          "message": "2026-11-27 — Task created / prior refine",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md"
+          "message": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md",
+          "kind": "updated"
         }
       ],
       "activityPeek": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md",
@@ -2813,27 +3403,28 @@
       "activity": [
         {
           "at": "",
-          "message": "2026-11-27 14:28 — awp next — 2.1 inventory complete; start 2.2 report skeleton (Speckit T007)"
+          "message": "2026-11-27 14:28 — Status reset — task 2.2 started",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 14:28 — Status reset — task 2.2 started"
+          "message": "2026-11-27 14:02 — awp start — Phase 1 ship begins (Speckit 002 T004–T006)",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 14:02 — awp start — Phase 1 ship begins (Speckit 002 T004–T006)"
+          "message": "2026-11-27 — Delivered `docs/framework-inventory/` (tree, MANIFEST summary, relations); commit `c7a05c8`; awaiting `awp next` → complete 2.1 / start 2.2",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Delivered `docs/framework-inventory/` (tree, MANIFEST summary, relations); commit `c7a05c8`; awaiting `awp next` → complete 2.1 / start 2.2"
+          "message": "2026-11-27 — Task created / prior refine",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Task created / prior refine"
-        },
-        {
-          "at": "",
-          "message": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md"
+          "message": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md",
+          "kind": "updated"
         }
       ],
       "activityPeek": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md",
@@ -2869,27 +3460,28 @@
       "activity": [
         {
           "at": "",
-          "message": "2026-11-27 14:30 — awp next through Phase 1 — start T008 explicit relationships"
+          "message": "2026-11-27 14:30 — Status reset — task 2.3 started",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 14:30 — Status reset — task 2.3 started"
+          "message": "2026-11-27 14:28 — awp next — 2.1 inventory complete; start 2.2 report skeleton (Speckit T007)",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 14:28 — awp next — 2.1 inventory complete; start 2.2 report skeleton (Speckit T007)"
+          "message": "2026-11-27 — Wrote `assistant/docs/framework-inspection.md` sections 1–2 + placeholders 3–10; Speckit T007 ticked",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Wrote `assistant/docs/framework-inspection.md` sections 1–2 + placeholders 3–10; Speckit T007 ticked"
+          "message": "2026-11-27 — Task created / prior refine",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Task created / prior refine"
-        },
-        {
-          "at": "",
-          "message": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md"
+          "message": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md",
+          "kind": "updated"
         }
       ],
       "activityPeek": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md",
@@ -2925,23 +3517,28 @@
       "activity": [
         {
           "at": "",
-          "message": "2026-11-27 14:31 — 2026-11-27 — awp next: T008 explicit §3 done; start T009 implicit §4"
+          "message": "2026-11-27 14:31 — 2026-11-27 — awp next: T008 explicit §3 done; start T009 implicit §4",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 14:31 — Status reset — task 2.4 started"
+          "message": "2026-11-27 14:31 — Status reset — task 2.4 started",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 14:30 — awp next through Phase 1 — start T008 explicit relationships"
+          "message": "2026-11-27 14:30 — awp next through Phase 1 — start T008 explicit relationships",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Task created / prior refine"
+          "message": "2026-11-27 — Task created / prior refine",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md"
+          "message": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md",
+          "kind": "updated"
         }
       ],
       "activityPeek": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md",
@@ -2977,31 +3574,28 @@
       "activity": [
         {
           "at": "",
-          "message": "2026-11-27 — awp next: T009 closed"
+          "message": "2026-11-27 14:32 — Status reset — task 2.5 started",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 14:32 — 2026-11-27 — awp next: T009 implicit §4 closed; start T010–T011 mixed + hybrid ID"
+          "message": "2026-11-27 — awp next: verified §4 Implicit (I1–I3 strict-useful) in framework-inspection.md (T009)",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 14:32 — Status reset — task 2.5 started"
+          "message": "2026-11-27 14:31 — 2026-11-27 — awp next: T008 explicit §3 done; start T009 implicit §4",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — awp next: verified §4 Implicit (I1–I3 strict-useful) in framework-inspection.md (T009)"
+          "message": "2026-11-27 — Task created / prior refine",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 14:31 — 2026-11-27 — awp next: T008 explicit §3 done; start T009 implicit §4"
-        },
-        {
-          "at": "",
-          "message": "2026-11-27 — Task created / prior refine"
-        },
-        {
-          "at": "",
-          "message": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md"
+          "message": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md",
+          "kind": "updated"
         }
       ],
       "activityPeek": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md",
@@ -3038,27 +3632,28 @@
       "activity": [
         {
           "at": "",
-          "message": "2026-11-27 14:32 — 2026-11-27 — awp next: T010–T011 closed; start T012–T014 attestation/handoffs"
+          "message": "2026-11-27 14:32 — Status reset — task 2.6 started",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 14:32 — Status reset — task 2.6 started"
+          "message": "2026-11-27 — awp next: verified §5 mixed + §6 hybrid ID (T010–T011)",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — awp next: verified §5 mixed + §6 hybrid ID (T010–T011)"
+          "message": "2026-11-27 14:32 — 2026-11-27 — awp next: T009 implicit §4 closed; start T010–T011 mixed + hybrid ID",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 14:32 — 2026-11-27 — awp next: T009 implicit §4 closed; start T010–T011 mixed + hybrid ID"
+          "message": "2026-11-27 — Task created / prior refine",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Task created / prior refine"
-        },
-        {
-          "at": "",
-          "message": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md"
+          "message": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md",
+          "kind": "updated"
         }
       ],
       "activityPeek": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md",
@@ -3095,27 +3690,28 @@
       "activity": [
         {
           "at": "",
-          "message": "2026-11-27 14:32 — 2026-11-27 — awp next: T012–T014 closed; start T015–T019 design-context + acceptance gate"
+          "message": "2026-11-27 14:32 — Status reset — task 2.7 started",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 14:32 — Status reset — task 2.7 started"
+          "message": "2026-11-27 — awp next: verified §8–§10 + git RO (no framework/presentation diffs from inspection) T012–T014",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — awp next: verified §8–§10 + git RO (no framework/presentation diffs from inspection) T012–T014"
+          "message": "2026-11-27 14:32 — 2026-11-27 — awp next: T010–T011 closed; start T012–T014 attestation/handoffs",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 14:32 — 2026-11-27 — awp next: T010–T011 closed; start T012–T014 attestation/handoffs"
+          "message": "2026-11-27 — Task created / prior refine",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Task created / prior refine"
-        },
-        {
-          "at": "",
-          "message": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md"
+          "message": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md",
+          "kind": "updated"
         }
       ],
       "activityPeek": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md",
@@ -3153,31 +3749,28 @@
       "activity": [
         {
           "at": "",
-          "message": "2026-11-27 14:49 — 2026-11-27 — SC-006 accepted; Phase 1 card closed"
+          "message": "2026-11-27 14:33 — 2026-11-27 — awaiting human acceptance of framework-inspection.md (SC-006 / T019) before Phase 1 close",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — human accepted framework-inspection.md (SC-006/T019). feature.json → specs/003-rag-grounding. T020/T021 verify OK."
+          "message": "2026-11-27 — awp next: T015–T018 done (OQ notes, §20 evidence ticks, deferred OQs, checklist SC-001–005). **Blocked on T019 / SC-006 human acceptance** — do not advance feature.json to 003.",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 14:33 — 2026-11-27 — awaiting human acceptance of framework-inspection.md (SC-006 / T019) before Phase 1 close"
+          "message": "2026-11-27 14:32 — 2026-11-27 — awp next: T012–T014 closed; start T015–T019 design-context + acceptance gate",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — awp next: T015–T018 done (OQ notes, §20 evidence ticks, deferred OQs, checklist SC-001–005). **Blocked on T019 / SC-006 human acceptance** — do not advance feature.json to 003."
+          "message": "2026-11-27 — Task created / prior refine",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 14:32 — 2026-11-27 — awp next: T012–T014 closed; start T015–T019 design-context + acceptance gate"
-        },
-        {
-          "at": "",
-          "message": "2026-11-27 — Task created / prior refine"
-        },
-        {
-          "at": "",
-          "message": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md"
+          "message": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md",
+          "kind": "updated"
         }
       ],
       "activityPeek": "- 2026-11-27 — awp refine ALL parents 2.0–7.0 vs Speckit deepened packs + base.md",
@@ -3215,19 +3808,23 @@
       "activity": [
         {
           "at": "",
-          "message": "2026-11-27 15:06 — 2026-11-27 — Phase 2 parent closed after 3.1–3.4"
+          "message": "2026-11-27 15:06 — 2026-11-27 — Phase 2 parent closed after 3.1–3.4",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Phase 2 parent closed after 3.1–3.4"
+          "message": "2026-11-27 — Phase 2 parent closed after 3.1–3.4",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Aligned to Speckit tasks refresh (post-clarify plan/tasks)"
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (post-clarify plan/tasks)",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Task created / prior refine"
+          "message": "2026-11-27 — Task created / prior refine",
+          "kind": "updated"
         }
       ],
       "activityPeek": "2026-11-27 — Task created / prior refine",
@@ -3266,27 +3863,28 @@
       "activity": [
         {
           "at": "",
-          "message": "2026-11-27 15:04 — 2026-11-27 — awp next: 3.1 ingest done; start RRF retrieval T016–T021"
+          "message": "2026-11-27 15:04 — Status reset — task 3.2 started",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 15:04 — Status reset — task 3.2 started"
+          "message": "2026-11-27 — awp next: ingest 375 chunks; pytest ingest smoke green",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — awp next: ingest 375 chunks; pytest ingest smoke green"
+          "message": "2026-11-27 15:00 — 2026-11-27 — awp next Phase 2: start foundation + ingest (T004–T015)",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 15:00 — 2026-11-27 — awp next Phase 2: start foundation + ingest (T004–T015)"
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T004–T015)",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T004–T015)"
-        },
-        {
-          "at": "",
-          "message": "2026-11-27 — Task created / prior refine"
+          "message": "2026-11-27 — Task created / prior refine",
+          "kind": "updated"
         }
       ],
       "activityPeek": "2026-11-27 — Task created / prior refine",
@@ -3325,23 +3923,28 @@
       "activity": [
         {
           "at": "",
-          "message": "2026-11-27 15:05 — 2026-11-27 — awp next: 3.2 RRF done; start grounding T022–T026"
+          "message": "2026-11-27 15:05 — 2026-11-27 — awp next: 3.2 RRF done; start grounding T022–T026",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 15:05 — Status reset — task 3.3 started"
+          "message": "2026-11-27 15:05 — Status reset — task 3.3 started",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 15:04 — 2026-11-27 — awp next: 3.1 ingest done; start RRF retrieval T016–T021"
+          "message": "2026-11-27 15:04 — 2026-11-27 — awp next: 3.1 ingest done; start RRF retrieval T016–T021",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T016–T021 + RRF)"
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T016–T021 + RRF)",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Task created / prior refine"
+          "message": "2026-11-27 — Task created / prior refine",
+          "kind": "updated"
         }
       ],
       "activityPeek": "2026-11-27 — Task created / prior refine",
@@ -3381,27 +3984,28 @@
       "activity": [
         {
           "at": "",
-          "message": "2026-11-27 15:05 — 2026-11-27 — awp next: 3.3 grounding done; start eval/ADR/OQ T030–T035"
+          "message": "2026-11-27 15:05 — Status reset — task 3.4 started",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 15:05 — Status reset — task 3.4 started"
+          "message": "2026-11-27 — awp next: grounding covered/partial/abstain fixtures green",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — awp next: grounding covered/partial/abstain fixtures green"
+          "message": "2026-11-27 15:05 — 2026-11-27 — awp next: 3.2 RRF done; start grounding T022–T026",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 15:05 — 2026-11-27 — awp next: 3.2 RRF done; start grounding T022–T026"
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T022–T026 + covered/partial)",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T022–T026 + covered/partial)"
-        },
-        {
-          "at": "",
-          "message": "2026-11-27 — Task created / prior refine"
+          "message": "2026-11-27 — Task created / prior refine",
+          "kind": "updated"
         }
       ],
       "activityPeek": "2026-11-27 — Task created / prior refine",
@@ -3440,23 +4044,28 @@
       "activity": [
         {
           "at": "",
-          "message": "2026-11-27 15:06 — 2026-11-27 — Phase 2 card closed"
+          "message": "2026-11-27 15:06 — 2026-11-27 — Phase 2 card closed",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — awp next: eval green; ADR-0001; OQ/SC; feature.json → 004"
+          "message": "2026-11-27 — awp next: eval green; ADR-0001; OQ/SC; feature.json → 004",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 15:05 — 2026-11-27 — awp next: 3.3 grounding done; start eval/ADR/OQ T030–T035"
+          "message": "2026-11-27 15:05 — 2026-11-27 — awp next: 3.3 grounding done; start eval/ADR/OQ T030–T035",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T030–T035 + ADR gate)"
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T030–T035 + ADR gate)",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Task created / prior refine"
+          "message": "2026-11-27 — Task created / prior refine",
+          "kind": "updated"
         }
       ],
       "activityPeek": "2026-11-27 — Task created / prior refine",
@@ -3493,19 +4102,23 @@
       "activity": [
         {
           "at": "",
-          "message": "2026-11-27 15:53 — 2026-11-27 — Phase 3 parent complete; children 4.1–4.4 shipped"
+          "message": "2026-11-27 15:53 — 2026-11-27 — Phase 3 parent complete; children 4.1–4.4 shipped",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Phase 3 parent complete after 4.1–4.4"
+          "message": "2026-11-27 — Phase 3 parent complete after 4.1–4.4",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Aligned to Speckit tasks refresh (post-clarify plan/tasks)"
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (post-clarify plan/tasks)",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Task created / prior refine"
+          "message": "2026-11-27 — Task created / prior refine",
+          "kind": "updated"
         }
       ],
       "activityPeek": "2026-11-27 — Task created / prior refine",
@@ -3544,27 +4157,28 @@
       "activity": [
         {
           "at": "",
-          "message": "2026-11-27 15:44 — 2026-11-27 — awp next: 4.1 done; start MCP stdio tools T013–T017"
+          "message": "2026-11-27 15:44 — Status reset — task 4.2 started",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 15:44 — Status reset — task 4.2 started"
+          "message": "2026-11-27 — awp next: lemo/ relocate + app_db + import lint; 12 tests green",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — awp next: lemo/ relocate + app_db + import lint; 12 tests green"
+          "message": "2026-11-27 15:43 — 2026-11-27 — awp next Phase 3: start lemo/ hex + relocate RAG (T004–T012)",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 15:43 — 2026-11-27 — awp next Phase 3: start lemo/ hex + relocate RAG (T004–T012)"
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T004–T012)",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T004–T012)"
-        },
-        {
-          "at": "",
-          "message": "2026-11-27 — Task created / prior refine"
+          "message": "2026-11-27 — Task created / prior refine",
+          "kind": "updated"
         }
       ],
       "activityPeek": "2026-11-27 — Task created / prior refine",
@@ -3602,27 +4216,28 @@
       "activity": [
         {
           "at": "",
-          "message": "2026-11-27 15:48 — 2026-11-27 — awp next: 4.2 MCP tools shipped; start catalogue registry CI+health T020–T025"
+          "message": "2026-11-27 15:48 — Status reset — task 4.3 started",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 15:48 — Status reset — task 4.3 started"
+          "message": "2026-11-27 — Implemented health/search/explain MCP stdio; T013–T017; Inspector stub",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Implemented health/search/explain MCP stdio; T013–T017; Inspector stub"
+          "message": "2026-11-27 15:44 — 2026-11-27 — awp next: 4.1 done; start MCP stdio tools T013–T017",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 15:44 — 2026-11-27 — awp next: 4.1 done; start MCP stdio tools T013–T017"
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T013–T017)",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T013–T017)"
-        },
-        {
-          "at": "",
-          "message": "2026-11-27 — Task created / prior refine"
+          "message": "2026-11-27 — Task created / prior refine",
+          "kind": "updated"
         }
       ],
       "activityPeek": "2026-11-27 — Task created / prior refine",
@@ -3660,27 +4275,28 @@
       "activity": [
         {
           "at": "",
-          "message": "2026-11-27 15:50 — 2026-11-27 — awp next: 4.3 catalogue done; start Inspector/ADR/handoff T030–T035"
+          "message": "2026-11-27 15:50 — Status reset — task 4.4 started",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 15:50 — Status reset — task 4.4 started"
+          "message": "2026-11-27 — Implemented catalogue registry, resource, prompt, drift tests T020–T025",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Implemented catalogue registry, resource, prompt, drift tests T020–T025"
+          "message": "2026-11-27 15:48 — 2026-11-27 — awp next: 4.2 MCP tools shipped; start catalogue registry CI+health T020–T025",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 15:48 — 2026-11-27 — awp next: 4.2 MCP tools shipped; start catalogue registry CI+health T020–T025"
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T020–T025)",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T020–T025)"
-        },
-        {
-          "at": "",
-          "message": "2026-11-27 — Task created / prior refine"
+          "message": "2026-11-27 — Task created / prior refine",
+          "kind": "updated"
         }
       ],
       "activityPeek": "2026-11-27 — Task created / prior refine",
@@ -3719,23 +4335,28 @@
       "activity": [
         {
           "at": "",
-          "message": "2026-11-27 15:52 — 2026-11-27 — awp next: 4.4 done; Phase 3 polish + 005 handoff"
+          "message": "2026-11-27 15:52 — 2026-11-27 — awp next: 4.4 done; Phase 3 polish + 005 handoff",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — SC-001 stdio smoke; ADR-0002/0003; OQ 10–12; handoff 005"
+          "message": "2026-11-27 — SC-001 stdio smoke; ADR-0002/0003; OQ 10–12; handoff 005",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 15:50 — 2026-11-27 — awp next: 4.3 catalogue done; start Inspector/ADR/handoff T030–T035"
+          "message": "2026-11-27 15:50 — 2026-11-27 — awp next: 4.3 catalogue done; start Inspector/ADR/handoff T030–T035",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T030–T035)"
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T030–T035)",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Task created / prior refine"
+          "message": "2026-11-27 — Task created / prior refine",
+          "kind": "updated"
         }
       ],
       "activityPeek": "2026-11-27 — Task created / prior refine",
@@ -3772,27 +4393,28 @@
       "activity": [
         {
           "at": "",
-          "message": "2026-11-27 16:50 — Phase 4 parent complete; children 5.1–5.4 shipped"
+          "message": "2026-11-27 17:56 — Phase 4 parent complete; children 5.1–5.4 shipped (9ed4121, dbeecfb, 12736f9, 72141ab)",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 17:56 — Phase 4 parent complete; children 5.1–5.4 shipped (9ed4121, dbeecfb, 12736f9, 72141ab)"
+          "message": "2026-11-27 16:50 — 5.4 committed 72141ab; start Phase 4 parent rollup 5.0",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 16:50 — 5.4 committed 72141ab; start Phase 4 parent rollup 5.0"
+          "message": "2026-11-27 16:13 — Task started (backlog_sync)",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 16:13 — Task started (backlog_sync)"
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (post-clarify plan/tasks)",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Aligned to Speckit tasks refresh (post-clarify plan/tasks)"
-        },
-        {
-          "at": "",
-          "message": "2026-11-27 — Task created / prior refine"
+          "message": "2026-11-27 — Task created / prior refine",
+          "kind": "updated"
         }
       ],
       "activityPeek": "2026-11-27 — Task created / prior refine",
@@ -3829,27 +4451,28 @@
       "activity": [
         {
           "at": "",
-          "message": "2026-11-27 16:16 — 2026-11-27 — awp next: 5.1 done; start browse/related MCP T020–T024"
+          "message": "2026-11-27 16:16 — Status reset — task 5.2 started",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 16:16 — Status reset — task 5.2 started"
+          "message": "2026-11-27 — Implemented rebuild + lemo catalogue scaffold T004–T013",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Implemented rebuild + lemo catalogue scaffold T004–T013"
+          "message": "2026-11-27 16:14 — 2026-11-27 — awp next: start 5.1 scaffold + rebuild T004–T013",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 16:14 — 2026-11-27 — awp next: start 5.1 scaffold + rebuild T004–T013"
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T004–T008, T010–T013)",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T004–T008, T010–T013)"
-        },
-        {
-          "at": "",
-          "message": "2026-11-27 — Task created / prior refine"
+          "message": "2026-11-27 — Task created / prior refine",
+          "kind": "updated"
         }
       ],
       "activityPeek": "2026-11-27 — Task created / prior refine",
@@ -3886,27 +4509,28 @@
       "activity": [
         {
           "at": "",
-          "message": "2026-11-27 17:55 — Hygiene: DoD/AC boxes aligned to Speckit ticks + completed status"
+          "message": "2026-11-27 16:45 — 2026-11-27 — awp next: 5.2 done; start curated skills + discover T030–T034",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 16:45 — 2026-11-27 — awp next: 5.2 done; start curated skills + discover T030–T034"
+          "message": "2026-11-27 16:45 — Status reset — task 5.3 started",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 16:45 — Status reset — task 5.3 started"
+          "message": "2026-11-27 16:16 — 2026-11-27 — awp next: 5.1 done; start browse/related MCP T020–T024",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 16:16 — 2026-11-27 — awp next: 5.1 done; start browse/related MCP T020–T024"
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T020–T024)",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T020–T024)"
-        },
-        {
-          "at": "",
-          "message": "2026-11-27 — Task created / prior refine"
+          "message": "2026-11-27 — Task created / prior refine",
+          "kind": "updated"
         }
       ],
       "activityPeek": "2026-11-27 — Task created / prior refine",
@@ -3943,27 +4567,28 @@
       "activity": [
         {
           "at": "",
-          "message": "2026-11-27 16:47 — 5.3 committed 12736f9; start docs §4.4 + OQ + handoff T040–T046"
+          "message": "2026-11-27 16:47 — Status reset — task 5.4 started",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 16:47 — Status reset — task 5.4 started"
+          "message": "2026-11-27 17:50 — Shipped curated skills.json + SkillsService + skills_discover MCP/prompt; pytest skills+mcp green",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 17:50 — Shipped curated skills.json + SkillsService + skills_discover MCP/prompt; pytest skills+mcp green"
+          "message": "2026-11-27 16:45 — 2026-11-27 — awp next: 5.2 done; start curated skills + discover T030–T034",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 16:45 — 2026-11-27 — awp next: 5.2 done; start curated skills + discover T030–T034"
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T030–T034)",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T030–T034)"
-        },
-        {
-          "at": "",
-          "message": "2026-11-27 — Task created / prior refine"
+          "message": "2026-11-27 — Task created / prior refine",
+          "kind": "updated"
         }
       ],
       "activityPeek": "2026-11-27 — Task created / prior refine",
@@ -4001,27 +4626,28 @@
       "activity": [
         {
           "at": "",
-          "message": "2026-11-27 16:50 — 5.4 committed 72141ab; start Phase 4 parent rollup 5.0"
+          "message": "2026-11-27 16:50 — Status reset — task 5.0 started",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 16:50 — Status reset — task 5.0 started"
+          "message": "2026-11-27 17:55 — Docs §4.4 + ADR-0004 + OQ/SC/handoff to 006; feature.json → 006",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 17:55 — Docs §4.4 + ADR-0004 + OQ/SC/handoff to 006; feature.json → 006"
+          "message": "2026-11-27 16:47 — 5.3 committed 12736f9; start docs §4.4 + OQ + handoff T040–T046",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 16:47 — 5.3 committed 12736f9; start docs §4.4 + OQ + handoff T040–T046"
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T040–T046)",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T040–T046)"
-        },
-        {
-          "at": "",
-          "message": "2026-11-27 — Task created / prior refine"
+          "message": "2026-11-27 — Task created / prior refine",
+          "kind": "updated"
         }
       ],
       "activityPeek": "2026-11-27 — Task created / prior refine",
@@ -4058,19 +4684,23 @@
       "activity": [
         {
           "at": "",
-          "message": "2026-11-27 17:18 — 2026-11-27 — Phase 5 complete; children 6.1–6.4 shipped"
+          "message": "2026-11-27 17:18 — 2026-11-27 — Phase 5 complete; children 6.1–6.4 shipped",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 18:30 — Phase 5 parent rollup; children 6.1–6.4 shipped (8c000d4, c78dad5, 895d3f7, 436512a)"
+          "message": "2026-11-27 18:30 — Phase 5 parent rollup; children 6.1–6.4 shipped (8c000d4, c78dad5, 895d3f7, 436512a)",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Aligned to Speckit tasks refresh (post-clarify plan/tasks)"
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (post-clarify plan/tasks)",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Task created / prior refine"
+          "message": "2026-11-27 — Task created / prior refine",
+          "kind": "updated"
         }
       ],
       "activityPeek": "2026-11-27 — Task created / prior refine",
@@ -4107,23 +4737,28 @@
       "activity": [
         {
           "at": "",
-          "message": "2026-11-27 17:14 — 6.1 committed 8c000d4; start GapAnalysis generate/validate/render T020–T025"
+          "message": "2026-11-27 17:14 — 6.1 committed 8c000d4; start GapAnalysis generate/validate/render T020–T025",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 17:14 — Status reset — task 6.2 started"
+          "message": "2026-11-27 17:14 — Status reset — task 6.2 started",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 17:12 — awp next Phase 5: start scaffold + curated matrix + GapAnalysis schema T004–T014"
+          "message": "2026-11-27 17:12 — awp next Phase 5: start scaffold + curated matrix + GapAnalysis schema T004–T014",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T004–T014)"
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T004–T014)",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Task created / prior refine"
+          "message": "2026-11-27 — Task created / prior refine",
+          "kind": "updated"
         }
       ],
       "activityPeek": "2026-11-27 — Task created / prior refine",
@@ -4160,23 +4795,28 @@
       "activity": [
         {
           "at": "",
-          "message": "2026-11-27 17:15 — 6.2 committed c78dad5; start MCP generate/validate/capability_list T030–T035"
+          "message": "2026-11-27 17:15 — 6.2 committed c78dad5; start MCP generate/validate/capability_list T030–T035",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 17:15 — Status reset — task 6.3 started"
+          "message": "2026-11-27 17:15 — Status reset — task 6.3 started",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 17:14 — 6.1 committed 8c000d4; start GapAnalysis generate/validate/render T020–T025"
+          "message": "2026-11-27 17:14 — 6.1 committed 8c000d4; start GapAnalysis generate/validate/render T020–T025",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T020–T025)"
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T020–T025)",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Task created / prior refine"
+          "message": "2026-11-27 — Task created / prior refine",
+          "kind": "updated"
         }
       ],
       "activityPeek": "2026-11-27 — Task created / prior refine",
@@ -4213,27 +4853,28 @@
       "activity": [
         {
           "at": "",
-          "message": "2026-11-27 17:17 — 2026-11-27 — 6.3 committed 895d3f7; start INDEX + docs + OQ + handoff T040–T047"
+          "message": "2026-11-27 17:17 — Status reset — task 6.4 started",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 17:17 — Status reset — task 6.4 started"
+          "message": "2026-11-27 18:15 — MCP tools + registry + tests green; Speckit T030–T035 ticked",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 18:15 — MCP tools + registry + tests green; Speckit T030–T035 ticked"
+          "message": "2026-11-27 17:15 — 6.2 committed c78dad5; start MCP generate/validate/capability_list T030–T035",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 17:15 — 6.2 committed c78dad5; start MCP generate/validate/capability_list T030–T035"
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T030–T035)",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T030–T035)"
-        },
-        {
-          "at": "",
-          "message": "2026-11-27 — Task created / prior refine"
+          "message": "2026-11-27 — Task created / prior refine",
+          "kind": "updated"
         }
       ],
       "activityPeek": "2026-11-27 — Task created / prior refine",
@@ -4271,27 +4912,28 @@
       "activity": [
         {
           "at": "",
-          "message": "2026-11-27 17:18 — 2026-11-27 — 6.4 committed 436512a; close Phase 5 parent 6.0"
+          "message": "2026-11-27 17:18 — Status reset — task 6.0 started",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 17:18 — Status reset — task 6.0 started"
+          "message": "2026-11-27 18:25 — INDEX/docs/ADR-0005/OQ/handoff ready; Speckit T040–T047 ticked",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 18:25 — INDEX/docs/ADR-0005/OQ/handoff ready; Speckit T040–T047 ticked"
+          "message": "2026-11-27 17:17 — 6.3 committed 895d3f7; start INDEX + docs + OQ + handoff T040–T047",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 17:17 — 6.3 committed 895d3f7; start INDEX + docs + OQ + handoff T040–T047"
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T040–T047)",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T040–T047)"
-        },
-        {
-          "at": "",
-          "message": "2026-11-27 — Task created / prior refine"
+          "message": "2026-11-27 — Task created / prior refine",
+          "kind": "updated"
         }
       ],
       "activityPeek": "2026-11-27 — Task created / prior refine",
@@ -4329,23 +4971,28 @@
       "activity": [
         {
           "at": "",
-          "message": "2026-11-27 17:37 — 2026-11-27 — Phase 6 closed; commit 3502d21; 007 shipped"
+          "message": "2026-11-27 17:37 — 2026-11-27 — Phase 6 closed; commit 3502d21; 007 shipped",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 17:37 — Phase 6 parent close; children 7.1–7.5 shipped (873b0db…d4ddd53)"
+          "message": "2026-11-27 17:37 — Phase 6 parent close; children 7.1–7.5 shipped (873b0db…d4ddd53)",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 17:37 — 2026-11-27 — 7.5 committed d4ddd53 (OQ SC ADR-0006); start parent Phase 6 close"
+          "message": "2026-11-27 17:37 — 2026-11-27 — 7.5 committed d4ddd53 (OQ SC ADR-0006); start parent Phase 6 close",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Aligned to Speckit tasks refresh (post-clarify plan/tasks)"
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (post-clarify plan/tasks)",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Task created / prior refine"
+          "message": "2026-11-27 — Task created / prior refine",
+          "kind": "updated"
         }
       ],
       "activityPeek": "2026-11-27 — Task created / prior refine",
@@ -4382,23 +5029,28 @@
       "activity": [
         {
           "at": "",
-          "message": "2026-11-27 17:33 — 2026-11-27 — 7.1 committed 873b0db; start native install + Desktop document-only T020–T024"
+          "message": "2026-11-27 17:33 — 2026-11-27 — 7.1 committed 873b0db; start native install + Desktop document-only T020–T024",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 17:33 — Status reset — task 7.2 started"
+          "message": "2026-11-27 17:33 — Status reset — task 7.2 started",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 17:31 — 2026-11-27 — awp next Phase 6: start Docker scaffold T004–T012"
+          "message": "2026-11-27 17:31 — 2026-11-27 — awp next Phase 6: start Docker scaffold T004–T012",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T004–T012)"
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T004–T012)",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Task created / prior refine"
+          "message": "2026-11-27 — Task created / prior refine",
+          "kind": "updated"
         }
       ],
       "activityPeek": "2026-11-27 — Task created / prior refine",
@@ -4434,23 +5086,28 @@
       "activity": [
         {
           "at": "",
-          "message": "2026-11-27 17:34 — 2026-11-27 — 7.2 committed 257940a; start security/diagnostics/updates T030–T038"
+          "message": "2026-11-27 17:34 — 2026-11-27 — 7.2 committed 257940a; start security/diagnostics/updates T030–T038",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 17:34 — Status reset — task 7.3 started"
+          "message": "2026-11-27 17:34 — Status reset — task 7.3 started",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 17:33 — 2026-11-27 — 7.1 committed 873b0db; start native install + Desktop document-only T020–T024"
+          "message": "2026-11-27 17:33 — 2026-11-27 — 7.1 committed 873b0db; start native install + Desktop document-only T020–T024",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T020–T024)"
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T020–T024)",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Task created / prior refine"
+          "message": "2026-11-27 — Task created / prior refine",
+          "kind": "updated"
         }
       ],
       "activityPeek": "2026-11-27 — Task created / prior refine",
@@ -4488,23 +5145,28 @@
       "activity": [
         {
           "at": "",
-          "message": "2026-11-27 17:35 — 2026-11-27 — 7.3 committed abea917; start eval suite + docs T040–T045"
+          "message": "2026-11-27 17:35 — 2026-11-27 — 7.3 committed abea917; start eval suite + docs T040–T045",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 17:35 — Status reset — task 7.4 started"
+          "message": "2026-11-27 17:35 — Status reset — task 7.4 started",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 17:34 — 2026-11-27 — 7.2 committed 257940a; start security/diagnostics/updates T030–T038"
+          "message": "2026-11-27 17:34 — 2026-11-27 — 7.2 committed 257940a; start security/diagnostics/updates T030–T038",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T030–T038)"
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T030–T038)",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Task created / prior refine"
+          "message": "2026-11-27 — Task created / prior refine",
+          "kind": "updated"
         }
       ],
       "activityPeek": "2026-11-27 — Task created / prior refine",
@@ -4542,23 +5204,28 @@
       "activity": [
         {
           "at": "",
-          "message": "2026-11-27 17:36 — 2026-11-27 — 7.4 committed e1430bc; start OQ SC Phase 6 close T050–T056"
+          "message": "2026-11-27 17:36 — 2026-11-27 — 7.4 committed e1430bc; start OQ SC Phase 6 close T050–T056",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 17:36 — Status reset — task 7.5 started"
+          "message": "2026-11-27 17:36 — Status reset — task 7.5 started",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 17:35 — 2026-11-27 — 7.3 committed abea917; start eval suite + docs T040–T045"
+          "message": "2026-11-27 17:35 — 2026-11-27 — 7.3 committed abea917; start eval suite + docs T040–T045",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T040–T045)"
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T040–T045)",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Task created / prior refine"
+          "message": "2026-11-27 — Task created / prior refine",
+          "kind": "updated"
         }
       ],
       "activityPeek": "2026-11-27 — Task created / prior refine",
@@ -4596,27 +5263,28 @@
       "activity": [
         {
           "at": "",
-          "message": "2026-11-27 17:37 — 2026-11-27 — 7.5 committed d4ddd53 (OQ SC ADR-0006); start parent Phase 6 close"
+          "message": "2026-11-27 17:37 — Status reset — task 7.0 started",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 17:37 — Status reset — task 7.0 started"
+          "message": "2026-11-27 17:37 — OQ 13–18, §20, SC checklist, ADR-0006, SPECS/BASE-COVERAGE/feature.json; T050–T056 evidence",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 17:37 — OQ 13–18, §20, SC checklist, ADR-0006, SPECS/BASE-COVERAGE/feature.json; T050–T056 evidence"
+          "message": "2026-11-27 17:36 — 2026-11-27 — 7.4 committed e1430bc; start OQ SC Phase 6 close T050–T056",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 17:36 — 2026-11-27 — 7.4 committed e1430bc; start OQ SC Phase 6 close T050–T056"
+          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T050–T056)",
+          "kind": "updated"
         },
         {
           "at": "",
-          "message": "2026-11-27 — Aligned to Speckit tasks refresh (T050–T056)"
-        },
-        {
-          "at": "",
-          "message": "2026-11-27 — Task created / prior refine"
+          "message": "2026-11-27 — Task created / prior refine",
+          "kind": "updated"
         }
       ],
       "activityPeek": "2026-11-27 — Task created / prior refine",
@@ -4628,9 +5296,213 @@
         "combinedMs": 69232,
         "isActive": false
       }
+    },
+    "8.0": {
+      "id": "8.0",
+      "title": "Foundation — refuse codes, URL detect, gap schema local_evidence",
+      "status": "completed",
+      "column": "completed",
+      "priority": "high",
+      "owner": "Dev Team",
+      "description": "Speckit T004–T008. Confirm 006 shipped; add refuse code helpers; remote URL detection module; extend gap_analysis schema with optional body.local_evidence + body.repo_path; stub error codes in mcp-capability-catalogue.md.",
+      "descriptionPeek": "Speckit T004–T008. Confirm 006 shipped; add refuse code helpers; remote URL det…",
+      "dependencies": [
+        "7.0"
+      ],
+      "dependencyCount": 1,
+      "acceptanceCriteria": [
+        "Refuse code helpers present under domain",
+        "`application/repo_evidence/url_detect.py` detects github/gitlab/bitbucket/SSH",
+        "gap_analysis.schema.json body allows optional local_evidence + repo_path",
+        "mcp-capability-catalogue.md lists 008 refuse codes (stubs OK)"
+      ],
+      "notes": "",
+      "risk": "Schema break on existing exports — additive properties only.",
+      "activity": [
+        {
+          "at": "",
+          "message": "2026-11-28 16:08 — 8.0 done bb7ab7a; start 8.1 US1 refuse remote URL",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 16:08 — Status reset — task 8.1 started",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 16:07 — awp next: start 8.0 foundation",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 — Task created for Phase 7 / Speckit 008",
+          "kind": "updated"
+        }
+      ],
+      "activityPeek": "2026-11-28 — Task created for Phase 7 / Speckit 008",
+      "lastUpdated": "2026-11-28T16:08:13.568Z",
+      "sourcePath": "backlog-lemo/pro/tasks/completed/task-8.0.md",
+      "timeSpent": {
+        "agentMs": 40272,
+        "humanMs": 0,
+        "combinedMs": 40272,
+        "isActive": false
+      }
+    },
+    "8.1": {
+      "id": "8.1",
+      "title": "US1 — Refuse bare remote repo URLs on gap_analysis",
+      "status": "completed",
+      "column": "completed",
+      "priority": "high",
+      "owner": "Dev Team",
+      "description": "Wire URL detection into DeliverableService: remote URL without usable repo_path → `remote_repo_url_without_path`; no INDEX append. Tests + quickstart US1.",
+      "descriptionPeek": "Wire URL detection into DeliverableService: remote URL without usable repo_path…",
+      "dependencies": [
+        "8.0"
+      ],
+      "dependencyCount": 1,
+      "acceptanceCriteria": [
+        "Refuse code when GitHub URL in situation and no repo_path",
+        "URL + valid repo_path does not refuse solely for URL (path may still fail in 8.2)",
+        "No INDEX append on refuse",
+        "Eval/ship-gate lightweight case",
+        "Speckit T010–T016 done"
+      ],
+      "notes": "",
+      "risk": "",
+      "activity": [
+        {
+          "at": "2026-11-28T16:08:49.627Z",
+          "message": "Moved to Completed · Status → Completed — US1 — Refuse bare remote repo URLs on gap_analysis",
+          "kind": "updated",
+          "taskId": "8.1",
+          "title": "US1 — Refuse bare remote repo URLs on gap_analysis"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 16:08 — 8.1 done 2340fd7; start 8.2 repo_path evidence",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 16:08 — Status reset — task 8.2 started",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 16:08 — 8.0 done bb7ab7a; start 8.1 US1 refuse remote URL",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 — Task created",
+          "kind": "updated"
+        }
+      ],
+      "activityPeek": "Moved to Completed · Status → Completed — US1 — Refuse bare remote repo URLs on gap_analysis",
+      "lastUpdated": "2026-11-28T16:08:49.445Z",
+      "sourcePath": "backlog-lemo/pro/tasks/completed/task-8.1.md",
+      "timeSpent": {
+        "agentMs": 35894,
+        "humanMs": 0,
+        "combinedMs": 35894,
+        "isActive": false
+      }
     }
   },
   "recentEvents": [
+    {
+      "at": "2026-11-28T16:08:49.627Z",
+      "taskId": "8.2",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "US2 — Local repo_path thin evidence on gap_analysis",
+      "message": "Moved to In Progress · Status → In Progress — US2 — Local repo_path thin evidence on gap_analysis"
+    },
+    {
+      "at": "2026-11-28T16:08:49.627Z",
+      "taskId": "8.1",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "US1 — Refuse bare remote repo URLs on gap_analysis",
+      "message": "Moved to Completed · Status → Completed — US1 — Refuse bare remote repo URLs on gap_analysis"
+    },
+    {
+      "at": "2026-11-28T16:08:13.732Z",
+      "taskId": "8.1",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "US1 — Refuse bare remote repo URLs on gap_analysis",
+      "message": "Moved to In Progress · Status → In Progress — US1 — Refuse bare remote repo URLs on gap_analysis"
+    },
+    {
+      "at": "2026-11-28T16:08:13.732Z",
+      "taskId": "8.0",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "Foundation — refuse codes, URL detect, gap schema local_evidence",
+      "message": "Moved to Completed · Status → Completed — Foundation — refuse codes, URL detect, gap schema local_evidence"
+    },
+    {
+      "at": "2026-11-28T16:07:33.460Z",
+      "taskId": "8.1",
+      "path": "",
+      "type": "added",
+      "kind": "added",
+      "title": "US1 — Refuse bare remote repo URLs on gap_analysis",
+      "message": "Added to Planned · US1 — Refuse bare remote repo URLs on gap_analysis"
+    },
+    {
+      "at": "2026-11-28T16:07:33.460Z",
+      "taskId": "8.2",
+      "path": "",
+      "type": "added",
+      "kind": "added",
+      "title": "US2 — Local repo_path thin evidence on gap_analysis",
+      "message": "Added to Planned · US2 — Local repo_path thin evidence on gap_analysis"
+    },
+    {
+      "at": "2026-11-28T16:07:33.460Z",
+      "taskId": "8.3",
+      "path": "",
+      "type": "added",
+      "kind": "added",
+      "title": "US3 — Curated codebase current-state skill",
+      "message": "Added to Planned · US3 — Curated codebase current-state skill"
+    },
+    {
+      "at": "2026-11-28T16:07:33.460Z",
+      "taskId": "8.4",
+      "path": "",
+      "type": "added",
+      "kind": "added",
+      "title": "US4 — Operator docs for share-a-repo flow",
+      "message": "Added to Planned · US4 — Operator docs for share-a-repo flow"
+    },
+    {
+      "at": "2026-11-28T16:07:33.460Z",
+      "taskId": "8.5",
+      "path": "",
+      "type": "added",
+      "kind": "added",
+      "title": "US5 — Market/adoption framing bounds (abstain)",
+      "message": "Added to Planned · US5 — Market/adoption framing bounds (abstain)"
+    },
+    {
+      "at": "2026-11-28T16:07:33.460Z",
+      "taskId": "8.0",
+      "path": "",
+      "type": "added",
+      "kind": "added",
+      "title": "Foundation — refuse codes, URL detect, gap schema local_evidence",
+      "message": "Added to In Progress · Foundation — refuse codes, URL detect, gap schema local_evidence"
+    },
     {
       "at": "2026-11-27T17:37:49.776Z",
       "taskId": "7.0",
@@ -5439,101 +6311,17 @@
       "kind": "moved",
       "title": "Hex lemo/ scaffold + relocate Phase 2 RAG + app DB",
       "message": "Moved to Completed · Status → Completed — Hex lemo/ scaffold + relocate Phase 2 RAG + app DB"
-    },
-    {
-      "at": "2026-11-27T15:44:22.616Z",
-      "taskId": "4.1",
-      "path": "task-4.1.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Hex lemo/ scaffold + relocate Phase 2 RAG + app DB",
-      "message": "Updated — Hex lemo/ scaffold + relocate Phase 2 RAG + app DB"
-    },
-    {
-      "at": "2026-11-27T15:43:37.436Z",
-      "taskId": "4.1",
-      "path": "task-4.1.md",
-      "type": "moved",
-      "kind": "moved",
-      "title": "Hex lemo/ scaffold + relocate Phase 2 RAG + app DB",
-      "message": "Moved to In Progress · Status → In Progress — Hex lemo/ scaffold + relocate Phase 2 RAG + app DB"
-    },
-    {
-      "at": "2026-11-27T15:40:06.767Z",
-      "taskId": "4.4",
-      "path": "task-4.4.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Inspector smoke + ADR + OQ + verify/handoff",
-      "message": "Title updated — Inspector smoke + ADR + OQ + verify/handoff"
-    },
-    {
-      "at": "2026-11-27T15:40:00.767Z",
-      "taskId": "4.3",
-      "path": "task-4.3.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Capability catalogue registry + CI/health match",
-      "message": "Title updated — Capability catalogue registry + CI/health match"
-    },
-    {
-      "at": "2026-11-27T15:39:56.030Z",
-      "taskId": "4.2",
-      "path": "task-4.2.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "MCP stdio tools health/search/explain",
-      "message": "Title updated — MCP stdio tools health/search/explain"
-    },
-    {
-      "at": "2026-11-27T15:39:51.583Z",
-      "taskId": "4.1",
-      "path": "task-4.1.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Hex lemo/ scaffold + relocate Phase 2 RAG + app DB",
-      "message": "Title updated — Hex lemo/ scaffold + relocate Phase 2 RAG + app DB"
-    },
-    {
-      "at": "2026-11-27T15:39:46.821Z",
-      "taskId": "4.0",
-      "path": "task-4.0.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Phase 3: Hexagonal core and MCP stdio",
-      "message": "Title updated — Phase 3: Hexagonal core and MCP stdio"
-    },
-    {
-      "at": "2026-11-27T15:06:11.715Z",
-      "taskId": "3.0",
-      "path": "task-3.0.md",
-      "type": "moved",
-      "kind": "moved",
-      "title": "Phase 2: Ingest, hybrid RAG, grounding and abstention",
-      "message": "Moved to Completed — Phase 2: Ingest, hybrid RAG, grounding and abstention"
-    },
-    {
-      "at": "2026-11-27T15:06:05.230Z",
-      "taskId": "3.4",
-      "path": "task-3.4.md",
-      "type": "moved",
-      "kind": "moved",
-      "title": "Eval gate + ADR-0001 + OQ + verify/handoff",
-      "message": "Moved to Completed · Status → Completed — Eval gate + ADR-0001 + OQ + verify/handoff"
-    },
-    {
-      "at": "2026-11-27T15:05:51.719Z",
-      "taskId": "3.0",
-      "path": "task-3.0.md",
-      "type": "status",
-      "kind": "status",
-      "title": "Phase 2: Ingest, hybrid RAG, grounding and abstention",
-      "message": "Status → Completed — Phase 2: Ingest, hybrid RAG, grounding and abstention"
     }
   ],
   "boardHealth": {
-    "inProgressIds": [],
-    "pendingPlannedIds": [],
+    "inProgressIds": [
+      "8.2"
+    ],
+    "pendingPlannedIds": [
+      "8.3",
+      "8.4",
+      "8.5"
+    ],
     "completedIds": [
       "1.0",
       "1.1",
@@ -5577,22 +6365,26 @@
       "7.2",
       "7.3",
       "7.4",
-      "7.5"
+      "7.5",
+      "8.0",
+      "8.1"
     ],
     "warnings": []
   },
   "_warnings": [],
   "timeDashboard": {
-    "agentMs": 13643168,
+    "agentMs": 13719335,
     "humanMs": 456649,
-    "combinedMs": 14099817,
-    "updatedAt": "2026-11-27T18:08:56.353Z",
-    "taskCount": 33,
-    "activeTaskIds": []
+    "combinedMs": 14175984,
+    "updatedAt": "2026-11-28T16:08:49.628Z",
+    "taskCount": 36,
+    "activeTaskIds": [
+      "8.2"
+    ]
   },
   "appRun": {
     "hasPackageJson": false,
-    "appDir": "/Users/michaelwybraniec/Documents/GitHub/one-front-framework/assistant",
+    "appDir": "/Users/michaelwybraniec/Documents/GitHub/lemo/assistant",
     "installCmd": "npm install",
     "startCmd": "npm run dev",
     "startScript": "dev",
@@ -5600,9 +6392,9 @@
     "oneLiner": "npm install && npm run dev"
   },
   "boardProgress": {
-    "completed": 43,
-    "total": 43,
-    "remaining": 0,
-    "percent": 100
+    "completed": 45,
+    "total": 49,
+    "remaining": 4,
+    "percent": 92
   }
 }

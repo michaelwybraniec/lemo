@@ -1,6 +1,6 @@
 # Task ID: 8.2
 # Title: US2 — Local repo_path thin evidence on gap_analysis
-# Status: [ ] Pending
+# Status: [~] In Progress
 # Priority: high
 # Owner: Dev Team
 # Estimated Effort: 4h
@@ -34,6 +34,7 @@ Read-only under repo_path; symlink escape → repo_path_forbidden; no framework 
 - US2 · SC-002 · FR-008-002–005
 
 ## Activity
+- 2026-11-28 16:08 — 8.1 done 2340fd7; start 8.2 repo_path evidence
 - 2026-11-28 — Task created
 
 ## Completed

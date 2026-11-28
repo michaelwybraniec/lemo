@@ -19,7 +19,7 @@
 | T001–T003 | define | **done** (specify+plan 2026-11-28) |
 | T004–T008 | **8.0** foundation | **done** |
 | T010–T016 | **8.1** US1 refuse remote URL | **done** |
-| T020–T028 | **8.2** US2 `repo_path` | planned |
+| T020–T028 | **8.2** US2 `repo_path` | **done** |
 | T030–T034 | **8.3** US3 skill | planned |
 | T040–T043 | **8.4** US4 docs | planned |
 | T050–T054 | **8.5** US5 market bounds | planned |
@@ -96,18 +96,18 @@ Clarify locks (2026-11-28): local absolute `repo_path` only; refuse bare remote 
 
 ### Tests
 
-- [ ] T020 [P] [US2] Create fixture mini-repo (`README.md` + `package.json`) under `assistant/tests/fixtures/mini_repo/`
-- [ ] T021 [P] [US2] Tests: missing/non-dir `repo_path` → `repo_path_missing` in `assistant/tests/deliverables/test_repo_path.py`
-- [ ] T022 [P] [US2] Tests: valid path yields `local_evidence`; symlink-escape → `repo_path_forbidden` in `assistant/tests/deliverables/test_repo_path.py`
+- [x] T020 [P] [US2] Create fixture mini-repo (`README.md` + `package.json`) under `assistant/tests/fixtures/mini_repo/`
+- [x] T021 [P] [US2] Tests: missing/non-dir `repo_path` → `repo_path_missing` in `assistant/tests/deliverables/test_repo_path.py`
+- [x] T022 [P] [US2] Tests: valid path yields `local_evidence`; symlink-escape → `repo_path_forbidden` in `assistant/tests/deliverables/test_repo_path.py`
 
 ### Implementation
 
-- [ ] T023 [US2] Implement `RepoEvidenceService` (resolve path, allowlist root-only reads, `RepoEvidenceBundle`) in `assistant/src/lemo/application/repo_evidence/` per contract allowlist
-- [ ] T024 [US2] Domain models `LocalEvidenceRef` / bundle dicts in `assistant/src/lemo/domain/deliverables/` or `domain/repo_evidence/` per `data-model.md` (path relative; kind enum; excerpt truncated)
-- [ ] T025 [US2] Integrate bundle into `_generate_gap_analysis` in `assistant/src/lemo/application/deliverables/service.py` — set `body.local_evidence` / `body.repo_path`; keep framework `sources` framework-only
-- [ ] T026 [US2] RO attest test: generate must not create files under fixture in `assistant/tests/deliverables/test_repo_path_readonly.py`
-- [ ] T027 [US2] Optional eval case for local evidence citation in `assistant/tests/evaluation/`
-- [ ] T028 [US2] Run `quickstart.md` US2; validate schema via `validate_deliverable`
+- [x] T023 [US2] Implement `RepoEvidenceService` (resolve path, allowlist root-only reads, `RepoEvidenceBundle`) in `assistant/src/lemo/application/repo_evidence/` per contract allowlist
+- [x] T024 [US2] Domain models `LocalEvidenceRef` / bundle dicts in `assistant/src/lemo/domain/deliverables/` or `domain/repo_evidence/` per `data-model.md` (path relative; kind enum; excerpt truncated)
+- [x] T025 [US2] Integrate bundle into `_generate_gap_analysis` in `assistant/src/lemo/application/deliverables/service.py` — set `body.local_evidence` / `body.repo_path`; keep framework `sources` framework-only
+- [x] T026 [US2] RO attest test: generate must not create files under fixture in `assistant/tests/deliverables/test_repo_path_readonly.py`
+- [x] T027 [US2] Optional eval case for local evidence citation in `assistant/tests/evaluation/`
+- [x] T028 [US2] Run `quickstart.md` US2; validate schema via `validate_deliverable`
 
 **Checkpoint**: SC-002 demonstrable
 

@@ -1,6 +1,76 @@
 {
   "events": [
     {
+      "at": "2026-11-28T16:08:49.627Z",
+      "kind": "moved",
+      "taskId": "8.2",
+      "title": "US2 — Local repo_path thin evidence on gap_analysis",
+      "message": "Moved to In Progress · Status → In Progress — US2 — Local repo_path thin evidence on gap_analysis"
+    },
+    {
+      "at": "2026-11-28T16:08:49.627Z",
+      "kind": "moved",
+      "taskId": "8.1",
+      "title": "US1 — Refuse bare remote repo URLs on gap_analysis",
+      "message": "Moved to Completed · Status → Completed — US1 — Refuse bare remote repo URLs on gap_analysis"
+    },
+    {
+      "at": "2026-11-28T16:08:13.732Z",
+      "kind": "moved",
+      "taskId": "8.1",
+      "title": "US1 — Refuse bare remote repo URLs on gap_analysis",
+      "message": "Moved to In Progress · Status → In Progress — US1 — Refuse bare remote repo URLs on gap_analysis"
+    },
+    {
+      "at": "2026-11-28T16:08:13.732Z",
+      "kind": "moved",
+      "taskId": "8.0",
+      "title": "Foundation — refuse codes, URL detect, gap schema local_evidence",
+      "message": "Moved to Completed · Status → Completed — Foundation — refuse codes, URL detect, gap schema local_evidence"
+    },
+    {
+      "at": "2026-11-28T16:07:33.460Z",
+      "kind": "added",
+      "taskId": "8.1",
+      "title": "US1 — Refuse bare remote repo URLs on gap_analysis",
+      "message": "Added to Planned · US1 — Refuse bare remote repo URLs on gap_analysis"
+    },
+    {
+      "at": "2026-11-28T16:07:33.460Z",
+      "kind": "added",
+      "taskId": "8.2",
+      "title": "US2 — Local repo_path thin evidence on gap_analysis",
+      "message": "Added to Planned · US2 — Local repo_path thin evidence on gap_analysis"
+    },
+    {
+      "at": "2026-11-28T16:07:33.460Z",
+      "kind": "added",
+      "taskId": "8.3",
+      "title": "US3 — Curated codebase current-state skill",
+      "message": "Added to Planned · US3 — Curated codebase current-state skill"
+    },
+    {
+      "at": "2026-11-28T16:07:33.460Z",
+      "kind": "added",
+      "taskId": "8.4",
+      "title": "US4 — Operator docs for share-a-repo flow",
+      "message": "Added to Planned · US4 — Operator docs for share-a-repo flow"
+    },
+    {
+      "at": "2026-11-28T16:07:33.460Z",
+      "kind": "added",
+      "taskId": "8.5",
+      "title": "US5 — Market/adoption framing bounds (abstain)",
+      "message": "Added to Planned · US5 — Market/adoption framing bounds (abstain)"
+    },
+    {
+      "at": "2026-11-28T16:07:33.460Z",
+      "kind": "added",
+      "taskId": "8.0",
+      "title": "Foundation — refuse codes, URL detect, gap schema local_evidence",
+      "message": "Added to In Progress · Foundation — refuse codes, URL detect, gap schema local_evidence"
+    },
+    {
       "at": "2026-11-27T17:37:49.776Z",
       "kind": "updated",
       "taskId": "7.0",

@@ -1,7 +1,13 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-27T18:08:56.353Z",
-  "active": {},
+  "updatedAt": "2026-11-28T16:08:49.628Z",
+  "active": {
+    "8.2": {
+      "startedAt": "2026-11-28T16:08:49.628Z",
+      "actor": "agent",
+      "title": "US2 — Local repo_path thin evidence on gap_analysis"
+    }
+  },
   "tasks": {
     "2.0": {
       "taskId": "2.0",
@@ -617,11 +623,65 @@
         "human": 0,
         "combined": 69232
       }
+    },
+    "8.0": {
+      "taskId": "8.0",
+      "title": "Foundation — refuse codes, URL detect, gap schema local_evidence",
+      "sessions": [
+        {
+          "taskId": "8.0",
+          "title": "Foundation — refuse codes, URL detect, gap schema local_evidence",
+          "startedAt": "2026-11-28T16:07:33.462Z",
+          "endedAt": "2026-11-28T16:08:13.734Z",
+          "actor": "agent"
+        }
+      ],
+      "totalsMs": {
+        "agent": 40272,
+        "human": 0,
+        "combined": 40272
+      }
+    },
+    "8.1": {
+      "taskId": "8.1",
+      "title": "US1 — Refuse bare remote repo URLs on gap_analysis",
+      "sessions": [
+        {
+          "taskId": "8.1",
+          "title": "US1 — Refuse bare remote repo URLs on gap_analysis",
+          "startedAt": "2026-11-28T16:08:13.734Z",
+          "endedAt": "2026-11-28T16:08:49.628Z",
+          "actor": "agent"
+        }
+      ],
+      "totalsMs": {
+        "agent": 35894,
+        "human": 0,
+        "combined": 35894
+      }
+    },
+    "8.2": {
+      "taskId": "8.2",
+      "title": "US2 — Local repo_path thin evidence on gap_analysis",
+      "sessions": [
+        {
+          "taskId": "8.2",
+          "title": "US2 — Local repo_path thin evidence on gap_analysis",
+          "startedAt": "2026-11-28T16:08:49.628Z",
+          "endedAt": null,
+          "actor": "agent"
+        }
+      ],
+      "totalsMs": {
+        "agent": 0,
+        "human": 0,
+        "combined": 0
+      }
     }
   },
   "summary": {
-    "agentMs": 13643168,
+    "agentMs": 13719334,
     "humanMs": 456649,
-    "combinedMs": 14099817
+    "combinedMs": 14175983
   }
 }
