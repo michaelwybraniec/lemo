@@ -21,7 +21,7 @@
 | Speckit | AWP card | Status |
 |---------|----------|--------|
 | T001–T003 | define | **done** (specify+plan+tasks 2026-11-28) |
-| T004–T010 | **12.0** foundation | **in progress** (`tasks/planned/task-12.0.md`) |
+| T004–T010 | **12.0** foundation | **done** c94a421 |
 | T011–T017 | **12.1** US1 three-mode contract docs | **planned** |
 | T018–T032 | **12.2** US2 SkillEntry fields + validate | **planned** |
 | T033–T048 | **12.3** US3 Domain ship set | **planned** |

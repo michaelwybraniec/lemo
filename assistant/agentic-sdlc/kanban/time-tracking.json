@@ -1,13 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T21:56:10.996Z",
-  "active": {
-    "12.0": {
-      "startedAt": "2026-11-28T21:56:10.996Z",
-      "actor": "agent",
-      "title": "Foundation — tool allowlist, ADR stub, no run_skill guard"
-    }
-  },
+  "updatedAt": "2026-11-28T21:57:56.979Z",
+  "active": {},
   "tasks": {
     "2.0": {
       "taskId": "2.0",
@@ -920,20 +914,20 @@
           "taskId": "12.0",
           "title": "Foundation — tool allowlist, ADR stub, no run_skill guard",
           "startedAt": "2026-11-28T21:56:10.996Z",
-          "endedAt": null,
+          "endedAt": "2026-11-28T21:57:56.979Z",
           "actor": "agent"
         }
       ],
       "totalsMs": {
-        "agent": 0,
+        "agent": 105983,
         "human": 0,
-        "combined": 0
+        "combined": 105983
       }
     }
   },
   "summary": {
-    "agentMs": 14264175,
+    "agentMs": 14370158,
     "humanMs": 456649,
-    "combinedMs": 14720824
+    "combinedMs": 14826807
   }
 }

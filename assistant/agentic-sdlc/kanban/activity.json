@@ -1,6 +1,13 @@
 {
   "events": [
     {
+      "at": "2026-11-28T21:57:56.975Z",
+      "kind": "moved",
+      "taskId": "12.0",
+      "title": "Foundation — tool allowlist, ADR stub, no run_skill guard",
+      "message": "Moved to Completed · Status → Completed — Foundation — tool allowlist, ADR stub, no run_skill guard"
+    },
+    {
       "at": "2026-11-28T21:56:10.993Z",
       "kind": "moved",
       "taskId": "12.0",

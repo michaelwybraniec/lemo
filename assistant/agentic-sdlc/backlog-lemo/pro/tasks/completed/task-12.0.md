@@ -1,6 +1,6 @@
 # Task ID: 12.0
 # Title: Foundation — tool allowlist, ADR stub, no run_skill guard
-# Status: [~] In Progress
+# Status: [x] Completed
 # Priority: high
 # Owner: Dev Team
 # Estimated Effort: 2h
@@ -41,6 +41,7 @@ Skipping contract fields or inventing skills breaks portable Spec→Skill→Tool
 - `assistant/docs/skills-catalogue.md` · ADR-0008 (when present)
 
 ## Activity
+- 2026-11-28 21:57 — 12.0 done c94a421 — allowlist, ADR-0008 stub, no run_skill tests; next 12.1
 - 2026-11-28 21:56 — awp next: start 12.0 foundation — tool allowlist, ADR stub, no run_skill
 - 2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)
 

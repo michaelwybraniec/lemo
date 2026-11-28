@@ -2,7 +2,7 @@
   "meta": {
     "name": "lemo",
     "type": "pro",
-    "generatedAt": "2026-11-28T21:56:10.837Z",
+    "generatedAt": "2026-11-28T21:57:56.831Z",
     "sourcePath": "backlog-lemo/pro"
   },
   "config": {
@@ -332,58 +332,7 @@
         }
       }
     ],
-    "inProgress": [
-      {
-        "id": "12.0",
-        "title": "Foundation — tool allowlist, ADR stub, no run_skill guard",
-        "status": "in_progress",
-        "column": "inProgress",
-        "priority": "high",
-        "owner": "Dev Team",
-        "description": "Create `tool_allowlist.py` with live MCP tool ids; unit tests; ADR-0008 stub (Proposed); MCP registry test excluding run_skill/invoke_skill; quickstart Prerequisites; constitution note (assistant-only paths). Confirm SkillsService + skills.json remain SoT.",
-        "descriptionPeek": "Create `tool_allowlist.py` with live MCP tool ids; unit tests; ADR-0008 stub (P…",
-        "dependencies": [],
-        "dependencyCount": 0,
-        "acceptanceCriteria": [
-          "ALLOWED_TOOL_IDS + assert_tools_allowed in application/skills/tool_allowlist.py",
-          "test_tool_allowlist.py accept/reject",
-          "ADR-0008 stub + constitution note",
-          "Registry guard: no run_skill / invoke_skill",
-          "quickstart Prerequisites updated",
-          "No framework/ writes"
-        ],
-        "notes": "",
-        "risk": "Skipping contract fields or inventing skills breaks portable Spec→Skill→Tools promise and Client `011` US3 handoff.",
-        "activity": [
-          {
-            "at": "2026-11-28T21:56:10.994Z",
-            "message": "Moved to In Progress · Status → In Progress — Foundation — tool allowlist, ADR stub, no run_skill guard",
-            "kind": "updated",
-            "taskId": "12.0",
-            "title": "Foundation — tool allowlist, ADR stub, no run_skill guard"
-          },
-          {
-            "at": "",
-            "message": "2026-11-28 21:56 — awp next: start 12.0 foundation — tool allowlist, ADR stub, no run_skill",
-            "kind": "updated"
-          },
-          {
-            "at": "",
-            "message": "2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)",
-            "kind": "updated"
-          }
-        ],
-        "activityPeek": "Moved to In Progress · Status → In Progress — Foundation — tool allowlist, ADR stub, no run_skill guard",
-        "lastUpdated": "2026-11-28T21:56:10.586Z",
-        "sourcePath": "backlog-lemo/pro/tasks/planned/task-12.0.md",
-        "timeSpent": {
-          "agentMs": 1,
-          "humanMs": 0,
-          "combinedMs": 1,
-          "isActive": true
-        }
-      }
-    ],
+    "inProgress": [],
     "completed": [
       {
         "id": "1.0",
@@ -805,6 +754,61 @@
           "agentMs": 0,
           "humanMs": 0,
           "combinedMs": 0,
+          "isActive": false
+        }
+      },
+      {
+        "id": "12.0",
+        "title": "Foundation — tool allowlist, ADR stub, no run_skill guard",
+        "status": "completed",
+        "column": "completed",
+        "priority": "high",
+        "owner": "Dev Team",
+        "description": "Create `tool_allowlist.py` with live MCP tool ids; unit tests; ADR-0008 stub (Proposed); MCP registry test excluding run_skill/invoke_skill; quickstart Prerequisites; constitution note (assistant-only paths). Confirm SkillsService + skills.json remain SoT.",
+        "descriptionPeek": "Create `tool_allowlist.py` with live MCP tool ids; unit tests; ADR-0008 stub (P…",
+        "dependencies": [],
+        "dependencyCount": 0,
+        "acceptanceCriteria": [
+          "ALLOWED_TOOL_IDS + assert_tools_allowed in application/skills/tool_allowlist.py",
+          "test_tool_allowlist.py accept/reject",
+          "ADR-0008 stub + constitution note",
+          "Registry guard: no run_skill / invoke_skill",
+          "quickstart Prerequisites updated",
+          "No framework/ writes"
+        ],
+        "notes": "",
+        "risk": "Skipping contract fields or inventing skills breaks portable Spec→Skill→Tools promise and Client `011` US3 handoff.",
+        "activity": [
+          {
+            "at": "2026-11-28T21:57:56.975Z",
+            "message": "Moved to Completed · Status → Completed — Foundation — tool allowlist, ADR stub, no run_skill guard",
+            "kind": "updated",
+            "taskId": "12.0",
+            "title": "Foundation — tool allowlist, ADR stub, no run_skill guard"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 21:57 — 12.0 done c94a421 — allowlist, ADR-0008 stub, no run_skill tests; next 12.1",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 21:56 — awp next: start 12.0 foundation — tool allowlist, ADR stub, no run_skill",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)",
+            "kind": "updated"
+          }
+        ],
+        "activityPeek": "Moved to Completed · Status → Completed — Foundation — tool allowlist, ADR stub, no run_skill guard",
+        "lastUpdated": "2026-11-28T21:57:56.807Z",
+        "sourcePath": "backlog-lemo/pro/tasks/completed/task-12.0.md",
+        "timeSpent": {
+          "agentMs": 105983,
+          "humanMs": 0,
+          "combinedMs": 105983,
           "isActive": false
         }
       },
@@ -3881,56 +3885,6 @@
         "isActive": false
       }
     },
-    "12.0": {
-      "id": "12.0",
-      "title": "Foundation — tool allowlist, ADR stub, no run_skill guard",
-      "status": "in_progress",
-      "column": "inProgress",
-      "priority": "high",
-      "owner": "Dev Team",
-      "description": "Create `tool_allowlist.py` with live MCP tool ids; unit tests; ADR-0008 stub (Proposed); MCP registry test excluding run_skill/invoke_skill; quickstart Prerequisites; constitution note (assistant-only paths). Confirm SkillsService + skills.json remain SoT.",
-      "descriptionPeek": "Create `tool_allowlist.py` with live MCP tool ids; unit tests; ADR-0008 stub (P…",
-      "dependencies": [],
-      "dependencyCount": 0,
-      "acceptanceCriteria": [
-        "ALLOWED_TOOL_IDS + assert_tools_allowed in application/skills/tool_allowlist.py",
-        "test_tool_allowlist.py accept/reject",
-        "ADR-0008 stub + constitution note",
-        "Registry guard: no run_skill / invoke_skill",
-        "quickstart Prerequisites updated",
-        "No framework/ writes"
-      ],
-      "notes": "",
-      "risk": "Skipping contract fields or inventing skills breaks portable Spec→Skill→Tools promise and Client `011` US3 handoff.",
-      "activity": [
-        {
-          "at": "2026-11-28T21:56:10.994Z",
-          "message": "Moved to In Progress · Status → In Progress — Foundation — tool allowlist, ADR stub, no run_skill guard",
-          "kind": "updated",
-          "taskId": "12.0",
-          "title": "Foundation — tool allowlist, ADR stub, no run_skill guard"
-        },
-        {
-          "at": "",
-          "message": "2026-11-28 21:56 — awp next: start 12.0 foundation — tool allowlist, ADR stub, no run_skill",
-          "kind": "updated"
-        },
-        {
-          "at": "",
-          "message": "2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)",
-          "kind": "updated"
-        }
-      ],
-      "activityPeek": "Moved to In Progress · Status → In Progress — Foundation — tool allowlist, ADR stub, no run_skill guard",
-      "lastUpdated": "2026-11-28T21:56:10.586Z",
-      "sourcePath": "backlog-lemo/pro/tasks/planned/task-12.0.md",
-      "timeSpent": {
-        "agentMs": 1,
-        "humanMs": 0,
-        "combinedMs": 1,
-        "isActive": true
-      }
-    },
     "1.0": {
       "id": "1.0",
       "title": "Phase 0: Speckit + AWP init under assistant/; constitution and boundaries",
@@ -4351,6 +4305,61 @@
         "agentMs": 0,
         "humanMs": 0,
         "combinedMs": 0,
+        "isActive": false
+      }
+    },
+    "12.0": {
+      "id": "12.0",
+      "title": "Foundation — tool allowlist, ADR stub, no run_skill guard",
+      "status": "completed",
+      "column": "completed",
+      "priority": "high",
+      "owner": "Dev Team",
+      "description": "Create `tool_allowlist.py` with live MCP tool ids; unit tests; ADR-0008 stub (Proposed); MCP registry test excluding run_skill/invoke_skill; quickstart Prerequisites; constitution note (assistant-only paths). Confirm SkillsService + skills.json remain SoT.",
+      "descriptionPeek": "Create `tool_allowlist.py` with live MCP tool ids; unit tests; ADR-0008 stub (P…",
+      "dependencies": [],
+      "dependencyCount": 0,
+      "acceptanceCriteria": [
+        "ALLOWED_TOOL_IDS + assert_tools_allowed in application/skills/tool_allowlist.py",
+        "test_tool_allowlist.py accept/reject",
+        "ADR-0008 stub + constitution note",
+        "Registry guard: no run_skill / invoke_skill",
+        "quickstart Prerequisites updated",
+        "No framework/ writes"
+      ],
+      "notes": "",
+      "risk": "Skipping contract fields or inventing skills breaks portable Spec→Skill→Tools promise and Client `011` US3 handoff.",
+      "activity": [
+        {
+          "at": "2026-11-28T21:57:56.975Z",
+          "message": "Moved to Completed · Status → Completed — Foundation — tool allowlist, ADR stub, no run_skill guard",
+          "kind": "updated",
+          "taskId": "12.0",
+          "title": "Foundation — tool allowlist, ADR stub, no run_skill guard"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 21:57 — 12.0 done c94a421 — allowlist, ADR-0008 stub, no run_skill tests; next 12.1",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 21:56 — awp next: start 12.0 foundation — tool allowlist, ADR stub, no run_skill",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)",
+          "kind": "updated"
+        }
+      ],
+      "activityPeek": "Moved to Completed · Status → Completed — Foundation — tool allowlist, ADR stub, no run_skill guard",
+      "lastUpdated": "2026-11-28T21:57:56.807Z",
+      "sourcePath": "backlog-lemo/pro/tasks/completed/task-12.0.md",
+      "timeSpent": {
+        "agentMs": 105983,
+        "humanMs": 0,
+        "combinedMs": 105983,
         "isActive": false
       }
     },
@@ -7152,6 +7161,15 @@
   },
   "recentEvents": [
     {
+      "at": "2026-11-28T21:57:56.975Z",
+      "taskId": "12.0",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "Foundation — tool allowlist, ADR stub, no run_skill guard",
+      "message": "Moved to Completed · Status → Completed — Foundation — tool allowlist, ADR stub, no run_skill guard"
+    },
+    {
       "at": "2026-11-28T21:56:10.993Z",
       "taskId": "12.0",
       "path": "",
@@ -8041,21 +8059,10 @@
       "kind": "updated",
       "title": "INDEX append-only + docs + OQ + handoff",
       "message": "Title updated — INDEX append-only + docs + OQ + handoff"
-    },
-    {
-      "at": "2026-11-27T17:11:33.125Z",
-      "taskId": "6.3",
-      "path": "task-6.3.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "MCP generate/validate/capability_list + registry",
-      "message": "Title updated — MCP generate/validate/capability_list + registry"
     }
   ],
   "boardHealth": {
-    "inProgressIds": [
-      "12.0"
-    ],
+    "inProgressIds": [],
     "pendingPlannedIds": [
       "12.1",
       "12.2",
@@ -8075,6 +8082,7 @@
       "1.6",
       "1.7",
       "1.8",
+      "12.0",
       "2.0",
       "2.1",
       "2.2",
@@ -8126,18 +8134,21 @@
       "9.8",
       "9.9"
     ],
-    "warnings": []
+    "warnings": [
+      "No task In Progress — next executable is 12.1. Call backlog_sync with startTaskId: \"12.1\" (or set `# Status: [~] In Progress`)"
+    ],
+    "suggestedNextTaskId": "12.1"
   },
-  "_warnings": [],
+  "_warnings": [
+    "No task In Progress — next executable is 12.1. Call backlog_sync with startTaskId: \"12.1\" (or set `# Status: [~] In Progress`)"
+  ],
   "timeDashboard": {
-    "agentMs": 14264176,
+    "agentMs": 14370158,
     "humanMs": 456649,
-    "combinedMs": 14720825,
-    "updatedAt": "2026-11-28T21:56:10.996Z",
+    "combinedMs": 14826807,
+    "updatedAt": "2026-11-28T21:57:56.979Z",
     "taskCount": 50,
-    "activeTaskIds": [
-      "12.0"
-    ]
+    "activeTaskIds": []
   },
   "appRun": {
     "hasPackageJson": false,
@@ -8149,9 +8160,9 @@
     "oneLiner": "npm install && npm run dev"
   },
   "boardProgress": {
-    "completed": 59,
+    "completed": 60,
     "total": 67,
-    "remaining": 8,
-    "percent": 88
+    "remaining": 7,
+    "percent": 90
   }
 }
