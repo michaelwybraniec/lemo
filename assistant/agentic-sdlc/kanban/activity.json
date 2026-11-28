@@ -1,6 +1,20 @@
 {
   "events": [
     {
+      "at": "2026-11-28T16:10:46.499Z",
+      "kind": "moved",
+      "taskId": "8.4",
+      "title": "US4 — Operator docs for share-a-repo flow",
+      "message": "Moved to In Progress · Status → In Progress — US4 — Operator docs for share-a-repo flow"
+    },
+    {
+      "at": "2026-11-28T16:10:46.499Z",
+      "kind": "moved",
+      "taskId": "8.3",
+      "title": "US3 — Curated codebase current-state skill",
+      "message": "Moved to Completed · Status → Completed — US3 — Curated codebase current-state skill"
+    },
+    {
       "at": "2026-11-28T16:10:18.702Z",
       "kind": "moved",
       "taskId": "8.3",

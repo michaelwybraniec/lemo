@@ -96,6 +96,26 @@ On Windows, point `command` at `assistant\.venv\Scripts\lemo-mcp.exe` (or `pytho
 
 The Lemo mark is advertised by the server itself (`Implementation.icons` from `assistant/assets/lemo-icon-256.png`). You do not set an icon in the Desktop / Cursor MCP JSON snippet.
 
+## Assess a local product repo (008)
+
+`generate_deliverable(type="gap_analysis", …)` accepts optional **`options.repo_path`** — an **absolute** directory to your product checkout. Lemo reads only a small allowlist of root files (README, package manifests, common configs) and cites them under `body.local_evidence`. It never writes into that tree or into `framework/`.
+
+**Do not** paste only a GitHub URL. Without a usable `repo_path`, Lemo returns `remote_repo_url_without_path` and asks you to clone locally first.
+
+Example (paths absolute on your machine):
+
+```json
+{
+  "type": "gap_analysis",
+  "situation": "Engineering readiness to compete; Phase 1 current state + Dimension 9 where evidenced",
+  "options": {
+    "repo_path": "/ABSOLUTE/PATH/TO/your-product-checkout"
+  }
+}
+```
+
+Skill tip: `skills_discover` situation phrases like “assess local product codebase” rank `skill-codebase-current-state`.
+
 ## OS smoke matrix
 
 | OS | Docker | Native | Notes (2026-11-27) |

@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T16:10:18.703Z",
+  "updatedAt": "2026-11-28T16:10:46.499Z",
   "active": {
-    "8.3": {
-      "startedAt": "2026-11-28T16:10:18.703Z",
+    "8.4": {
+      "startedAt": "2026-11-28T16:10:46.499Z",
       "actor": "agent",
-      "title": "US3 — Curated codebase current-state skill"
+      "title": "US4 — Operator docs for share-a-repo flow"
     }
   },
   "tasks": {
@@ -686,6 +686,24 @@
           "taskId": "8.3",
           "title": "US3 — Curated codebase current-state skill",
           "startedAt": "2026-11-28T16:10:18.703Z",
+          "endedAt": "2026-11-28T16:10:46.499Z",
+          "actor": "agent"
+        }
+      ],
+      "totalsMs": {
+        "agent": 27796,
+        "human": 0,
+        "combined": 27796
+      }
+    },
+    "8.4": {
+      "taskId": "8.4",
+      "title": "US4 — Operator docs for share-a-repo flow",
+      "sessions": [
+        {
+          "taskId": "8.4",
+          "title": "US4 — Operator docs for share-a-repo flow",
+          "startedAt": "2026-11-28T16:10:46.499Z",
           "endedAt": null,
           "actor": "agent"
         }
@@ -698,8 +716,8 @@
     }
   },
   "summary": {
-    "agentMs": 13808409,
+    "agentMs": 13836205,
     "humanMs": 456649,
-    "combinedMs": 14265058
+    "combinedMs": 14292854
   }
 }

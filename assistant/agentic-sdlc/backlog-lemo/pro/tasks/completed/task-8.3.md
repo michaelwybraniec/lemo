@@ -1,6 +1,6 @@
 # Task ID: 8.3
 # Title: US3 — Curated codebase current-state skill
-# Status: [~] In Progress
+# Status: [x] Completed
 # Priority: medium
 # Owner: Dev Team
 # Estimated Effort: 1.5h
@@ -29,6 +29,8 @@ skills discover for codebase assessment situation; empty framework_refs still re
 - US3 · SC-003 · FR-008-006
 
 ## Activity
+- 2026-11-28 16:10 — 8.3 done 29c1c86; start 8.4 operator docs
+- 2026-11-28 16:10 — Status reset — task 8.4 started
 - 2026-11-28 16:10 — 8.2 done 696547d; start 8.3 codebase skill
 - 2026-11-28 — Task created
 

@@ -21,7 +21,7 @@
 | T010–T016 | **8.1** US1 refuse remote URL | **done** |
 | T020–T028 | **8.2** US2 `repo_path` | **done** |
 | T030–T034 | **8.3** US3 skill | **done** |
-| T040–T043 | **8.4** US4 docs | planned |
+| T040–T043 | **8.4** US4 docs | **done** |
 | T050–T054 | **8.5** US5 market bounds | planned |
 | — | US6 remote fetch | **deferred** (backlog only) |
 | T060–T064 | polish / SPECS close | after US5 |
@@ -135,10 +135,10 @@ Clarify locks (2026-11-28): local absolute `repo_path` only; refuse bare remote 
 **Independent Test**: `rg` finds snippet; matches US1–US2 behaviour  
 **AWP**: **8.4**
 
-- [ ] T040 [P] [US4] Add local-path `gap_analysis` example + refuse note to `assistant/docs/install.md` (MCP section)
-- [ ] T041 [P] [US4] Add short pointer/example to root `README.md` and/or `assistant/README.md`
-- [ ] T042 [US4] Note Unreleased CHANGELOG.md line for repo-grounded assessment operator flow
-- [ ] T043 [US4] Align `assistant/docs/mcp-capability-catalogue.md` refuse codes with live behaviour
+- [x] T040 [P] [US4] Add local-path `gap_analysis` example + refuse note to `assistant/docs/install.md` (MCP section)
+- [x] T041 [P] [US4] Add short pointer/example to root `README.md` and/or `assistant/README.md`
+- [x] T042 [US4] Note Unreleased CHANGELOG.md line for repo-grounded assessment operator flow
+- [x] T043 [US4] Align `assistant/docs/mcp-capability-catalogue.md` refuse codes with live behaviour
 
 **Checkpoint**: SC-004 demonstrable
 

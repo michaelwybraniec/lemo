@@ -36,6 +36,8 @@ lemo-mcp
 
 Install scripts set up the venv and **print** a ready-to-paste MCP JSON snippet (absolute paths). They do **not** write Claude Desktop / Cursor config — paste it yourself ([`docs/install.md`](./docs/install.md)).
 
+To assess a product codebase, pass absolute `options.repo_path` into `generate_deliverable` (`gap_analysis`). Bare GitHub URLs alone are refused — details: [`docs/install.md`](./docs/install.md#assess-a-local-product-repo-008).
+
 ## License
 
 Lemo code and docs under `assistant/` are **Apache License 2.0** — see [`LICENSE`](./LICENSE) and [`NOTICE`](./NOTICE).  

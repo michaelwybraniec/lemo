@@ -1,6 +1,6 @@
 # Task ID: 8.4
 # Title: US4 — Operator docs for share-a-repo flow
-# Status: [ ] Pending
+# Status: [~] In Progress
 # Priority: medium
 # Owner: Dev Team
 # Estimated Effort: 1h
@@ -31,6 +31,7 @@ rg finds repo_path + refuse messaging in docs.
 - US4 · SC-004 · FR-008-007
 
 ## Activity
+- 2026-11-28 16:10 — 8.3 done 29c1c86; start 8.4 operator docs
 - 2026-11-28 — Task created
 
 ## Completed

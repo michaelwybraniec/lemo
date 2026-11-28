@@ -2,7 +2,7 @@
   "meta": {
     "name": "lemo",
     "type": "pro",
-    "generatedAt": "2026-11-28T16:10:18.552Z",
+    "generatedAt": "2026-11-28T16:10:46.324Z",
     "sourcePath": "backlog-lemo/pro"
   },
   "config": {
@@ -57,46 +57,6 @@
     "unplanned": [],
     "planned": [
       {
-        "id": "8.4",
-        "title": "US4 — Operator docs for share-a-repo flow",
-        "status": "pending",
-        "column": "planned",
-        "priority": "medium",
-        "owner": "Dev Team",
-        "description": "Document local repo_path example + URL refuse in install.md, README(s), CHANGELOG, mcp-capability-catalogue.",
-        "descriptionPeek": "Document local repo_path example + URL refuse in install.md, README(s), CHANGEL…",
-        "dependencies": [
-          "8.1",
-          "8.2"
-        ],
-        "dependencyCount": 2,
-        "acceptanceCriteria": [
-          "install.md MCP section has example",
-          "Root and/or assistant README pointer",
-          "CHANGELOG Unreleased note",
-          "Catalogue refuse codes match live",
-          "Speckit T040–T043 done"
-        ],
-        "notes": "",
-        "risk": "",
-        "activity": [
-          {
-            "at": "",
-            "message": "2026-11-28 — Task created",
-            "kind": "updated"
-          }
-        ],
-        "activityPeek": "2026-11-28 — Task created",
-        "lastUpdated": "2026-11-28T16:07:09.091Z",
-        "sourcePath": "backlog-lemo/pro/tasks/planned/task-8.4.md",
-        "timeSpent": {
-          "agentMs": 0,
-          "humanMs": 0,
-          "combinedMs": 0,
-          "isActive": false
-        }
-      },
-      {
         "id": "8.5",
         "title": "US5 — Market/adoption framing bounds (abstain)",
         "status": "pending",
@@ -137,37 +97,39 @@
     ],
     "inProgress": [
       {
-        "id": "8.3",
-        "title": "US3 — Curated codebase current-state skill",
+        "id": "8.4",
+        "title": "US4 — Operator docs for share-a-repo flow",
         "status": "in_progress",
         "column": "inProgress",
         "priority": "medium",
         "owner": "Dev Team",
-        "description": "Add skill-codebase-current-state to skills.json with Phase 01 + twelve-dimensions refs; discover test; docs/skills-catalogue.md.",
-        "descriptionPeek": "Add skill-codebase-current-state to skills.json with Phase 01 + twelve-dimensio…",
+        "description": "Document local repo_path example + URL refuse in install.md, README(s), CHANGELOG, mcp-capability-catalogue.",
+        "descriptionPeek": "Document local repo_path example + URL refuse in install.md, README(s), CHANGEL…",
         "dependencies": [
-          "8.0"
+          "8.1",
+          "8.2"
         ],
-        "dependencyCount": 1,
+        "dependencyCount": 2,
         "acceptanceCriteria": [
-          "Skill in skills.json with non-empty framework_refs",
-          "Discover ranks skill",
-          "skills-catalogue.md updated",
-          "Speckit T030–T034 done"
+          "install.md MCP section has example",
+          "Root and/or assistant README pointer",
+          "CHANGELOG Unreleased note",
+          "Catalogue refuse codes match live",
+          "Speckit T040–T043 done"
         ],
         "notes": "",
         "risk": "",
         "activity": [
           {
-            "at": "2026-11-28T16:10:18.702Z",
-            "message": "Moved to In Progress · Status → In Progress — US3 — Curated codebase current-state skill",
+            "at": "2026-11-28T16:10:46.499Z",
+            "message": "Moved to In Progress · Status → In Progress — US4 — Operator docs for share-a-repo flow",
             "kind": "updated",
-            "taskId": "8.3",
-            "title": "US3 — Curated codebase current-state skill"
+            "taskId": "8.4",
+            "title": "US4 — Operator docs for share-a-repo flow"
           },
           {
             "at": "",
-            "message": "2026-11-28 16:10 — 8.2 done 696547d; start 8.3 codebase skill",
+            "message": "2026-11-28 16:10 — 8.3 done 29c1c86; start 8.4 operator docs",
             "kind": "updated"
           },
           {
@@ -176,13 +138,13 @@
             "kind": "updated"
           }
         ],
-        "activityPeek": "Moved to In Progress · Status → In Progress — US3 — Curated codebase current-state skill",
-        "lastUpdated": "2026-11-28T16:10:18.541Z",
-        "sourcePath": "backlog-lemo/pro/tasks/planned/task-8.3.md",
+        "activityPeek": "Moved to In Progress · Status → In Progress — US4 — Operator docs for share-a-repo flow",
+        "lastUpdated": "2026-11-28T16:10:46.313Z",
+        "sourcePath": "backlog-lemo/pro/tasks/planned/task-8.4.md",
         "timeSpent": {
-          "agentMs": 0,
+          "agentMs": 1,
           "humanMs": 0,
-          "combinedMs": 0,
+          "combinedMs": 1,
           "isActive": true
         }
       }
@@ -2712,13 +2674,6 @@
         "risk": "",
         "activity": [
           {
-            "at": "2026-11-28T16:10:18.702Z",
-            "message": "Moved to Completed · Status → Completed — US2 — Local repo_path thin evidence on gap_analysis",
-            "kind": "updated",
-            "taskId": "8.2",
-            "title": "US2 — Local repo_path thin evidence on gap_analysis"
-          },
-          {
             "at": "",
             "message": "2026-11-28 16:10 — 8.2 done 696547d; start 8.3 codebase skill",
             "kind": "updated"
@@ -2739,7 +2694,7 @@
             "kind": "updated"
           }
         ],
-        "activityPeek": "Moved to Completed · Status → Completed — US2 — Local repo_path thin evidence on gap_analysis",
+        "activityPeek": "2026-11-28 — Task created",
         "lastUpdated": "2026-11-28T16:10:18.541Z",
         "sourcePath": "backlog-lemo/pro/tasks/completed/task-8.2.md",
         "timeSpent": {
@@ -2748,50 +2703,70 @@
           "combinedMs": 89075,
           "isActive": false
         }
+      },
+      {
+        "id": "8.3",
+        "title": "US3 — Curated codebase current-state skill",
+        "status": "completed",
+        "column": "completed",
+        "priority": "medium",
+        "owner": "Dev Team",
+        "description": "Add skill-codebase-current-state to skills.json with Phase 01 + twelve-dimensions refs; discover test; docs/skills-catalogue.md.",
+        "descriptionPeek": "Add skill-codebase-current-state to skills.json with Phase 01 + twelve-dimensio…",
+        "dependencies": [
+          "8.0"
+        ],
+        "dependencyCount": 1,
+        "acceptanceCriteria": [
+          "Skill in skills.json with non-empty framework_refs",
+          "Discover ranks skill",
+          "skills-catalogue.md updated",
+          "Speckit T030–T034 done"
+        ],
+        "notes": "",
+        "risk": "",
+        "activity": [
+          {
+            "at": "2026-11-28T16:10:46.499Z",
+            "message": "Moved to Completed · Status → Completed — US3 — Curated codebase current-state skill",
+            "kind": "updated",
+            "taskId": "8.3",
+            "title": "US3 — Curated codebase current-state skill"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 16:10 — 8.3 done 29c1c86; start 8.4 operator docs",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 16:10 — Status reset — task 8.4 started",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 16:10 — 8.2 done 696547d; start 8.3 codebase skill",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 — Task created",
+            "kind": "updated"
+          }
+        ],
+        "activityPeek": "Moved to Completed · Status → Completed — US3 — Curated codebase current-state skill",
+        "lastUpdated": "2026-11-28T16:10:46.313Z",
+        "sourcePath": "backlog-lemo/pro/tasks/completed/task-8.3.md",
+        "timeSpent": {
+          "agentMs": 27796,
+          "humanMs": 0,
+          "combinedMs": 27796,
+          "isActive": false
+        }
       }
     ]
   },
   "tasks": {
-    "8.4": {
-      "id": "8.4",
-      "title": "US4 — Operator docs for share-a-repo flow",
-      "status": "pending",
-      "column": "planned",
-      "priority": "medium",
-      "owner": "Dev Team",
-      "description": "Document local repo_path example + URL refuse in install.md, README(s), CHANGELOG, mcp-capability-catalogue.",
-      "descriptionPeek": "Document local repo_path example + URL refuse in install.md, README(s), CHANGEL…",
-      "dependencies": [
-        "8.1",
-        "8.2"
-      ],
-      "dependencyCount": 2,
-      "acceptanceCriteria": [
-        "install.md MCP section has example",
-        "Root and/or assistant README pointer",
-        "CHANGELOG Unreleased note",
-        "Catalogue refuse codes match live",
-        "Speckit T040–T043 done"
-      ],
-      "notes": "",
-      "risk": "",
-      "activity": [
-        {
-          "at": "",
-          "message": "2026-11-28 — Task created",
-          "kind": "updated"
-        }
-      ],
-      "activityPeek": "2026-11-28 — Task created",
-      "lastUpdated": "2026-11-28T16:07:09.091Z",
-      "sourcePath": "backlog-lemo/pro/tasks/planned/task-8.4.md",
-      "timeSpent": {
-        "agentMs": 0,
-        "humanMs": 0,
-        "combinedMs": 0,
-        "isActive": false
-      }
-    },
     "8.5": {
       "id": "8.5",
       "title": "US5 — Market/adoption framing bounds (abstain)",
@@ -2830,38 +2805,40 @@
         "isActive": false
       }
     },
-    "8.3": {
-      "id": "8.3",
-      "title": "US3 — Curated codebase current-state skill",
+    "8.4": {
+      "id": "8.4",
+      "title": "US4 — Operator docs for share-a-repo flow",
       "status": "in_progress",
       "column": "inProgress",
       "priority": "medium",
       "owner": "Dev Team",
-      "description": "Add skill-codebase-current-state to skills.json with Phase 01 + twelve-dimensions refs; discover test; docs/skills-catalogue.md.",
-      "descriptionPeek": "Add skill-codebase-current-state to skills.json with Phase 01 + twelve-dimensio…",
+      "description": "Document local repo_path example + URL refuse in install.md, README(s), CHANGELOG, mcp-capability-catalogue.",
+      "descriptionPeek": "Document local repo_path example + URL refuse in install.md, README(s), CHANGEL…",
       "dependencies": [
-        "8.0"
+        "8.1",
+        "8.2"
       ],
-      "dependencyCount": 1,
+      "dependencyCount": 2,
       "acceptanceCriteria": [
-        "Skill in skills.json with non-empty framework_refs",
-        "Discover ranks skill",
-        "skills-catalogue.md updated",
-        "Speckit T030–T034 done"
+        "install.md MCP section has example",
+        "Root and/or assistant README pointer",
+        "CHANGELOG Unreleased note",
+        "Catalogue refuse codes match live",
+        "Speckit T040–T043 done"
       ],
       "notes": "",
       "risk": "",
       "activity": [
         {
-          "at": "2026-11-28T16:10:18.702Z",
-          "message": "Moved to In Progress · Status → In Progress — US3 — Curated codebase current-state skill",
+          "at": "2026-11-28T16:10:46.499Z",
+          "message": "Moved to In Progress · Status → In Progress — US4 — Operator docs for share-a-repo flow",
           "kind": "updated",
-          "taskId": "8.3",
-          "title": "US3 — Curated codebase current-state skill"
+          "taskId": "8.4",
+          "title": "US4 — Operator docs for share-a-repo flow"
         },
         {
           "at": "",
-          "message": "2026-11-28 16:10 — 8.2 done 696547d; start 8.3 codebase skill",
+          "message": "2026-11-28 16:10 — 8.3 done 29c1c86; start 8.4 operator docs",
           "kind": "updated"
         },
         {
@@ -2870,13 +2847,13 @@
           "kind": "updated"
         }
       ],
-      "activityPeek": "Moved to In Progress · Status → In Progress — US3 — Curated codebase current-state skill",
-      "lastUpdated": "2026-11-28T16:10:18.541Z",
-      "sourcePath": "backlog-lemo/pro/tasks/planned/task-8.3.md",
+      "activityPeek": "Moved to In Progress · Status → In Progress — US4 — Operator docs for share-a-repo flow",
+      "lastUpdated": "2026-11-28T16:10:46.313Z",
+      "sourcePath": "backlog-lemo/pro/tasks/planned/task-8.4.md",
       "timeSpent": {
-        "agentMs": 0,
+        "agentMs": 1,
         "humanMs": 0,
-        "combinedMs": 0,
+        "combinedMs": 1,
         "isActive": true
       }
     },
@@ -5404,13 +5381,6 @@
       "risk": "",
       "activity": [
         {
-          "at": "2026-11-28T16:10:18.702Z",
-          "message": "Moved to Completed · Status → Completed — US2 — Local repo_path thin evidence on gap_analysis",
-          "kind": "updated",
-          "taskId": "8.2",
-          "title": "US2 — Local repo_path thin evidence on gap_analysis"
-        },
-        {
           "at": "",
           "message": "2026-11-28 16:10 — 8.2 done 696547d; start 8.3 codebase skill",
           "kind": "updated"
@@ -5431,7 +5401,7 @@
           "kind": "updated"
         }
       ],
-      "activityPeek": "Moved to Completed · Status → Completed — US2 — Local repo_path thin evidence on gap_analysis",
+      "activityPeek": "2026-11-28 — Task created",
       "lastUpdated": "2026-11-28T16:10:18.541Z",
       "sourcePath": "backlog-lemo/pro/tasks/completed/task-8.2.md",
       "timeSpent": {
@@ -5440,9 +5410,87 @@
         "combinedMs": 89075,
         "isActive": false
       }
+    },
+    "8.3": {
+      "id": "8.3",
+      "title": "US3 — Curated codebase current-state skill",
+      "status": "completed",
+      "column": "completed",
+      "priority": "medium",
+      "owner": "Dev Team",
+      "description": "Add skill-codebase-current-state to skills.json with Phase 01 + twelve-dimensions refs; discover test; docs/skills-catalogue.md.",
+      "descriptionPeek": "Add skill-codebase-current-state to skills.json with Phase 01 + twelve-dimensio…",
+      "dependencies": [
+        "8.0"
+      ],
+      "dependencyCount": 1,
+      "acceptanceCriteria": [
+        "Skill in skills.json with non-empty framework_refs",
+        "Discover ranks skill",
+        "skills-catalogue.md updated",
+        "Speckit T030–T034 done"
+      ],
+      "notes": "",
+      "risk": "",
+      "activity": [
+        {
+          "at": "2026-11-28T16:10:46.499Z",
+          "message": "Moved to Completed · Status → Completed — US3 — Curated codebase current-state skill",
+          "kind": "updated",
+          "taskId": "8.3",
+          "title": "US3 — Curated codebase current-state skill"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 16:10 — 8.3 done 29c1c86; start 8.4 operator docs",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 16:10 — Status reset — task 8.4 started",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 16:10 — 8.2 done 696547d; start 8.3 codebase skill",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 — Task created",
+          "kind": "updated"
+        }
+      ],
+      "activityPeek": "Moved to Completed · Status → Completed — US3 — Curated codebase current-state skill",
+      "lastUpdated": "2026-11-28T16:10:46.313Z",
+      "sourcePath": "backlog-lemo/pro/tasks/completed/task-8.3.md",
+      "timeSpent": {
+        "agentMs": 27796,
+        "humanMs": 0,
+        "combinedMs": 27796,
+        "isActive": false
+      }
     }
   },
   "recentEvents": [
+    {
+      "at": "2026-11-28T16:10:46.499Z",
+      "taskId": "8.4",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "US4 — Operator docs for share-a-repo flow",
+      "message": "Moved to In Progress · Status → In Progress — US4 — Operator docs for share-a-repo flow"
+    },
+    {
+      "at": "2026-11-28T16:10:46.499Z",
+      "taskId": "8.3",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "US3 — Curated codebase current-state skill",
+      "message": "Moved to Completed · Status → Completed — US3 — Curated codebase current-state skill"
+    },
     {
       "at": "2026-11-28T16:10:18.702Z",
       "taskId": "8.3",
@@ -6323,32 +6371,13 @@
       "kind": "moved",
       "title": "Capability catalogue registry + CI/health match",
       "message": "Moved to Completed · Status → Completed — Capability catalogue registry + CI/health match"
-    },
-    {
-      "at": "2026-11-27T15:50:07.679Z",
-      "taskId": "4.3",
-      "path": "task-4.3.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Capability catalogue registry + CI/health match",
-      "message": "Updated — Capability catalogue registry + CI/health match"
-    },
-    {
-      "at": "2026-11-27T15:48:17.704Z",
-      "taskId": "4.2",
-      "path": "task-4.2.md",
-      "type": "moved",
-      "kind": "moved",
-      "title": "MCP stdio tools health/search/explain",
-      "message": "Moved to Completed · Status → Completed — MCP stdio tools health/search/explain"
     }
   ],
   "boardHealth": {
     "inProgressIds": [
-      "8.3"
+      "8.4"
     ],
     "pendingPlannedIds": [
-      "8.4",
       "8.5"
     ],
     "completedIds": [
@@ -6397,19 +6426,20 @@
       "7.5",
       "8.0",
       "8.1",
-      "8.2"
+      "8.2",
+      "8.3"
     ],
     "warnings": []
   },
   "_warnings": [],
   "timeDashboard": {
-    "agentMs": 13808409,
+    "agentMs": 13836206,
     "humanMs": 456649,
-    "combinedMs": 14265058,
-    "updatedAt": "2026-11-28T16:10:18.703Z",
-    "taskCount": 37,
+    "combinedMs": 14292855,
+    "updatedAt": "2026-11-28T16:10:46.499Z",
+    "taskCount": 38,
     "activeTaskIds": [
-      "8.3"
+      "8.4"
     ]
   },
   "appRun": {
@@ -6422,9 +6452,9 @@
     "oneLiner": "npm install && npm run dev"
   },
   "boardProgress": {
-    "completed": 46,
+    "completed": 47,
     "total": 49,
-    "remaining": 3,
-    "percent": 94
+    "remaining": 2,
+    "percent": 96
   }
 }
