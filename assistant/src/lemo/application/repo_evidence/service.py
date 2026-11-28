@@ -49,6 +49,8 @@ _SKIP_DIRS = frozenset(
         ".ruff_cache",
         "coverage",
         "htmlcov",
+        # Product assessment must not treat the Lemo knowledge tree as customer evidence
+        "framework",
     }
 )
 

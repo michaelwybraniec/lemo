@@ -2,7 +2,7 @@
   "meta": {
     "name": "lemo",
     "type": "pro",
-    "generatedAt": "2026-11-28T16:55:00.397Z",
+    "generatedAt": "2026-11-28T17:09:13.528Z",
     "sourcePath": "backlog-lemo/pro"
   },
   "config": {
@@ -3156,13 +3156,6 @@
         "risk": "",
         "activity": [
           {
-            "at": "2026-11-28T16:55:00.525Z",
-            "message": "Moved to Completed · Status → Completed — US6 — Operator docs + SPECS close for 009",
-            "kind": "updated",
-            "taskId": "9.6",
-            "title": "US6 — Operator docs + SPECS close for 009"
-          },
-          {
             "at": "",
             "message": "2026-11-28 16:55 — 9.6 docs + SPECS close — Phase 8 / Speckit 009 shipped",
             "kind": "updated"
@@ -3178,13 +3171,68 @@
             "kind": "updated"
           }
         ],
-        "activityPeek": "Moved to Completed · Status → Completed — US6 — Operator docs + SPECS close for 009",
+        "activityPeek": "2026-11-28 — Queued",
         "lastUpdated": "2026-11-28T16:55:00.391Z",
         "sourcePath": "backlog-lemo/pro/tasks/completed/task-9.6.md",
         "timeSpent": {
           "agentMs": 33490,
           "humanMs": 0,
           "combinedMs": 33490,
+          "isActive": false
+        }
+      },
+      {
+        "id": "9.8",
+        "title": "Evidence fidelity polish — exclude framework/, credit manifests, concept keywords",
+        "status": "completed",
+        "column": "completed",
+        "priority": "high",
+        "owner": "Dev Team",
+        "description": "1) Skip `framework/` during allowlisted evidence walk when assessing a monorepo root.\n2) Credit `pyproject.toml` + Dockerfile/compose as covered product signals (not Dim 12 gaps).\n3) Derive in_scope_concepts from situation keywords (Dim 8/9/12); do not invent Dim from unrelated retrieval paths.",
+        "descriptionPeek": "1) Skip `framework/` during allowlisted evidence walk when assessing a monorepo…",
+        "dependencies": [
+          "9.6"
+        ],
+        "dependencyCount": 1,
+        "acceptanceCriteria": [
+          "`framework/` dir skipped in RepoEvidenceService walk",
+          "gap_synth credits pyproject + packaging files without Dim 12 refs",
+          "provenance keyword map for Dim 8/9/12; path dims only when situation supports",
+          "Tests green"
+        ],
+        "notes": "",
+        "risk": "",
+        "activity": [
+          {
+            "at": "2026-11-28T17:09:13.668Z",
+            "message": "Moved to Completed · Status → Completed — Evidence fidelity polish — exclude framework/, credit manifests, concept keywords",
+            "kind": "updated",
+            "taskId": "9.8",
+            "title": "Evidence fidelity polish — exclude framework/, credit manifests, concept keywords"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 17:09 — 9.8 evidence fidelity polish shipped",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 17:08 — start 9.8 evidence fidelity polish",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 — Queued after 009 retest",
+            "kind": "updated"
+          }
+        ],
+        "activityPeek": "Moved to Completed · Status → Completed — Evidence fidelity polish — exclude framework/, credit manifests, concept keywords",
+        "lastUpdated": "2026-11-28T17:09:13.513Z",
+        "sourcePath": "backlog-lemo/pro/tasks/completed/task-9.8.md",
+        "timeSpent": {
+          "agentMs": 67890,
+          "humanMs": 0,
+          "combinedMs": 67890,
           "isActive": false
         }
       }
@@ -6289,13 +6337,6 @@
       "risk": "",
       "activity": [
         {
-          "at": "2026-11-28T16:55:00.525Z",
-          "message": "Moved to Completed · Status → Completed — US6 — Operator docs + SPECS close for 009",
-          "kind": "updated",
-          "taskId": "9.6",
-          "title": "US6 — Operator docs + SPECS close for 009"
-        },
-        {
           "at": "",
           "message": "2026-11-28 16:55 — 9.6 docs + SPECS close — Phase 8 / Speckit 009 shipped",
           "kind": "updated"
@@ -6311,7 +6352,7 @@
           "kind": "updated"
         }
       ],
-      "activityPeek": "Moved to Completed · Status → Completed — US6 — Operator docs + SPECS close for 009",
+      "activityPeek": "2026-11-28 — Queued",
       "lastUpdated": "2026-11-28T16:55:00.391Z",
       "sourcePath": "backlog-lemo/pro/tasks/completed/task-9.6.md",
       "timeSpent": {
@@ -6320,9 +6361,82 @@
         "combinedMs": 33490,
         "isActive": false
       }
+    },
+    "9.8": {
+      "id": "9.8",
+      "title": "Evidence fidelity polish — exclude framework/, credit manifests, concept keywords",
+      "status": "completed",
+      "column": "completed",
+      "priority": "high",
+      "owner": "Dev Team",
+      "description": "1) Skip `framework/` during allowlisted evidence walk when assessing a monorepo root.\n2) Credit `pyproject.toml` + Dockerfile/compose as covered product signals (not Dim 12 gaps).\n3) Derive in_scope_concepts from situation keywords (Dim 8/9/12); do not invent Dim from unrelated retrieval paths.",
+      "descriptionPeek": "1) Skip `framework/` during allowlisted evidence walk when assessing a monorepo…",
+      "dependencies": [
+        "9.6"
+      ],
+      "dependencyCount": 1,
+      "acceptanceCriteria": [
+        "`framework/` dir skipped in RepoEvidenceService walk",
+        "gap_synth credits pyproject + packaging files without Dim 12 refs",
+        "provenance keyword map for Dim 8/9/12; path dims only when situation supports",
+        "Tests green"
+      ],
+      "notes": "",
+      "risk": "",
+      "activity": [
+        {
+          "at": "2026-11-28T17:09:13.668Z",
+          "message": "Moved to Completed · Status → Completed — Evidence fidelity polish — exclude framework/, credit manifests, concept keywords",
+          "kind": "updated",
+          "taskId": "9.8",
+          "title": "Evidence fidelity polish — exclude framework/, credit manifests, concept keywords"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 17:09 — 9.8 evidence fidelity polish shipped",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 17:08 — start 9.8 evidence fidelity polish",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 — Queued after 009 retest",
+          "kind": "updated"
+        }
+      ],
+      "activityPeek": "Moved to Completed · Status → Completed — Evidence fidelity polish — exclude framework/, credit manifests, concept keywords",
+      "lastUpdated": "2026-11-28T17:09:13.513Z",
+      "sourcePath": "backlog-lemo/pro/tasks/completed/task-9.8.md",
+      "timeSpent": {
+        "agentMs": 67890,
+        "humanMs": 0,
+        "combinedMs": 67890,
+        "isActive": false
+      }
     }
   },
   "recentEvents": [
+    {
+      "at": "2026-11-28T17:09:13.668Z",
+      "taskId": "9.8",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "Evidence fidelity polish — exclude framework/, credit manifests, concept keywords",
+      "message": "Moved to Completed · Status → Completed — Evidence fidelity polish — exclude framework/, credit manifests, concept keywords"
+    },
+    {
+      "at": "2026-11-28T17:08:05.779Z",
+      "taskId": "9.8",
+      "path": "",
+      "type": "added",
+      "kind": "added",
+      "title": "Evidence fidelity polish — exclude framework/, credit manifests, concept keywords",
+      "message": "Added to In Progress · Evidence fidelity polish — exclude framework/, credit manifests, concept keywords"
+    },
     {
       "at": "2026-11-28T16:55:00.525Z",
       "taskId": "9.6",
@@ -7204,24 +7318,6 @@
       "kind": "updated",
       "title": "Skills docs §4.4 + OQ + verify/handoff",
       "message": "Updated — Skills docs §4.4 + OQ + verify/handoff"
-    },
-    {
-      "at": "2026-11-27T16:49:47.739Z",
-      "taskId": "5.4",
-      "path": "task-5.4.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Skills docs §4.4 + OQ + verify/handoff",
-      "message": "Updated — Skills docs §4.4 + OQ + verify/handoff"
-    },
-    {
-      "at": "2026-11-27T16:47:56.353Z",
-      "taskId": "5.3",
-      "path": "task-5.3.md",
-      "type": "moved",
-      "kind": "moved",
-      "title": "Curated skills + NL discover + MCP",
-      "message": "Moved to Completed · Status → Completed — Curated skills + NL discover + MCP"
     }
   ],
   "boardHealth": {
@@ -7284,17 +7380,18 @@
       "9.3",
       "9.4",
       "9.5",
-      "9.6"
+      "9.6",
+      "9.8"
     ],
     "warnings": []
   },
   "_warnings": [],
   "timeDashboard": {
-    "agentMs": 14168452,
+    "agentMs": 14236342,
     "humanMs": 456649,
-    "combinedMs": 14625101,
-    "updatedAt": "2026-11-28T16:55:00.526Z",
-    "taskCount": 47,
+    "combinedMs": 14692991,
+    "updatedAt": "2026-11-28T17:09:13.671Z",
+    "taskCount": 48,
     "activeTaskIds": []
   },
   "appRun": {
@@ -7307,8 +7404,8 @@
     "oneLiner": "npm install && npm run dev"
   },
   "boardProgress": {
-    "completed": 57,
-    "total": 57,
+    "completed": 58,
+    "total": 58,
     "remaining": 0,
     "percent": 100
   }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T16:55:00.526Z",
+  "updatedAt": "2026-11-28T17:09:13.671Z",
   "active": {},
   "tasks": {
     "2.0": {
@@ -869,11 +869,29 @@
         "human": 0,
         "combined": 33490
       }
+    },
+    "9.8": {
+      "taskId": "9.8",
+      "title": "Evidence fidelity polish — exclude framework/, credit manifests, concept keywords",
+      "sessions": [
+        {
+          "taskId": "9.8",
+          "title": "Evidence fidelity polish — exclude framework/, credit manifests, concept keywords",
+          "startedAt": "2026-11-28T17:08:05.781Z",
+          "endedAt": "2026-11-28T17:09:13.671Z",
+          "actor": "agent"
+        }
+      ],
+      "totalsMs": {
+        "agent": 67890,
+        "human": 0,
+        "combined": 67890
+      }
     }
   },
   "summary": {
-    "agentMs": 14168452,
+    "agentMs": 14236342,
     "humanMs": 456649,
-    "combinedMs": 14625101
+    "combinedMs": 14692991
   }
 }

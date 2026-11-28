@@ -22,6 +22,10 @@ REF_TPL = "templates/current-state-assessment.md"
 
 
 
+def _is_framework_path(path: str) -> bool:
+    return "framework" in Path(path).parts
+
+
 def _by_basename(by_path: dict[str, dict[str, Any]], basename: str) -> dict[str, Any] | None:
     target = basename.lower()
     for path, entry in by_path.items():
@@ -40,8 +44,27 @@ def synthesize_from_local_evidence(
     recommendations: list[dict[str, Any]] = []
 
     pkg = _parse_package_json(_by_basename(by_path, "package.json"))
-    has_readme = any(Path(p).name.lower().startswith("readme") for p in by_path)
+    has_readme = any(
+        Path(p).name.lower().startswith("readme") and not _is_framework_path(p)
+        for p in by_path
+    )
     has_nuxt_config = any(Path(p).name.lower().startswith("nuxt.config") for p in by_path)
+    pyproject_paths = [
+        p for p in by_path if Path(p).name.lower() == "pyproject.toml" and not _is_framework_path(p)
+    ]
+    packaging_paths = [
+        p
+        for p in by_path
+        if Path(p).name.lower()
+        in {
+            "dockerfile",
+            "docker-compose.yml",
+            "docker-compose.yaml",
+            "compose.yml",
+            "compose.yaml",
+        }
+        and not _is_framework_path(p)
+    ]
     # --- Covered: current-state stack signals (Phase 1) ---
     if pkg:
         name = pkg.get("name") or "unnamed"
@@ -62,7 +85,9 @@ def synthesize_from_local_evidence(
                 ),
                 "framework_refs": [REF_PHASE_01, REF_TPL],
                 "local_evidence_paths": [
-                    p for p in by_path if p.lower().endswith("package.json") or p.lower() == "package.json"
+                    p
+                    for p in by_path
+                    if Path(p).name.lower() == "package.json" and not _is_framework_path(p)
                 ] or ["package.json"],
             }
         )
@@ -97,8 +122,47 @@ def synthesize_from_local_evidence(
                 "description": "README present at repo root — baseline product documentation signal",
                 "framework_refs": [REF_PHASE_01, REF_TPL],
                 "local_evidence_paths": [
-                    p for p in by_path if Path(p).name.lower().startswith("readme")
+                    p
+                    for p in by_path
+                    if Path(p).name.lower().startswith("readme") and not _is_framework_path(p)
                 ] or ["README.md"],
+            }
+        )
+
+    if pyproject_paths:
+        covered.append(
+            {
+                "description": (
+                    "Python package manifest present (pyproject.toml) — Phase 1 stack / "
+                    "tooling signal"
+                ),
+                "framework_refs": [REF_PHASE_01, REF_TPL],
+                "local_evidence_paths": pyproject_paths,
+            }
+        )
+        # Light quality-gate signal from excerpt if pytest/cov mentioned
+        excerpt = (by_path[pyproject_paths[0]].get("excerpt") or "").lower()
+        if "pytest" in excerpt or "cov-fail-under" in excerpt or "--cov" in excerpt:
+            covered.append(
+                {
+                    "description": (
+                        "pyproject declares pytest / coverage tooling — Dimension 8 "
+                        "engineering excellence quality-gate signal"
+                    ),
+                    "framework_refs": [REF_DIM_08, REF_PHASE_03],
+                    "local_evidence_paths": pyproject_paths,
+                }
+            )
+
+    if packaging_paths:
+        covered.append(
+            {
+                "description": (
+                    "Runtime packaging files present (Dockerfile and/or Compose) — "
+                    "deploy/run path documented in-repo (not a Dimension 12 maturity claim)"
+                ),
+                "framework_refs": [REF_PHASE_01],
+                "local_evidence_paths": packaging_paths,
             }
         )
 

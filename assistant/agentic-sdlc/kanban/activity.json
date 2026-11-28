@@ -1,6 +1,20 @@
 {
   "events": [
     {
+      "at": "2026-11-28T17:09:13.668Z",
+      "kind": "moved",
+      "taskId": "9.8",
+      "title": "Evidence fidelity polish — exclude framework/, credit manifests, concept keywords",
+      "message": "Moved to Completed · Status → Completed — Evidence fidelity polish — exclude framework/, credit manifests, concept keywords"
+    },
+    {
+      "at": "2026-11-28T17:08:05.779Z",
+      "kind": "added",
+      "taskId": "9.8",
+      "title": "Evidence fidelity polish — exclude framework/, credit manifests, concept keywords",
+      "message": "Added to In Progress · Evidence fidelity polish — exclude framework/, credit manifests, concept keywords"
+    },
+    {
       "at": "2026-11-28T16:55:00.525Z",
       "kind": "moved",
       "taskId": "9.6",
