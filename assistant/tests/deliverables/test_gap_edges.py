@@ -106,7 +106,8 @@ def test_generate_with_hits_and_grounding(tmp_path: Path) -> None:
         situation="when to reach framework",
         options={"write": False, "framework_version": "t"},
     )
-    assert result["deliverable"]["body"]["covered"]
+    # 009: retrieval hits land in framework_context, not covered
+    assert result["deliverable"]["body"]["framework_context"]
     assert result["deliverable"]["sources"]
     assert result["grounding_ok"] is True
     assert any("grounding_status" in n for n in result["grounding_notes"])
