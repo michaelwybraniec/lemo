@@ -7,11 +7,18 @@
 - **Coverage check:** [`../../../specs/BASE-COVERAGE.md`](../../../specs/BASE-COVERAGE.md)
 - **OQ tracker:** [`../../../specs/OPEN-QUESTIONS.md`](../../../specs/OPEN-QUESTIONS.md)
 - Phase mapping: AWP Task 2 → Speckit `002`, … Task 7 → `007` (Task 1 = Phase 0, **completed**)
-- **Ship complete (2026-11-27):** Parents `1.0`–`7.0` and children through `7.5` under `tasks/completed/`. Speckit `001`–`007` defines Excellent; `feature.json` mode `007-shipped`.
+- **Ship complete through Phase 6 (2026-11-27):** Parents `1.0`–`7.0` under `tasks/completed/`. Speckit `001`–`007` shipped.
+- **Active (2026-11-28):** Phase 7 / Speckit `008-repo-grounded-assessment` — AWP `8.0`–`8.5` (US6 deferred).
 
 ## Planned Tasks
 
-*None — program ship through Phase 6 / Speckit `007` complete. Queue new Speckit feature + AWP cards before `awp start`.*
+### Phase 7 — Speckit `008` (cards 8.0–8.5)
+- [ ] [Task 8.0: Foundation — refuse codes / URL detect / schema](tasks/planned/task-8.0.md)
+- [ ] [Task 8.1: US1 — Refuse bare remote URLs](tasks/planned/task-8.1.md)
+- [ ] [Task 8.2: US2 — Local repo_path evidence](tasks/planned/task-8.2.md)
+- [ ] [Task 8.3: US3 — Codebase current-state skill](tasks/planned/task-8.3.md)
+- [ ] [Task 8.4: US4 — Operator docs](tasks/planned/task-8.4.md)
+- [ ] [Task 8.5: US5 — Market framing bounds](tasks/planned/task-8.5.md)
 
 ## Unplanned Tasks
 
