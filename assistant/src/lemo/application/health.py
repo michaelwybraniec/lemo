@@ -11,7 +11,16 @@ from lemo.adapters.sqlite.store import IndexStore
 from lemo.application.retrieval.paths import ASSISTANT_ROOT, index_root
 from lemo.domain.health.models import HealthCheck, HealthReport
 
-APP_VERSION = "0.2.0"
+def _package_version() -> str:
+    try:
+        from importlib.metadata import version
+
+        return version("lemo")
+    except Exception:  # noqa: BLE001 — editable / missing dist
+        return "0.0.0-dev"
+
+
+APP_VERSION = _package_version()
 
 CLOUD_DISCLOSURE = (
     "Claude's model runs in Anthropic's cloud; prompts and retrieved passages "

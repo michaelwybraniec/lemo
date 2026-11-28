@@ -35,6 +35,27 @@ Release tags remain the consumer update channel; do not treat arbitrary branches
 - Prefer evidence in `assistant/docs/` and honest updates to `specs/OPEN-QUESTIONS.md` over inventing answers.
 - Keep [`docs/architecture/`](./docs/architecture/) aligned when you change a critical system (or add an ADR under `docs/adr/`).
 
+
+## Releases (assistant)
+
+One command (from monorepo root):
+
+```bash
+# preview
+python assistant/scripts/release.py --bump minor --dry-run
+
+# cut release locally (changelog + pyproject + annotated tag)
+python assistant/scripts/release.py --bump minor
+
+# cut + push + GitHub Release
+python assistant/scripts/release.py --bump minor --push
+```
+
+- Bumps `assistant/pyproject.toml` (SemVer) and moves `CHANGELOG.md` `## Unreleased` → `## Assistant X.Y.Z — date`.
+- Optional: `--framework 2.2` also bumps `framework/MANIFEST.json`.
+- Tags `vX.Y.Z` — the consumer update channel (ADR-0006).
+- Working tree must be clean unless `--allow-dirty`.
+
 ## Questions
 
 Use GitHub Issues. For design intent, start from [`base.md`](./base.md) and [`README.md`](./README.md).
