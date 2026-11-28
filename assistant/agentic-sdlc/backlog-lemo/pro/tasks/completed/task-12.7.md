@@ -1,6 +1,6 @@
 # Task ID: 12.7
 # Title: Polish — SPECS, regressions, BASE-COVERAGE, close 012
-# Status: [~] In Progress
+# Status: [x] Completed
 # Priority: medium
 # Owner: Dev Team
 # Estimated Effort: 2h
@@ -39,6 +39,7 @@ Skipping contract fields or inventing skills breaks portable Spec→Skill→Tool
 - `assistant/docs/skills-catalogue.md` · ADR-0008 (when present)
 
 ## Activity
+- 2026-11-28 22:16 — 12.7 done 4c2b6fb — Speckit 012 / AWP Phase 11 shipped
 - 2026-11-28 22:16 — 12.6 done 7bea67f; start 12.7 polish SPECS regressions close 012
 - 2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)
 

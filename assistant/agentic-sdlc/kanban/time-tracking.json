@@ -1,13 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T22:16:13.279Z",
-  "active": {
-    "12.7": {
-      "startedAt": "2026-11-28T22:16:13.279Z",
-      "actor": "agent",
-      "title": "Polish — SPECS, regressions, BASE-COVERAGE, close 012"
-    }
-  },
+  "updatedAt": "2026-11-28T22:16:55.907Z",
+  "active": {},
   "tasks": {
     "2.0": {
       "taskId": "2.0",
@@ -1046,20 +1040,20 @@
           "taskId": "12.7",
           "title": "Polish — SPECS, regressions, BASE-COVERAGE, close 012",
           "startedAt": "2026-11-28T22:16:13.279Z",
-          "endedAt": null,
+          "endedAt": "2026-11-28T22:16:55.907Z",
           "actor": "agent"
         }
       ],
       "totalsMs": {
-        "agent": 0,
+        "agent": 42628,
         "human": 0,
-        "combined": 0
+        "combined": 42628
       }
     }
   },
   "summary": {
-    "agentMs": 14636537,
+    "agentMs": 14679165,
     "humanMs": 494952,
-    "combinedMs": 15131489
+    "combinedMs": 15174117
   }
 }

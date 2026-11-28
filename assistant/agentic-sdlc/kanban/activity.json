@@ -1,6 +1,13 @@
 {
   "events": [
     {
+      "at": "2026-11-28T22:16:55.906Z",
+      "kind": "moved",
+      "taskId": "12.7",
+      "title": "Polish — SPECS, regressions, BASE-COVERAGE, close 012",
+      "message": "Moved to Completed · Status → Completed — Polish — SPECS, regressions, BASE-COVERAGE, close 012"
+    },
+    {
       "at": "2026-11-28T22:16:13.278Z",
       "kind": "moved",
       "taskId": "12.7",

@@ -2,7 +2,7 @@
   "meta": {
     "name": "lemo",
     "type": "pro",
-    "generatedAt": "2026-11-28T22:16:13.152Z",
+    "generatedAt": "2026-11-28T22:16:55.774Z",
     "sourcePath": "backlog-lemo/pro"
   },
   "config": {
@@ -56,59 +56,7 @@
   "columns": {
     "unplanned": [],
     "planned": [],
-    "inProgress": [
-      {
-        "id": "12.7",
-        "title": "Polish — SPECS, regressions, BASE-COVERAGE, close 012",
-        "status": "in_progress",
-        "column": "inProgress",
-        "priority": "medium",
-        "owner": "Dev Team",
-        "description": "Confirm SPECS/spec status; pytest skills+mcp and evaluation+security; mcp-capability-catalogue final sync; walk quickstart; BASE-COVERAGE notes; confirm no framework/presentation diffs; mark AWP map done.",
-        "descriptionPeek": "Confirm SPECS/spec status; pytest skills+mcp and evaluation+security; mcp-capab…",
-        "dependencies": [
-          "12.6"
-        ],
-        "dependencyCount": 1,
-        "acceptanceCriteria": [
-          "SPECS.md 012 ship notes + Active now accurate",
-          "Regressions green (SC-008)",
-          "quickstart E2E checklist recorded",
-          "No framework/ or presentation/ modifications",
-          "tasks.md AWP map statuses updated"
-        ],
-        "notes": "",
-        "risk": "Skipping contract fields or inventing skills breaks portable Spec→Skill→Tools promise and Client `011` US3 handoff.",
-        "activity": [
-          {
-            "at": "2026-11-28T22:16:13.278Z",
-            "message": "Moved to In Progress · Status → In Progress — Polish — SPECS, regressions, BASE-COVERAGE, close 012",
-            "kind": "updated",
-            "taskId": "12.7",
-            "title": "Polish — SPECS, regressions, BASE-COVERAGE, close 012"
-          },
-          {
-            "at": "",
-            "message": "2026-11-28 22:16 — 12.6 done 7bea67f; start 12.7 polish SPECS regressions close 012",
-            "kind": "updated"
-          },
-          {
-            "at": "",
-            "message": "2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)",
-            "kind": "updated"
-          }
-        ],
-        "activityPeek": "Moved to In Progress · Status → In Progress — Polish — SPECS, regressions, BASE-COVERAGE, close 012",
-        "lastUpdated": "2026-11-28T22:16:13.135Z",
-        "sourcePath": "backlog-lemo/pro/tasks/planned/task-12.7.md",
-        "timeSpent": {
-          "agentMs": 1,
-          "humanMs": 0,
-          "combinedMs": 1,
-          "isActive": true
-        }
-      }
-    ],
+    "inProgress": [],
     "completed": [
       {
         "id": "1.0",
@@ -877,13 +825,6 @@
         "risk": "Skipping contract fields or inventing skills breaks portable Spec→Skill→Tools promise and Client `011` US3 handoff.",
         "activity": [
           {
-            "at": "2026-11-28T22:16:13.278Z",
-            "message": "Moved to Completed · Status → Completed — US6 — Client invoke handoff for 011 US3",
-            "kind": "updated",
-            "taskId": "12.6",
-            "title": "US6 — Client invoke handoff for 011 US3"
-          },
-          {
             "at": "",
             "message": "2026-11-28 22:16 — 12.6 done 7bea67f; start 12.7 polish SPECS regressions close 012",
             "kind": "updated"
@@ -904,13 +845,69 @@
             "kind": "updated"
           }
         ],
-        "activityPeek": "Moved to Completed · Status → Completed — US6 — Client invoke handoff for 011 US3",
+        "activityPeek": "2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)",
         "lastUpdated": "2026-11-28T22:16:13.135Z",
         "sourcePath": "backlog-lemo/pro/tasks/completed/task-12.6.md",
         "timeSpent": {
           "agentMs": 0,
           "humanMs": 38303,
           "combinedMs": 38303,
+          "isActive": false
+        }
+      },
+      {
+        "id": "12.7",
+        "title": "Polish — SPECS, regressions, BASE-COVERAGE, close 012",
+        "status": "completed",
+        "column": "completed",
+        "priority": "medium",
+        "owner": "Dev Team",
+        "description": "Confirm SPECS/spec status; pytest skills+mcp and evaluation+security; mcp-capability-catalogue final sync; walk quickstart; BASE-COVERAGE notes; confirm no framework/presentation diffs; mark AWP map done.",
+        "descriptionPeek": "Confirm SPECS/spec status; pytest skills+mcp and evaluation+security; mcp-capab…",
+        "dependencies": [
+          "12.6"
+        ],
+        "dependencyCount": 1,
+        "acceptanceCriteria": [
+          "SPECS.md 012 ship notes + Active now accurate",
+          "Regressions green (SC-008)",
+          "quickstart E2E checklist recorded",
+          "No framework/ or presentation/ modifications",
+          "tasks.md AWP map statuses updated"
+        ],
+        "notes": "",
+        "risk": "Skipping contract fields or inventing skills breaks portable Spec→Skill→Tools promise and Client `011` US3 handoff.",
+        "activity": [
+          {
+            "at": "2026-11-28T22:16:55.906Z",
+            "message": "Moved to Completed · Status → Completed — Polish — SPECS, regressions, BASE-COVERAGE, close 012",
+            "kind": "updated",
+            "taskId": "12.7",
+            "title": "Polish — SPECS, regressions, BASE-COVERAGE, close 012"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 22:16 — 12.7 done 4c2b6fb — Speckit 012 / AWP Phase 11 shipped",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 22:16 — 12.6 done 7bea67f; start 12.7 polish SPECS regressions close 012",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)",
+            "kind": "updated"
+          }
+        ],
+        "activityPeek": "Moved to Completed · Status → Completed — Polish — SPECS, regressions, BASE-COVERAGE, close 012",
+        "lastUpdated": "2026-11-28T22:16:55.756Z",
+        "sourcePath": "backlog-lemo/pro/tasks/completed/task-12.7.md",
+        "timeSpent": {
+          "agentMs": 42628,
+          "humanMs": 0,
+          "combinedMs": 42628,
           "isActive": false
         }
       },
@@ -3712,57 +3709,6 @@
     ]
   },
   "tasks": {
-    "12.7": {
-      "id": "12.7",
-      "title": "Polish — SPECS, regressions, BASE-COVERAGE, close 012",
-      "status": "in_progress",
-      "column": "inProgress",
-      "priority": "medium",
-      "owner": "Dev Team",
-      "description": "Confirm SPECS/spec status; pytest skills+mcp and evaluation+security; mcp-capability-catalogue final sync; walk quickstart; BASE-COVERAGE notes; confirm no framework/presentation diffs; mark AWP map done.",
-      "descriptionPeek": "Confirm SPECS/spec status; pytest skills+mcp and evaluation+security; mcp-capab…",
-      "dependencies": [
-        "12.6"
-      ],
-      "dependencyCount": 1,
-      "acceptanceCriteria": [
-        "SPECS.md 012 ship notes + Active now accurate",
-        "Regressions green (SC-008)",
-        "quickstart E2E checklist recorded",
-        "No framework/ or presentation/ modifications",
-        "tasks.md AWP map statuses updated"
-      ],
-      "notes": "",
-      "risk": "Skipping contract fields or inventing skills breaks portable Spec→Skill→Tools promise and Client `011` US3 handoff.",
-      "activity": [
-        {
-          "at": "2026-11-28T22:16:13.278Z",
-          "message": "Moved to In Progress · Status → In Progress — Polish — SPECS, regressions, BASE-COVERAGE, close 012",
-          "kind": "updated",
-          "taskId": "12.7",
-          "title": "Polish — SPECS, regressions, BASE-COVERAGE, close 012"
-        },
-        {
-          "at": "",
-          "message": "2026-11-28 22:16 — 12.6 done 7bea67f; start 12.7 polish SPECS regressions close 012",
-          "kind": "updated"
-        },
-        {
-          "at": "",
-          "message": "2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)",
-          "kind": "updated"
-        }
-      ],
-      "activityPeek": "Moved to In Progress · Status → In Progress — Polish — SPECS, regressions, BASE-COVERAGE, close 012",
-      "lastUpdated": "2026-11-28T22:16:13.135Z",
-      "sourcePath": "backlog-lemo/pro/tasks/planned/task-12.7.md",
-      "timeSpent": {
-        "agentMs": 1,
-        "humanMs": 0,
-        "combinedMs": 1,
-        "isActive": true
-      }
-    },
     "1.0": {
       "id": "1.0",
       "title": "Phase 0: Speckit + AWP init under assistant/; constitution and boundaries",
@@ -4530,13 +4476,6 @@
       "risk": "Skipping contract fields or inventing skills breaks portable Spec→Skill→Tools promise and Client `011` US3 handoff.",
       "activity": [
         {
-          "at": "2026-11-28T22:16:13.278Z",
-          "message": "Moved to Completed · Status → Completed — US6 — Client invoke handoff for 011 US3",
-          "kind": "updated",
-          "taskId": "12.6",
-          "title": "US6 — Client invoke handoff for 011 US3"
-        },
-        {
           "at": "",
           "message": "2026-11-28 22:16 — 12.6 done 7bea67f; start 12.7 polish SPECS regressions close 012",
           "kind": "updated"
@@ -4557,13 +4496,69 @@
           "kind": "updated"
         }
       ],
-      "activityPeek": "Moved to Completed · Status → Completed — US6 — Client invoke handoff for 011 US3",
+      "activityPeek": "2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)",
       "lastUpdated": "2026-11-28T22:16:13.135Z",
       "sourcePath": "backlog-lemo/pro/tasks/completed/task-12.6.md",
       "timeSpent": {
         "agentMs": 0,
         "humanMs": 38303,
         "combinedMs": 38303,
+        "isActive": false
+      }
+    },
+    "12.7": {
+      "id": "12.7",
+      "title": "Polish — SPECS, regressions, BASE-COVERAGE, close 012",
+      "status": "completed",
+      "column": "completed",
+      "priority": "medium",
+      "owner": "Dev Team",
+      "description": "Confirm SPECS/spec status; pytest skills+mcp and evaluation+security; mcp-capability-catalogue final sync; walk quickstart; BASE-COVERAGE notes; confirm no framework/presentation diffs; mark AWP map done.",
+      "descriptionPeek": "Confirm SPECS/spec status; pytest skills+mcp and evaluation+security; mcp-capab…",
+      "dependencies": [
+        "12.6"
+      ],
+      "dependencyCount": 1,
+      "acceptanceCriteria": [
+        "SPECS.md 012 ship notes + Active now accurate",
+        "Regressions green (SC-008)",
+        "quickstart E2E checklist recorded",
+        "No framework/ or presentation/ modifications",
+        "tasks.md AWP map statuses updated"
+      ],
+      "notes": "",
+      "risk": "Skipping contract fields or inventing skills breaks portable Spec→Skill→Tools promise and Client `011` US3 handoff.",
+      "activity": [
+        {
+          "at": "2026-11-28T22:16:55.906Z",
+          "message": "Moved to Completed · Status → Completed — Polish — SPECS, regressions, BASE-COVERAGE, close 012",
+          "kind": "updated",
+          "taskId": "12.7",
+          "title": "Polish — SPECS, regressions, BASE-COVERAGE, close 012"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 22:16 — 12.7 done 4c2b6fb — Speckit 012 / AWP Phase 11 shipped",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 22:16 — 12.6 done 7bea67f; start 12.7 polish SPECS regressions close 012",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)",
+          "kind": "updated"
+        }
+      ],
+      "activityPeek": "Moved to Completed · Status → Completed — Polish — SPECS, regressions, BASE-COVERAGE, close 012",
+      "lastUpdated": "2026-11-28T22:16:55.756Z",
+      "sourcePath": "backlog-lemo/pro/tasks/completed/task-12.7.md",
+      "timeSpent": {
+        "agentMs": 42628,
+        "humanMs": 0,
+        "combinedMs": 42628,
         "isActive": false
       }
     },
@@ -7365,6 +7360,15 @@
   },
   "recentEvents": [
     {
+      "at": "2026-11-28T22:16:55.906Z",
+      "taskId": "12.7",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "Polish — SPECS, regressions, BASE-COVERAGE, close 012",
+      "message": "Moved to Completed · Status → Completed — Polish — SPECS, regressions, BASE-COVERAGE, close 012"
+    },
+    {
       "at": "2026-11-28T22:16:13.278Z",
       "taskId": "12.7",
       "path": "",
@@ -8254,21 +8258,10 @@
       "kind": "moved",
       "title": "INDEX append-only + docs + OQ + handoff",
       "message": "Moved to Completed · Status → Completed — INDEX append-only + docs + OQ + handoff"
-    },
-    {
-      "at": "2026-11-27T17:18:18.197Z",
-      "taskId": "6.4",
-      "path": "task-6.4.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "INDEX append-only + docs + OQ + handoff",
-      "message": "Updated — INDEX append-only + docs + OQ + handoff"
     }
   ],
   "boardHealth": {
-    "inProgressIds": [
-      "12.7"
-    ],
+    "inProgressIds": [],
     "pendingPlannedIds": [],
     "completedIds": [
       "1.0",
@@ -8287,6 +8280,7 @@
       "12.4",
       "12.5",
       "12.6",
+      "12.7",
       "2.0",
       "2.1",
       "2.2",
@@ -8342,14 +8336,12 @@
   },
   "_warnings": [],
   "timeDashboard": {
-    "agentMs": 14636538,
+    "agentMs": 14679165,
     "humanMs": 494952,
-    "combinedMs": 15131490,
-    "updatedAt": "2026-11-28T22:16:13.279Z",
+    "combinedMs": 15174117,
+    "updatedAt": "2026-11-28T22:16:55.907Z",
     "taskCount": 57,
-    "activeTaskIds": [
-      "12.7"
-    ]
+    "activeTaskIds": []
   },
   "appRun": {
     "hasPackageJson": false,
@@ -8361,9 +8353,9 @@
     "oneLiner": "npm install && npm run dev"
   },
   "boardProgress": {
-    "completed": 66,
+    "completed": 67,
     "total": 67,
-    "remaining": 1,
-    "percent": 99
+    "remaining": 0,
+    "percent": 100
   }
 }
