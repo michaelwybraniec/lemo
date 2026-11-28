@@ -1,0 +1,21 @@
+name: Manifest check
+
+on:
+  push:
+    paths:
+      - "framework/**"
+      - "scripts/check-manifest.py"
+      - ".github/workflows/manifest-check.yml"
+  pull_request:
+    paths:
+      - "framework/**"
+      - "scripts/check-manifest.py"
+      - ".github/workflows/manifest-check.yml"
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate MANIFEST.json paths
+        run: python3 scripts/check-manifest.py

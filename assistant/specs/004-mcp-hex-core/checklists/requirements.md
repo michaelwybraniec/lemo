@@ -15,7 +15,7 @@
 
 ## Success criteria / ship gates
 
-- [x] SC-001: MCP Inspector stdio smoke required + documented (Desktop optional) — evidence: `docs/mcp-capability-catalogue.md` (SDK ClientSession stdio 2026-11-27)
+- [x] SC-001: MCP Inspector stdio smoke required + documented (Desktop optional) — evidence: `docs/mcp-capability-catalogue.md` (Inspector CLI 2.17.0 + SDK ClientSession; `tests/mcp/test_stdio_smoke.py`)
 - [x] SC-002: domain-no-MCP import lint/test passes — `tests/architecture/test_domain_imports.py`
 - [x] SC-003: health/search/explain per contract; abstain path works — `tests/mcp/test_tools.py` + stdio smoke
 - [x] SC-004: capability catalogue matches live tools (CI + health on mismatch) — `tests/mcp/test_catalogue_match.py`

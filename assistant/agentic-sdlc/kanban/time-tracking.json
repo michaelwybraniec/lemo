@@ -1,0 +1,627 @@
+{
+  "version": 1,
+  "updatedAt": "2026-11-27T18:08:56.353Z",
+  "active": {},
+  "tasks": {
+    "2.0": {
+      "taskId": "2.0",
+      "title": "Phase 1: Framework inspection; explicit vs implicit relationships",
+      "sessions": [
+        {
+          "taskId": "2.0",
+          "title": "Phase 1: Framework inspection; explicit vs implicit relationships",
+          "startedAt": "2026-11-27T12:00:02.464Z",
+          "endedAt": "2026-11-27T14:02:34.690Z",
+          "actor": "agent"
+        }
+      ],
+      "totalsMs": {
+        "agent": 7352226,
+        "human": 0,
+        "combined": 7352226
+      }
+    },
+    "2.1": {
+      "taskId": "2.1",
+      "title": "Inventory framework tree + MANIFEST + relationship samples",
+      "sessions": [
+        {
+          "taskId": "2.1",
+          "title": "Inventory framework tree + MANIFEST + relationship samples",
+          "startedAt": "2026-11-27T14:02:34.690Z",
+          "endedAt": "2026-11-27T14:28:41.550Z",
+          "actor": "agent"
+        }
+      ],
+      "totalsMs": {
+        "agent": 1566860,
+        "human": 0,
+        "combined": 1566860
+      }
+    },
+    "2.2": {
+      "taskId": "2.2",
+      "title": "Draft framework-inspection.md skeleton",
+      "sessions": [
+        {
+          "taskId": "2.2",
+          "title": "Draft framework-inspection.md skeleton",
+          "startedAt": "2026-11-27T14:28:41.550Z",
+          "endedAt": "2026-11-27T14:30:12.022Z",
+          "actor": "agent"
+        }
+      ],
+      "totalsMs": {
+        "agent": 90472,
+        "human": 0,
+        "combined": 90472
+      }
+    },
+    "2.3": {
+      "taskId": "2.3",
+      "title": "Document explicit relationships (≥3 examples)",
+      "sessions": [
+        {
+          "taskId": "2.3",
+          "title": "Document explicit relationships (≥3 examples)",
+          "startedAt": "2026-11-27T14:30:12.022Z",
+          "endedAt": "2026-11-27T14:31:49.644Z",
+          "actor": "agent"
+        }
+      ],
+      "totalsMs": {
+        "agent": 97622,
+        "human": 0,
+        "combined": 97622
+      }
+    },
+    "2.4": {
+      "taskId": "2.4",
+      "title": "Document implicit relationships (≥3 examples)",
+      "sessions": [
+        {
+          "taskId": "2.4",
+          "title": "Document implicit relationships (≥3 examples)",
+          "startedAt": "2026-11-27T14:31:49.644Z",
+          "endedAt": "2026-11-27T14:32:21.226Z",
+          "actor": "agent"
+        }
+      ],
+      "totalsMs": {
+        "agent": 31582,
+        "human": 0,
+        "combined": 31582
+      }
+    },
+    "2.5": {
+      "taskId": "2.5",
+      "title": "Mixed classification + catalogue/ID strategy",
+      "sessions": [
+        {
+          "taskId": "2.5",
+          "title": "Mixed classification + catalogue/ID strategy",
+          "startedAt": "2026-11-27T14:32:21.226Z",
+          "endedAt": "2026-11-27T14:32:38.414Z",
+          "actor": "agent"
+        }
+      ],
+      "totalsMs": {
+        "agent": 17188,
+        "human": 0,
+        "combined": 17188
+      }
+    },
+    "2.6": {
+      "taskId": "2.6",
+      "title": "Attestation, handoffs 003/005, no framework diffs",
+      "sessions": [
+        {
+          "taskId": "2.6",
+          "title": "Attestation, handoffs 003/005, no framework diffs",
+          "startedAt": "2026-11-27T14:32:38.414Z",
+          "endedAt": "2026-11-27T14:32:56.144Z",
+          "actor": "human"
+        }
+      ],
+      "totalsMs": {
+        "agent": 0,
+        "human": 17730,
+        "combined": 17730
+      }
+    },
+    "2.7": {
+      "taskId": "2.7",
+      "title": "Preserve design context + checklist + phase close",
+      "sessions": [
+        {
+          "taskId": "2.7",
+          "title": "Preserve design context + checklist + phase close",
+          "startedAt": "2026-11-27T14:32:56.144Z",
+          "endedAt": "2026-11-27T14:49:40.826Z",
+          "actor": "agent"
+        }
+      ],
+      "totalsMs": {
+        "agent": 1004682,
+        "human": 0,
+        "combined": 1004682
+      }
+    },
+    "3.1": {
+      "taskId": "3.1",
+      "title": "Foundation + ingest pipeline + CLI ingest",
+      "sessions": [
+        {
+          "taskId": "3.1",
+          "title": "Foundation + ingest pipeline + CLI ingest",
+          "startedAt": "2026-11-27T15:00:08.890Z",
+          "endedAt": "2026-11-27T15:04:55.167Z",
+          "actor": "agent"
+        }
+      ],
+      "totalsMs": {
+        "agent": 286277,
+        "human": 0,
+        "combined": 286277
+      }
+    },
+    "3.2": {
+      "taskId": "3.2",
+      "title": "Hybrid RRF retrieval + CLI search",
+      "sessions": [
+        {
+          "taskId": "3.2",
+          "title": "Hybrid RRF retrieval + CLI search",
+          "startedAt": "2026-11-27T15:04:55.167Z",
+          "endedAt": "2026-11-27T15:05:08.790Z",
+          "actor": "agent"
+        }
+      ],
+      "totalsMs": {
+        "agent": 13623,
+        "human": 0,
+        "combined": 13623
+      }
+    },
+    "3.3": {
+      "taskId": "3.3",
+      "title": "Grounding covered/partial/abstain + CLI ground",
+      "sessions": [
+        {
+          "taskId": "3.3",
+          "title": "Grounding covered/partial/abstain + CLI ground",
+          "startedAt": "2026-11-27T15:05:08.790Z",
+          "endedAt": "2026-11-27T15:05:20.877Z",
+          "actor": "agent"
+        }
+      ],
+      "totalsMs": {
+        "agent": 12087,
+        "human": 0,
+        "combined": 12087
+      }
+    },
+    "3.4": {
+      "taskId": "3.4",
+      "title": "Eval gate + ADR-0001 + OQ + verify/handoff",
+      "sessions": [
+        {
+          "taskId": "3.4",
+          "title": "Eval gate + ADR-0001 + OQ + verify/handoff",
+          "startedAt": "2026-11-27T15:05:20.877Z",
+          "endedAt": "2026-11-27T15:06:05.060Z",
+          "actor": "human"
+        }
+      ],
+      "totalsMs": {
+        "agent": 0,
+        "human": 44183,
+        "combined": 44183
+      }
+    },
+    "4.1": {
+      "taskId": "4.1",
+      "title": "Hex lemo/ scaffold + relocate Phase 2 RAG + app DB",
+      "sessions": [
+        {
+          "taskId": "4.1",
+          "title": "Hex lemo/ scaffold + relocate Phase 2 RAG + app DB",
+          "startedAt": "2026-11-27T15:43:36.107Z",
+          "endedAt": "2026-11-27T15:44:35.259Z",
+          "actor": "agent"
+        }
+      ],
+      "totalsMs": {
+        "agent": 59152,
+        "human": 0,
+        "combined": 59152
+      }
+    },
+    "4.2": {
+      "taskId": "4.2",
+      "title": "MCP stdio tools health/search/explain",
+      "sessions": [
+        {
+          "taskId": "4.2",
+          "title": "MCP stdio tools health/search/explain",
+          "startedAt": "2026-11-27T15:44:35.259Z",
+          "endedAt": "2026-11-27T15:48:17.510Z",
+          "actor": "agent"
+        }
+      ],
+      "totalsMs": {
+        "agent": 222251,
+        "human": 0,
+        "combined": 222251
+      }
+    },
+    "4.3": {
+      "taskId": "4.3",
+      "title": "Capability catalogue registry + CI/health match",
+      "sessions": [
+        {
+          "taskId": "4.3",
+          "title": "Capability catalogue registry + CI/health match",
+          "startedAt": "2026-11-27T15:48:17.510Z",
+          "endedAt": "2026-11-27T15:50:14.030Z",
+          "actor": "agent"
+        }
+      ],
+      "totalsMs": {
+        "agent": 116520,
+        "human": 0,
+        "combined": 116520
+      }
+    },
+    "4.4": {
+      "taskId": "4.4",
+      "title": "Inspector smoke + ADR + OQ + verify/handoff",
+      "sessions": [
+        {
+          "taskId": "4.4",
+          "title": "Inspector smoke + ADR + OQ + verify/handoff",
+          "startedAt": "2026-11-27T15:50:14.030Z",
+          "endedAt": "2026-11-27T15:52:57.881Z",
+          "actor": "human"
+        }
+      ],
+      "totalsMs": {
+        "agent": 0,
+        "human": 163851,
+        "combined": 163851
+      }
+    },
+    "4.0": {
+      "taskId": "4.0",
+      "title": "Phase 3: Hexagonal core and MCP stdio",
+      "sessions": [
+        {
+          "taskId": "4.0",
+          "title": "Phase 3: Hexagonal core and MCP stdio",
+          "startedAt": "2026-11-27T15:52:48.024Z",
+          "endedAt": "2026-11-27T15:53:01.402Z",
+          "actor": "agent"
+        }
+      ],
+      "totalsMs": {
+        "agent": 13378,
+        "human": 0,
+        "combined": 13378
+      }
+    },
+    "5.0": {
+      "taskId": "5.0",
+      "title": "Phase 4: Knowledge catalogue and skills discovery",
+      "sessions": [
+        {
+          "taskId": "5.0",
+          "title": "Phase 4: Knowledge catalogue and skills discovery",
+          "startedAt": "2026-11-27T16:13:37.179Z",
+          "endedAt": "2026-11-27T16:13:51.233Z",
+          "actor": "agent"
+        },
+        {
+          "taskId": "5.0",
+          "title": "Phase 4: Knowledge catalogue and skills discovery",
+          "startedAt": "2026-11-27T16:50:16.050Z",
+          "endedAt": "2026-11-27T16:50:35.615Z",
+          "actor": "agent"
+        }
+      ],
+      "totalsMs": {
+        "agent": 33619,
+        "human": 0,
+        "combined": 33619
+      }
+    },
+    "5.1": {
+      "taskId": "5.1",
+      "title": "Catalogue scaffold + rebuild concepts/relationships",
+      "sessions": [
+        {
+          "taskId": "5.1",
+          "title": "Catalogue scaffold + rebuild concepts/relationships",
+          "startedAt": "2026-11-27T16:14:31.134Z",
+          "endedAt": "2026-11-27T16:16:31.351Z",
+          "actor": "agent"
+        }
+      ],
+      "totalsMs": {
+        "agent": 120217,
+        "human": 0,
+        "combined": 120217
+      }
+    },
+    "5.2": {
+      "taskId": "5.2",
+      "title": "Browse / related + MCP catalogue tools",
+      "sessions": [
+        {
+          "taskId": "5.2",
+          "title": "Browse / related + MCP catalogue tools",
+          "startedAt": "2026-11-27T16:16:31.351Z",
+          "endedAt": "2026-11-27T16:45:29.438Z",
+          "actor": "agent"
+        }
+      ],
+      "totalsMs": {
+        "agent": 1738087,
+        "human": 0,
+        "combined": 1738087
+      }
+    },
+    "5.3": {
+      "taskId": "5.3",
+      "title": "Curated skills + NL discover + MCP",
+      "sessions": [
+        {
+          "taskId": "5.3",
+          "title": "Curated skills + NL discover + MCP",
+          "startedAt": "2026-11-27T16:45:29.438Z",
+          "endedAt": "2026-11-27T16:47:55.735Z",
+          "actor": "agent"
+        }
+      ],
+      "totalsMs": {
+        "agent": 146297,
+        "human": 0,
+        "combined": 146297
+      }
+    },
+    "5.4": {
+      "taskId": "5.4",
+      "title": "Skills docs §4.4 + OQ + verify/handoff",
+      "sessions": [
+        {
+          "taskId": "5.4",
+          "title": "Skills docs §4.4 + OQ + verify/handoff",
+          "startedAt": "2026-11-27T16:47:55.735Z",
+          "endedAt": "2026-11-27T16:50:16.050Z",
+          "actor": "human"
+        }
+      ],
+      "totalsMs": {
+        "agent": 0,
+        "human": 140315,
+        "combined": 140315
+      }
+    },
+    "6.0": {
+      "taskId": "6.0",
+      "title": "Phase 5: Application capabilities and deliverables",
+      "sessions": [
+        {
+          "taskId": "6.0",
+          "title": "Phase 5: Application capabilities and deliverables",
+          "startedAt": "2026-11-27T17:11:13.108Z",
+          "endedAt": "2026-11-27T17:11:45.823Z",
+          "actor": "agent"
+        },
+        {
+          "taskId": "6.0",
+          "title": "Phase 5: Application capabilities and deliverables",
+          "startedAt": "2026-11-27T17:18:32.683Z",
+          "endedAt": "2026-11-27T17:18:53.143Z",
+          "actor": "agent"
+        }
+      ],
+      "totalsMs": {
+        "agent": 53175,
+        "human": 0,
+        "combined": 53175
+      }
+    },
+    "6.1": {
+      "taskId": "6.1",
+      "title": "Scaffold + curated matrix + GapAnalysis schema",
+      "sessions": [
+        {
+          "taskId": "6.1",
+          "title": "Scaffold + curated matrix + GapAnalysis schema",
+          "startedAt": "2026-11-27T17:12:46.730Z",
+          "endedAt": "2026-11-27T17:14:14.690Z",
+          "actor": "agent"
+        }
+      ],
+      "totalsMs": {
+        "agent": 87960,
+        "human": 0,
+        "combined": 87960
+      }
+    },
+    "6.2": {
+      "taskId": "6.2",
+      "title": "GapAnalysis generate + validate + render",
+      "sessions": [
+        {
+          "taskId": "6.2",
+          "title": "GapAnalysis generate + validate + render",
+          "startedAt": "2026-11-27T17:14:14.690Z",
+          "endedAt": "2026-11-27T17:15:34.448Z",
+          "actor": "agent"
+        }
+      ],
+      "totalsMs": {
+        "agent": 79758,
+        "human": 0,
+        "combined": 79758
+      }
+    },
+    "6.3": {
+      "taskId": "6.3",
+      "title": "MCP generate/validate/capability_list + registry",
+      "sessions": [
+        {
+          "taskId": "6.3",
+          "title": "MCP generate/validate/capability_list + registry",
+          "startedAt": "2026-11-27T17:15:34.448Z",
+          "endedAt": "2026-11-27T17:17:02.113Z",
+          "actor": "agent"
+        }
+      ],
+      "totalsMs": {
+        "agent": 87665,
+        "human": 0,
+        "combined": 87665
+      }
+    },
+    "6.4": {
+      "taskId": "6.4",
+      "title": "INDEX append-only + docs + OQ + handoff",
+      "sessions": [
+        {
+          "taskId": "6.4",
+          "title": "INDEX append-only + docs + OQ + handoff",
+          "startedAt": "2026-11-27T17:17:02.113Z",
+          "endedAt": "2026-11-27T17:18:32.683Z",
+          "actor": "human"
+        }
+      ],
+      "totalsMs": {
+        "agent": 0,
+        "human": 90570,
+        "combined": 90570
+      }
+    },
+    "7.0": {
+      "taskId": "7.0",
+      "title": "Phase 6: Packaging, security, diagnostics, QA hardening",
+      "sessions": [
+        {
+          "taskId": "7.0",
+          "title": "Phase 6: Packaging, security, diagnostics, QA hardening",
+          "startedAt": "2026-11-27T17:30:06.096Z",
+          "endedAt": "2026-11-27T17:30:39.731Z",
+          "actor": "agent"
+        },
+        {
+          "taskId": "7.0",
+          "title": "Phase 6: Packaging, security, diagnostics, QA hardening",
+          "startedAt": "2026-11-27T17:37:35.860Z",
+          "endedAt": "2026-11-27T17:37:49.551Z",
+          "actor": "agent"
+        }
+      ],
+      "totalsMs": {
+        "agent": 47326,
+        "human": 0,
+        "combined": 47326
+      }
+    },
+    "7.1": {
+      "taskId": "7.1",
+      "title": "Scaffold + Docker/Compose with RO framework mounts",
+      "sessions": [
+        {
+          "taskId": "7.1",
+          "title": "Scaffold + Docker/Compose with RO framework mounts",
+          "startedAt": "2026-11-27T17:31:30.716Z",
+          "endedAt": "2026-11-27T17:33:30.295Z",
+          "actor": "agent"
+        }
+      ],
+      "totalsMs": {
+        "agent": 119579,
+        "human": 0,
+        "combined": 119579
+      }
+    },
+    "7.2": {
+      "taskId": "7.2",
+      "title": "Native install scripts + document-only Desktop MCP",
+      "sessions": [
+        {
+          "taskId": "7.2",
+          "title": "Native install scripts + document-only Desktop MCP",
+          "startedAt": "2026-11-27T17:33:30.295Z",
+          "endedAt": "2026-11-27T17:34:15.780Z",
+          "actor": "agent"
+        }
+      ],
+      "totalsMs": {
+        "agent": 45485,
+        "human": 0,
+        "combined": 45485
+      }
+    },
+    "7.3": {
+      "taskId": "7.3",
+      "title": "Security + content-hash local-mod + diagnostics + tag updates",
+      "sessions": [
+        {
+          "taskId": "7.3",
+          "title": "Security + content-hash local-mod + diagnostics + tag updates",
+          "startedAt": "2026-11-27T17:34:15.780Z",
+          "endedAt": "2026-11-27T17:35:56.610Z",
+          "actor": "agent"
+        }
+      ],
+      "totalsMs": {
+        "agent": 100830,
+        "human": 0,
+        "combined": 100830
+      }
+    },
+    "7.4": {
+      "taskId": "7.4",
+      "title": "Eval pytest ship gate + catalogue + OS matrix + 15.6",
+      "sessions": [
+        {
+          "taskId": "7.4",
+          "title": "Eval pytest ship gate + catalogue + OS matrix + 15.6",
+          "startedAt": "2026-11-27T17:35:56.610Z",
+          "endedAt": "2026-11-27T17:36:26.628Z",
+          "actor": "agent"
+        }
+      ],
+      "totalsMs": {
+        "agent": 30018,
+        "human": 0,
+        "combined": 30018
+      }
+    },
+    "7.5": {
+      "taskId": "7.5",
+      "title": "OPEN-QUESTIONS + SC verify + Phase 6 close",
+      "sessions": [
+        {
+          "taskId": "7.5",
+          "title": "OPEN-QUESTIONS + SC verify + Phase 6 close",
+          "startedAt": "2026-11-27T17:36:26.628Z",
+          "endedAt": "2026-11-27T17:37:35.860Z",
+          "actor": "agent"
+        }
+      ],
+      "totalsMs": {
+        "agent": 69232,
+        "human": 0,
+        "combined": 69232
+      }
+    }
+  },
+  "summary": {
+    "agentMs": 13643168,
+    "humanMs": 456649,
+    "combinedMs": 14099817
+  }
+}

@@ -5,6 +5,6 @@ Licensed under the Apache License, Version 2.0.
 See the LICENSE file in this directory.
 
 This license applies to software and documentation under `assistant/`.
-It does **not** grant rights to redistribute the One Front Framework
-content under `framework/` or materials under `presentation/`, which
-remain separately owned and are read-only inputs to Lemo.
+It does **not** grant rights to redistribute the Lemo framework
+Markdown under `framework/`, which remains separately owned and is a
+read-only input to the Lemo assistant.

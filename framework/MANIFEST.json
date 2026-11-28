@@ -1,0 +1,479 @@
+{
+  "title": "AI-Native Engineering Management & Operating Framework",
+  "version": "2.1",
+  "relationsFile": "overview/framework-map.md",
+  "nodes": [
+    {
+      "id": "overview",
+      "kind": "overview",
+      "label": "Overview",
+      "path": "overview/README.md"
+    },
+    {
+      "id": "when-to-reach",
+      "kind": "section",
+      "parent": "overview",
+      "label": "When to Reach for This",
+      "path": "overview/when-to-reach.md"
+    },
+    {
+      "id": "at-a-glance",
+      "kind": "section",
+      "parent": "overview",
+      "label": "The Framework at a Glance",
+      "path": "overview/at-a-glance.md"
+    },
+    {
+      "id": "framework-map",
+      "kind": "section",
+      "parent": "overview",
+      "label": "Framework map and visual maps",
+      "path": "overview/framework-map.md"
+    },
+    {
+      "id": "maturity-scorecard",
+      "kind": "section",
+      "parent": "overview",
+      "label": "Maturity scorecard (Dimensions 0–4)",
+      "path": "overview/maturity-scorecard.md"
+    },
+    {
+      "id": "role-paths",
+      "kind": "section",
+      "parent": "overview",
+      "label": "Role-based paths (30 / 60 / 90)",
+      "path": "overview/role-paths.md"
+    },
+    {
+      "id": "part-01",
+      "kind": "part",
+      "label": "PART I — STRATEGIC FOUNDATION",
+      "path": "part-01-strategic-foundation/README.md"
+    },
+    {
+      "id": "sec-01",
+      "kind": "section",
+      "parent": "part-01",
+      "label": "1. Executive Summary",
+      "path": "part-01-strategic-foundation/01-executive-summary.md"
+    },
+    {
+      "id": "sec-02",
+      "kind": "section",
+      "parent": "part-01",
+      "label": "2. Strategic Vision: Transition to AI-Native Engineering",
+      "path": "part-01-strategic-foundation/02-strategic-vision.md"
+    },
+    {
+      "id": "sec-03",
+      "kind": "section",
+      "parent": "part-01",
+      "label": "3. Foundational Operating Principles",
+      "path": "part-01-strategic-foundation/03-foundational-principles.md"
+    },
+    {
+      "id": "part-02",
+      "kind": "part",
+      "label": "PART II — ORGANIZATIONAL AND MANAGEMENT FRAMEWORK",
+      "path": "part-02-organizational-and-management/README.md"
+    },
+    {
+      "id": "sec-04",
+      "kind": "section",
+      "parent": "part-02",
+      "label": "4. The Twelve Framework Dimensions",
+      "path": "part-02-organizational-and-management/04-twelve-dimensions.md"
+    },
+    {
+      "id": "dim-01",
+      "kind": "dimension",
+      "parent": "sec-04",
+      "n": 1,
+      "label": "DIMENSION 1 — People, Growth and Performance",
+      "path": "part-02-organizational-and-management/dimensions/01-people-growth-performance.md"
+    },
+    {
+      "id": "dim-02",
+      "kind": "dimension",
+      "parent": "sec-04",
+      "n": 2,
+      "label": "DIMENSION 2 — Roles, Responsibilities and Collaboration",
+      "path": "part-02-organizational-and-management/dimensions/02-roles-responsibilities.md"
+    },
+    {
+      "id": "dim-03",
+      "kind": "dimension",
+      "parent": "sec-04",
+      "n": 3,
+      "label": "DIMENSION 3 — Change Management and Organizational Evolution",
+      "path": "part-02-organizational-and-management/dimensions/03-change-management.md"
+    },
+    {
+      "id": "dim-04",
+      "kind": "dimension",
+      "parent": "sec-04",
+      "n": 4,
+      "label": "DIMENSION 4 — AI Enablement and Adoption",
+      "path": "part-02-organizational-and-management/dimensions/04-ai-enablement.md"
+    },
+    {
+      "id": "dim-05",
+      "kind": "dimension",
+      "parent": "sec-04",
+      "n": 5,
+      "label": "DIMENSION 5 — Workflow Transformation and Agentic Engineering",
+      "path": "part-02-organizational-and-management/dimensions/05-workflow-transformation.md"
+    },
+    {
+      "id": "dim-06",
+      "kind": "dimension",
+      "parent": "sec-04",
+      "n": 6,
+      "label": "DIMENSION 6 — Agent Strategy and Governance",
+      "path": "part-02-organizational-and-management/dimensions/06-agent-strategy-governance.md"
+    },
+    {
+      "id": "dim-07",
+      "kind": "dimension",
+      "parent": "sec-04",
+      "n": 7,
+      "label": "DIMENSION 7 — Architecture and Engineering Platform",
+      "path": "part-02-organizational-and-management/dimensions/07-architecture-platform.md"
+    },
+    {
+      "id": "dim-08",
+      "kind": "dimension",
+      "parent": "sec-04",
+      "n": 8,
+      "label": "DIMENSION 8 — Engineering Excellence and Delivery",
+      "path": "part-02-organizational-and-management/dimensions/08-engineering-excellence.md"
+    },
+    {
+      "id": "dim-09",
+      "kind": "dimension",
+      "parent": "sec-04",
+      "n": 9,
+      "label": "DIMENSION 9 — Business Alignment and Strategic Direction",
+      "path": "part-02-organizational-and-management/dimensions/09-business-alignment.md"
+    },
+    {
+      "id": "dim-10",
+      "kind": "dimension",
+      "parent": "sec-04",
+      "n": 10,
+      "label": "DIMENSION 10 — AI Investment and Cost Management",
+      "path": "part-02-organizational-and-management/dimensions/10-ai-investment.md"
+    },
+    {
+      "id": "dim-11",
+      "kind": "dimension",
+      "parent": "sec-04",
+      "n": 11,
+      "label": "DIMENSION 11 — Security, Privacy and Responsible AI",
+      "path": "part-02-organizational-and-management/dimensions/11-security-privacy.md"
+    },
+    {
+      "id": "dim-12",
+      "kind": "dimension",
+      "parent": "sec-04",
+      "n": 12,
+      "label": "DIMENSION 12 — Technical Operations and Service Ownership",
+      "path": "part-02-organizational-and-management/dimensions/12-technical-operations.md"
+    },
+    {
+      "id": "part-03",
+      "kind": "part",
+      "label": "PART III — ENGINEERING OPERATING MODEL",
+      "path": "part-03-engineering-operating-model/README.md"
+    },
+    {
+      "id": "sec-05",
+      "kind": "section",
+      "parent": "part-03",
+      "label": "5. Technical Alignment and Coding Framework",
+      "path": "part-03-engineering-operating-model/05-technical-alignment.md"
+    },
+    {
+      "id": "sec-06",
+      "kind": "section",
+      "parent": "part-03",
+      "label": "6. Human–AI Collaboration Model",
+      "path": "part-03-engineering-operating-model/06-human-ai-collaboration.md"
+    },
+    {
+      "id": "sec-07",
+      "kind": "section",
+      "parent": "part-03",
+      "label": "7. Agentic Software Development Life Cycle",
+      "path": "part-03-engineering-operating-model/07-agentic-sdlc.md"
+    },
+    {
+      "id": "part-04",
+      "kind": "part",
+      "label": "PART IV — AI AGENT STRATEGY",
+      "path": "part-04-ai-agent-strategy/README.md"
+    },
+    {
+      "id": "sec-08",
+      "kind": "section",
+      "parent": "part-04",
+      "label": "8. Agent Strategy and Organizational Structure",
+      "path": "part-04-ai-agent-strategy/08-agent-strategy-structure.md"
+    },
+    {
+      "id": "sec-09",
+      "kind": "section",
+      "parent": "part-04",
+      "label": "9. Standard Agent Definition and Responsibility Model",
+      "path": "part-04-ai-agent-strategy/09-standard-agent-definition.md"
+    },
+    {
+      "id": "part-05",
+      "kind": "part",
+      "label": "PART V — INCIDENT AND CRISIS MANAGEMENT",
+      "path": "part-05-incident-and-crisis/README.md"
+    },
+    {
+      "id": "sec-10",
+      "kind": "section",
+      "parent": "part-05",
+      "label": "10. Human–AI Hybrid Incident Management",
+      "path": "part-05-incident-and-crisis/10-hybrid-incident-management.md"
+    },
+    {
+      "id": "part-06",
+      "kind": "part",
+      "label": "PART VI — AI ECONOMICS AND PRODUCTIVITY",
+      "path": "part-06-ai-economics-and-productivity/README.md"
+    },
+    {
+      "id": "sec-11",
+      "kind": "section",
+      "parent": "part-06",
+      "label": "11. Measuring the AI Productivity Transformation",
+      "path": "part-06-ai-economics-and-productivity/11-measuring-productivity.md"
+    },
+    {
+      "id": "sec-12",
+      "kind": "section",
+      "parent": "part-06",
+      "label": "12. AI Economics, Token Consumption and Budget Ownership",
+      "path": "part-06-ai-economics-and-productivity/12-ai-economics-tokens.md"
+    },
+    {
+      "id": "part-07",
+      "kind": "part",
+      "label": "PART VII — IMPLEMENTATION AND ROADMAP",
+      "path": "part-07-implementation-and-roadmap/README.md"
+    },
+    {
+      "id": "sec-13",
+      "kind": "section",
+      "parent": "part-07",
+      "label": "13. Progressive Implementation Strategy",
+      "path": "part-07-implementation-and-roadmap/13-progressive-implementation.md"
+    },
+    {
+      "id": "phase-01",
+      "kind": "phase",
+      "parent": "sec-13",
+      "n": 1,
+      "label": "Phase 1 — Understand the current state",
+      "path": "part-07-implementation-and-roadmap/phases/01-understand-current-state.md"
+    },
+    {
+      "id": "phase-02",
+      "kind": "phase",
+      "parent": "sec-13",
+      "n": 2,
+      "label": "Phase 2 — Establish strategic alignment",
+      "path": "part-07-implementation-and-roadmap/phases/02-establish-strategic-alignment.md"
+    },
+    {
+      "id": "phase-03",
+      "kind": "phase",
+      "parent": "sec-13",
+      "n": 3,
+      "label": "Phase 3 — Define engineering standards",
+      "path": "part-07-implementation-and-roadmap/phases/03-define-engineering-standards.md"
+    },
+    {
+      "id": "phase-04",
+      "kind": "phase",
+      "parent": "sec-13",
+      "n": 4,
+      "label": "Phase 4 — Establish agent strategy",
+      "path": "part-07-implementation-and-roadmap/phases/04-establish-agent-strategy.md"
+    },
+    {
+      "id": "phase-05",
+      "kind": "phase",
+      "parent": "sec-13",
+      "n": 5,
+      "label": "Phase 5 — Introduce operational readiness",
+      "path": "part-07-implementation-and-roadmap/phases/05-introduce-operational-readiness.md"
+    },
+    {
+      "id": "phase-06",
+      "kind": "phase",
+      "parent": "sec-13",
+      "n": 6,
+      "label": "Phase 6 — Measure and improve",
+      "path": "part-07-implementation-and-roadmap/phases/06-measure-and-improve.md"
+    },
+    {
+      "id": "phase-07",
+      "kind": "phase",
+      "parent": "sec-13",
+      "n": 7,
+      "label": "Phase 7 — Continuous evolution",
+      "path": "part-07-implementation-and-roadmap/phases/07-continuous-evolution.md"
+    },
+    {
+      "id": "sec-14",
+      "kind": "section",
+      "parent": "part-07",
+      "label": "14. Implementation Governance Without Excessive Meetings",
+      "path": "part-07-implementation-and-roadmap/14-implementation-governance.md"
+    },
+    {
+      "id": "part-08",
+      "kind": "part",
+      "label": "PART VIII — MANAGEMENT AND GOVERNANCE",
+      "path": "part-08-management-and-governance/README.md"
+    },
+    {
+      "id": "sec-15",
+      "kind": "section",
+      "parent": "part-08",
+      "label": "15. Role of the AI Engineering Manager",
+      "path": "part-08-management-and-governance/15-ai-engineering-manager.md"
+    },
+    {
+      "id": "sec-16",
+      "kind": "section",
+      "parent": "part-08",
+      "label": "16. Governance and Decision Framework",
+      "path": "part-08-management-and-governance/16-governance-decision-framework.md"
+    },
+    {
+      "id": "part-09",
+      "kind": "part",
+      "label": "PART IX — EXTERNAL FRAMEWORKS AND INDUSTRY REFERENCES",
+      "path": "part-09-external-frameworks/README.md"
+    },
+    {
+      "id": "foundations-credits",
+      "kind": "section",
+      "parent": "part-09",
+      "label": "Foundations, design elements and credits",
+      "path": "part-09-external-frameworks/foundations-and-credits.md"
+    },
+    {
+      "id": "sec-17",
+      "kind": "section",
+      "parent": "part-09",
+      "label": "17. Existing Frameworks Relevant to This Framework",
+      "path": "part-09-external-frameworks/17-existing-frameworks.md"
+    },
+    {
+      "id": "part-10",
+      "kind": "part",
+      "label": "PART X — SUCCESS CRITERIA",
+      "path": "part-10-success-criteria/README.md"
+    },
+    {
+      "id": "sec-18",
+      "kind": "section",
+      "parent": "part-10",
+      "label": "18. What the Framework Must Ultimately Achieve",
+      "path": "part-10-success-criteria/18-what-framework-must-achieve.md"
+    },
+    {
+      "id": "part-11",
+      "kind": "part",
+      "label": "PART XI — COMPLETE GLOSSARY AND DEFINITIONS",
+      "path": "part-11-glossary/README.md"
+    },
+    {
+      "id": "part-12",
+      "kind": "part",
+      "label": "PART XII — FRAMEWORK MAINTENANCE AND EVOLUTION",
+      "path": "part-12-maintenance/README.md"
+    },
+    {
+      "id": "sec-19",
+      "kind": "section",
+      "parent": "part-12",
+      "label": "19. Maintaining the Framework",
+      "path": "part-12-maintenance/19-maintaining-the-framework.md"
+    },
+    {
+      "id": "final",
+      "kind": "section",
+      "label": "FINAL STRATEGIC STATEMENT",
+      "path": "final-strategic-statement.md"
+    },
+    {
+      "id": "templates",
+      "kind": "section",
+      "label": "Working pack — templates",
+      "path": "templates/README.md"
+    },
+    {
+      "id": "tpl-user-spec",
+      "kind": "section",
+      "parent": "templates",
+      "label": "Template: User Spec",
+      "path": "templates/user-spec.md"
+    },
+    {
+      "id": "tpl-agent-definition",
+      "kind": "section",
+      "parent": "templates",
+      "label": "Template: Agent definition",
+      "path": "templates/agent-definition.md"
+    },
+    {
+      "id": "tpl-adr",
+      "kind": "section",
+      "parent": "templates",
+      "label": "Template: Architecture Decision Record",
+      "path": "templates/architecture-decision-record.md"
+    },
+    {
+      "id": "tpl-current-state",
+      "kind": "section",
+      "parent": "templates",
+      "label": "Template: Current-state assessment",
+      "path": "templates/current-state-assessment.md"
+    },
+    {
+      "id": "tpl-promote-gate",
+      "kind": "section",
+      "parent": "templates",
+      "label": "Template: Promote gate checklist",
+      "path": "templates/promote-gate-checklist.md"
+    },
+    {
+      "id": "tpl-postmortem",
+      "kind": "section",
+      "parent": "templates",
+      "label": "Template: Blameless postmortem",
+      "path": "templates/blameless-postmortem.md"
+    },
+    {
+      "id": "examples",
+      "kind": "section",
+      "label": "Examples",
+      "path": "examples/README.md"
+    },
+    {
+      "id": "worked-example",
+      "kind": "section",
+      "parent": "examples",
+      "label": "Worked example — one change through Agentic SDLC",
+      "path": "examples/one-change-through-agentic-sdlc.md"
+    }
+  ]
+}

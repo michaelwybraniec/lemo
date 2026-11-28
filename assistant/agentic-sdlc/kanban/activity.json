@@ -1,0 +1,235 @@
+{
+  "events": [
+    {
+      "at": "2026-11-27T17:37:49.776Z",
+      "kind": "updated",
+      "taskId": "7.0",
+      "title": "Phase 6: Packaging, security, diagnostics, QA hardening",
+      "message": "Updated — Phase 6: Packaging, security, diagnostics, QA hardening"
+    },
+    {
+      "at": "2026-11-27T17:37:49.551Z",
+      "kind": "moved",
+      "taskId": "7.0",
+      "title": "Phase 6: Packaging, security, diagnostics, QA hardening",
+      "message": "Moved to Completed · Status → Completed — Phase 6: Packaging, security, diagnostics, QA hardening"
+    },
+    {
+      "at": "2026-11-27T17:37:46.267Z",
+      "kind": "updated",
+      "taskId": "7.0",
+      "title": "Phase 6: Packaging, security, diagnostics, QA hardening",
+      "message": "Updated — Phase 6: Packaging, security, diagnostics, QA hardening"
+    },
+    {
+      "at": "2026-11-27T17:37:46.267Z",
+      "kind": "updated",
+      "taskId": "7.0",
+      "title": "Phase 6: Packaging, security, diagnostics, QA hardening",
+      "message": "Updated — Phase 6: Packaging, security, diagnostics, QA hardening"
+    },
+    {
+      "at": "2026-11-27T17:37:36.056Z",
+      "kind": "updated",
+      "taskId": "7.5",
+      "title": "OPEN-QUESTIONS + SC verify + Phase 6 close",
+      "message": "Updated — OPEN-QUESTIONS + SC verify + Phase 6 close"
+    },
+    {
+      "at": "2026-11-27T17:37:35.859Z",
+      "kind": "moved",
+      "taskId": "7.0",
+      "title": "Phase 6: Packaging, security, diagnostics, QA hardening",
+      "message": "Moved to In Progress · Status → In Progress — Phase 6: Packaging, security, diagnostics, QA hardening"
+    },
+    {
+      "at": "2026-11-27T17:37:35.859Z",
+      "kind": "moved",
+      "taskId": "7.5",
+      "title": "OPEN-QUESTIONS + SC verify + Phase 6 close",
+      "message": "Moved to Completed · Status → Completed — OPEN-QUESTIONS + SC verify + Phase 6 close"
+    },
+    {
+      "at": "2026-11-27T17:37:30.834Z",
+      "kind": "updated",
+      "taskId": "7.5",
+      "title": "OPEN-QUESTIONS + SC verify + Phase 6 close",
+      "message": "Updated — OPEN-QUESTIONS + SC verify + Phase 6 close"
+    },
+    {
+      "at": "2026-11-27T17:36:26.888Z",
+      "kind": "updated",
+      "taskId": "7.4",
+      "title": "Eval pytest ship gate + catalogue + OS matrix + 15.6",
+      "message": "Updated — Eval pytest ship gate + catalogue + OS matrix + 15.6"
+    },
+    {
+      "at": "2026-11-27T17:36:26.838Z",
+      "kind": "updated",
+      "taskId": "7.4",
+      "title": "Eval pytest ship gate + catalogue + OS matrix + 15.6",
+      "message": "Updated — Eval pytest ship gate + catalogue + OS matrix + 15.6"
+    },
+    {
+      "at": "2026-11-27T17:36:26.627Z",
+      "kind": "moved",
+      "taskId": "7.5",
+      "title": "OPEN-QUESTIONS + SC verify + Phase 6 close",
+      "message": "Moved to In Progress · Status → In Progress — OPEN-QUESTIONS + SC verify + Phase 6 close"
+    },
+    {
+      "at": "2026-11-27T17:36:26.627Z",
+      "kind": "moved",
+      "taskId": "7.4",
+      "title": "Eval pytest ship gate + catalogue + OS matrix + 15.6",
+      "message": "Moved to Completed · Status → Completed — Eval pytest ship gate + catalogue + OS matrix + 15.6"
+    },
+    {
+      "at": "2026-11-27T17:35:56.867Z",
+      "kind": "updated",
+      "taskId": "7.3",
+      "title": "Security + content-hash local-mod + diagnostics + tag updates",
+      "message": "Updated — Security + content-hash local-mod + diagnostics + tag updates"
+    },
+    {
+      "at": "2026-11-27T17:35:56.609Z",
+      "kind": "moved",
+      "taskId": "7.4",
+      "title": "Eval pytest ship gate + catalogue + OS matrix + 15.6",
+      "message": "Moved to In Progress · Status → In Progress — Eval pytest ship gate + catalogue + OS matrix + 15.6"
+    },
+    {
+      "at": "2026-11-27T17:35:56.609Z",
+      "kind": "moved",
+      "taskId": "7.3",
+      "title": "Security + content-hash local-mod + diagnostics + tag updates",
+      "message": "Moved to Completed · Status → Completed — Security + content-hash local-mod + diagnostics + tag updates"
+    },
+    {
+      "at": "2026-11-27T17:34:16.044Z",
+      "kind": "updated",
+      "taskId": "7.2",
+      "title": "Native install scripts + document-only Desktop MCP",
+      "message": "Updated — Native install scripts + document-only Desktop MCP"
+    },
+    {
+      "at": "2026-11-27T17:34:15.995Z",
+      "kind": "updated",
+      "taskId": "7.2",
+      "title": "Native install scripts + document-only Desktop MCP",
+      "message": "Updated — Native install scripts + document-only Desktop MCP"
+    },
+    {
+      "at": "2026-11-27T17:34:15.778Z",
+      "kind": "moved",
+      "taskId": "7.3",
+      "title": "Security + content-hash local-mod + diagnostics + tag updates",
+      "message": "Moved to In Progress · Status → In Progress — Security + content-hash local-mod + diagnostics + tag updates"
+    },
+    {
+      "at": "2026-11-27T17:34:15.778Z",
+      "kind": "moved",
+      "taskId": "7.2",
+      "title": "Native install scripts + document-only Desktop MCP",
+      "message": "Moved to Completed · Status → Completed — Native install scripts + document-only Desktop MCP"
+    },
+    {
+      "at": "2026-11-27T17:33:30.573Z",
+      "kind": "updated",
+      "taskId": "7.1",
+      "title": "Scaffold + Docker/Compose with RO framework mounts",
+      "message": "Updated — Scaffold + Docker/Compose with RO framework mounts"
+    },
+    {
+      "at": "2026-11-27T17:33:30.519Z",
+      "kind": "updated",
+      "taskId": "7.1",
+      "title": "Scaffold + Docker/Compose with RO framework mounts",
+      "message": "Updated — Scaffold + Docker/Compose with RO framework mounts"
+    },
+    {
+      "at": "2026-11-27T17:33:30.294Z",
+      "kind": "moved",
+      "taskId": "7.2",
+      "title": "Native install scripts + document-only Desktop MCP",
+      "message": "Moved to In Progress · Status → In Progress — Native install scripts + document-only Desktop MCP"
+    },
+    {
+      "at": "2026-11-27T17:33:30.294Z",
+      "kind": "moved",
+      "taskId": "7.1",
+      "title": "Scaffold + Docker/Compose with RO framework mounts",
+      "message": "Moved to Completed · Status → Completed — Scaffold + Docker/Compose with RO framework mounts"
+    },
+    {
+      "at": "2026-11-27T17:31:30.971Z",
+      "kind": "updated",
+      "taskId": "7.1",
+      "title": "Scaffold + Docker/Compose with RO framework mounts",
+      "message": "Updated — Scaffold + Docker/Compose with RO framework mounts"
+    },
+    {
+      "at": "2026-11-27T17:31:30.968Z",
+      "kind": "updated",
+      "taskId": "7.1",
+      "title": "Scaffold + Docker/Compose with RO framework mounts",
+      "message": "Updated — Scaffold + Docker/Compose with RO framework mounts"
+    },
+    {
+      "at": "2026-11-27T17:31:30.715Z",
+      "kind": "moved",
+      "taskId": "7.1",
+      "title": "Scaffold + Docker/Compose with RO framework mounts",
+      "message": "Moved to In Progress · Status → In Progress — Scaffold + Docker/Compose with RO framework mounts"
+    },
+    {
+      "at": "2026-11-27T17:30:39.731Z",
+      "kind": "moved",
+      "taskId": "7.0",
+      "title": "Phase 6: Packaging, security, diagnostics, QA hardening",
+      "message": "Moved to Planned — Phase 6: Packaging, security, diagnostics, QA hardening"
+    },
+    {
+      "at": "2026-11-27T17:30:27.995Z",
+      "kind": "updated",
+      "taskId": "7.5",
+      "title": "OPEN-QUESTIONS + SC verify + Phase 6 close",
+      "message": "Title updated — OPEN-QUESTIONS + SC verify + Phase 6 close"
+    },
+    {
+      "at": "2026-11-27T17:30:23.262Z",
+      "kind": "updated",
+      "taskId": "7.4",
+      "title": "Eval pytest ship gate + catalogue + OS matrix + 15.6",
+      "message": "Title updated — Eval pytest ship gate + catalogue + OS matrix + 15.6"
+    },
+    {
+      "at": "2026-11-27T17:30:23.261Z",
+      "kind": "updated",
+      "taskId": "7.4",
+      "title": "Eval pytest ship gate + catalogue + OS matrix + 15.6",
+      "message": "Title updated — Eval pytest ship gate + catalogue + OS matrix + 15.6"
+    },
+    {
+      "at": "2026-11-27T17:30:18.992Z",
+      "kind": "updated",
+      "taskId": "7.3",
+      "title": "Security + content-hash local-mod + diagnostics + tag updates",
+      "message": "Title updated — Security + content-hash local-mod + diagnostics + tag updates"
+    },
+    {
+      "at": "2026-11-27T17:30:18.970Z",
+      "kind": "updated",
+      "taskId": "7.3",
+      "title": "Security + content-hash local-mod + diagnostics + tag updates",
+      "message": "Title updated — Security + content-hash local-mod + diagnostics + tag updates"
+    },
+    {
+      "at": "2026-11-27T17:30:14.603Z",
+      "kind": "updated",
+      "taskId": "7.2",
+      "title": "Native install scripts + document-only Desktop MCP",
+      "message": "Title updated — Native install scripts + document-only Desktop MCP"
+    }
+  ]
+}

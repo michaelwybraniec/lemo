@@ -2,3 +2,15 @@
 *.log
 .idea/
 .vscode/
+
+# Local Cursor MCP (machine-specific paths)
+.cursor/mcp.json
+
+# Python packaging artifacts
+*.egg-info/
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/

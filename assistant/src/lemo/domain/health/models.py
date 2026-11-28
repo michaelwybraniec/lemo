@@ -11,6 +11,7 @@ class HealthCheck:
     name: str
     status: str  # ok | degraded | error
     detail: str | None = None
+    code: str | None = None  # e.g. framework_unreachable | degraded
 
     def to_dict(self) -> dict[str, Any]:
         return asdict(self)
@@ -31,6 +32,7 @@ class HealthReport:
     generated_at: str = ""
     index_ok: bool = True
     index_chunk_count: int = 0
+    code: str | None = None  # aggregate contract code when applicable
 
     def to_dict(self) -> dict[str, Any]:
         return {
@@ -47,4 +49,5 @@ class HealthReport:
             "cloud_disclosure": self.cloud_disclosure,
             "checks": [c.to_dict() for c in self.checks],
             "generated_at": self.generated_at,
+            "code": self.code,
         }

@@ -1,0 +1,24 @@
+# Changelog
+
+Framework versions below track the Markdown under `framework/` and monorepo docs that describe it.  
+Assistant/runtime changes that matter to operators are listed under the same headings when they ship with a framework cut; deep product history lives in Speckit/AWP under `assistant/`.
+
+## Unreleased
+
+- Root README rewritten as **Lemo** monorepo map (Quick start, Shape Mermaid, Dimensions / Phases / Parts tables, credits, dual-license note).
+- Credits table: Category → What we use → Names; SBI (CCL / Weitzel / Dorn) vs SBIN (David Daupeyroux); David Pereira; Ravi Mehta.
+- JointJS / `presentation/` hierarchy viewer removed; shape lives in root README only.
+- Lemo assistant (`assistant/`): Apache-2.0 + NOTICE, CONTRIBUTING, brand assets, architecture docs, native install scripts (print MCP snippet; no Desktop autoconfig write), security note.
+- MCP product surface: framework search/explain, catalogue, skills, capabilities, GapAnalysis generate/validate; Docker Compose RO mounts; eval ship gate.
+
+## 2.1 — Operability pack
+
+- Split canonical docs into `framework/` with `MANIFEST.json` (2.0→2.1 structure).
+- Thickened Phase 1–7 playbooks (entry/exit, checklist, artifacts, owners, related Dimensions).
+- Added `framework/templates/` working pack (User Spec, agent definition, ADR, current-state, promote gate, postmortem).
+- Added maturity scorecard (Dimensions 0–4), role-based 30/60/90 paths, and one Agentic SDLC worked example.
+- Added `scripts/check-manifest.py` + GitHub Action to verify every MANIFEST path exists.
+
+## 2.0 — Framework document
+
+- AI-Native Engineering Management & Operating Framework (comprehensive working version).
