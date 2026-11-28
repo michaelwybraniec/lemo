@@ -56,6 +56,9 @@ Human skills index: [`skills-catalogue.md`](./skills-catalogue.md) (§4.4 v1).
 | `degraded` | Partial subsystem failure (e.g. empty index on health) |
 | `abstain` | Grounding outside coverage |
 | `catalogue_mismatch` | Live registry ≠ catalogue names |
+| `remote_repo_url_without_path` | Gap analysis: remote GitHub/GitLab URL without usable `options.repo_path` (008) |
+| `repo_path_missing` | `options.repo_path` set but missing / not a directory (008) |
+| `repo_path_forbidden` | Symlink escape / path safety refuse (008) |
 
 ## MCP Inspector / stdio smoke (SC-001)
 

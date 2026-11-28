@@ -54,6 +54,11 @@
       "required": ["situation", "gaps", "covered", "recommendations"],
       "properties": {
         "situation": { "type": "string" },
+        "repo_path": { "type": "string" },
+        "local_evidence": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/localEvidenceItem" }
+        },
         "in_scope_concepts": {
           "type": "array",
           "items": { "type": "string" }
@@ -74,6 +79,21 @@
     }
   },
   "$defs": {
+    "localEvidenceItem": {
+      "type": "object",
+      "required": ["path", "kind"],
+      "additionalProperties": false,
+      "properties": {
+        "path": { "type": "string", "minLength": 1 },
+        "absolute_path": { "type": ["string", "null"] },
+        "kind": {
+          "type": "string",
+          "enum": ["readme", "manifest", "config", "other"]
+        },
+        "excerpt": { "type": ["string", "null"] },
+        "note": { "type": ["string", "null"] }
+      }
+    },
     "gapItem": {
       "type": "object",
       "required": ["description", "framework_refs"],

@@ -17,7 +17,7 @@
 | Speckit | AWP card | Status |
 |---------|----------|--------|
 | T001–T003 | define | **done** (specify+plan 2026-11-28) |
-| T004–T008 | **8.0** foundation | planned |
+| T004–T008 | **8.0** foundation | in progress |
 | T010–T016 | **8.1** US1 refuse remote URL | planned — **MVP start** |
 | T020–T028 | **8.2** US2 `repo_path` | planned |
 | T030–T034 | **8.3** US3 skill | planned |
@@ -54,11 +54,11 @@ Clarify locks (2026-11-28): local absolute `repo_path` only; refuse bare remote 
 **⚠️ CRITICAL**: No writes under `framework/` or customer `repo_path`; no remote fetch  
 **AWP**: **8.0**
 
-- [ ] T004 Confirm Speckit `006` GapAnalysis generate/validate + MCP `generate_deliverable` shipped (`assistant/src/lemo/application/deliverables/service.py`)
-- [ ] T005 [P] Add refuse code constants / typed helpers for `remote_repo_url_without_path`, `repo_path_missing`, `repo_path_forbidden` in `assistant/src/lemo/domain/deliverables/` (or `domain/repo_evidence/`) per `data-model.md`
-- [ ] T006 [P] Implement remote URL detection (`github.com` / `gitlab.com` / `bitbucket.org` / `raw.githubusercontent.com` / `git@host:`) in `assistant/src/lemo/application/repo_evidence/url_detect.py` per research R6
-- [ ] T007 Extend `gap_analysis` JSON Schema body with optional `local_evidence` + optional `repo_path` in `assistant/schemas/deliverables/gap_analysis.schema.json` (`additionalProperties` remains false on body; additive properties only)
-- [ ] T008 Document 008 error codes in `assistant/docs/mcp-capability-catalogue.md` (table row stubs OK until US1 lands)
+- [x] T004 Confirm Speckit `006` GapAnalysis generate/validate + MCP `generate_deliverable` shipped (`assistant/src/lemo/application/deliverables/service.py`)
+- [x] T005 [P] Add refuse code constants / typed helpers for `remote_repo_url_without_path`, `repo_path_missing`, `repo_path_forbidden` in `assistant/src/lemo/domain/deliverables/` (or `domain/repo_evidence/`) per `data-model.md`
+- [x] T006 [P] Implement remote URL detection (`github.com` / `gitlab.com` / `bitbucket.org` / `raw.githubusercontent.com` / `git@host:`) in `assistant/src/lemo/application/repo_evidence/url_detect.py` per research R6
+- [x] T007 Extend `gap_analysis` JSON Schema body with optional `local_evidence` + optional `repo_path` in `assistant/schemas/deliverables/gap_analysis.schema.json` (`additionalProperties` remains false on body; additive properties only)
+- [x] T008 Document 008 error codes in `assistant/docs/mcp-capability-catalogue.md` (table row stubs OK until US1 lands)
 
 **Checkpoint**: Helpers + schema ready; generate behaviour unchanged until US1 wired
 
