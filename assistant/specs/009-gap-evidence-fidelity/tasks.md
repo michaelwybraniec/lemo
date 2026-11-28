@@ -18,7 +18,7 @@
 |---------|----------|--------|
 | T001–T003 | define | **done** (specify+plan 2026-11-28) |
 | T004–T009 | **9.0** foundation | **done** |
-| T010–T016 | **9.1** US1 Dim / packaging mapping | queued |
+| T010–T016 | **9.1** US1 Dim / packaging mapping | **done** |
 | T020–T027 | **9.2** US2 covered vs framework context | queued |
 | T030–T037 | **9.3** US3 depth-2 allowlist | queued |
 | T040–T046 | **9.4** US4 version + in-scope concepts | queued |
@@ -74,16 +74,16 @@ Clarify locks (2026-11-28): allowlist depth ≤ 2; no new deliverable type; Dock
 
 ### Tests
 
-- [ ] T010 [P] [US1] Unit tests: missing Docker/compose does not emit Dim 12 refs in `assistant/tests/repo_evidence/test_gap_synth_mapping.py`
-- [ ] T011 [P] [US1] DeliverableService generate test: Dim 12-focused situation + mini_repo without Docker → no packaging→Dim 12 gap in `assistant/tests/deliverables/test_dim12_mapping.py`
-- [ ] T012 [P] [US1] Assert recommendations do not claim “add Dockerfile to close Dim 12” with Dim 12 refs in `assistant/tests/deliverables/test_dim12_mapping.py`
+- [x] T010 [P] [US1] Unit tests: missing Docker/compose does not emit Dim 12 refs in `assistant/tests/repo_evidence/test_gap_synth_mapping.py`
+- [x] T011 [P] [US1] DeliverableService generate test: Dim 12-focused situation + mini_repo without Docker → no packaging→Dim 12 gap in `assistant/tests/deliverables/test_dim12_mapping.py`
+- [x] T012 [P] [US1] Assert recommendations do not claim “add Dockerfile to close Dim 12” with Dim 12 refs in `assistant/tests/deliverables/test_dim12_mapping.py`
 
 ### Implementation
 
-- [ ] T013 [US1] Remove/replace Docker→`REF_DIM_12` gap and related Dim 12 packaging recommendation in `assistant/src/lemo/application/repo_evidence/gap_synth.py` per research R1
-- [ ] T014 [US1] Ensure Dim 12 language only appears for ownership/monitoring/severity/recover signals (or omit) in `assistant/src/lemo/application/repo_evidence/gap_synth.py` + `mapping.py`
-- [ ] T015 [US1] Keep packaging “not evidenced” optional only without Dim 12 `framework_refs` (or omit entirely) — document choice in code comment tied to contract § US1
-- [ ] T016 [US1] Run `assistant/specs/009-gap-evidence-fidelity/quickstart.md` US1; tick acceptance in this file when green
+- [x] T013 [US1] Remove/replace Docker→`REF_DIM_12` gap and related Dim 12 packaging recommendation in `assistant/src/lemo/application/repo_evidence/gap_synth.py` per research R1
+- [x] T014 [US1] Ensure Dim 12 language only appears for ownership/monitoring/severity/recover signals (or omit) in `assistant/src/lemo/application/repo_evidence/gap_synth.py` + `mapping.py`
+- [x] T015 [US1] Keep packaging “not evidenced” optional only without Dim 12 `framework_refs` (or omit entirely) — document choice in code comment tied to contract § US1
+- [x] T016 [US1] Run `assistant/specs/009-gap-evidence-fidelity/quickstart.md` US1; tick acceptance in this file when green
 
 **Checkpoint**: SC-001 demonstrable — **STOP and validate before US2**
 

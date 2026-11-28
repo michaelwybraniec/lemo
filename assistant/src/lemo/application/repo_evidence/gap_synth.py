@@ -15,9 +15,8 @@ REF_DIM_08 = (
 REF_DIM_09 = (
     "part-02-organizational-and-management/dimensions/09-business-alignment.md"
 )
-REF_DIM_12 = (
-    "part-02-organizational-and-management/dimensions/12-technical-operations.md"
-)
+# Dimension 12 refs: use mapping.is_dim12_ref / ownership-ops signals only (009 US1).
+# Do not map missing Dockerfile/compose to Dim 12.
 REF_TPL = "templates/current-state-assessment.md"
 
 
@@ -33,12 +32,6 @@ def synthesize_from_local_evidence(
     pkg = _parse_package_json(by_path.get("package.json"))
     has_readme = any(p.lower().startswith("readme") for p in by_path)
     has_nuxt_config = any(p.lower().startswith("nuxt.config") for p in by_path)
-    has_dockerfile = "Dockerfile" in by_path or "dockerfile" in {p.lower() for p in by_path}
-    has_compose = any(
-        p.lower() in {"docker-compose.yml", "docker-compose.yaml", "compose.yml", "compose.yaml"}
-        for p in by_path
-    )
-
     # --- Covered: current-state stack signals (Phase 1) ---
     if pkg:
         name = pkg.get("name") or "unnamed"
@@ -126,17 +119,7 @@ def synthesize_from_local_evidence(
                 }
             )
 
-    if not has_dockerfile and not has_compose:
-        gaps.append(
-            {
-                "description": (
-                    "No Dockerfile/compose in allowlisted root — Dimension 12 technical "
-                    "operations / runtime packaging not evidenced from thin scan"
-                ),
-                "framework_refs": [REF_DIM_12],
-                "severity": "low",
-            }
-        )
+    # 009 US1: missing Dockerfile/compose MUST NOT become a Dimension 12 gap.
 
     # Business alignment: product purpose only weakly evidenced without README body analysis
     if pkg is not None and (pkg.get("private") is True) and not has_readme:
@@ -183,17 +166,6 @@ def synthesize_from_local_evidence(
                     ),
                     "kind": "framework_recommendation",
                     "framework_refs": [REF_DIM_08, REF_PHASE_03],
-                }
-            )
-        if any(REF_DIM_12 in g.get("framework_refs", []) for g in gaps):
-            recommendations.append(
-                {
-                    "text": (
-                        "Document runtime/deploy path (Docker/Compose or host runbook) "
-                        "for Dimension 12 technical operations"
-                    ),
-                    "kind": "framework_recommendation",
-                    "framework_refs": [REF_DIM_12],
                 }
             )
 
