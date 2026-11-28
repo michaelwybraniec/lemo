@@ -2,7 +2,7 @@
   "meta": {
     "name": "lemo",
     "type": "pro",
-    "generatedAt": "2026-11-28T16:10:46.324Z",
+    "generatedAt": "2026-11-28T16:11:08.947Z",
     "sourcePath": "backlog-lemo/pro"
   },
   "config": {
@@ -55,12 +55,13 @@
   },
   "columns": {
     "unplanned": [],
-    "planned": [
+    "planned": [],
+    "inProgress": [
       {
         "id": "8.5",
         "title": "US5 — Market/adoption framing bounds (abstain)",
-        "status": "pending",
-        "column": "planned",
+        "status": "in_progress",
+        "column": "inProgress",
         "priority": "medium",
         "owner": "Dev Team",
         "description": "Tighten gap_analysis synthesis for market-heavy situations with weak framework hits — abstain/partial; eval fixtures; UX pointer.",
@@ -79,57 +80,15 @@
         "risk": "",
         "activity": [
           {
-            "at": "",
-            "message": "2026-11-28 — Task created",
-            "kind": "updated"
-          }
-        ],
-        "activityPeek": "2026-11-28 — Task created",
-        "lastUpdated": "2026-11-28T16:07:12.383Z",
-        "sourcePath": "backlog-lemo/pro/tasks/planned/task-8.5.md",
-        "timeSpent": {
-          "agentMs": 0,
-          "humanMs": 0,
-          "combinedMs": 0,
-          "isActive": false
-        }
-      }
-    ],
-    "inProgress": [
-      {
-        "id": "8.4",
-        "title": "US4 — Operator docs for share-a-repo flow",
-        "status": "in_progress",
-        "column": "inProgress",
-        "priority": "medium",
-        "owner": "Dev Team",
-        "description": "Document local repo_path example + URL refuse in install.md, README(s), CHANGELOG, mcp-capability-catalogue.",
-        "descriptionPeek": "Document local repo_path example + URL refuse in install.md, README(s), CHANGEL…",
-        "dependencies": [
-          "8.1",
-          "8.2"
-        ],
-        "dependencyCount": 2,
-        "acceptanceCriteria": [
-          "install.md MCP section has example",
-          "Root and/or assistant README pointer",
-          "CHANGELOG Unreleased note",
-          "Catalogue refuse codes match live",
-          "Speckit T040–T043 done"
-        ],
-        "notes": "",
-        "risk": "",
-        "activity": [
-          {
-            "at": "2026-11-28T16:10:46.499Z",
-            "message": "Moved to In Progress · Status → In Progress — US4 — Operator docs for share-a-repo flow",
+            "at": "2026-11-28T16:11:09.087Z",
+            "message": "Moved to In Progress · Status → In Progress — US5 — Market/adoption framing bounds (abstain)",
             "kind": "updated",
-            "taskId": "8.4",
-            "title": "US4 — Operator docs for share-a-repo flow"
+            "taskId": "8.5",
+            "title": "US5 — Market/adoption framing bounds (abstain)"
           },
           {
             "at": "",
-            "message": "2026-11-28 16:10 — 8.3 done 29c1c86; start 8.4 operator docs",
+            "message": "2026-11-28 16:11 — 8.4 done f74f563; start 8.5 market abstain",
             "kind": "updated"
           },
           {
@@ -138,9 +97,9 @@
             "kind": "updated"
           }
         ],
-        "activityPeek": "Moved to In Progress · Status → In Progress — US4 — Operator docs for share-a-repo flow",
-        "lastUpdated": "2026-11-28T16:10:46.313Z",
-        "sourcePath": "backlog-lemo/pro/tasks/planned/task-8.4.md",
+        "activityPeek": "Moved to In Progress · Status → In Progress — US5 — Market/adoption framing bounds (abstain)",
+        "lastUpdated": "2026-11-28T16:11:08.936Z",
+        "sourcePath": "backlog-lemo/pro/tasks/planned/task-8.5.md",
         "timeSpent": {
           "agentMs": 1,
           "humanMs": 0,
@@ -2727,13 +2686,6 @@
         "risk": "",
         "activity": [
           {
-            "at": "2026-11-28T16:10:46.499Z",
-            "message": "Moved to Completed · Status → Completed — US3 — Curated codebase current-state skill",
-            "kind": "updated",
-            "taskId": "8.3",
-            "title": "US3 — Curated codebase current-state skill"
-          },
-          {
             "at": "",
             "message": "2026-11-28 16:10 — 8.3 done 29c1c86; start 8.4 operator docs",
             "kind": "updated"
@@ -2754,13 +2706,75 @@
             "kind": "updated"
           }
         ],
-        "activityPeek": "Moved to Completed · Status → Completed — US3 — Curated codebase current-state skill",
+        "activityPeek": "2026-11-28 — Task created",
         "lastUpdated": "2026-11-28T16:10:46.313Z",
         "sourcePath": "backlog-lemo/pro/tasks/completed/task-8.3.md",
         "timeSpent": {
           "agentMs": 27796,
           "humanMs": 0,
           "combinedMs": 27796,
+          "isActive": false
+        }
+      },
+      {
+        "id": "8.4",
+        "title": "US4 — Operator docs for share-a-repo flow",
+        "status": "completed",
+        "column": "completed",
+        "priority": "medium",
+        "owner": "Dev Team",
+        "description": "Document local repo_path example + URL refuse in install.md, README(s), CHANGELOG, mcp-capability-catalogue.",
+        "descriptionPeek": "Document local repo_path example + URL refuse in install.md, README(s), CHANGEL…",
+        "dependencies": [
+          "8.1",
+          "8.2"
+        ],
+        "dependencyCount": 2,
+        "acceptanceCriteria": [
+          "install.md MCP section has example",
+          "Root and/or assistant README pointer",
+          "CHANGELOG Unreleased note",
+          "Catalogue refuse codes match live",
+          "Speckit T040–T043 done"
+        ],
+        "notes": "",
+        "risk": "",
+        "activity": [
+          {
+            "at": "2026-11-28T16:11:09.087Z",
+            "message": "Moved to Completed · Status → Completed — US4 — Operator docs for share-a-repo flow",
+            "kind": "updated",
+            "taskId": "8.4",
+            "title": "US4 — Operator docs for share-a-repo flow"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 16:11 — 8.4 done f74f563; start 8.5 market abstain",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 16:11 — Status reset — task 8.5 started",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 16:10 — 8.3 done 29c1c86; start 8.4 operator docs",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 — Task created",
+            "kind": "updated"
+          }
+        ],
+        "activityPeek": "Moved to Completed · Status → Completed — US4 — Operator docs for share-a-repo flow",
+        "lastUpdated": "2026-11-28T16:11:08.936Z",
+        "sourcePath": "backlog-lemo/pro/tasks/completed/task-8.4.md",
+        "timeSpent": {
+          "agentMs": 22588,
+          "humanMs": 0,
+          "combinedMs": 22588,
           "isActive": false
         }
       }
@@ -2770,8 +2784,8 @@
     "8.5": {
       "id": "8.5",
       "title": "US5 — Market/adoption framing bounds (abstain)",
-      "status": "pending",
-      "column": "planned",
+      "status": "in_progress",
+      "column": "inProgress",
       "priority": "medium",
       "owner": "Dev Team",
       "description": "Tighten gap_analysis synthesis for market-heavy situations with weak framework hits — abstain/partial; eval fixtures; UX pointer.",
@@ -2790,55 +2804,15 @@
       "risk": "",
       "activity": [
         {
-          "at": "",
-          "message": "2026-11-28 — Task created",
-          "kind": "updated"
-        }
-      ],
-      "activityPeek": "2026-11-28 — Task created",
-      "lastUpdated": "2026-11-28T16:07:12.383Z",
-      "sourcePath": "backlog-lemo/pro/tasks/planned/task-8.5.md",
-      "timeSpent": {
-        "agentMs": 0,
-        "humanMs": 0,
-        "combinedMs": 0,
-        "isActive": false
-      }
-    },
-    "8.4": {
-      "id": "8.4",
-      "title": "US4 — Operator docs for share-a-repo flow",
-      "status": "in_progress",
-      "column": "inProgress",
-      "priority": "medium",
-      "owner": "Dev Team",
-      "description": "Document local repo_path example + URL refuse in install.md, README(s), CHANGELOG, mcp-capability-catalogue.",
-      "descriptionPeek": "Document local repo_path example + URL refuse in install.md, README(s), CHANGEL…",
-      "dependencies": [
-        "8.1",
-        "8.2"
-      ],
-      "dependencyCount": 2,
-      "acceptanceCriteria": [
-        "install.md MCP section has example",
-        "Root and/or assistant README pointer",
-        "CHANGELOG Unreleased note",
-        "Catalogue refuse codes match live",
-        "Speckit T040–T043 done"
-      ],
-      "notes": "",
-      "risk": "",
-      "activity": [
-        {
-          "at": "2026-11-28T16:10:46.499Z",
-          "message": "Moved to In Progress · Status → In Progress — US4 — Operator docs for share-a-repo flow",
+          "at": "2026-11-28T16:11:09.087Z",
+          "message": "Moved to In Progress · Status → In Progress — US5 — Market/adoption framing bounds (abstain)",
           "kind": "updated",
-          "taskId": "8.4",
-          "title": "US4 — Operator docs for share-a-repo flow"
+          "taskId": "8.5",
+          "title": "US5 — Market/adoption framing bounds (abstain)"
         },
         {
           "at": "",
-          "message": "2026-11-28 16:10 — 8.3 done 29c1c86; start 8.4 operator docs",
+          "message": "2026-11-28 16:11 — 8.4 done f74f563; start 8.5 market abstain",
           "kind": "updated"
         },
         {
@@ -2847,9 +2821,9 @@
           "kind": "updated"
         }
       ],
-      "activityPeek": "Moved to In Progress · Status → In Progress — US4 — Operator docs for share-a-repo flow",
-      "lastUpdated": "2026-11-28T16:10:46.313Z",
-      "sourcePath": "backlog-lemo/pro/tasks/planned/task-8.4.md",
+      "activityPeek": "Moved to In Progress · Status → In Progress — US5 — Market/adoption framing bounds (abstain)",
+      "lastUpdated": "2026-11-28T16:11:08.936Z",
+      "sourcePath": "backlog-lemo/pro/tasks/planned/task-8.5.md",
       "timeSpent": {
         "agentMs": 1,
         "humanMs": 0,
@@ -5434,13 +5408,6 @@
       "risk": "",
       "activity": [
         {
-          "at": "2026-11-28T16:10:46.499Z",
-          "message": "Moved to Completed · Status → Completed — US3 — Curated codebase current-state skill",
-          "kind": "updated",
-          "taskId": "8.3",
-          "title": "US3 — Curated codebase current-state skill"
-        },
-        {
           "at": "",
           "message": "2026-11-28 16:10 — 8.3 done 29c1c86; start 8.4 operator docs",
           "kind": "updated"
@@ -5461,7 +5428,7 @@
           "kind": "updated"
         }
       ],
-      "activityPeek": "Moved to Completed · Status → Completed — US3 — Curated codebase current-state skill",
+      "activityPeek": "2026-11-28 — Task created",
       "lastUpdated": "2026-11-28T16:10:46.313Z",
       "sourcePath": "backlog-lemo/pro/tasks/completed/task-8.3.md",
       "timeSpent": {
@@ -5470,9 +5437,89 @@
         "combinedMs": 27796,
         "isActive": false
       }
+    },
+    "8.4": {
+      "id": "8.4",
+      "title": "US4 — Operator docs for share-a-repo flow",
+      "status": "completed",
+      "column": "completed",
+      "priority": "medium",
+      "owner": "Dev Team",
+      "description": "Document local repo_path example + URL refuse in install.md, README(s), CHANGELOG, mcp-capability-catalogue.",
+      "descriptionPeek": "Document local repo_path example + URL refuse in install.md, README(s), CHANGEL…",
+      "dependencies": [
+        "8.1",
+        "8.2"
+      ],
+      "dependencyCount": 2,
+      "acceptanceCriteria": [
+        "install.md MCP section has example",
+        "Root and/or assistant README pointer",
+        "CHANGELOG Unreleased note",
+        "Catalogue refuse codes match live",
+        "Speckit T040–T043 done"
+      ],
+      "notes": "",
+      "risk": "",
+      "activity": [
+        {
+          "at": "2026-11-28T16:11:09.087Z",
+          "message": "Moved to Completed · Status → Completed — US4 — Operator docs for share-a-repo flow",
+          "kind": "updated",
+          "taskId": "8.4",
+          "title": "US4 — Operator docs for share-a-repo flow"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 16:11 — 8.4 done f74f563; start 8.5 market abstain",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 16:11 — Status reset — task 8.5 started",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 16:10 — 8.3 done 29c1c86; start 8.4 operator docs",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 — Task created",
+          "kind": "updated"
+        }
+      ],
+      "activityPeek": "Moved to Completed · Status → Completed — US4 — Operator docs for share-a-repo flow",
+      "lastUpdated": "2026-11-28T16:11:08.936Z",
+      "sourcePath": "backlog-lemo/pro/tasks/completed/task-8.4.md",
+      "timeSpent": {
+        "agentMs": 22588,
+        "humanMs": 0,
+        "combinedMs": 22588,
+        "isActive": false
+      }
     }
   },
   "recentEvents": [
+    {
+      "at": "2026-11-28T16:11:09.087Z",
+      "taskId": "8.5",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "US5 — Market/adoption framing bounds (abstain)",
+      "message": "Moved to In Progress · Status → In Progress — US5 — Market/adoption framing bounds (abstain)"
+    },
+    {
+      "at": "2026-11-28T16:11:09.087Z",
+      "taskId": "8.4",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "US4 — Operator docs for share-a-repo flow",
+      "message": "Moved to Completed · Status → Completed — US4 — Operator docs for share-a-repo flow"
+    },
     {
       "at": "2026-11-28T16:10:46.499Z",
       "taskId": "8.4",
@@ -6353,33 +6400,13 @@
       "kind": "updated",
       "title": "Capability catalogue registry + CI/health match",
       "message": "Updated — Capability catalogue registry + CI/health match"
-    },
-    {
-      "at": "2026-11-27T15:50:14.025Z",
-      "taskId": "4.4",
-      "path": "",
-      "type": "moved",
-      "kind": "moved",
-      "title": "Inspector smoke + ADR + OQ + verify/handoff",
-      "message": "Moved to In Progress · Status → In Progress — Inspector smoke + ADR + OQ + verify/handoff"
-    },
-    {
-      "at": "2026-11-27T15:50:14.025Z",
-      "taskId": "4.3",
-      "path": "",
-      "type": "moved",
-      "kind": "moved",
-      "title": "Capability catalogue registry + CI/health match",
-      "message": "Moved to Completed · Status → Completed — Capability catalogue registry + CI/health match"
     }
   ],
   "boardHealth": {
     "inProgressIds": [
-      "8.4"
-    ],
-    "pendingPlannedIds": [
       "8.5"
     ],
+    "pendingPlannedIds": [],
     "completedIds": [
       "1.0",
       "1.1",
@@ -6427,19 +6454,20 @@
       "8.0",
       "8.1",
       "8.2",
-      "8.3"
+      "8.3",
+      "8.4"
     ],
     "warnings": []
   },
   "_warnings": [],
   "timeDashboard": {
-    "agentMs": 13836206,
+    "agentMs": 13858794,
     "humanMs": 456649,
-    "combinedMs": 14292855,
-    "updatedAt": "2026-11-28T16:10:46.499Z",
-    "taskCount": 38,
+    "combinedMs": 14315443,
+    "updatedAt": "2026-11-28T16:11:09.087Z",
+    "taskCount": 39,
     "activeTaskIds": [
-      "8.4"
+      "8.5"
     ]
   },
   "appRun": {
@@ -6452,9 +6480,9 @@
     "oneLiner": "npm install && npm run dev"
   },
   "boardProgress": {
-    "completed": 47,
+    "completed": 48,
     "total": 49,
-    "remaining": 2,
-    "percent": 96
+    "remaining": 1,
+    "percent": 98
   }
 }

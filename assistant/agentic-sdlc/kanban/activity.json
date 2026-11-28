@@ -1,6 +1,20 @@
 {
   "events": [
     {
+      "at": "2026-11-28T16:11:09.087Z",
+      "kind": "moved",
+      "taskId": "8.5",
+      "title": "US5 — Market/adoption framing bounds (abstain)",
+      "message": "Moved to In Progress · Status → In Progress — US5 — Market/adoption framing bounds (abstain)"
+    },
+    {
+      "at": "2026-11-28T16:11:09.087Z",
+      "kind": "moved",
+      "taskId": "8.4",
+      "title": "US4 — Operator docs for share-a-repo flow",
+      "message": "Moved to Completed · Status → Completed — US4 — Operator docs for share-a-repo flow"
+    },
+    {
       "at": "2026-11-28T16:10:46.499Z",
       "kind": "moved",
       "taskId": "8.4",

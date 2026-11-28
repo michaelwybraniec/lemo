@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T16:10:46.499Z",
+  "updatedAt": "2026-11-28T16:11:09.087Z",
   "active": {
-    "8.4": {
-      "startedAt": "2026-11-28T16:10:46.499Z",
+    "8.5": {
+      "startedAt": "2026-11-28T16:11:09.087Z",
       "actor": "agent",
-      "title": "US4 — Operator docs for share-a-repo flow"
+      "title": "US5 — Market/adoption framing bounds (abstain)"
     }
   },
   "tasks": {
@@ -704,6 +704,24 @@
           "taskId": "8.4",
           "title": "US4 — Operator docs for share-a-repo flow",
           "startedAt": "2026-11-28T16:10:46.499Z",
+          "endedAt": "2026-11-28T16:11:09.087Z",
+          "actor": "agent"
+        }
+      ],
+      "totalsMs": {
+        "agent": 22588,
+        "human": 0,
+        "combined": 22588
+      }
+    },
+    "8.5": {
+      "taskId": "8.5",
+      "title": "US5 — Market/adoption framing bounds (abstain)",
+      "sessions": [
+        {
+          "taskId": "8.5",
+          "title": "US5 — Market/adoption framing bounds (abstain)",
+          "startedAt": "2026-11-28T16:11:09.087Z",
           "endedAt": null,
           "actor": "agent"
         }
@@ -716,8 +734,8 @@
     }
   },
   "summary": {
-    "agentMs": 13836205,
+    "agentMs": 13858793,
     "humanMs": 456649,
-    "combinedMs": 14292854
+    "combinedMs": 14315442
   }
 }

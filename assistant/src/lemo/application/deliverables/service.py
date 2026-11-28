@@ -27,6 +27,24 @@ from lemo.domain.grounding.policy import GroundingService
 GENERATOR_VERSION = "deliverables-v0"
 SCHEMA_GAP = "assistant/schemas/deliverables/gap_analysis.schema.json"
 
+_MARKET_MARKERS = (
+    "market",
+    "markets",
+    "competitor",
+    "competitive",
+    "today's market",
+    "todays market",
+    "go-to-market",
+    "gtm",
+    "market share",
+    "market trend",
+)
+
+
+def _situation_is_market_heavy(situation: str) -> bool:
+    low = situation.lower()
+    return any(m in low for m in _MARKET_MARKERS)
+
 
 class DeliverableService:
     def __init__(
@@ -113,15 +131,28 @@ class DeliverableService:
             }
             for h in hits[:5]
         ]
+        market_heavy = _situation_is_market_heavy(situation)
         gaps: list[dict[str, Any]] = []
         if not hits:
-            gaps.append(
-                {
-                    "description": "No framework passages retrieved for this situation",
-                    "framework_refs": [],
-                    "severity": "high",
-                }
-            )
+            if market_heavy:
+                gaps.append(
+                    {
+                        "description": (
+                            "Market / competitive claims are outside retrieved framework "
+                            "coverage — abstain from invented market research"
+                        ),
+                        "framework_refs": [],
+                        "severity": "high",
+                    }
+                )
+            else:
+                gaps.append(
+                    {
+                        "description": "No framework passages retrieved for this situation",
+                        "framework_refs": [],
+                        "severity": "high",
+                    }
+                )
         recommendations = []
         if hits:
             recommendations.append(
@@ -131,14 +162,38 @@ class DeliverableService:
                     "framework_refs": [hits[0].path],
                 }
             )
+            if market_heavy:
+                recommendations.append(
+                    {
+                        "text": (
+                            "Abstain from market-size, competitor, or trend claims not "
+                            "supported by framework sources; use Dimension 9 / Phase docs only when cited"
+                        ),
+                        "kind": "synthesis",
+                        "framework_refs": [hits[0].path],
+                    }
+                )
         else:
-            recommendations.append(
-                {
-                    "text": "Abstain from invented gaps — refine the situation or ingest index",
-                    "kind": "synthesis",
-                    "framework_refs": [],
-                }
-            )
+            if market_heavy:
+                recommendations.append(
+                    {
+                        "text": (
+                            "Abstain: no framework evidence for market/adoption claims — "
+                            "narrow to Phase 1 current state or dimensions with sources, "
+                            "or pass options.repo_path for local product signals"
+                        ),
+                        "kind": "synthesis",
+                        "framework_refs": [],
+                    }
+                )
+            else:
+                recommendations.append(
+                    {
+                        "text": "Abstain from invented gaps — refine the situation or ingest index",
+                        "kind": "synthesis",
+                        "framework_refs": [],
+                    }
+                )
         if local_evidence:
             recommendations.append(
                 {

@@ -1,6 +1,6 @@
 # Task ID: 8.5
 # Title: US5 — Market/adoption framing bounds (abstain)
-# Status: [ ] Pending
+# Status: [~] In Progress
 # Priority: medium
 # Owner: Dev Team
 # Estimated Effort: 2h
@@ -30,6 +30,7 @@ Eval fixtures market-only vs covered alignment; no invented market-size claims.
 - US5 · SC-005 · FR-008-008
 
 ## Activity
+- 2026-11-28 16:11 — 8.4 done f74f563; start 8.5 market abstain
 - 2026-11-28 — Task created
 
 ## Completed

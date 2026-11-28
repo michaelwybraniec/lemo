@@ -14,7 +14,7 @@
 | 4 | [`005-catalogue-skills`](./005-catalogue-skills/) | **Excellent** | **shipped** 2026-11-27 (AWP 5.1–5.4; ADR-0004) |
 | 5 | [`006-capabilities-deliverables`](./006-capabilities-deliverables/) | **Excellent** (evidence-gated) | **shipped** 2026-11-27 (AWP 6.1–6.4; ADR-0005) |
 | 6 | [`007-packaging-ops-qa`](./007-packaging-ops-qa/) | **Excellent** | **shipped** 2026-11-27 (AWP 7.1–7.5; ADR-0006) |
-| 7 | [`008-repo-grounded-assessment`](./008-repo-grounded-assessment/) | **Draft + plan + tasks** (2026-11-28) | **queued** — AWP **8.0** foundation then **8.1** US1 MVP; US2–US5 one-by-one; US6 deferred |
+| 7 | [`008-repo-grounded-assessment`](./008-repo-grounded-assessment/) | **Excellent** (define) | **shipped** 2026-11-28 (AWP **8.0**–**8.5**; US6 deferred) |
 
 ## How to work
 
@@ -36,4 +36,6 @@
 
 **Handoff 007→008:** Packaging/ops/QA closed; GapAnalysis E2E exists but cannot ground on a local product repo and thrashs on bare GitHub URLs. Next: Speckit `008-repo-grounded-assessment` — **US1** refuse remote URL, then **US2** `repo_path`, then US3–US5; US6 remote fetch deferred.
 
-**Active now:** Speckit `008-repo-grounded-assessment` · [`tasks.md`](./008-repo-grounded-assessment/tasks.md) · next ship **8.0** (T004–T008) then **8.1** US1 (T010–T016) · `feature.json` → `specs/008-repo-grounded-assessment`.
+**Handoff 008 complete:** Remote URL refuse; `options.repo_path` thin evidence; curated codebase skill; operator docs; market abstain bounds. US6 authenticated remote fetch remains deferred.
+
+**Active now:** Speckit chronology through `008` · AWP `8.0`–`8.5` **shipped** · US6 deferred.

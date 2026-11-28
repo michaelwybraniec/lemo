@@ -22,9 +22,9 @@
 | T020–T028 | **8.2** US2 `repo_path` | **done** |
 | T030–T034 | **8.3** US3 skill | **done** |
 | T040–T043 | **8.4** US4 docs | **done** |
-| T050–T054 | **8.5** US5 market bounds | planned |
+| T050–T054 | **8.5** US5 market bounds | **done** |
 | — | US6 remote fetch | **deferred** (backlog only) |
-| T060–T064 | polish / SPECS close | after US5 |
+| T060–T064 | polish / SPECS close | **done** (with 8.5) |
 
 Detailed split:
 - **8.0** ← T004–T008 (refuse codes + URL detect helpers + schema prep stubs)
@@ -150,11 +150,11 @@ Clarify locks (2026-11-28): local absolute `repo_path` only; refuse bare remote 
 **Independent Test**: Spot-check / eval fixtures ≥3; no invented market research  
 **AWP**: **8.5**
 
-- [ ] T050 [US5] Tighten recommendation/gap synthesis when situation is market-heavy and retrieval empty/weak in `assistant/src/lemo/application/deliverables/service.py` (reuse grounding abstain patterns; no new deliverable type)
-- [ ] T051 [P] [US5] Eval fixtures for market-only abstain vs framework-covered alignment in `assistant/tests/evaluation/`
-- [ ] T052 [US5] Document boundary in `assistant/docs/product-ux.md` or deliverables doc (pointer to §1)
-- [ ] T053 [US5] Run `quickstart.md` US5 spot-check
-- [ ] T054 [US5] Confirm SC-005 sample review notes in checklist or eval README
+- [x] T050 [US5] Tighten recommendation/gap synthesis when situation is market-heavy and retrieval empty/weak in `assistant/src/lemo/application/deliverables/service.py` (reuse grounding abstain patterns; no new deliverable type)
+- [x] T051 [P] [US5] Eval fixtures for market-only abstain vs framework-covered alignment in `assistant/tests/evaluation/`
+- [x] T052 [US5] Document boundary in `assistant/docs/product-ux.md` or deliverables doc (pointer to §1)
+- [x] T053 [US5] Run `quickstart.md` US5 spot-check
+- [x] T054 [US5] Confirm SC-005 sample review notes in checklist or eval README
 
 **Checkpoint**: SC-005 demonstrable
 
@@ -173,11 +173,11 @@ Clarify locks (2026-11-28): local absolute `repo_path` only; refuse bare remote 
 
 **Purpose**: Close feature chronology after US1–US5
 
-- [ ] T060 [P] Run full focused pytest: `assistant/tests/deliverables/` + `tests/skills/test_codebase_skill.py` + eval slice
-- [ ] T061 Update `assistant/specs/SPECS.md` ship status for 008 when US1–US5 done
-- [ ] T062 [P] Tick OPEN-QUESTIONS / BASE-COVERAGE only if new OQs were opened (else N/A note)
-- [ ] T063 Verify constitution: no `framework/` or fixture writes in tests
-- [ ] T064 Mark AWP parent rollup when cards `8.1`–`8.5` closed
+- [x] T060 [P] Run full focused pytest: `assistant/tests/deliverables/` + `tests/skills/test_codebase_skill.py` + eval slice
+- [x] T061 Update `assistant/specs/SPECS.md` ship status for 008 when US1–US5 done
+- [x] T062 [P] Tick OPEN-QUESTIONS / BASE-COVERAGE only if new OQs were opened (else N/A note)
+- [x] T063 Verify constitution: no `framework/` or fixture writes in tests
+- [x] T064 Mark AWP parent rollup when cards `8.1`–`8.5` closed
 
 ---
 

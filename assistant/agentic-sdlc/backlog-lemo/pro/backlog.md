@@ -12,13 +12,7 @@
 
 ## Planned Tasks
 
-### Phase 7 — Speckit `008` (cards 8.0–8.5)
-- [ ] [Task 8.0: Foundation — refuse codes / URL detect / schema](tasks/planned/task-8.0.md)
-- [ ] [Task 8.1: US1 — Refuse bare remote URLs](tasks/planned/task-8.1.md)
-- [ ] [Task 8.2: US2 — Local repo_path evidence](tasks/planned/task-8.2.md)
-- [ ] [Task 8.3: US3 — Codebase current-state skill](tasks/planned/task-8.3.md)
-- [ ] [Task 8.4: US4 — Operator docs](tasks/planned/task-8.4.md)
-- [ ] [Task 8.5: US5 — Market framing bounds](tasks/planned/task-8.5.md)
+*None — Phase 7 / Speckit `008` cards `8.0`–`8.5` completed 2026-11-28. US6 remote fetch deferred.*
 
 ## Unplanned Tasks
 
@@ -74,6 +68,14 @@
 - [x] [Task 7.3: Security + diagnostics + local-mod](tasks/completed/task-7.3.md)
 - [x] [Task 7.4: Eval + catalogue docs + OS + 15.6](tasks/completed/task-7.4.md)
 - [x] [Task 7.5: OQ + SC + final close](tasks/completed/task-7.5.md)
+
+### Phase 7 — Speckit `008` (cards 8.0–8.5)
+- [x] [Task 8.0: Foundation — refuse codes / URL detect / schema](tasks/completed/task-8.0.md)
+- [x] [Task 8.1: US1 — Refuse bare remote URLs](tasks/completed/task-8.1.md)
+- [x] [Task 8.2: US2 — Local repo_path evidence](tasks/completed/task-8.2.md)
+- [x] [Task 8.3: US3 — Codebase current-state skill](tasks/completed/task-8.3.md)
+- [x] [Task 8.4: US4 — Operator docs](tasks/completed/task-8.4.md)
+- [x] [Task 8.5: US5 — Market framing bounds](tasks/completed/task-8.5.md)
 
 ---
 
