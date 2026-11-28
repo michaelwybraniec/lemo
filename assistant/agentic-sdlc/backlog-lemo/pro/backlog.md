@@ -12,7 +12,10 @@
 
 ## Planned Tasks
 
-*None — Phase 7 / Speckit `008` cards `8.0`–`8.5` completed 2026-11-28. US6 remote fetch deferred.*
+### Phase 7 follow-on
+- [ ] [Task 8.7: Local-evidence → concrete gaps](tasks/planned/task-8.7.md)
+
+*US6 remote fetch remains deferred.*
 
 ## Unplanned Tasks
 

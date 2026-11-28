@@ -1,6 +1,20 @@
 {
   "events": [
     {
+      "at": "2026-11-28T16:21:02.713Z",
+      "kind": "moved",
+      "taskId": "8.7",
+      "title": "Local-evidence → concrete Phase 1 / Dimensions gaps",
+      "message": "Moved to Completed · Status → Completed — Local-evidence → concrete Phase 1 / Dimensions gaps"
+    },
+    {
+      "at": "2026-11-28T16:20:54.107Z",
+      "kind": "added",
+      "taskId": "8.7",
+      "title": "Local-evidence → concrete Phase 1 / Dimensions gaps",
+      "message": "Added to In Progress · Local-evidence → concrete Phase 1 / Dimensions gaps"
+    },
+    {
       "at": "2026-11-28T16:11:56.692Z",
       "kind": "moved",
       "taskId": "8.5",

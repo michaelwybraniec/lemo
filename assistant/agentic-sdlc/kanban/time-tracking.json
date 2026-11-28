@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T16:11:56.693Z",
+  "updatedAt": "2026-11-28T16:21:02.713Z",
   "active": {},
   "tasks": {
     "2.0": {
@@ -725,11 +725,29 @@
         "human": 0,
         "combined": 47606
       }
+    },
+    "8.7": {
+      "taskId": "8.7",
+      "title": "Local-evidence → concrete Phase 1 / Dimensions gaps",
+      "sessions": [
+        {
+          "taskId": "8.7",
+          "title": "Local-evidence → concrete Phase 1 / Dimensions gaps",
+          "startedAt": "2026-11-28T16:20:54.108Z",
+          "endedAt": "2026-11-28T16:21:02.713Z",
+          "actor": "agent"
+        }
+      ],
+      "totalsMs": {
+        "agent": 8605,
+        "human": 0,
+        "combined": 8605
+      }
     }
   },
   "summary": {
-    "agentMs": 13906399,
+    "agentMs": 13915004,
     "humanMs": 456649,
-    "combinedMs": 14363048
+    "combinedMs": 14371653
   }
 }

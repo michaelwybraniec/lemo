@@ -11,6 +11,7 @@ from typing import Any
 from lemo.adapters.outputs_fs.store import OutputsFsStore
 from lemo.application.capabilities.service import CapabilityService
 from lemo.application.repo_evidence.service import RepoEvidenceService
+from lemo.application.repo_evidence.gap_synth import synthesize_from_local_evidence
 from lemo.application.repo_evidence.url_detect import (
     detect_remote_repo_url,
     has_usable_repo_path,
@@ -124,16 +125,32 @@ class DeliverableService:
             }
             for h in hits
         ]
-        covered = [
-            {
-                "description": (h.text or "")[:240],
-                "framework_refs": [h.path],
-            }
-            for h in hits[:5]
-        ]
         market_heavy = _situation_is_market_heavy(situation)
-        gaps: list[dict[str, Any]] = []
-        if not hits:
+        local_gaps: list[dict[str, Any]] = []
+        local_covered: list[dict[str, Any]] = []
+        local_recs: list[dict[str, Any]] = []
+        if local_evidence:
+            local_gaps, local_covered, local_recs = synthesize_from_local_evidence(
+                local_evidence
+            )
+
+        # Prefer local product covered signals; add selective framework hits (skip glossary noise)
+        covered = list(local_covered)
+        for h in hits:
+            path = getattr(h, "path", "") or ""
+            if "glossary" in path:
+                continue
+            covered.append(
+                {
+                    "description": (h.text or "")[:240],
+                    "framework_refs": [path],
+                }
+            )
+            if len(covered) >= 5:
+                break
+
+        gaps: list[dict[str, Any]] = list(local_gaps)
+        if not gaps and not hits:
             if market_heavy:
                 gaps.append(
                     {
@@ -153,8 +170,9 @@ class DeliverableService:
                         "severity": "high",
                     }
                 )
-        recommendations = []
-        if hits:
+
+        recommendations: list[dict[str, Any]] = list(local_recs)
+        if hits and not local_recs:
             recommendations.append(
                 {
                     "text": f"Review framework coverage for: {situation.strip()[:120]}",
@@ -162,47 +180,23 @@ class DeliverableService:
                     "framework_refs": [hits[0].path],
                 }
             )
-            if market_heavy:
-                recommendations.append(
-                    {
-                        "text": (
-                            "Abstain from market-size, competitor, or trend claims not "
-                            "supported by framework sources; use Dimension 9 / Phase docs only when cited"
-                        ),
-                        "kind": "synthesis",
-                        "framework_refs": [hits[0].path],
-                    }
-                )
-        else:
-            if market_heavy:
-                recommendations.append(
-                    {
-                        "text": (
-                            "Abstain: no framework evidence for market/adoption claims — "
-                            "narrow to Phase 1 current state or dimensions with sources, "
-                            "or pass options.repo_path for local product signals"
-                        ),
-                        "kind": "synthesis",
-                        "framework_refs": [],
-                    }
-                )
-            else:
-                recommendations.append(
-                    {
-                        "text": "Abstain from invented gaps — refine the situation or ingest index",
-                        "kind": "synthesis",
-                        "framework_refs": [],
-                    }
-                )
-        if local_evidence:
+        if market_heavy:
             recommendations.append(
                 {
                     "text": (
-                        "Incorporate local product signals from allowlisted repo files "
-                        f"({', '.join(e['path'] for e in local_evidence[:5])}) when scoping gaps"
+                        "Abstain from market-size, competitor, or trend claims not "
+                        "supported by framework sources; use Dimension 9 / Phase docs only when cited"
                     ),
                     "kind": "synthesis",
                     "framework_refs": [hits[0].path] if hits else [],
+                }
+            )
+        elif not recommendations and not hits:
+            recommendations.append(
+                {
+                    "text": "Abstain from invented gaps — refine the situation or ingest index",
+                    "kind": "synthesis",
+                    "framework_refs": [],
                 }
             )
 

@@ -33,7 +33,7 @@ _ALLOWLIST: dict[str, str] = {
     "compose.yaml": "config",
 }
 
-_EXCERPT_MAX = 800
+_EXCERPT_MAX = 4000  # keep package.json parseable for 8.7 gap synthesis
 
 
 class RepoEvidenceService:

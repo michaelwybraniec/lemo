@@ -2,7 +2,7 @@
   "meta": {
     "name": "lemo",
     "type": "pro",
-    "generatedAt": "2026-11-28T16:11:56.530Z",
+    "generatedAt": "2026-11-28T16:21:02.526Z",
     "sourcePath": "backlog-lemo/pro"
   },
   "config": {
@@ -2743,13 +2743,6 @@
         "risk": "",
         "activity": [
           {
-            "at": "2026-11-28T16:11:56.692Z",
-            "message": "Moved to Completed · Status → Completed — US5 — Market/adoption framing bounds (abstain)",
-            "kind": "updated",
-            "taskId": "8.5",
-            "title": "US5 — Market/adoption framing bounds (abstain)"
-          },
-          {
             "at": "",
             "message": "2026-11-28 16:11 — 8.5 done 25262fe; Phase 7 / Speckit 008 US1-US5 closed",
             "kind": "updated"
@@ -2765,13 +2758,70 @@
             "kind": "updated"
           }
         ],
-        "activityPeek": "Moved to Completed · Status → Completed — US5 — Market/adoption framing bounds (abstain)",
+        "activityPeek": "2026-11-28 — Task created",
         "lastUpdated": "2026-11-28T16:11:56.525Z",
         "sourcePath": "backlog-lemo/pro/tasks/completed/task-8.5.md",
         "timeSpent": {
           "agentMs": 47606,
           "humanMs": 0,
           "combinedMs": 47606,
+          "isActive": false
+        }
+      },
+      {
+        "id": "8.7",
+        "title": "Local-evidence → concrete Phase 1 / Dimensions gaps",
+        "status": "completed",
+        "column": "completed",
+        "priority": "high",
+        "owner": "Dev Team",
+        "description": "When `options.repo_path` yields `local_evidence`, synthesize concrete gap/covered items tied to Phase 1 and Dimensions 8/9/12 (and Phase 3 testing standards) — not empty gaps + glossary noise. Keep framework_refs on every gap; never invent market claims.",
+        "descriptionPeek": "When `options.repo_path` yields `local_evidence`, synthesize concrete gap/cover…",
+        "dependencies": [
+          "8.2",
+          "8.5"
+        ],
+        "dependencyCount": 2,
+        "acceptanceCriteria": [
+          "Module maps allowlisted evidence → gap/covered items with framework_refs",
+          "Wired into DeliverableService `_generate_gap_analysis`",
+          "Gaps non-empty when local evidence present (typical open-source Nuxt/app signals)",
+          "Tests in `tests/deliverables/`",
+          "Speckit 008 tasks / SPECS note for 8.7"
+        ],
+        "notes": "",
+        "risk": "",
+        "activity": [
+          {
+            "at": "2026-11-28T16:21:02.713Z",
+            "message": "Moved to Completed · Status → Completed — Local-evidence → concrete Phase 1 / Dimensions gaps",
+            "kind": "updated",
+            "taskId": "8.7",
+            "title": "Local-evidence → concrete Phase 1 / Dimensions gaps"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 16:21 — 8.7 local-evidence gap synth shipped",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 16:20 — awp next: start 8.7 local-evidence gap synthesis",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 — Queued after thin gap_analysis usability review",
+            "kind": "updated"
+          }
+        ],
+        "activityPeek": "Moved to Completed · Status → Completed — Local-evidence → concrete Phase 1 / Dimensions gaps",
+        "lastUpdated": "2026-11-28T16:21:02.521Z",
+        "sourcePath": "backlog-lemo/pro/tasks/completed/task-8.7.md",
+        "timeSpent": {
+          "agentMs": 8605,
+          "humanMs": 0,
+          "combinedMs": 8605,
           "isActive": false
         }
       }
@@ -5463,13 +5513,6 @@
       "risk": "",
       "activity": [
         {
-          "at": "2026-11-28T16:11:56.692Z",
-          "message": "Moved to Completed · Status → Completed — US5 — Market/adoption framing bounds (abstain)",
-          "kind": "updated",
-          "taskId": "8.5",
-          "title": "US5 — Market/adoption framing bounds (abstain)"
-        },
-        {
           "at": "",
           "message": "2026-11-28 16:11 — 8.5 done 25262fe; Phase 7 / Speckit 008 US1-US5 closed",
           "kind": "updated"
@@ -5485,7 +5528,7 @@
           "kind": "updated"
         }
       ],
-      "activityPeek": "Moved to Completed · Status → Completed — US5 — Market/adoption framing bounds (abstain)",
+      "activityPeek": "2026-11-28 — Task created",
       "lastUpdated": "2026-11-28T16:11:56.525Z",
       "sourcePath": "backlog-lemo/pro/tasks/completed/task-8.5.md",
       "timeSpent": {
@@ -5494,9 +5537,84 @@
         "combinedMs": 47606,
         "isActive": false
       }
+    },
+    "8.7": {
+      "id": "8.7",
+      "title": "Local-evidence → concrete Phase 1 / Dimensions gaps",
+      "status": "completed",
+      "column": "completed",
+      "priority": "high",
+      "owner": "Dev Team",
+      "description": "When `options.repo_path` yields `local_evidence`, synthesize concrete gap/covered items tied to Phase 1 and Dimensions 8/9/12 (and Phase 3 testing standards) — not empty gaps + glossary noise. Keep framework_refs on every gap; never invent market claims.",
+      "descriptionPeek": "When `options.repo_path` yields `local_evidence`, synthesize concrete gap/cover…",
+      "dependencies": [
+        "8.2",
+        "8.5"
+      ],
+      "dependencyCount": 2,
+      "acceptanceCriteria": [
+        "Module maps allowlisted evidence → gap/covered items with framework_refs",
+        "Wired into DeliverableService `_generate_gap_analysis`",
+        "Gaps non-empty when local evidence present (typical open-source Nuxt/app signals)",
+        "Tests in `tests/deliverables/`",
+        "Speckit 008 tasks / SPECS note for 8.7"
+      ],
+      "notes": "",
+      "risk": "",
+      "activity": [
+        {
+          "at": "2026-11-28T16:21:02.713Z",
+          "message": "Moved to Completed · Status → Completed — Local-evidence → concrete Phase 1 / Dimensions gaps",
+          "kind": "updated",
+          "taskId": "8.7",
+          "title": "Local-evidence → concrete Phase 1 / Dimensions gaps"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 16:21 — 8.7 local-evidence gap synth shipped",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 16:20 — awp next: start 8.7 local-evidence gap synthesis",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 — Queued after thin gap_analysis usability review",
+          "kind": "updated"
+        }
+      ],
+      "activityPeek": "Moved to Completed · Status → Completed — Local-evidence → concrete Phase 1 / Dimensions gaps",
+      "lastUpdated": "2026-11-28T16:21:02.521Z",
+      "sourcePath": "backlog-lemo/pro/tasks/completed/task-8.7.md",
+      "timeSpent": {
+        "agentMs": 8605,
+        "humanMs": 0,
+        "combinedMs": 8605,
+        "isActive": false
+      }
     }
   },
   "recentEvents": [
+    {
+      "at": "2026-11-28T16:21:02.713Z",
+      "taskId": "8.7",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "Local-evidence → concrete Phase 1 / Dimensions gaps",
+      "message": "Moved to Completed · Status → Completed — Local-evidence → concrete Phase 1 / Dimensions gaps"
+    },
+    {
+      "at": "2026-11-28T16:20:54.107Z",
+      "taskId": "8.7",
+      "path": "",
+      "type": "added",
+      "kind": "added",
+      "title": "Local-evidence → concrete Phase 1 / Dimensions gaps",
+      "message": "Added to In Progress · Local-evidence → concrete Phase 1 / Dimensions gaps"
+    },
     {
       "at": "2026-11-28T16:11:56.692Z",
       "taskId": "8.5",
@@ -6377,24 +6495,6 @@
       "kind": "moved",
       "title": "Phase 3: Hexagonal core and MCP stdio",
       "message": "Moved to Completed · Status → Completed — Phase 3: Hexagonal core and MCP stdio"
-    },
-    {
-      "at": "2026-11-27T15:52:58.269Z",
-      "taskId": "4.4",
-      "path": "task-4.4.md",
-      "type": "moved",
-      "kind": "moved",
-      "title": "Inspector smoke + ADR + OQ + verify/handoff",
-      "message": "Moved to Completed · Status → Completed — Inspector smoke + ADR + OQ + verify/handoff"
-    },
-    {
-      "at": "2026-11-27T15:52:48.283Z",
-      "taskId": "4.0",
-      "path": "task-4.0.md",
-      "type": "moved",
-      "kind": "moved",
-      "title": "Phase 3: Hexagonal core and MCP stdio",
-      "message": "Moved to In Progress · Status → In Progress — Phase 3: Hexagonal core and MCP stdio"
     }
   ],
   "boardHealth": {
@@ -6449,17 +6549,18 @@
       "8.2",
       "8.3",
       "8.4",
-      "8.5"
+      "8.5",
+      "8.7"
     ],
     "warnings": []
   },
   "_warnings": [],
   "timeDashboard": {
-    "agentMs": 13906399,
+    "agentMs": 13915004,
     "humanMs": 456649,
-    "combinedMs": 14363048,
-    "updatedAt": "2026-11-28T16:11:56.693Z",
-    "taskCount": 39,
+    "combinedMs": 14371653,
+    "updatedAt": "2026-11-28T16:21:02.713Z",
+    "taskCount": 40,
     "activeTaskIds": []
   },
   "appRun": {
@@ -6472,8 +6573,8 @@
     "oneLiner": "npm install && npm run dev"
   },
   "boardProgress": {
-    "completed": 49,
-    "total": 49,
+    "completed": 50,
+    "total": 50,
     "remaining": 0,
     "percent": 100
   }
