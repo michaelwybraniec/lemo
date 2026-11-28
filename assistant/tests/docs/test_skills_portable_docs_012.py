@@ -33,3 +33,14 @@ def test_mcp_catalogue_cross_link() -> None:
     md = (DOCS / "mcp-capability-catalogue.md").read_text(encoding="utf-8").lower()
     assert "symbiosis" in md or "no-tools" in md or "run_skill" in md
     assert "skills-catalogue" in md
+
+
+def test_handoff_011_skill_invoke() -> None:
+    path = DOCS / "handoff-011-skill-invoke.md"
+    assert path.is_file()
+    text = path.read_text(encoding="utf-8").lower()
+    assert "unknown skill" in text or "unknown" in text
+    assert "required" in text
+    assert "empty" in text
+    assert "abstain" in text
+    assert "refuse" in text

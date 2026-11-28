@@ -1,6 +1,6 @@
 # Task ID: 12.6
 # Title: US6 — Client invoke handoff for 011 US3
-# Status: [ ] Pending
+# Status: [~] In Progress
 # Priority: medium
 # Owner: Dev Team
 # Estimated Effort: 2h
@@ -39,6 +39,7 @@ Skipping contract fields or inventing skills breaks portable Spec→Skill→Tool
 - `assistant/docs/skills-catalogue.md` · ADR-0008 (when present)
 
 ## Activity
+- 2026-11-28 22:15 — 12.5 done 0bfb19a; start 12.6 Client invoke handoff
 - 2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)
 
 ## Completed

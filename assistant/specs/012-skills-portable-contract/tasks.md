@@ -27,7 +27,7 @@
 | T033–T048 | **12.3** US3 Domain ship set | **done** |
 | T049–T060 | **12.4** US4 Anthropic export | **done** |
 | T061–T074 | **12.5** US5 trajectory + MCP evals | **done** |
-| T075–T081 | **12.6** US6 Client handoff | **planned** |
+| T075–T081 | **12.6** US6 Client handoff | **done** |
 | T082–T090 | **12.7** polish / SPECS + regression | **planned** |
 
 ## FR / SC → task coverage

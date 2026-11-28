@@ -1,6 +1,20 @@
 {
   "events": [
     {
+      "at": "2026-11-28T22:15:34.974Z",
+      "kind": "moved",
+      "taskId": "12.6",
+      "title": "US6 — Client invoke handoff for 011 US3",
+      "message": "Moved to In Progress · Status → In Progress — US6 — Client invoke handoff for 011 US3"
+    },
+    {
+      "at": "2026-11-28T22:15:34.974Z",
+      "kind": "moved",
+      "taskId": "12.5",
+      "title": "US5 — Trajectory + MCP Builder–style read-only evals",
+      "message": "Moved to Completed · Status → Completed — US5 — Trajectory + MCP Builder–style read-only evals"
+    },
+    {
       "at": "2026-11-28T22:14:41.351Z",
       "kind": "moved",
       "taskId": "12.5",

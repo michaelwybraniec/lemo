@@ -50,4 +50,5 @@
 
 **Handoff 011↔012:** `012` owns skills contract, schema fields, Anthropic-shaped export, trajectory/MCP evals, and Client invoke handoff docs. `011` US3 Client micro-flow shipped against curated skills; deepen via `012` schema without inventing `run_skill` MCP.
 
-**Active now:** Ship **012** via AWP `12.0`+ · `011` engineering ship · `010` engineering\* (human SC open) · `008` US6 deferred.
+**Active now:** Finish **012** AWP `12.6`–`12.7` · `011` engineering ship · `010` engineering\* (human SC open) · `008` US6 deferred.  
+**012 handoff doc:** [`../docs/handoff-011-skill-invoke.md`](../docs/handoff-011-skill-invoke.md)

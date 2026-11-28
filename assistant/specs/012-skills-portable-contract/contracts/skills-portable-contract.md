@@ -112,5 +112,5 @@ Independent Q → single verifiable answer; tools read-only w.r.t. `framework/` 
 
 - `assistant/docs/skills-catalogue.md` — three modes + field table  
 - `assistant/docs/adr/ADR-0008-skills-portable-contract.md`  
-- `assistant/docs/handoff-011-skill-invoke.md`  
+- `assistant/docs/handoff-011-skill-invoke.md` — Client invoke allow/refuse (012 → 011 US3)  
 - MCP capability catalogue note: no run_skill; discover payload extended  

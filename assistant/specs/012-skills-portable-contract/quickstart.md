@@ -65,7 +65,8 @@ pytest tests/evaluation/ -k "trajectory or mcp_readonly or skills_portable" -q
 
 1. Open `assistant/docs/handoff-011-skill-invoke.md`.  
 2. Confirm refuse table matches [contract](./contracts/skills-portable-contract.md).  
-3. Link from `SPECS.md` / `011` tasks note.  
+3. Link from `SPECS.md` / `011` tasks US3 note.  
+4. Run: `pytest tests/docs/test_skills_portable_docs_012.py -k handoff -q --no-cov`  
 
 ## Regression
 
