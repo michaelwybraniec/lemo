@@ -1,6 +1,20 @@
 {
   "events": [
     {
+      "at": "2026-11-28T22:16:13.278Z",
+      "kind": "moved",
+      "taskId": "12.7",
+      "title": "Polish — SPECS, regressions, BASE-COVERAGE, close 012",
+      "message": "Moved to In Progress · Status → In Progress — Polish — SPECS, regressions, BASE-COVERAGE, close 012"
+    },
+    {
+      "at": "2026-11-28T22:16:13.278Z",
+      "kind": "moved",
+      "taskId": "12.6",
+      "title": "US6 — Client invoke handoff for 011 US3",
+      "message": "Moved to Completed · Status → Completed — US6 — Client invoke handoff for 011 US3"
+    },
+    {
       "at": "2026-11-28T22:15:34.974Z",
       "kind": "moved",
       "taskId": "12.6",

@@ -28,7 +28,7 @@
 | T049–T060 | **12.4** US4 Anthropic export | **done** |
 | T061–T074 | **12.5** US5 trajectory + MCP evals | **done** |
 | T075–T081 | **12.6** US6 Client handoff | **done** |
-| T082–T090 | **12.7** polish / SPECS + regression | **planned** |
+| T082–T090 | **12.7** polish / SPECS + regression | **done** |
 
 ## FR / SC → task coverage
 

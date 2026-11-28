@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T22:15:34.976Z",
+  "updatedAt": "2026-11-28T22:16:13.279Z",
   "active": {
-    "12.6": {
-      "startedAt": "2026-11-28T22:15:34.976Z",
-      "actor": "human",
-      "title": "US6 — Client invoke handoff for 011 US3"
+    "12.7": {
+      "startedAt": "2026-11-28T22:16:13.279Z",
+      "actor": "agent",
+      "title": "Polish — SPECS, regressions, BASE-COVERAGE, close 012"
     }
   },
   "tasks": {
@@ -1028,8 +1028,26 @@
           "taskId": "12.6",
           "title": "US6 — Client invoke handoff for 011 US3",
           "startedAt": "2026-11-28T22:15:34.976Z",
-          "endedAt": null,
+          "endedAt": "2026-11-28T22:16:13.279Z",
           "actor": "human"
+        }
+      ],
+      "totalsMs": {
+        "agent": 0,
+        "human": 38303,
+        "combined": 38303
+      }
+    },
+    "12.7": {
+      "taskId": "12.7",
+      "title": "Polish — SPECS, regressions, BASE-COVERAGE, close 012",
+      "sessions": [
+        {
+          "taskId": "12.7",
+          "title": "Polish — SPECS, regressions, BASE-COVERAGE, close 012",
+          "startedAt": "2026-11-28T22:16:13.279Z",
+          "endedAt": null,
+          "actor": "agent"
         }
       ],
       "totalsMs": {
@@ -1041,7 +1059,7 @@
   },
   "summary": {
     "agentMs": 14636537,
-    "humanMs": 456649,
-    "combinedMs": 15093186
+    "humanMs": 494952,
+    "combinedMs": 15131489
   }
 }

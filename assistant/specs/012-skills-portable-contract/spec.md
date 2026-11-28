@@ -2,7 +2,7 @@
 
 **Feature Branch**: `012-skills-portable-contract`  
 **Created**: 2026-11-28  
-**Status**: Draft — **tasks complete** 2026-11-28; next AWP `12.0` / US1  
+**Status**: **Shipped** 2026-11-28 — AWP `12.0`–`12.7` complete  
 **Chronology**: Delivery Phase **11** (after `011` define; may ship schema/export in parallel with `011` Client UX; prefer contract data before or with `011` US3)  
 **Input**: Make the Spec → Skill → Tools contract explicit so the same curated skill runs in three modes — **with MCP**, **without tools** (checklist + framework citations), and **symbiosis** (skill owns procedure + eval; MCP owns grounded retrieval + validated outputs). Dual-package skills as Anthropic Agent Skills folders (`SKILL.md` + `reference/` + optional `scripts/` / evaluations), following the [MCP Builder](https://www.claudeskills.org/docs/skills-cases/mcp-builder) pattern for packaging and MCP evolution. Keep skills non-MCP primitives (no `run_skill` mega-tool). Upgrade the Domain ship set; add User Spec, GapAnalysis compose, and Lemo-adapted MCP Builder skills. Trajectory + read-only MCP evals. Do not invent framework content; do not write Speckit/AWP output into `framework/` (constitution).
 

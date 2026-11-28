@@ -2,7 +2,7 @@
   "meta": {
     "name": "lemo",
     "type": "pro",
-    "generatedAt": "2026-11-28T22:15:34.838Z",
+    "generatedAt": "2026-11-28T22:16:13.152Z",
     "sourcePath": "backlog-lemo/pro"
   },
   "config": {
@@ -55,12 +55,13 @@
   },
   "columns": {
     "unplanned": [],
-    "planned": [
+    "planned": [],
+    "inProgress": [
       {
         "id": "12.7",
         "title": "Polish — SPECS, regressions, BASE-COVERAGE, close 012",
-        "status": "pending",
-        "column": "planned",
+        "status": "in_progress",
+        "column": "inProgress",
         "priority": "medium",
         "owner": "Dev Team",
         "description": "Confirm SPECS/spec status; pytest skills+mcp and evaluation+security; mcp-capability-catalogue final sync; walk quickstart; BASE-COVERAGE notes; confirm no framework/presentation diffs; mark AWP map done.",
@@ -80,70 +81,29 @@
         "risk": "Skipping contract fields or inventing skills breaks portable Spec→Skill→Tools promise and Client `011` US3 handoff.",
         "activity": [
           {
+            "at": "2026-11-28T22:16:13.278Z",
+            "message": "Moved to In Progress · Status → In Progress — Polish — SPECS, regressions, BASE-COVERAGE, close 012",
+            "kind": "updated",
+            "taskId": "12.7",
+            "title": "Polish — SPECS, regressions, BASE-COVERAGE, close 012"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 22:16 — 12.6 done 7bea67f; start 12.7 polish SPECS regressions close 012",
+            "kind": "updated"
+          },
+          {
             "at": "",
             "message": "2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)",
             "kind": "updated"
           }
         ],
-        "activityPeek": "2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)",
-        "lastUpdated": "2026-11-28T21:47:30.974Z",
+        "activityPeek": "Moved to In Progress · Status → In Progress — Polish — SPECS, regressions, BASE-COVERAGE, close 012",
+        "lastUpdated": "2026-11-28T22:16:13.135Z",
         "sourcePath": "backlog-lemo/pro/tasks/planned/task-12.7.md",
         "timeSpent": {
-          "agentMs": 0,
+          "agentMs": 1,
           "humanMs": 0,
-          "combinedMs": 0,
-          "isActive": false
-        }
-      }
-    ],
-    "inProgress": [
-      {
-        "id": "12.6",
-        "title": "US6 — Client invoke handoff for 011 US3",
-        "status": "in_progress",
-        "column": "inProgress",
-        "priority": "medium",
-        "owner": "Dev Team",
-        "description": "Write handoff-011-skill-invoke.md (field→allow/refuse + Compatibility if 011 ships early); link SPECS, 011 tasks US3, skills-catalogue, contract; doc test; quickstart US6.",
-        "descriptionPeek": "Write handoff-011-skill-invoke.md (field→allow/refuse + Compatibility if 011 sh…",
-        "dependencies": [
-          "12.5"
-        ],
-        "dependencyCount": 1,
-        "acceptanceCriteria": [
-          "handoff doc with refuse table matching contract",
-          "SPECS + 011 tasks.md + skills-catalogue + contract cross-links",
-          "Compatibility section for pre-012 Client invoke",
-          "Doc test green",
-          "No Client UI implemented in 012"
-        ],
-        "notes": "",
-        "risk": "Skipping contract fields or inventing skills breaks portable Spec→Skill→Tools promise and Client `011` US3 handoff.",
-        "activity": [
-          {
-            "at": "2026-11-28T22:15:34.974Z",
-            "message": "Moved to In Progress · Status → In Progress — US6 — Client invoke handoff for 011 US3",
-            "kind": "updated",
-            "taskId": "12.6",
-            "title": "US6 — Client invoke handoff for 011 US3"
-          },
-          {
-            "at": "",
-            "message": "2026-11-28 22:15 — 12.5 done 0bfb19a; start 12.6 Client invoke handoff",
-            "kind": "updated"
-          },
-          {
-            "at": "",
-            "message": "2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)",
-            "kind": "updated"
-          }
-        ],
-        "activityPeek": "Moved to In Progress · Status → In Progress — US6 — Client invoke handoff for 011 US3",
-        "lastUpdated": "2026-11-28T22:15:34.820Z",
-        "sourcePath": "backlog-lemo/pro/tasks/planned/task-12.6.md",
-        "timeSpent": {
-          "agentMs": 0,
-          "humanMs": 1,
           "combinedMs": 1,
           "isActive": true
         }
@@ -863,13 +823,6 @@
         "risk": "Skipping contract fields or inventing skills breaks portable Spec→Skill→Tools promise and Client `011` US3 handoff.",
         "activity": [
           {
-            "at": "2026-11-28T22:15:34.974Z",
-            "message": "Moved to Completed · Status → Completed — US5 — Trajectory + MCP Builder–style read-only evals",
-            "kind": "updated",
-            "taskId": "12.5",
-            "title": "US5 — Trajectory + MCP Builder–style read-only evals"
-          },
-          {
             "at": "",
             "message": "2026-11-28 22:15 — 12.5 done 0bfb19a; start 12.6 Client invoke handoff",
             "kind": "updated"
@@ -890,13 +843,74 @@
             "kind": "updated"
           }
         ],
-        "activityPeek": "Moved to Completed · Status → Completed — US5 — Trajectory + MCP Builder–style read-only evals",
+        "activityPeek": "2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)",
         "lastUpdated": "2026-11-28T22:15:34.820Z",
         "sourcePath": "backlog-lemo/pro/tasks/completed/task-12.5.md",
         "timeSpent": {
           "agentMs": 53624,
           "humanMs": 0,
           "combinedMs": 53624,
+          "isActive": false
+        }
+      },
+      {
+        "id": "12.6",
+        "title": "US6 — Client invoke handoff for 011 US3",
+        "status": "completed",
+        "column": "completed",
+        "priority": "medium",
+        "owner": "Dev Team",
+        "description": "Write handoff-011-skill-invoke.md (field→allow/refuse + Compatibility if 011 ships early); link SPECS, 011 tasks US3, skills-catalogue, contract; doc test; quickstart US6.",
+        "descriptionPeek": "Write handoff-011-skill-invoke.md (field→allow/refuse + Compatibility if 011 sh…",
+        "dependencies": [
+          "12.5"
+        ],
+        "dependencyCount": 1,
+        "acceptanceCriteria": [
+          "handoff doc with refuse table matching contract",
+          "SPECS + 011 tasks.md + skills-catalogue + contract cross-links",
+          "Compatibility section for pre-012 Client invoke",
+          "Doc test green",
+          "No Client UI implemented in 012"
+        ],
+        "notes": "",
+        "risk": "Skipping contract fields or inventing skills breaks portable Spec→Skill→Tools promise and Client `011` US3 handoff.",
+        "activity": [
+          {
+            "at": "2026-11-28T22:16:13.278Z",
+            "message": "Moved to Completed · Status → Completed — US6 — Client invoke handoff for 011 US3",
+            "kind": "updated",
+            "taskId": "12.6",
+            "title": "US6 — Client invoke handoff for 011 US3"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 22:16 — 12.6 done 7bea67f; start 12.7 polish SPECS regressions close 012",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 22:16 — Status reset — task 12.7 started",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 22:15 — 12.5 done 0bfb19a; start 12.6 Client invoke handoff",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)",
+            "kind": "updated"
+          }
+        ],
+        "activityPeek": "Moved to Completed · Status → Completed — US6 — Client invoke handoff for 011 US3",
+        "lastUpdated": "2026-11-28T22:16:13.135Z",
+        "sourcePath": "backlog-lemo/pro/tasks/completed/task-12.6.md",
+        "timeSpent": {
+          "agentMs": 0,
+          "humanMs": 38303,
+          "combinedMs": 38303,
           "isActive": false
         }
       },
@@ -3701,8 +3715,8 @@
     "12.7": {
       "id": "12.7",
       "title": "Polish — SPECS, regressions, BASE-COVERAGE, close 012",
-      "status": "pending",
-      "column": "planned",
+      "status": "in_progress",
+      "column": "inProgress",
       "priority": "medium",
       "owner": "Dev Team",
       "description": "Confirm SPECS/spec status; pytest skills+mcp and evaluation+security; mcp-capability-catalogue final sync; walk quickstart; BASE-COVERAGE notes; confirm no framework/presentation diffs; mark AWP map done.",
@@ -3722,68 +3736,29 @@
       "risk": "Skipping contract fields or inventing skills breaks portable Spec→Skill→Tools promise and Client `011` US3 handoff.",
       "activity": [
         {
+          "at": "2026-11-28T22:16:13.278Z",
+          "message": "Moved to In Progress · Status → In Progress — Polish — SPECS, regressions, BASE-COVERAGE, close 012",
+          "kind": "updated",
+          "taskId": "12.7",
+          "title": "Polish — SPECS, regressions, BASE-COVERAGE, close 012"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 22:16 — 12.6 done 7bea67f; start 12.7 polish SPECS regressions close 012",
+          "kind": "updated"
+        },
+        {
           "at": "",
           "message": "2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)",
           "kind": "updated"
         }
       ],
-      "activityPeek": "2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)",
-      "lastUpdated": "2026-11-28T21:47:30.974Z",
+      "activityPeek": "Moved to In Progress · Status → In Progress — Polish — SPECS, regressions, BASE-COVERAGE, close 012",
+      "lastUpdated": "2026-11-28T22:16:13.135Z",
       "sourcePath": "backlog-lemo/pro/tasks/planned/task-12.7.md",
       "timeSpent": {
-        "agentMs": 0,
+        "agentMs": 1,
         "humanMs": 0,
-        "combinedMs": 0,
-        "isActive": false
-      }
-    },
-    "12.6": {
-      "id": "12.6",
-      "title": "US6 — Client invoke handoff for 011 US3",
-      "status": "in_progress",
-      "column": "inProgress",
-      "priority": "medium",
-      "owner": "Dev Team",
-      "description": "Write handoff-011-skill-invoke.md (field→allow/refuse + Compatibility if 011 ships early); link SPECS, 011 tasks US3, skills-catalogue, contract; doc test; quickstart US6.",
-      "descriptionPeek": "Write handoff-011-skill-invoke.md (field→allow/refuse + Compatibility if 011 sh…",
-      "dependencies": [
-        "12.5"
-      ],
-      "dependencyCount": 1,
-      "acceptanceCriteria": [
-        "handoff doc with refuse table matching contract",
-        "SPECS + 011 tasks.md + skills-catalogue + contract cross-links",
-        "Compatibility section for pre-012 Client invoke",
-        "Doc test green",
-        "No Client UI implemented in 012"
-      ],
-      "notes": "",
-      "risk": "Skipping contract fields or inventing skills breaks portable Spec→Skill→Tools promise and Client `011` US3 handoff.",
-      "activity": [
-        {
-          "at": "2026-11-28T22:15:34.974Z",
-          "message": "Moved to In Progress · Status → In Progress — US6 — Client invoke handoff for 011 US3",
-          "kind": "updated",
-          "taskId": "12.6",
-          "title": "US6 — Client invoke handoff for 011 US3"
-        },
-        {
-          "at": "",
-          "message": "2026-11-28 22:15 — 12.5 done 0bfb19a; start 12.6 Client invoke handoff",
-          "kind": "updated"
-        },
-        {
-          "at": "",
-          "message": "2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)",
-          "kind": "updated"
-        }
-      ],
-      "activityPeek": "Moved to In Progress · Status → In Progress — US6 — Client invoke handoff for 011 US3",
-      "lastUpdated": "2026-11-28T22:15:34.820Z",
-      "sourcePath": "backlog-lemo/pro/tasks/planned/task-12.6.md",
-      "timeSpent": {
-        "agentMs": 0,
-        "humanMs": 1,
         "combinedMs": 1,
         "isActive": true
       }
@@ -4501,13 +4476,6 @@
       "risk": "Skipping contract fields or inventing skills breaks portable Spec→Skill→Tools promise and Client `011` US3 handoff.",
       "activity": [
         {
-          "at": "2026-11-28T22:15:34.974Z",
-          "message": "Moved to Completed · Status → Completed — US5 — Trajectory + MCP Builder–style read-only evals",
-          "kind": "updated",
-          "taskId": "12.5",
-          "title": "US5 — Trajectory + MCP Builder–style read-only evals"
-        },
-        {
           "at": "",
           "message": "2026-11-28 22:15 — 12.5 done 0bfb19a; start 12.6 Client invoke handoff",
           "kind": "updated"
@@ -4528,13 +4496,74 @@
           "kind": "updated"
         }
       ],
-      "activityPeek": "Moved to Completed · Status → Completed — US5 — Trajectory + MCP Builder–style read-only evals",
+      "activityPeek": "2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)",
       "lastUpdated": "2026-11-28T22:15:34.820Z",
       "sourcePath": "backlog-lemo/pro/tasks/completed/task-12.5.md",
       "timeSpent": {
         "agentMs": 53624,
         "humanMs": 0,
         "combinedMs": 53624,
+        "isActive": false
+      }
+    },
+    "12.6": {
+      "id": "12.6",
+      "title": "US6 — Client invoke handoff for 011 US3",
+      "status": "completed",
+      "column": "completed",
+      "priority": "medium",
+      "owner": "Dev Team",
+      "description": "Write handoff-011-skill-invoke.md (field→allow/refuse + Compatibility if 011 ships early); link SPECS, 011 tasks US3, skills-catalogue, contract; doc test; quickstart US6.",
+      "descriptionPeek": "Write handoff-011-skill-invoke.md (field→allow/refuse + Compatibility if 011 sh…",
+      "dependencies": [
+        "12.5"
+      ],
+      "dependencyCount": 1,
+      "acceptanceCriteria": [
+        "handoff doc with refuse table matching contract",
+        "SPECS + 011 tasks.md + skills-catalogue + contract cross-links",
+        "Compatibility section for pre-012 Client invoke",
+        "Doc test green",
+        "No Client UI implemented in 012"
+      ],
+      "notes": "",
+      "risk": "Skipping contract fields or inventing skills breaks portable Spec→Skill→Tools promise and Client `011` US3 handoff.",
+      "activity": [
+        {
+          "at": "2026-11-28T22:16:13.278Z",
+          "message": "Moved to Completed · Status → Completed — US6 — Client invoke handoff for 011 US3",
+          "kind": "updated",
+          "taskId": "12.6",
+          "title": "US6 — Client invoke handoff for 011 US3"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 22:16 — 12.6 done 7bea67f; start 12.7 polish SPECS regressions close 012",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 22:16 — Status reset — task 12.7 started",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 22:15 — 12.5 done 0bfb19a; start 12.6 Client invoke handoff",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)",
+          "kind": "updated"
+        }
+      ],
+      "activityPeek": "Moved to Completed · Status → Completed — US6 — Client invoke handoff for 011 US3",
+      "lastUpdated": "2026-11-28T22:16:13.135Z",
+      "sourcePath": "backlog-lemo/pro/tasks/completed/task-12.6.md",
+      "timeSpent": {
+        "agentMs": 0,
+        "humanMs": 38303,
+        "combinedMs": 38303,
         "isActive": false
       }
     },
@@ -7336,6 +7365,24 @@
   },
   "recentEvents": [
     {
+      "at": "2026-11-28T22:16:13.278Z",
+      "taskId": "12.7",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "Polish — SPECS, regressions, BASE-COVERAGE, close 012",
+      "message": "Moved to In Progress · Status → In Progress — Polish — SPECS, regressions, BASE-COVERAGE, close 012"
+    },
+    {
+      "at": "2026-11-28T22:16:13.278Z",
+      "taskId": "12.6",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "US6 — Client invoke handoff for 011 US3",
+      "message": "Moved to Completed · Status → Completed — US6 — Client invoke handoff for 011 US3"
+    },
+    {
       "at": "2026-11-28T22:15:34.974Z",
       "taskId": "12.6",
       "path": "",
@@ -8216,33 +8263,13 @@
       "kind": "updated",
       "title": "INDEX append-only + docs + OQ + handoff",
       "message": "Updated — INDEX append-only + docs + OQ + handoff"
-    },
-    {
-      "at": "2026-11-27T17:17:02.393Z",
-      "taskId": "6.3",
-      "path": "task-6.3.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "MCP generate/validate/capability_list + registry",
-      "message": "Updated — MCP generate/validate/capability_list + registry"
-    },
-    {
-      "at": "2026-11-27T17:17:02.112Z",
-      "taskId": "6.4",
-      "path": "",
-      "type": "moved",
-      "kind": "moved",
-      "title": "INDEX append-only + docs + OQ + handoff",
-      "message": "Moved to In Progress · Status → In Progress — INDEX append-only + docs + OQ + handoff"
     }
   ],
   "boardHealth": {
     "inProgressIds": [
-      "12.6"
-    ],
-    "pendingPlannedIds": [
       "12.7"
     ],
+    "pendingPlannedIds": [],
     "completedIds": [
       "1.0",
       "1.1",
@@ -8259,6 +8286,7 @@
       "12.3",
       "12.4",
       "12.5",
+      "12.6",
       "2.0",
       "2.1",
       "2.2",
@@ -8314,13 +8342,13 @@
   },
   "_warnings": [],
   "timeDashboard": {
-    "agentMs": 14636537,
-    "humanMs": 456650,
-    "combinedMs": 15093187,
-    "updatedAt": "2026-11-28T22:15:34.976Z",
-    "taskCount": 56,
+    "agentMs": 14636538,
+    "humanMs": 494952,
+    "combinedMs": 15131490,
+    "updatedAt": "2026-11-28T22:16:13.279Z",
+    "taskCount": 57,
     "activeTaskIds": [
-      "12.6"
+      "12.7"
     ]
   },
   "appRun": {
@@ -8333,9 +8361,9 @@
     "oneLiner": "npm install && npm run dev"
   },
   "boardProgress": {
-    "completed": 65,
+    "completed": 66,
     "total": 67,
-    "remaining": 2,
-    "percent": 97
+    "remaining": 1,
+    "percent": 99
   }
 }

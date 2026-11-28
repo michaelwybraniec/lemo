@@ -16,7 +16,7 @@
 | §4.4 Maintainer review | `005`/`007` | provisional: no gate v1 | **v1 shipped** (labelled; no gate); optional review → `007` |
 | §5 Framework-only answers | `003` | **policy table 5.1–5.4** + locked abstain | **shipped** (GroundingPort + eval 2026-11-27) |
 | §6 Retrieval / RAG | `003` | **options + defaults 6.1–6.8**; ADR-0001 | **shipped** (ingest/RRF/CLI; 6.1–6.2 via ADR; 6.3–6.8 provisional) |
-| §7 Skills | `005` | curated skills + discover | **shipped** 2026-11-27 (`skills.json` + `skills_discover`) |
+| §7 Skills | `005` + `012` | curated skills + discover + portable contract | **shipped** 005; **012** three modes / dual packaging / trajectory (AWP 12.0–12.7) |
 | §8 Capabilities | `006` | curated matrix (clarify 2026-11-27); evidence-gated enable | **shipped** 2026-11-27 (AWP 6.1–6.4; `capability-matrix.md`) |
 | §9 Deliverables | `006` | GapAnalysis E2E only; MD/Mermaid; INDEX append-only; **9.12** no PM | **shipped** 2026-11-27 (AWP 6.1–6.4; ADR-0005) |
 | §10 MCP | `004` (+`005`/`006` ext) | **tools v0+005/006**; **10.6** live catalogue; **10.7** MCP vs files | **shipped** v0+catalogue/skills/deliverables (004–006); Desktop matrix → `007` |

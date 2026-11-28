@@ -18,7 +18,7 @@
 | 8 | [`009-gap-evidence-fidelity`](./009-gap-evidence-fidelity/) | **Excellent** (define) | **shipped** 2026-11-28 (AWP **9.0**–**9.6**) |
 | 9 | [`010-lemo-client-surface`](./010-lemo-client-surface/) | **Excellent** (define + plan + tasks) | **shipped (engineering)\*** 2026-11-28 — P0 contracts, unknowns/US11, FR-032 propose, first-paint, SC-002/041; \*journeys/skills depth + human SC-003/007/009 open; see VERIFICATION.md |
 | 10 | [`011-client-workspace-depth`](./011-client-workspace-depth/) | **Excellent** (specify + plan + tasks) | **shipped (engineering)** 2026-11-28 — remaining harden (evidence/orient gates, refuse fidelity, SC-010, scopeState); human SC open |
-| 11 | [`012-skills-portable-contract`](./012-skills-portable-contract/) | **Excellent** (specify + plan + tasks) | **define** 2026-11-28 — AWP cards `12.0`–`12.7` planned; next `awp next` / `12.0`; feeds `011` US3 |
+| 11 | [`012-skills-portable-contract`](./012-skills-portable-contract/) | **Excellent** (specify + plan + tasks) | **shipped** 2026-11-28 — AWP `12.0`–`12.7`; three modes, Domain ship set, SKILL export, trajectory/MCP evals, 011 handoff |
 
 ## How to work
 
@@ -50,5 +50,5 @@
 
 **Handoff 011↔012:** `012` owns skills contract, schema fields, Anthropic-shaped export, trajectory/MCP evals, and Client invoke handoff docs. `011` US3 Client micro-flow shipped against curated skills; deepen via `012` schema without inventing `run_skill` MCP.
 
-**Active now:** Finish **012** AWP `12.6`–`12.7` · `011` engineering ship · `010` engineering\* (human SC open) · `008` US6 deferred.  
-**012 handoff doc:** [`../docs/handoff-011-skill-invoke.md`](../docs/handoff-011-skill-invoke.md)
+**Active now:** `011` engineering ship · `010` engineering\* (human SC open) · `008` US6 deferred.  
+**012 shipped:** portable skills contract — handoff [`../docs/handoff-011-skill-invoke.md`](../docs/handoff-011-skill-invoke.md)

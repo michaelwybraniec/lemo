@@ -35,3 +35,5 @@
 - Defaults locked in Clarifications (no run_skill tool; assistant docs only for doctrine; Anthropic folder layout; 012 vs 011 split).
 - Plan complete 2026-11-28 (`plan.md`, `research.md`, `data-model.md`, `contracts/`, `quickstart.md`).
 - Tasks quality pass 2026-11-28: contiguous T001–T090, FR/SC coverage matrix, prompt update, edge cases, ship-gate wiring. Ready for AWP `12.0`.
+
+- 012 AWP 12.0–12.7 shipped 2026-11-28; regression slice 39 passed (skills/mcp/docs/trajectory).
