@@ -1,6 +1,6 @@
 # Task ID: 9.2
 # Title: US2 — Split repo-covered vs framework context
-# Status: [~] In Progress
+# Status: [x] Completed
 # Priority: high
 # Owner: Dev Team
 # Estimated Effort: 3h
@@ -30,6 +30,8 @@ No framework writes.
 - specs/009 US2 · research R2
 
 ## Activity
+- 2026-11-28 16:52 — 9.2 done e9efcdf; start 9.3 depth-2 allowlist
+- 2026-11-28 16:52 — Status reset — task 9.3 started
 - 2026-11-28 16:52 — 9.1 done c32c89a; start 9.2 covered vs framework_context
 - 2026-11-28 — Queued
 

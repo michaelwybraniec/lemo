@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T16:52:18.295Z",
+  "updatedAt": "2026-11-28T16:52:48.378Z",
   "active": {
-    "9.2": {
-      "startedAt": "2026-11-28T16:52:18.295Z",
+    "9.3": {
+      "startedAt": "2026-11-28T16:52:48.378Z",
       "actor": "agent",
-      "title": "US2 — Split repo-covered vs framework context"
+      "title": "US3 — Depth-2 allowlisted local evidence"
     }
   },
   "tasks": {
@@ -794,20 +794,38 @@
           "taskId": "9.2",
           "title": "US2 — Split repo-covered vs framework context",
           "startedAt": "2026-11-28T16:52:18.295Z",
+          "endedAt": "2026-11-28T16:52:48.378Z",
+          "actor": "agent"
+        }
+      ],
+      "totalsMs": {
+        "agent": 30083,
+        "human": 0,
+        "combined": 30083
+      }
+    },
+    "9.3": {
+      "taskId": "9.3",
+      "title": "US3 — Depth-2 allowlisted local evidence",
+      "sessions": [
+        {
+          "taskId": "9.3",
+          "title": "US3 — Depth-2 allowlisted local evidence",
+          "startedAt": "2026-11-28T16:52:48.378Z",
           "endedAt": null,
           "actor": "agent"
         }
       ],
       "totalsMs": {
-        "agent": 0,
+        "agent": 1,
         "human": 0,
-        "combined": 0
+        "combined": 1
       }
     }
   },
   "summary": {
-    "agentMs": 14006221,
+    "agentMs": 14036305,
     "humanMs": 456649,
-    "combinedMs": 14462870
+    "combinedMs": 14492954
   }
 }

@@ -1,4 +1,4 @@
-"""Thin allowlisted reads under a local repo_path (008)."""
+"""Allowlisted reads under a local repo_path (008 + 009 depth ≤ 2)."""
 
 from __future__ import annotations
 
@@ -11,7 +11,7 @@ from lemo.domain.deliverables.refuse import (
 )
 from lemo.domain.repo_evidence.models import LocalEvidenceRef, RepoEvidenceBundle
 
-# Root-only basenames (case-insensitive match against resolved root children)
+# Basenames (case-insensitive) — matched at relative depth 0..2
 _ALLOWLIST: dict[str, str] = {
     "readme": "readme",
     "readme.md": "readme",
@@ -33,7 +33,27 @@ _ALLOWLIST: dict[str, str] = {
     "compose.yaml": "config",
 }
 
-_EXCERPT_MAX = 4000  # keep package.json parseable for 8.7 gap synthesis
+_SKIP_DIRS = frozenset(
+    {
+        ".git",
+        "node_modules",
+        ".venv",
+        "venv",
+        "__pycache__",
+        ".tox",
+        "dist",
+        "build",
+        ".cursor",
+        ".pytest_cache",
+        ".mypy_cache",
+        ".ruff_cache",
+        "coverage",
+        "htmlcov",
+    }
+)
+
+_MAX_DEPTH = 2
+_EXCERPT_MAX = 4000  # keep package.json parseable for gap synthesis
 
 
 class RepoEvidenceService:
@@ -69,68 +89,77 @@ class RepoEvidenceService:
             files_considered=sorted(set(_ALLOWLIST.keys())),
         )
 
+        refuse = self._walk(resolved, resolved, depth=0, bundle=bundle)
+        if refuse is not None:
+            return None, refuse
+        return bundle, None
+
+    def _walk(
+        self,
+        root: Path,
+        current: Path,
+        *,
+        depth: int,
+        bundle: RepoEvidenceBundle,
+    ) -> dict | None:
         try:
-            children = list(resolved.iterdir())
+            children = list(current.iterdir())
         except OSError as exc:
-            bundle.errors.append(f"listdir: {exc}")
-            return bundle, None
+            bundle.errors.append(f"listdir {current}: {exc}")
+            return None
 
         for child in children:
+            if child.is_symlink():
+                try:
+                    target = child.resolve()
+                except OSError:
+                    return refuse_payload(
+                        code=REPO_PATH_FORBIDDEN,
+                        message=f"Cannot resolve symlink: {child}",
+                    )
+                if not self._is_under(target, root):
+                    return refuse_payload(
+                        code=REPO_PATH_FORBIDDEN,
+                        message=f"Symlink escape outside repo_path: {child.name}",
+                    )
+
+            if child.is_dir() and not child.is_symlink():
+                name = child.name
+                if name in _SKIP_DIRS or name.startswith("."):
+                    continue
+                if depth + 1 <= _MAX_DEPTH:
+                    refuse = self._walk(root, child, depth=depth + 1, bundle=bundle)
+                    if refuse is not None:
+                        return refuse
+                continue
+
             if not child.is_file():
-                # Symlink to file outside root → forbidden
-                if child.is_symlink():
-                    try:
-                        target = child.resolve()
-                    except OSError:
-                        return None, refuse_payload(
-                            code=REPO_PATH_FORBIDDEN,
-                            message=f"Cannot resolve symlink: {child.name}",
-                        )
-                    if not self._is_under(target, resolved):
-                        return None, refuse_payload(
-                            code=REPO_PATH_FORBIDDEN,
-                            message=f"Symlink escape outside repo_path: {child.name}",
-                        )
                 continue
 
             key = child.name.lower()
             kind = _ALLOWLIST.get(key)
             if kind is None:
                 continue
-            # File that is a symlink escaping root
-            if child.is_symlink():
-                try:
-                    target = child.resolve()
-                except OSError:
-                    return None, refuse_payload(
-                        code=REPO_PATH_FORBIDDEN,
-                        message=f"Cannot resolve symlink: {child.name}",
-                    )
-                if not self._is_under(target, resolved):
-                    return None, refuse_payload(
-                        code=REPO_PATH_FORBIDDEN,
-                        message=f"Symlink escape outside repo_path: {child.name}",
-                    )
 
             try:
                 text = child.read_text(encoding="utf-8", errors="replace")
             except OSError as exc:
-                bundle.errors.append(f"{child.name}: {exc}")
+                bundle.errors.append(f"{child}: {exc}")
                 continue
             excerpt = text[:_EXCERPT_MAX]
             if len(text) > _EXCERPT_MAX:
                 excerpt += "…"
+            rel = child.relative_to(root).as_posix()
             bundle.evidence.append(
                 LocalEvidenceRef(
-                    path=child.name,
+                    path=rel,
                     kind=kind,
                     absolute_path=str(child),
                     excerpt=excerpt,
-                    note=f"Allowlisted {kind} at repo root",
+                    note=f"Allowlisted {kind} at depth {depth}: {rel}",
                 )
             )
-
-        return bundle, None
+        return None
 
     @staticmethod
     def _is_under(path: Path, root: Path) -> bool:

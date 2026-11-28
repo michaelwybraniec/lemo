@@ -21,6 +21,15 @@ REF_DIM_09 = (
 REF_TPL = "templates/current-state-assessment.md"
 
 
+
+def _by_basename(by_path: dict[str, dict[str, Any]], basename: str) -> dict[str, Any] | None:
+    target = basename.lower()
+    for path, entry in by_path.items():
+        if Path(path).name.lower() == target:
+            return entry
+    return None
+
+
 def synthesize_from_local_evidence(
     local_evidence: list[dict[str, Any]],
 ) -> tuple[list[dict[str, Any]], list[dict[str, Any]], list[dict[str, Any]]]:
@@ -30,9 +39,9 @@ def synthesize_from_local_evidence(
     covered: list[dict[str, Any]] = []
     recommendations: list[dict[str, Any]] = []
 
-    pkg = _parse_package_json(by_path.get("package.json"))
-    has_readme = any(p.lower().startswith("readme") for p in by_path)
-    has_nuxt_config = any(p.lower().startswith("nuxt.config") for p in by_path)
+    pkg = _parse_package_json(_by_basename(by_path, "package.json"))
+    has_readme = any(Path(p).name.lower().startswith("readme") for p in by_path)
+    has_nuxt_config = any(Path(p).name.lower().startswith("nuxt.config") for p in by_path)
     # --- Covered: current-state stack signals (Phase 1) ---
     if pkg:
         name = pkg.get("name") or "unnamed"

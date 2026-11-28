@@ -40,6 +40,8 @@ Extends [`../../006-capabilities-deliverables/contracts/deliverables-jsonschema.
 
 ## Allowlisted relative paths (v1)
 
+> **009 supersession:** Allowlisted basenames may be read at relative depth 0..2 — see `specs/009-gap-evidence-fidelity/contracts/gap-evidence-fidelity.md`.
+
 Match case-insensitive basename / known config names at **repo root only** (no deep walk):
 
 - `README`, `README.md`, `README.MD`, `Readme.md`

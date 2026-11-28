@@ -2,7 +2,7 @@
   "meta": {
     "name": "lemo",
     "type": "pro",
-    "generatedAt": "2026-11-28T16:52:18.167Z",
+    "generatedAt": "2026-11-28T16:52:48.214Z",
     "sourcePath": "backlog-lemo/pro"
   },
   "config": {
@@ -56,43 +56,6 @@
   "columns": {
     "unplanned": [],
     "planned": [
-      {
-        "id": "9.3",
-        "title": "US3 — Depth-2 allowlisted local evidence",
-        "status": "pending",
-        "column": "planned",
-        "priority": "high",
-        "owner": "Dev Team",
-        "description": "Collect allowlisted basenames at depth 0..2; skip heavy dirs; nested compose visible from mono root.",
-        "descriptionPeek": "Collect allowlisted basenames at depth 0..2; skip heavy dirs; nested compose vi…",
-        "dependencies": [
-          "9.0"
-        ],
-        "dependencyCount": 1,
-        "acceptanceCriteria": [
-          "Nested allowlisted files in local_evidence",
-          "Skip node_modules/.git/venv etc.",
-          "RO attest; quickstart US3"
-        ],
-        "notes": "",
-        "risk": "",
-        "activity": [
-          {
-            "at": "",
-            "message": "2026-11-28 — Queued",
-            "kind": "updated"
-          }
-        ],
-        "activityPeek": "2026-11-28 — Queued",
-        "lastUpdated": "2026-11-28T16:50:40.281Z",
-        "sourcePath": "backlog-lemo/pro/tasks/planned/task-9.3.md",
-        "timeSpent": {
-          "agentMs": 0,
-          "humanMs": 0,
-          "combinedMs": 0,
-          "isActive": false
-        }
-      },
       {
         "id": "9.4",
         "title": "US4 — Framework version + in-scope concepts",
@@ -210,36 +173,36 @@
     ],
     "inProgress": [
       {
-        "id": "9.2",
-        "title": "US2 — Split repo-covered vs framework context",
+        "id": "9.3",
+        "title": "US3 — Depth-2 allowlisted local evidence",
         "status": "in_progress",
         "column": "inProgress",
         "priority": "high",
         "owner": "Dev Team",
-        "description": "body.covered = repo-backed only; retrieval → framework_context; markdown distinct sections; local_evidence_paths on covered.",
-        "descriptionPeek": "body.covered = repo-backed only; retrieval → framework_context; markdown distin…",
+        "description": "Collect allowlisted basenames at depth 0..2; skip heavy dirs; nested compose visible from mono root.",
+        "descriptionPeek": "Collect allowlisted basenames at depth 0..2; skip heavy dirs; nested compose vi…",
         "dependencies": [
-          "9.1"
+          "9.0"
         ],
         "dependencyCount": 1,
         "acceptanceCriteria": [
-          "framework_context populated from hits",
-          "covered has no scorecard dump text",
-          "markdown sections distinct; validate_deliverable OK"
+          "Nested allowlisted files in local_evidence",
+          "Skip node_modules/.git/venv etc.",
+          "RO attest; quickstart US3"
         ],
         "notes": "",
         "risk": "",
         "activity": [
           {
-            "at": "2026-11-28T16:52:18.294Z",
-            "message": "Moved to In Progress · Status → In Progress — US2 — Split repo-covered vs framework context",
+            "at": "2026-11-28T16:52:48.377Z",
+            "message": "Moved to In Progress · Status → In Progress — US3 — Depth-2 allowlisted local evidence",
             "kind": "updated",
-            "taskId": "9.2",
-            "title": "US2 — Split repo-covered vs framework context"
+            "taskId": "9.3",
+            "title": "US3 — Depth-2 allowlisted local evidence"
           },
           {
             "at": "",
-            "message": "2026-11-28 16:52 — 9.1 done c32c89a; start 9.2 covered vs framework_context",
+            "message": "2026-11-28 16:52 — 9.2 done e9efcdf; start 9.3 depth-2 allowlist",
             "kind": "updated"
           },
           {
@@ -248,13 +211,13 @@
             "kind": "updated"
           }
         ],
-        "activityPeek": "Moved to In Progress · Status → In Progress — US2 — Split repo-covered vs framework context",
-        "lastUpdated": "2026-11-28T16:52:18.155Z",
-        "sourcePath": "backlog-lemo/pro/tasks/planned/task-9.2.md",
+        "activityPeek": "Moved to In Progress · Status → In Progress — US3 — Depth-2 allowlisted local evidence",
+        "lastUpdated": "2026-11-28T16:52:48.202Z",
+        "sourcePath": "backlog-lemo/pro/tasks/planned/task-9.3.md",
         "timeSpent": {
-          "agentMs": 0,
+          "agentMs": 1,
           "humanMs": 0,
-          "combinedMs": 0,
+          "combinedMs": 1,
           "isActive": true
         }
       }
@@ -3095,13 +3058,6 @@
         "risk": "",
         "activity": [
           {
-            "at": "2026-11-28T16:52:18.294Z",
-            "message": "Moved to Completed · Status → Completed — US1 — Correct Dimension / packaging mapping",
-            "kind": "updated",
-            "taskId": "9.1",
-            "title": "US1 — Correct Dimension / packaging mapping"
-          },
-          {
             "at": "",
             "message": "2026-11-28 16:52 — 9.1 done c32c89a; start 9.2 covered vs framework_context",
             "kind": "updated"
@@ -3122,7 +3078,7 @@
             "kind": "updated"
           }
         ],
-        "activityPeek": "Moved to Completed · Status → Completed — US1 — Correct Dimension / packaging mapping",
+        "activityPeek": "2026-11-28 — Queued",
         "lastUpdated": "2026-11-28T16:52:18.156Z",
         "sourcePath": "backlog-lemo/pro/tasks/completed/task-9.1.md",
         "timeSpent": {
@@ -3131,47 +3087,69 @@
           "combinedMs": 45672,
           "isActive": false
         }
+      },
+      {
+        "id": "9.2",
+        "title": "US2 — Split repo-covered vs framework context",
+        "status": "completed",
+        "column": "completed",
+        "priority": "high",
+        "owner": "Dev Team",
+        "description": "body.covered = repo-backed only; retrieval → framework_context; markdown distinct sections; local_evidence_paths on covered.",
+        "descriptionPeek": "body.covered = repo-backed only; retrieval → framework_context; markdown distin…",
+        "dependencies": [
+          "9.1"
+        ],
+        "dependencyCount": 1,
+        "acceptanceCriteria": [
+          "framework_context populated from hits",
+          "covered has no scorecard dump text",
+          "markdown sections distinct; validate_deliverable OK"
+        ],
+        "notes": "",
+        "risk": "",
+        "activity": [
+          {
+            "at": "2026-11-28T16:52:48.378Z",
+            "message": "Moved to Completed · Status → Completed — US2 — Split repo-covered vs framework context",
+            "kind": "updated",
+            "taskId": "9.2",
+            "title": "US2 — Split repo-covered vs framework context"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 16:52 — 9.2 done e9efcdf; start 9.3 depth-2 allowlist",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 16:52 — Status reset — task 9.3 started",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 16:52 — 9.1 done c32c89a; start 9.2 covered vs framework_context",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 — Queued",
+            "kind": "updated"
+          }
+        ],
+        "activityPeek": "Moved to Completed · Status → Completed — US2 — Split repo-covered vs framework context",
+        "lastUpdated": "2026-11-28T16:52:48.202Z",
+        "sourcePath": "backlog-lemo/pro/tasks/completed/task-9.2.md",
+        "timeSpent": {
+          "agentMs": 30083,
+          "humanMs": 0,
+          "combinedMs": 30083,
+          "isActive": false
+        }
       }
     ]
   },
   "tasks": {
-    "9.3": {
-      "id": "9.3",
-      "title": "US3 — Depth-2 allowlisted local evidence",
-      "status": "pending",
-      "column": "planned",
-      "priority": "high",
-      "owner": "Dev Team",
-      "description": "Collect allowlisted basenames at depth 0..2; skip heavy dirs; nested compose visible from mono root.",
-      "descriptionPeek": "Collect allowlisted basenames at depth 0..2; skip heavy dirs; nested compose vi…",
-      "dependencies": [
-        "9.0"
-      ],
-      "dependencyCount": 1,
-      "acceptanceCriteria": [
-        "Nested allowlisted files in local_evidence",
-        "Skip node_modules/.git/venv etc.",
-        "RO attest; quickstart US3"
-      ],
-      "notes": "",
-      "risk": "",
-      "activity": [
-        {
-          "at": "",
-          "message": "2026-11-28 — Queued",
-          "kind": "updated"
-        }
-      ],
-      "activityPeek": "2026-11-28 — Queued",
-      "lastUpdated": "2026-11-28T16:50:40.281Z",
-      "sourcePath": "backlog-lemo/pro/tasks/planned/task-9.3.md",
-      "timeSpent": {
-        "agentMs": 0,
-        "humanMs": 0,
-        "combinedMs": 0,
-        "isActive": false
-      }
-    },
     "9.4": {
       "id": "9.4",
       "title": "US4 — Framework version + in-scope concepts",
@@ -3286,37 +3264,37 @@
         "isActive": false
       }
     },
-    "9.2": {
-      "id": "9.2",
-      "title": "US2 — Split repo-covered vs framework context",
+    "9.3": {
+      "id": "9.3",
+      "title": "US3 — Depth-2 allowlisted local evidence",
       "status": "in_progress",
       "column": "inProgress",
       "priority": "high",
       "owner": "Dev Team",
-      "description": "body.covered = repo-backed only; retrieval → framework_context; markdown distinct sections; local_evidence_paths on covered.",
-      "descriptionPeek": "body.covered = repo-backed only; retrieval → framework_context; markdown distin…",
+      "description": "Collect allowlisted basenames at depth 0..2; skip heavy dirs; nested compose visible from mono root.",
+      "descriptionPeek": "Collect allowlisted basenames at depth 0..2; skip heavy dirs; nested compose vi…",
       "dependencies": [
-        "9.1"
+        "9.0"
       ],
       "dependencyCount": 1,
       "acceptanceCriteria": [
-        "framework_context populated from hits",
-        "covered has no scorecard dump text",
-        "markdown sections distinct; validate_deliverable OK"
+        "Nested allowlisted files in local_evidence",
+        "Skip node_modules/.git/venv etc.",
+        "RO attest; quickstart US3"
       ],
       "notes": "",
       "risk": "",
       "activity": [
         {
-          "at": "2026-11-28T16:52:18.294Z",
-          "message": "Moved to In Progress · Status → In Progress — US2 — Split repo-covered vs framework context",
+          "at": "2026-11-28T16:52:48.377Z",
+          "message": "Moved to In Progress · Status → In Progress — US3 — Depth-2 allowlisted local evidence",
           "kind": "updated",
-          "taskId": "9.2",
-          "title": "US2 — Split repo-covered vs framework context"
+          "taskId": "9.3",
+          "title": "US3 — Depth-2 allowlisted local evidence"
         },
         {
           "at": "",
-          "message": "2026-11-28 16:52 — 9.1 done c32c89a; start 9.2 covered vs framework_context",
+          "message": "2026-11-28 16:52 — 9.2 done e9efcdf; start 9.3 depth-2 allowlist",
           "kind": "updated"
         },
         {
@@ -3325,13 +3303,13 @@
           "kind": "updated"
         }
       ],
-      "activityPeek": "Moved to In Progress · Status → In Progress — US2 — Split repo-covered vs framework context",
-      "lastUpdated": "2026-11-28T16:52:18.155Z",
-      "sourcePath": "backlog-lemo/pro/tasks/planned/task-9.2.md",
+      "activityPeek": "Moved to In Progress · Status → In Progress — US3 — Depth-2 allowlisted local evidence",
+      "lastUpdated": "2026-11-28T16:52:48.202Z",
+      "sourcePath": "backlog-lemo/pro/tasks/planned/task-9.3.md",
       "timeSpent": {
-        "agentMs": 0,
+        "agentMs": 1,
         "humanMs": 0,
-        "combinedMs": 0,
+        "combinedMs": 1,
         "isActive": true
       }
     },
@@ -6170,13 +6148,6 @@
       "risk": "",
       "activity": [
         {
-          "at": "2026-11-28T16:52:18.294Z",
-          "message": "Moved to Completed · Status → Completed — US1 — Correct Dimension / packaging mapping",
-          "kind": "updated",
-          "taskId": "9.1",
-          "title": "US1 — Correct Dimension / packaging mapping"
-        },
-        {
           "at": "",
           "message": "2026-11-28 16:52 — 9.1 done c32c89a; start 9.2 covered vs framework_context",
           "kind": "updated"
@@ -6197,7 +6168,7 @@
           "kind": "updated"
         }
       ],
-      "activityPeek": "Moved to Completed · Status → Completed — US1 — Correct Dimension / packaging mapping",
+      "activityPeek": "2026-11-28 — Queued",
       "lastUpdated": "2026-11-28T16:52:18.156Z",
       "sourcePath": "backlog-lemo/pro/tasks/completed/task-9.1.md",
       "timeSpent": {
@@ -6206,9 +6177,86 @@
         "combinedMs": 45672,
         "isActive": false
       }
+    },
+    "9.2": {
+      "id": "9.2",
+      "title": "US2 — Split repo-covered vs framework context",
+      "status": "completed",
+      "column": "completed",
+      "priority": "high",
+      "owner": "Dev Team",
+      "description": "body.covered = repo-backed only; retrieval → framework_context; markdown distinct sections; local_evidence_paths on covered.",
+      "descriptionPeek": "body.covered = repo-backed only; retrieval → framework_context; markdown distin…",
+      "dependencies": [
+        "9.1"
+      ],
+      "dependencyCount": 1,
+      "acceptanceCriteria": [
+        "framework_context populated from hits",
+        "covered has no scorecard dump text",
+        "markdown sections distinct; validate_deliverable OK"
+      ],
+      "notes": "",
+      "risk": "",
+      "activity": [
+        {
+          "at": "2026-11-28T16:52:48.378Z",
+          "message": "Moved to Completed · Status → Completed — US2 — Split repo-covered vs framework context",
+          "kind": "updated",
+          "taskId": "9.2",
+          "title": "US2 — Split repo-covered vs framework context"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 16:52 — 9.2 done e9efcdf; start 9.3 depth-2 allowlist",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 16:52 — Status reset — task 9.3 started",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 16:52 — 9.1 done c32c89a; start 9.2 covered vs framework_context",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 — Queued",
+          "kind": "updated"
+        }
+      ],
+      "activityPeek": "Moved to Completed · Status → Completed — US2 — Split repo-covered vs framework context",
+      "lastUpdated": "2026-11-28T16:52:48.202Z",
+      "sourcePath": "backlog-lemo/pro/tasks/completed/task-9.2.md",
+      "timeSpent": {
+        "agentMs": 30083,
+        "humanMs": 0,
+        "combinedMs": 30083,
+        "isActive": false
+      }
     }
   },
   "recentEvents": [
+    {
+      "at": "2026-11-28T16:52:48.377Z",
+      "taskId": "9.3",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "US3 — Depth-2 allowlisted local evidence",
+      "message": "Moved to In Progress · Status → In Progress — US3 — Depth-2 allowlisted local evidence"
+    },
+    {
+      "at": "2026-11-28T16:52:48.377Z",
+      "taskId": "9.2",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "US2 — Split repo-covered vs framework context",
+      "message": "Moved to Completed · Status → Completed — US2 — Split repo-covered vs framework context"
+    },
     {
       "at": "2026-11-28T16:52:18.294Z",
       "taskId": "9.2",
@@ -7089,32 +7137,13 @@
       "kind": "moved",
       "title": "Catalogue scaffold + rebuild concepts/relationships",
       "message": "Moved to Completed · Status → Completed — Catalogue scaffold + rebuild concepts/relationships"
-    },
-    {
-      "at": "2026-11-27T16:16:26.710Z",
-      "taskId": "5.1",
-      "path": "task-5.1.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Catalogue scaffold + rebuild concepts/relationships",
-      "message": "Updated — Catalogue scaffold + rebuild concepts/relationships"
-    },
-    {
-      "at": "2026-11-27T16:14:32.298Z",
-      "taskId": "5.1",
-      "path": "task-5.1.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Catalogue scaffold + rebuild concepts/relationships",
-      "message": "Updated — Catalogue scaffold + rebuild concepts/relationships"
     }
   ],
   "boardHealth": {
     "inProgressIds": [
-      "9.2"
+      "9.3"
     ],
     "pendingPlannedIds": [
-      "9.3",
       "9.4",
       "9.5",
       "9.6"
@@ -7171,19 +7200,20 @@
       "8.5",
       "8.7",
       "9.0",
-      "9.1"
+      "9.1",
+      "9.2"
     ],
     "warnings": []
   },
   "_warnings": [],
   "timeDashboard": {
-    "agentMs": 14006221,
+    "agentMs": 14036305,
     "humanMs": 456649,
-    "combinedMs": 14462870,
-    "updatedAt": "2026-11-28T16:52:18.295Z",
-    "taskCount": 43,
+    "combinedMs": 14492954,
+    "updatedAt": "2026-11-28T16:52:48.378Z",
+    "taskCount": 44,
     "activeTaskIds": [
-      "9.2"
+      "9.3"
     ]
   },
   "appRun": {
@@ -7196,9 +7226,9 @@
     "oneLiner": "npm install && npm run dev"
   },
   "boardProgress": {
-    "completed": 52,
+    "completed": 53,
     "total": 57,
-    "remaining": 5,
-    "percent": 91
+    "remaining": 4,
+    "percent": 93
   }
 }

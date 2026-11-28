@@ -1,6 +1,20 @@
 {
   "events": [
     {
+      "at": "2026-11-28T16:52:48.377Z",
+      "kind": "moved",
+      "taskId": "9.3",
+      "title": "US3 — Depth-2 allowlisted local evidence",
+      "message": "Moved to In Progress · Status → In Progress — US3 — Depth-2 allowlisted local evidence"
+    },
+    {
+      "at": "2026-11-28T16:52:48.377Z",
+      "kind": "moved",
+      "taskId": "9.2",
+      "title": "US2 — Split repo-covered vs framework context",
+      "message": "Moved to Completed · Status → Completed — US2 — Split repo-covered vs framework context"
+    },
+    {
       "at": "2026-11-28T16:52:18.294Z",
       "kind": "moved",
       "taskId": "9.2",

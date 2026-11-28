@@ -20,7 +20,7 @@
 | T004–T009 | **9.0** foundation | **done** |
 | T010–T016 | **9.1** US1 Dim / packaging mapping | **done** |
 | T020–T027 | **9.2** US2 covered vs framework context | **done** |
-| T030–T037 | **9.3** US3 depth-2 allowlist | queued |
+| T030–T037 | **9.3** US3 depth-2 allowlist | **done** |
 | T040–T046 | **9.4** US4 version + in-scope concepts | queued |
 | T050–T056 | **9.5** US5 local-only applicability | queued |
 | T060–T064 | **9.6** US6 operator docs | queued |
@@ -123,17 +123,17 @@ Clarify locks (2026-11-28): allowlist depth ≤ 2; no new deliverable type; Dock
 
 ### Tests
 
-- [ ] T030 [P] [US3] Unit tests for depth-2 collect + skip dirs in `assistant/tests/repo_evidence/test_allowlist_depth.py`
-- [ ] T031 [P] [US3] Generate test: `mono_nested` yields nested compose/Dockerfile evidence path in `assistant/tests/deliverables/test_repo_path_depth.py`
-- [ ] T032 [P] [US3] RO attest: generate does not write under `mono_nested` in `assistant/tests/deliverables/test_repo_path_depth.py`
+- [x] T030 [P] [US3] Unit tests for depth-2 collect + skip dirs in `assistant/tests/repo_evidence/test_allowlist_depth.py`
+- [x] T031 [P] [US3] Generate test: `mono_nested` yields nested compose/Dockerfile evidence path in `assistant/tests/deliverables/test_repo_path_depth.py`
+- [x] T032 [P] [US3] RO attest: generate does not write under `mono_nested` in `assistant/tests/deliverables/test_repo_path_depth.py`
 
 ### Implementation
 
-- [ ] T033 [US3] Extend `RepoEvidenceService.collect` in `assistant/src/lemo/application/repo_evidence/service.py` to walk depth 0..2 for allowlisted basenames; relative POSIX `path`; skip `.git`, `node_modules`, `.venv`, `venv`, `__pycache__`, `.tox`, `dist`, `build`, `.cursor`, other `.*` dirs per research R3
-- [ ] T034 [US3] Preserve symlink-escape → `repo_path_forbidden` for nested symlinks in `assistant/src/lemo/application/repo_evidence/service.py`
-- [ ] T035 [US3] Update `files_considered` / notes so evidence `note` reflects relative path (not “repo root” only) in `assistant/src/lemo/application/repo_evidence/service.py`
-- [ ] T036 [US3] Align contract comment / docs stub if allowlist description still says “root only” in `assistant/specs/008-repo-grounded-assessment/contracts/repo-grounded-gap-analysis.md` (add 009 supersession note) or point readers to 009 contract
-- [ ] T037 [US3] Run `quickstart.md` US3 validation
+- [x] T033 [US3] Extend `RepoEvidenceService.collect` in `assistant/src/lemo/application/repo_evidence/service.py` to walk depth 0..2 for allowlisted basenames; relative POSIX `path`; skip `.git`, `node_modules`, `.venv`, `venv`, `__pycache__`, `.tox`, `dist`, `build`, `.cursor`, other `.*` dirs per research R3
+- [x] T034 [US3] Preserve symlink-escape → `repo_path_forbidden` for nested symlinks in `assistant/src/lemo/application/repo_evidence/service.py`
+- [x] T035 [US3] Update `files_considered` / notes so evidence `note` reflects relative path (not “repo root” only) in `assistant/src/lemo/application/repo_evidence/service.py`
+- [x] T036 [US3] Align contract comment / docs stub if allowlist description still says “root only” in `assistant/specs/008-repo-grounded-assessment/contracts/repo-grounded-gap-analysis.md` (add 009 supersession note) or point readers to 009 contract
+- [x] T037 [US3] Run `quickstart.md` US3 validation
 
 **Checkpoint**: SC-003 demonstrable
 
