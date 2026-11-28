@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T22:11:58.984Z",
+  "updatedAt": "2026-11-28T22:12:45.935Z",
   "active": {
-    "12.2": {
-      "startedAt": "2026-11-28T22:11:58.984Z",
+    "12.3": {
+      "startedAt": "2026-11-28T22:12:45.935Z",
       "actor": "agent",
-      "title": "US2 — SkillEntry contract fields + validate + discover prompt"
+      "title": "US3 — Domain ship-set upgrade + spine skills"
     }
   },
   "tasks": {
@@ -956,20 +956,38 @@
           "taskId": "12.2",
           "title": "US2 — SkillEntry contract fields + validate + discover prompt",
           "startedAt": "2026-11-28T22:11:58.984Z",
+          "endedAt": "2026-11-28T22:12:45.935Z",
+          "actor": "agent"
+        }
+      ],
+      "totalsMs": {
+        "agent": 46951,
+        "human": 0,
+        "combined": 46951
+      }
+    },
+    "12.3": {
+      "taskId": "12.3",
+      "title": "US3 — Domain ship-set upgrade + spine skills",
+      "sessions": [
+        {
+          "taskId": "12.3",
+          "title": "US3 — Domain ship-set upgrade + spine skills",
+          "startedAt": "2026-11-28T22:12:45.935Z",
           "endedAt": null,
           "actor": "agent"
         }
       ],
       "totalsMs": {
-        "agent": 0,
+        "agent": 1,
         "human": 0,
-        "combined": 0
+        "combined": 1
       }
     }
   },
   "summary": {
-    "agentMs": 14420545,
+    "agentMs": 14467497,
     "humanMs": 456649,
-    "combinedMs": 14877194
+    "combinedMs": 14924146
   }
 }

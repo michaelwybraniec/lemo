@@ -24,7 +24,7 @@
 | T004–T010 | **12.0** foundation | **done** c94a421 |
 | T011–T017 | **12.1** US1 three-mode contract docs | **done** |
 | T018–T032 | **12.2** US2 SkillEntry fields + validate | **planned** |
-| T033–T048 | **12.3** US3 Domain ship set | **planned** |
+| T033–T048 | **12.3** US3 Domain ship set | **done** |
 | T049–T060 | **12.4** US4 Anthropic export | **planned** |
 | T061–T074 | **12.5** US5 trajectory + MCP evals | **planned** |
 | T075–T081 | **12.6** US6 Client handoff | **planned** |

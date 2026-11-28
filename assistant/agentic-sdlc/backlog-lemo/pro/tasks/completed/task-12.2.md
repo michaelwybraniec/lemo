@@ -1,6 +1,6 @@
 # Task ID: 12.2
 # Title: US2 — SkillEntry contract fields + validate + discover prompt
-# Status: [~] In Progress
+# Status: [x] Completed
 # Priority: high
 # Owner: Dev Team
 # Estimated Effort: 4h
@@ -40,6 +40,8 @@ Skipping contract fields or inventing skills breaks portable Spec→Skill→Tool
 - `assistant/docs/skills-catalogue.md` · ADR-0008 (when present)
 
 ## Activity
+- 2026-11-28 22:12 — 12.2 done 229189f; start 12.3 Domain ship-set skills
+- 2026-11-28 22:12 — Status reset — task 12.3 started
 - 2026-11-28 22:11 — 12.1 done 1159408; start 12.2 SkillEntry contract fields + validate
 - 2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)
 

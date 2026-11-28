@@ -85,8 +85,11 @@ Tool allowlist: `lemo.application.skills.tool_allowlist` (= `IMPLEMENTED_TOOLS`)
 | `skill-twelve-dimensions-scan` | Twelve dimensions organisational scan | organisational readiness; dimension assessment |
 | `skill-implementation-roadmap-phase` | Implementation roadmap phase selection | implementation roadmap; phased transformation |
 | `skill-codebase-current-state` | Codebase / product current-state assessment | assess codebase; local repo readiness; market readiness with `repo_path` |
+| `skill-user-spec-write` | Write or refine a User Spec | write a user spec; define done bar |
+| `skill-gap-analysis-compose` | Compose a GapAnalysis deliverable | gap analysis; generate gap analysis |
+| `skill-mcp-builder-lemo` | MCP Builder process for Lemo server | add MCP tool; harden Lemo MCP; write MCP evals |
 
-Full refs and steps live in `skills.json`. Domain spine additions (User Spec, Gap compose, MCP-Builder-Lemo) land in AWP **12.3**. Adding a skill = PR to that file with evidence-backed `framework_refs` only.
+Full refs and steps live in `skills.json`. Domain ids: `DOMAIN_SHIP_SET_IDS` in `application/skills/ship_set.py`. All ship-set skills have empty `required_tools` (offline-first). Adding a skill = PR to that file with evidence-backed `framework_refs` only.
 
 ## Discovery
 

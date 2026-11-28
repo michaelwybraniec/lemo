@@ -1,6 +1,6 @@
 # Task ID: 12.3
 # Title: US3 — Domain ship-set upgrade + spine skills
-# Status: [ ] Pending
+# Status: [~] In Progress
 # Priority: high
 # Owner: Dev Team
 # Estimated Effort: 4h
@@ -39,6 +39,7 @@ Skipping contract fields or inventing skills breaks portable Spec→Skill→Tool
 - `assistant/docs/skills-catalogue.md` · ADR-0008 (when present)
 
 ## Activity
+- 2026-11-28 22:12 — 12.2 done 229189f; start 12.3 Domain ship-set skills
 - 2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)
 
 ## Completed

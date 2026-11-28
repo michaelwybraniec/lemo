@@ -49,3 +49,20 @@ def test_validate_ship_set_rejects_missing_slice() -> None:
     ok, err = SkillsService().validate_ship_set(_ship(implements_user_spec_slice=""))
     assert ok is False
     assert err and "implements_user_spec_slice" in err
+
+
+def test_domain_ship_set_catalogue_passes() -> None:
+    from lemo.application.skills.ship_set import DOMAIN_SHIP_SET_IDS
+    from lemo.application.skills.tool_allowlist import ALLOWED_TOOL_IDS
+
+    svc = SkillsService()
+    by_id = {s.id: s for s in svc.list()}
+    assert set(DOMAIN_SHIP_SET_IDS) <= set(by_id)
+    for sid in DOMAIN_SHIP_SET_IDS:
+        entry = by_id[sid]
+        ok, err = svc.validate_ship_set(entry)
+        assert ok, f"{sid}: {err}"
+        assert entry.required_tools == []
+        for name in entry.optional_tools + entry.forbidden_tools:
+            assert name in ALLOWED_TOOL_IDS
+        assert entry.framework_refs

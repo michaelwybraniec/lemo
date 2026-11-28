@@ -19,14 +19,26 @@
       }
     ],
     "evidence_only": true,
+    "implements_user_spec_slice": "Scope agentic SDLC adoption for one PRIMARY delivery outcome",
+    "template_ref": "framework/templates/user-spec.md",
+    "required_tools": [],
+    "optional_tools": ["search_framework", "explain_topic", "skills_discover"],
+    "forbidden_tools": [],
+    "success_outcome": "Proposed framework-backed scope with cited Part III §7 / when-to-reach passages",
+    "success_trajectory": "Interpret situation → retrieve/cite agentic SDLC → propose scope → soft-confirm with user",
+    "recovery": [
+      {"failure": "Outside framework coverage", "fix": "Abstain; ask to narrow to documented phases/dimensions"},
+      {"failure": "User wants every AI surface at once", "fix": "Remind one User Spec = one PRIMARY"}
+    ],
     "inputs": ["situation description", "current delivery constraints"],
     "outputs": ["proposed framework scope", "source-backed next steps"],
     "prerequisites": [],
     "steps": [
-      "Interpret the situation against agentic SDLC coverage",
-      "Retrieve related framework passages",
-      "Propose scope and confirm with the user"
-    ]
+      "Interpret the situation against agentic SDLC coverage (Part III §7)",
+      "Cite related framework passages (search/explain when available; otherwise open cited paths)",
+      "Propose a scoped next step and confirm with the user"
+    ],
+    "export_path": "skills/skill-agentic-sdlc-adoption/"
   },
   {
     "id": "skill-twelve-dimensions-scan",
@@ -48,10 +60,25 @@
       }
     ],
     "evidence_only": true,
+    "implements_user_spec_slice": "List relevant Twelve Dimensions for a readiness or change ask",
+    "required_tools": [],
+    "optional_tools": ["search_framework", "explain_topic", "catalogue_browse"],
+    "forbidden_tools": [],
+    "success_outcome": "Relevant dimensions list with framework refs only (no invented dimensions)",
+    "success_trajectory": "Match situation → cite §4 / dimension docs → return only evidenced dimensions",
+    "recovery": [
+      {"failure": "Dimension not in framework", "fix": "Abstain; do not invent a thirteenth dimension"},
+      {"failure": "Mega-scope all twelve", "fix": "Propose ≤3 dimensions and soft-confirm"}
+    ],
     "inputs": ["org context", "change goal"],
     "outputs": ["relevant dimensions list", "framework refs"],
     "prerequisites": [],
-    "steps": []
+    "steps": [
+      "Read the ask against the Twelve Dimensions overview",
+      "Select candidate dimensions only when framework evidence supports them",
+      "Return the list with citations; ask to narrow if more than a few apply"
+    ],
+    "export_path": "skills/skill-twelve-dimensions-scan/"
   },
   {
     "id": "skill-implementation-roadmap-phase",
@@ -73,13 +100,25 @@
       }
     ],
     "evidence_only": true,
+    "implements_user_spec_slice": "Choose documented roadmap phases for a transformation start",
+    "required_tools": [],
+    "optional_tools": ["search_framework", "explain_topic"],
+    "forbidden_tools": [],
+    "success_outcome": "Candidate phases with framework refs only",
+    "success_trajectory": "Match situation → documented phases → return evidenced phases only",
+    "recovery": [
+      {"failure": "Phase not documented", "fix": "Abstain; do not invent phases"},
+      {"failure": "User wants all phases at once", "fix": "Propose ≤2 phases and soft-confirm"}
+    ],
     "inputs": ["current state summary"],
     "outputs": ["candidate phases", "framework refs"],
     "prerequisites": [],
     "steps": [
-      "Match situation to documented phases",
-      "Return only phases with framework evidence"
-    ]
+      "Match the situation to documented Part VII phases",
+      "Return only phases with framework evidence",
+      "Confirm starting phase with the user"
+    ],
+    "export_path": "skills/skill-implementation-roadmap-phase/"
   },
   {
     "id": "skill-codebase-current-state",
@@ -107,6 +146,17 @@
       }
     ],
     "evidence_only": true,
+    "implements_user_spec_slice": "Assess local product current state for Phase 1 scoping",
+    "template_ref": "framework/templates/current-state-assessment.md",
+    "required_tools": [],
+    "optional_tools": ["search_framework", "explain_topic", "generate_deliverable", "validate_deliverable"],
+    "forbidden_tools": [],
+    "success_outcome": "Phase 1 / dimensions scope with framework refs suitable for gap_analysis",
+    "success_trajectory": "Interpret ask → Phase 1 + dimensions → prefer local repo_path → optional generate_deliverable",
+    "recovery": [
+      {"failure": "Remote URL without repo_path", "fix": "Refuse remote-only; ask for local path"},
+      {"failure": "Market-size ask without framework evidence", "fix": "Abstain on market claims"}
+    ],
     "inputs": [
       "situation description",
       "optional local repo_path / product summary"
@@ -119,7 +169,140 @@
     "steps": [
       "Interpret the ask against Phase 1 current-state",
       "Identify relevant dimensions with framework evidence",
-      "Prefer local repo_path over remote URLs for product signals"
-    ]
+      "Prefer local repo_path over remote URLs for product signals",
+      "When tools available, optionally generate/validate GapAnalysis; otherwise leave a checklist scope"
+    ],
+    "export_path": "skills/skill-codebase-current-state/"
+  },
+  {
+    "id": "skill-user-spec-write",
+    "title": "Write or refine a User Spec",
+    "purpose": "Guide writing a short User Spec (PRIMARY outcome, done bar, clock, eval) before agentic delivery work.",
+    "situations": [
+      "write a user spec",
+      "define done bar before coding",
+      "refine acceptance criteria for a change"
+    ],
+    "framework_refs": [
+      {
+        "path": "templates/user-spec.md",
+        "manifest_id": "tpl-user-spec"
+      },
+      {
+        "path": "part-03-engineering-operating-model/07-agentic-sdlc.md",
+        "manifest_id": "sec-07"
+      }
+    ],
+    "evidence_only": true,
+    "implements_user_spec_slice": "Produce one User Spec with a single PRIMARY outcome",
+    "template_ref": "framework/templates/user-spec.md",
+    "required_tools": [],
+    "optional_tools": ["search_framework", "explain_topic"],
+    "forbidden_tools": [],
+    "success_outcome": "Filled User Spec fields: job/outcome, in/out scope, acceptance, eval, constraints",
+    "success_trajectory": "Open template → one PRIMARY → acceptance + eval → confirm owner",
+    "recovery": [
+      {"failure": "Laundry list of AI surfaces", "fix": "Park extras; keep one PRIMARY"},
+      {"failure": "No eval checks", "fix": "Add at least one verification row from template"}
+    ],
+    "inputs": ["problem statement", "owner"],
+    "outputs": ["draft User Spec"],
+    "prerequisites": [],
+    "steps": [
+      "State one PRIMARY job/outcome",
+      "Fill in/out of scope using the User Spec template",
+      "Write acceptance criteria and eval/verification checks",
+      "Confirm owner and clock; park non-PRIMARY items"
+    ],
+    "export_path": "skills/skill-user-spec-write/"
+  },
+  {
+    "id": "skill-gap-analysis-compose",
+    "title": "Compose a GapAnalysis deliverable",
+    "purpose": "Compose a framework-grounded GapAnalysis from a situation (and optional local repo), using existing generate/validate when available.",
+    "situations": [
+      "gap analysis",
+      "generate gap analysis",
+      "framework gaps for our situation"
+    ],
+    "framework_refs": [
+      {
+        "path": "part-07-implementation-and-roadmap/phases/01-understand-current-state.md",
+        "manifest_id": "phase-01"
+      },
+      {
+        "path": "templates/current-state-assessment.md",
+        "manifest_id": "tpl-current-state"
+      }
+    ],
+    "evidence_only": true,
+    "implements_user_spec_slice": "Produce a validated GapAnalysis for one situation",
+    "required_tools": [],
+    "optional_tools": [
+      "search_framework",
+      "explain_topic",
+      "skills_discover",
+      "generate_deliverable",
+      "validate_deliverable"
+    ],
+    "forbidden_tools": [],
+    "success_outcome": "Scoped situation with citations; when tools available, validated gap_analysis deliverable",
+    "success_trajectory": "Scope → optional discover related skills → generate_deliverable(gap_analysis) → validate",
+    "recovery": [
+      {"failure": "Tools unavailable", "fix": "Complete offline checklist scope + framework refs only"},
+      {"failure": "Unsupported deliverable type", "fix": "Refuse; only gap_analysis is enabled"}
+    ],
+    "inputs": ["situation", "optional repo_path"],
+    "outputs": ["gap analysis scope or deliverable"],
+    "prerequisites": [],
+    "steps": [
+      "Clarify situation and optional local repo_path",
+      "Ground on Phase 1 / current-state template citations",
+      "If MCP available: generate_deliverable type=gap_analysis then validate_deliverable",
+      "If MCP unavailable: leave a covered/gaps/recommendations checklist with framework refs only"
+    ],
+    "export_path": "skills/skill-gap-analysis-compose/"
+  },
+  {
+    "id": "skill-mcp-builder-lemo",
+    "title": "MCP Builder process for Lemo server",
+    "purpose": "Adapt Anthropic MCP Builder four phases (research → implement → review → eval) to changing Lemo's MCP surface without inventing framework doctrine.",
+    "situations": [
+      "add MCP tool to Lemo",
+      "harden Lemo MCP server",
+      "write MCP evaluations for Lemo",
+      "mcp builder for lemo"
+    ],
+    "framework_refs": [
+      {
+        "path": "part-04-ai-agent-strategy/09-standard-agent-definition.md",
+        "manifest_id": "sec-09"
+      },
+      {
+        "path": "part-09-external-frameworks/foundations-and-credits.md",
+        "manifest_id": "foundations-credits"
+      }
+    ],
+    "evidence_only": true,
+    "implements_user_spec_slice": "Evolve Lemo MCP tools with research, implement, review, and read-only eval",
+    "required_tools": [],
+    "optional_tools": ["search_framework", "explain_topic", "capability_list", "diagnostics", "health"],
+    "forbidden_tools": [],
+    "success_outcome": "Tool plan + hex-aligned implementation notes + Inspector/review checklist + ≥1 read-only eval case",
+    "success_trajectory": "Research interface → implement via ports/adapters → review quality → independent read-only eval",
+    "recovery": [
+      {"failure": "Request invents framework doctrine", "fix": "Abstain; cite only framework + assistant docs"},
+      {"failure": "Propose run_skill mega-tool", "fix": "Refuse; skills stay playbooks (ADR-0008)"}
+    ],
+    "inputs": ["proposed tool or change", "constraint notes"],
+    "outputs": ["MCP change plan", "eval questions"],
+    "prerequisites": [],
+    "steps": [
+      "Research: study existing Lemo MCP catalogue and hex ports; balance API coverage vs workflow tools; name tools clearly",
+      "Implement: add tools only through application use cases / adapters; no domain imports of MCP SDK",
+      "Review: Inspector/stdio smoke, actionable errors, catalogue_match, no run_skill",
+      "Evaluate: write independent read-only verifiable Qs; do not mutate framework/"
+    ],
+    "export_path": "skills/skill-mcp-builder-lemo/"
   }
 ]

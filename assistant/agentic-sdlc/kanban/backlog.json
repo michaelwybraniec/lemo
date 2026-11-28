@@ -2,7 +2,7 @@
   "meta": {
     "name": "lemo",
     "type": "pro",
-    "generatedAt": "2026-11-28T22:11:58.789Z",
+    "generatedAt": "2026-11-28T22:12:45.811Z",
     "sourcePath": "backlog-lemo/pro"
   },
   "config": {
@@ -56,45 +56,6 @@
   "columns": {
     "unplanned": [],
     "planned": [
-      {
-        "id": "12.3",
-        "title": "US3 — Domain ship-set upgrade + spine skills",
-        "status": "pending",
-        "column": "planned",
-        "priority": "high",
-        "owner": "Dev Team",
-        "description": "DOMAIN_SHIP_SET_IDS (7); upgrade four existing skills to full contract; add skill-user-spec-write, skill-gap-analysis-compose, skill-mcp-builder-lemo; all required_tools []; offline walk note; docs table + ship_set tests.",
-        "descriptionPeek": "DOMAIN_SHIP_SET_IDS (7); upgrade four existing skills to full contract; add ski…",
-        "dependencies": [
-          "12.2"
-        ],
-        "dependencyCount": 1,
-        "acceptanceCriteria": [
-          "Seven ship-set skills in skills.json pass validate + validate_ship_set",
-          "All required_tools == []",
-          "MCP-Builder-Lemo has four phases; no invent doctrine",
-          "skills-catalogue + quickstart US3 updated",
-          "ship_set.py ids match JSON"
-        ],
-        "notes": "",
-        "risk": "Skipping contract fields or inventing skills breaks portable Spec→Skill→Tools promise and Client `011` US3 handoff.",
-        "activity": [
-          {
-            "at": "",
-            "message": "2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)",
-            "kind": "updated"
-          }
-        ],
-        "activityPeek": "2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)",
-        "lastUpdated": "2026-11-28T21:47:30.960Z",
-        "sourcePath": "backlog-lemo/pro/tasks/planned/task-12.3.md",
-        "timeSpent": {
-          "agentMs": 0,
-          "humanMs": 0,
-          "combinedMs": 0,
-          "isActive": false
-        }
-      },
       {
         "id": "12.4",
         "title": "US4 — Anthropic SKILL.md dual packaging + drift check",
@@ -254,39 +215,38 @@
     ],
     "inProgress": [
       {
-        "id": "12.2",
-        "title": "US2 — SkillEntry contract fields + validate + discover prompt",
+        "id": "12.3",
+        "title": "US3 — Domain ship-set upgrade + spine skills",
         "status": "in_progress",
         "column": "inProgress",
         "priority": "high",
         "owner": "Dev Team",
-        "description": "Extend SkillEntry (slice, tool policy, success outcome/trajectory, recovery, export_path); validate + allowlist + required∩forbidden; validate_ship_set separate from load validate; discover/MCP payload passes fields; update DISCOVER_SKILLS_FOR_SITUATION prompt; tests for offline-valid, invent-id, bad tools, ship incompleteness.",
-        "descriptionPeek": "Extend SkillEntry (slice, tool policy, success outcome/trajectory, recovery, ex…",
+        "description": "DOMAIN_SHIP_SET_IDS (7); upgrade four existing skills to full contract; add skill-user-spec-write, skill-gap-analysis-compose, skill-mcp-builder-lemo; all required_tools []; offline walk note; docs table + ship_set tests.",
+        "descriptionPeek": "DOMAIN_SHIP_SET_IDS (7); upgrade four existing skills to full contract; add ski…",
         "dependencies": [
-          "12.1"
+          "12.2"
         ],
         "dependencyCount": 1,
         "acceptanceCriteria": [
-          "SkillEntry fields + from_dict/to_dict per data-model.md",
-          "validate enforces allowlist + invalid_skill_tools; empty required_tools OK",
-          "validate_ship_set requires steps + slice + success + recovery",
-          "discover ⊆ curated; serializes new fields; never invents ids",
-          "MCP prompt updated for steps / optional tools / offline",
-          "skills-catalogue field table + quickstart US2"
+          "Seven ship-set skills in skills.json pass validate + validate_ship_set",
+          "All required_tools == []",
+          "MCP-Builder-Lemo has four phases; no invent doctrine",
+          "skills-catalogue + quickstart US3 updated",
+          "ship_set.py ids match JSON"
         ],
         "notes": "",
         "risk": "Skipping contract fields or inventing skills breaks portable Spec→Skill→Tools promise and Client `011` US3 handoff.",
         "activity": [
           {
-            "at": "2026-11-28T22:11:58.983Z",
-            "message": "Moved to In Progress · Status → In Progress — US2 — SkillEntry contract fields + validate + discover prompt",
+            "at": "2026-11-28T22:12:45.935Z",
+            "message": "Moved to In Progress · Status → In Progress — US3 — Domain ship-set upgrade + spine skills",
             "kind": "updated",
-            "taskId": "12.2",
-            "title": "US2 — SkillEntry contract fields + validate + discover prompt"
+            "taskId": "12.3",
+            "title": "US3 — Domain ship-set upgrade + spine skills"
           },
           {
             "at": "",
-            "message": "2026-11-28 22:11 — 12.1 done 1159408; start 12.2 SkillEntry contract fields + validate",
+            "message": "2026-11-28 22:12 — 12.2 done 229189f; start 12.3 Domain ship-set skills",
             "kind": "updated"
           },
           {
@@ -295,13 +255,13 @@
             "kind": "updated"
           }
         ],
-        "activityPeek": "Moved to In Progress · Status → In Progress — US2 — SkillEntry contract fields + validate + discover prompt",
-        "lastUpdated": "2026-11-28T22:11:58.765Z",
-        "sourcePath": "backlog-lemo/pro/tasks/planned/task-12.2.md",
+        "activityPeek": "Moved to In Progress · Status → In Progress — US3 — Domain ship-set upgrade + spine skills",
+        "lastUpdated": "2026-11-28T22:12:45.796Z",
+        "sourcePath": "backlog-lemo/pro/tasks/planned/task-12.3.md",
         "timeSpent": {
-          "agentMs": 0,
+          "agentMs": 1,
           "humanMs": 0,
-          "combinedMs": 0,
+          "combinedMs": 1,
           "isActive": true
         }
       }
@@ -803,13 +763,6 @@
         "risk": "Skipping contract fields or inventing skills breaks portable Spec→Skill→Tools promise and Client `011` US3 handoff.",
         "activity": [
           {
-            "at": "2026-11-28T22:11:58.983Z",
-            "message": "Moved to Completed · Status → Completed — US1 — Three-mode Spec→Skill→Tools contract docs",
-            "kind": "updated",
-            "taskId": "12.1",
-            "title": "US1 — Three-mode Spec→Skill→Tools contract docs"
-          },
-          {
             "at": "",
             "message": "2026-11-28 22:11 — 12.1 done 1159408; start 12.2 SkillEntry contract fields + validate",
             "kind": "updated"
@@ -830,13 +783,75 @@
             "kind": "updated"
           }
         ],
-        "activityPeek": "Moved to Completed · Status → Completed — US1 — Three-mode Spec→Skill→Tools contract docs",
+        "activityPeek": "2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)",
         "lastUpdated": "2026-11-28T22:11:58.766Z",
         "sourcePath": "backlog-lemo/pro/tasks/completed/task-12.1.md",
         "timeSpent": {
           "agentMs": 50387,
           "humanMs": 0,
           "combinedMs": 50387,
+          "isActive": false
+        }
+      },
+      {
+        "id": "12.2",
+        "title": "US2 — SkillEntry contract fields + validate + discover prompt",
+        "status": "completed",
+        "column": "completed",
+        "priority": "high",
+        "owner": "Dev Team",
+        "description": "Extend SkillEntry (slice, tool policy, success outcome/trajectory, recovery, export_path); validate + allowlist + required∩forbidden; validate_ship_set separate from load validate; discover/MCP payload passes fields; update DISCOVER_SKILLS_FOR_SITUATION prompt; tests for offline-valid, invent-id, bad tools, ship incompleteness.",
+        "descriptionPeek": "Extend SkillEntry (slice, tool policy, success outcome/trajectory, recovery, ex…",
+        "dependencies": [
+          "12.1"
+        ],
+        "dependencyCount": 1,
+        "acceptanceCriteria": [
+          "SkillEntry fields + from_dict/to_dict per data-model.md",
+          "validate enforces allowlist + invalid_skill_tools; empty required_tools OK",
+          "validate_ship_set requires steps + slice + success + recovery",
+          "discover ⊆ curated; serializes new fields; never invents ids",
+          "MCP prompt updated for steps / optional tools / offline",
+          "skills-catalogue field table + quickstart US2"
+        ],
+        "notes": "",
+        "risk": "Skipping contract fields or inventing skills breaks portable Spec→Skill→Tools promise and Client `011` US3 handoff.",
+        "activity": [
+          {
+            "at": "2026-11-28T22:12:45.935Z",
+            "message": "Moved to Completed · Status → Completed — US2 — SkillEntry contract fields + validate + discover prompt",
+            "kind": "updated",
+            "taskId": "12.2",
+            "title": "US2 — SkillEntry contract fields + validate + discover prompt"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 22:12 — 12.2 done 229189f; start 12.3 Domain ship-set skills",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 22:12 — Status reset — task 12.3 started",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 22:11 — 12.1 done 1159408; start 12.2 SkillEntry contract fields + validate",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)",
+            "kind": "updated"
+          }
+        ],
+        "activityPeek": "Moved to Completed · Status → Completed — US2 — SkillEntry contract fields + validate + discover prompt",
+        "lastUpdated": "2026-11-28T22:12:45.796Z",
+        "sourcePath": "backlog-lemo/pro/tasks/completed/task-12.2.md",
+        "timeSpent": {
+          "agentMs": 46951,
+          "humanMs": 0,
+          "combinedMs": 46951,
           "isActive": false
         }
       },
@@ -3638,45 +3653,6 @@
     ]
   },
   "tasks": {
-    "12.3": {
-      "id": "12.3",
-      "title": "US3 — Domain ship-set upgrade + spine skills",
-      "status": "pending",
-      "column": "planned",
-      "priority": "high",
-      "owner": "Dev Team",
-      "description": "DOMAIN_SHIP_SET_IDS (7); upgrade four existing skills to full contract; add skill-user-spec-write, skill-gap-analysis-compose, skill-mcp-builder-lemo; all required_tools []; offline walk note; docs table + ship_set tests.",
-      "descriptionPeek": "DOMAIN_SHIP_SET_IDS (7); upgrade four existing skills to full contract; add ski…",
-      "dependencies": [
-        "12.2"
-      ],
-      "dependencyCount": 1,
-      "acceptanceCriteria": [
-        "Seven ship-set skills in skills.json pass validate + validate_ship_set",
-        "All required_tools == []",
-        "MCP-Builder-Lemo has four phases; no invent doctrine",
-        "skills-catalogue + quickstart US3 updated",
-        "ship_set.py ids match JSON"
-      ],
-      "notes": "",
-      "risk": "Skipping contract fields or inventing skills breaks portable Spec→Skill→Tools promise and Client `011` US3 handoff.",
-      "activity": [
-        {
-          "at": "",
-          "message": "2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)",
-          "kind": "updated"
-        }
-      ],
-      "activityPeek": "2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)",
-      "lastUpdated": "2026-11-28T21:47:30.960Z",
-      "sourcePath": "backlog-lemo/pro/tasks/planned/task-12.3.md",
-      "timeSpent": {
-        "agentMs": 0,
-        "humanMs": 0,
-        "combinedMs": 0,
-        "isActive": false
-      }
-    },
     "12.4": {
       "id": "12.4",
       "title": "US4 — Anthropic SKILL.md dual packaging + drift check",
@@ -3833,40 +3809,39 @@
         "isActive": false
       }
     },
-    "12.2": {
-      "id": "12.2",
-      "title": "US2 — SkillEntry contract fields + validate + discover prompt",
+    "12.3": {
+      "id": "12.3",
+      "title": "US3 — Domain ship-set upgrade + spine skills",
       "status": "in_progress",
       "column": "inProgress",
       "priority": "high",
       "owner": "Dev Team",
-      "description": "Extend SkillEntry (slice, tool policy, success outcome/trajectory, recovery, export_path); validate + allowlist + required∩forbidden; validate_ship_set separate from load validate; discover/MCP payload passes fields; update DISCOVER_SKILLS_FOR_SITUATION prompt; tests for offline-valid, invent-id, bad tools, ship incompleteness.",
-      "descriptionPeek": "Extend SkillEntry (slice, tool policy, success outcome/trajectory, recovery, ex…",
+      "description": "DOMAIN_SHIP_SET_IDS (7); upgrade four existing skills to full contract; add skill-user-spec-write, skill-gap-analysis-compose, skill-mcp-builder-lemo; all required_tools []; offline walk note; docs table + ship_set tests.",
+      "descriptionPeek": "DOMAIN_SHIP_SET_IDS (7); upgrade four existing skills to full contract; add ski…",
       "dependencies": [
-        "12.1"
+        "12.2"
       ],
       "dependencyCount": 1,
       "acceptanceCriteria": [
-        "SkillEntry fields + from_dict/to_dict per data-model.md",
-        "validate enforces allowlist + invalid_skill_tools; empty required_tools OK",
-        "validate_ship_set requires steps + slice + success + recovery",
-        "discover ⊆ curated; serializes new fields; never invents ids",
-        "MCP prompt updated for steps / optional tools / offline",
-        "skills-catalogue field table + quickstart US2"
+        "Seven ship-set skills in skills.json pass validate + validate_ship_set",
+        "All required_tools == []",
+        "MCP-Builder-Lemo has four phases; no invent doctrine",
+        "skills-catalogue + quickstart US3 updated",
+        "ship_set.py ids match JSON"
       ],
       "notes": "",
       "risk": "Skipping contract fields or inventing skills breaks portable Spec→Skill→Tools promise and Client `011` US3 handoff.",
       "activity": [
         {
-          "at": "2026-11-28T22:11:58.983Z",
-          "message": "Moved to In Progress · Status → In Progress — US2 — SkillEntry contract fields + validate + discover prompt",
+          "at": "2026-11-28T22:12:45.935Z",
+          "message": "Moved to In Progress · Status → In Progress — US3 — Domain ship-set upgrade + spine skills",
           "kind": "updated",
-          "taskId": "12.2",
-          "title": "US2 — SkillEntry contract fields + validate + discover prompt"
+          "taskId": "12.3",
+          "title": "US3 — Domain ship-set upgrade + spine skills"
         },
         {
           "at": "",
-          "message": "2026-11-28 22:11 — 12.1 done 1159408; start 12.2 SkillEntry contract fields + validate",
+          "message": "2026-11-28 22:12 — 12.2 done 229189f; start 12.3 Domain ship-set skills",
           "kind": "updated"
         },
         {
@@ -3875,13 +3850,13 @@
           "kind": "updated"
         }
       ],
-      "activityPeek": "Moved to In Progress · Status → In Progress — US2 — SkillEntry contract fields + validate + discover prompt",
-      "lastUpdated": "2026-11-28T22:11:58.765Z",
-      "sourcePath": "backlog-lemo/pro/tasks/planned/task-12.2.md",
+      "activityPeek": "Moved to In Progress · Status → In Progress — US3 — Domain ship-set upgrade + spine skills",
+      "lastUpdated": "2026-11-28T22:12:45.796Z",
+      "sourcePath": "backlog-lemo/pro/tasks/planned/task-12.3.md",
       "timeSpent": {
-        "agentMs": 0,
+        "agentMs": 1,
         "humanMs": 0,
-        "combinedMs": 0,
+        "combinedMs": 1,
         "isActive": true
       }
     },
@@ -4381,13 +4356,6 @@
       "risk": "Skipping contract fields or inventing skills breaks portable Spec→Skill→Tools promise and Client `011` US3 handoff.",
       "activity": [
         {
-          "at": "2026-11-28T22:11:58.983Z",
-          "message": "Moved to Completed · Status → Completed — US1 — Three-mode Spec→Skill→Tools contract docs",
-          "kind": "updated",
-          "taskId": "12.1",
-          "title": "US1 — Three-mode Spec→Skill→Tools contract docs"
-        },
-        {
           "at": "",
           "message": "2026-11-28 22:11 — 12.1 done 1159408; start 12.2 SkillEntry contract fields + validate",
           "kind": "updated"
@@ -4408,13 +4376,75 @@
           "kind": "updated"
         }
       ],
-      "activityPeek": "Moved to Completed · Status → Completed — US1 — Three-mode Spec→Skill→Tools contract docs",
+      "activityPeek": "2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)",
       "lastUpdated": "2026-11-28T22:11:58.766Z",
       "sourcePath": "backlog-lemo/pro/tasks/completed/task-12.1.md",
       "timeSpent": {
         "agentMs": 50387,
         "humanMs": 0,
         "combinedMs": 50387,
+        "isActive": false
+      }
+    },
+    "12.2": {
+      "id": "12.2",
+      "title": "US2 — SkillEntry contract fields + validate + discover prompt",
+      "status": "completed",
+      "column": "completed",
+      "priority": "high",
+      "owner": "Dev Team",
+      "description": "Extend SkillEntry (slice, tool policy, success outcome/trajectory, recovery, export_path); validate + allowlist + required∩forbidden; validate_ship_set separate from load validate; discover/MCP payload passes fields; update DISCOVER_SKILLS_FOR_SITUATION prompt; tests for offline-valid, invent-id, bad tools, ship incompleteness.",
+      "descriptionPeek": "Extend SkillEntry (slice, tool policy, success outcome/trajectory, recovery, ex…",
+      "dependencies": [
+        "12.1"
+      ],
+      "dependencyCount": 1,
+      "acceptanceCriteria": [
+        "SkillEntry fields + from_dict/to_dict per data-model.md",
+        "validate enforces allowlist + invalid_skill_tools; empty required_tools OK",
+        "validate_ship_set requires steps + slice + success + recovery",
+        "discover ⊆ curated; serializes new fields; never invents ids",
+        "MCP prompt updated for steps / optional tools / offline",
+        "skills-catalogue field table + quickstart US2"
+      ],
+      "notes": "",
+      "risk": "Skipping contract fields or inventing skills breaks portable Spec→Skill→Tools promise and Client `011` US3 handoff.",
+      "activity": [
+        {
+          "at": "2026-11-28T22:12:45.935Z",
+          "message": "Moved to Completed · Status → Completed — US2 — SkillEntry contract fields + validate + discover prompt",
+          "kind": "updated",
+          "taskId": "12.2",
+          "title": "US2 — SkillEntry contract fields + validate + discover prompt"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 22:12 — 12.2 done 229189f; start 12.3 Domain ship-set skills",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 22:12 — Status reset — task 12.3 started",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 22:11 — 12.1 done 1159408; start 12.2 SkillEntry contract fields + validate",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)",
+          "kind": "updated"
+        }
+      ],
+      "activityPeek": "Moved to Completed · Status → Completed — US2 — SkillEntry contract fields + validate + discover prompt",
+      "lastUpdated": "2026-11-28T22:12:45.796Z",
+      "sourcePath": "backlog-lemo/pro/tasks/completed/task-12.2.md",
+      "timeSpent": {
+        "agentMs": 46951,
+        "humanMs": 0,
+        "combinedMs": 46951,
         "isActive": false
       }
     },
@@ -7216,6 +7246,24 @@
   },
   "recentEvents": [
     {
+      "at": "2026-11-28T22:12:45.935Z",
+      "taskId": "12.3",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "US3 — Domain ship-set upgrade + spine skills",
+      "message": "Moved to In Progress · Status → In Progress — US3 — Domain ship-set upgrade + spine skills"
+    },
+    {
+      "at": "2026-11-28T22:12:45.935Z",
+      "taskId": "12.2",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "US2 — SkillEntry contract fields + validate + discover prompt",
+      "message": "Moved to Completed · Status → Completed — US2 — SkillEntry contract fields + validate + discover prompt"
+    },
+    {
       "at": "2026-11-28T22:11:58.983Z",
       "taskId": "12.2",
       "path": "",
@@ -8096,32 +8144,13 @@
       "kind": "updated",
       "title": "Scaffold + curated matrix + GapAnalysis schema",
       "message": "Updated — Scaffold + curated matrix + GapAnalysis schema"
-    },
-    {
-      "at": "2026-11-27T17:14:14.689Z",
-      "taskId": "6.2",
-      "path": "",
-      "type": "moved",
-      "kind": "moved",
-      "title": "GapAnalysis generate + validate + render",
-      "message": "Moved to In Progress · Status → In Progress — GapAnalysis generate + validate + render"
-    },
-    {
-      "at": "2026-11-27T17:14:14.689Z",
-      "taskId": "6.1",
-      "path": "",
-      "type": "moved",
-      "kind": "moved",
-      "title": "Scaffold + curated matrix + GapAnalysis schema",
-      "message": "Moved to Completed · Status → Completed — Scaffold + curated matrix + GapAnalysis schema"
     }
   ],
   "boardHealth": {
     "inProgressIds": [
-      "12.2"
+      "12.3"
     ],
     "pendingPlannedIds": [
-      "12.3",
       "12.4",
       "12.5",
       "12.6",
@@ -8139,6 +8168,7 @@
       "1.8",
       "12.0",
       "12.1",
+      "12.2",
       "2.0",
       "2.1",
       "2.2",
@@ -8194,13 +8224,13 @@
   },
   "_warnings": [],
   "timeDashboard": {
-    "agentMs": 14420545,
+    "agentMs": 14467497,
     "humanMs": 456649,
-    "combinedMs": 14877194,
-    "updatedAt": "2026-11-28T22:11:58.984Z",
-    "taskCount": 52,
+    "combinedMs": 14924146,
+    "updatedAt": "2026-11-28T22:12:45.935Z",
+    "taskCount": 53,
     "activeTaskIds": [
-      "12.2"
+      "12.3"
     ]
   },
   "appRun": {
@@ -8213,9 +8243,9 @@
     "oneLiner": "npm install && npm run dev"
   },
   "boardProgress": {
-    "completed": 61,
+    "completed": 62,
     "total": 67,
-    "remaining": 6,
-    "percent": 91
+    "remaining": 5,
+    "percent": 93
   }
 }

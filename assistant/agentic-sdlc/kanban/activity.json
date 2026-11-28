@@ -1,6 +1,20 @@
 {
   "events": [
     {
+      "at": "2026-11-28T22:12:45.935Z",
+      "kind": "moved",
+      "taskId": "12.3",
+      "title": "US3 — Domain ship-set upgrade + spine skills",
+      "message": "Moved to In Progress · Status → In Progress — US3 — Domain ship-set upgrade + spine skills"
+    },
+    {
+      "at": "2026-11-28T22:12:45.935Z",
+      "kind": "moved",
+      "taskId": "12.2",
+      "title": "US2 — SkillEntry contract fields + validate + discover prompt",
+      "message": "Moved to Completed · Status → Completed — US2 — SkillEntry contract fields + validate + discover prompt"
+    },
+    {
       "at": "2026-11-28T22:11:58.983Z",
       "kind": "moved",
       "taskId": "12.2",
