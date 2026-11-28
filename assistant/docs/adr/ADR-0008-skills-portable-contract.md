@@ -1,8 +1,8 @@
 # ADR-0008: Skills portable contract (Spec → Skill → Tools)
 
-**Status:** Proposed  
+**Status:** Accepted  
 **Date:** 2026-11-28  
-**Speckit:** `012-skills-portable-contract` · AWP **12.0** (foundation) → **12.1+** (Accepted decisions)
+**Speckit:** `012-skills-portable-contract` · AWP **12.0**–**12.7**
 
 ## Context
 
@@ -13,26 +13,38 @@ outputs). Anthropic Agent Skills / MCP Builder packaging informs dual export
 (`SKILL.md` + `reference/`). Constitution: all artifacts under `assistant/`; no
 writes to `framework/` or `presentation/`.
 
-## Decision (foundation — 12.0)
+## Decision
 
-| Concern | Choice |
-|---------|--------|
-| Tool names on skills | Allowlist = `IMPLEMENTED_TOOLS` via `application/skills/tool_allowlist.py` |
-| Skill runners as MCP tools | **Forbidden** — no `run_skill` / `invoke_skill` in registry |
-| Skills SoT | Curated `assistant/data/catalogue/skills.json` + `SkillsService` |
-| Paths | Assistant-scoped only; cite framework Markdown read-only |
+| # | Concern | Choice |
+|---|---------|--------|
+| D1 | Skills vs MCP | Skills are playbooks; **no** `run_skill` / `invoke_skill` MCP tools |
+| D2 | Run modes | Same skill: **MCP** / **no-tools** / **symbiosis** (all first-class) |
+| D3 | Export layout | Anthropic-shaped folders under `assistant/data/catalogue/skills/<id>/` |
+| D4 | SoT | Curated `skills.json`; `SKILL.md` is **compiled** (drift-checked) |
+| D5 | Tool names | Allowlist = `IMPLEMENTED_TOOLS` via `tool_allowlist.py` |
+| D6 | MCP Builder | Process for evolving Lemo MCP + Domain skill `skill-mcp-builder-lemo` (no vendoring into `framework/`) |
+| D7 | vs Client `011` | 012 = contract/data/export/eval/handoff; 011 US3 = Client invoke UX |
+| D8 | Eval | Trajectory fixtures + read-only MCP verifiable Qs; no `framework/` mutation |
+| — | Paths | Assistant-scoped only; cite framework Part III §7 / Part IV §9.3a read-only |
 
-Full Accepted decisions (three modes, dual packaging, MCP Builder Domain skill,
-eval shape, Client handoff) land in **AWP 12.1** / US1 docs from `specs/012/research.md` D1–D8.
+Empty `required_tools` ⇒ offline-valid. Discover never invents skill ids.
+
+## Consequences
+
+- SC-001…SC-008 enforceable via docs, validate/ship-set, export drift, trajectory, MCP evals.
+- Client `011` US3 consumes handoff fields without parallel skill semantics.
+- Harness churn (Cursor/Claude/Codex) does not rewrite skill intent if SoT stays JSON.
+
+## Alternatives considered
+
+- One MCP tool per skill — rejected (surface explosion; breaks offline path).
+- Free-text tool strings — rejected (unverifiable; FR-013).
+- SKILL.md as SoT — rejected (discover/validate already JSON-native).
+- Fold 012 into 011 US3 — rejected (mixes SPA with catalogue SoT).
 
 ## Related
 
 - Speckit: `assistant/specs/012-skills-portable-contract/`
-- Contract: `contracts/skills-portable-contract.md`
+- Docs: `docs/skills-catalogue.md`
 - SoT: `SkillsService` · `assistant/data/catalogue/skills.json`
 - Prior: ADR-0004 (catalogue/skills), ADR-0003 (MCP tools)
-
-## Alternatives considered (stub)
-
-- One MCP tool per skill — rejected (surface explosion; breaks offline path).
-- Free-text tool strings — rejected (unverifiable; FR-013).

@@ -43,9 +43,9 @@ inference. Local LLM is not required for v1 (OQ 15.6).
 | Name | Status |
 |------|--------|
 | `situation_to_scope` | Implemented — must not invent framework content |
-| `discover_skills_for_situation` | Implemented — call `skills_discover`; never invent skills |
+| `discover_skills_for_situation` | Implemented — call `skills_discover`; follow skill steps; optional listed tools only when available; never invent skills |
 
-Human skills index: [`skills-catalogue.md`](./skills-catalogue.md) (§4.4 v1).
+Human skills index: [`skills-catalogue.md`](./skills-catalogue.md) — Spec→Skill→Tools; three modes (MCP / no-tools / symbiosis); **no** `run_skill` / `invoke_skill` (ADR-0008).
 
 ## Error codes (contract)
 

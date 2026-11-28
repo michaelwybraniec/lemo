@@ -22,7 +22,7 @@
 |---------|----------|--------|
 | T001–T003 | define | **done** (specify+plan+tasks 2026-11-28) |
 | T004–T010 | **12.0** foundation | **done** c94a421 |
-| T011–T017 | **12.1** US1 three-mode contract docs | **planned** |
+| T011–T017 | **12.1** US1 three-mode contract docs | **done** |
 | T018–T032 | **12.2** US2 SkillEntry fields + validate | **planned** |
 | T033–T048 | **12.3** US3 Domain ship set | **planned** |
 | T049–T060 | **12.4** US4 Anthropic export | **planned** |
@@ -94,16 +94,16 @@
 
 ### Tests
 
-- [ ] T011 [P] [US1] Assert SC-001 phrases present (three modes, Spec→Skill→Tools, offline first-class, skills ≠ MCP tools, symbiosis) in `assistant/tests/docs/test_skills_portable_docs_012.py` reading `assistant/docs/skills-catalogue.md`
+- [x] T011 [P] [US1] Assert SC-001 phrases present (three modes, Spec→Skill→Tools, offline first-class, skills ≠ MCP tools, symbiosis) in `assistant/tests/docs/test_skills_portable_docs_012.py` reading `assistant/docs/skills-catalogue.md`
 
 ### Implementation
 
-- [ ] T012 [US1] Expand `assistant/docs/skills-catalogue.md` with Spec→Skill→Tools, three run modes, offline first-class, skills ≠ MCP tools, symbiosis; cite framework Part III §7 / Part IV §9.3a read-only (no `framework/` edits)
-- [ ] T013 [US1] Complete `assistant/docs/adr/ADR-0008-skills-portable-contract.md` (Accepted): research decisions D1–D8 including MCP Builder as process + Domain skill; dual packaging; no run_skill; no `framework/` SoT
-- [ ] T014 [P] [US1] Cross-link three modes + “no run_skill” from `assistant/docs/mcp-capability-catalogue.md`
-- [ ] T015 [US1] Update SC-001 walkthrough in `assistant/specs/012-skills-portable-contract/quickstart.md` US1
-- [ ] T016 [US1] Record OQ 7.6 status in `assistant/specs/OPEN-QUESTIONS.md` (instruction/resource package + discover; not MCP tool-per-skill) without rewriting `base.md` question wording
-- [ ] T017 [US1] Add printable SC-001 reviewer checklist subsection to `assistant/docs/skills-catalogue.md` (or linked ADR appendix)
+- [x] T012 [US1] Expand `assistant/docs/skills-catalogue.md` with Spec→Skill→Tools, three run modes, offline first-class, skills ≠ MCP tools, symbiosis; cite framework Part III §7 / Part IV §9.3a read-only (no `framework/` edits)
+- [x] T013 [US1] Complete `assistant/docs/adr/ADR-0008-skills-portable-contract.md` (Accepted): research decisions D1–D8 including MCP Builder as process + Domain skill; dual packaging; no run_skill; no `framework/` SoT
+- [x] T014 [P] [US1] Cross-link three modes + “no run_skill” from `assistant/docs/mcp-capability-catalogue.md`
+- [x] T015 [US1] Update SC-001 walkthrough in `assistant/specs/012-skills-portable-contract/quickstart.md` US1
+- [x] T016 [US1] Record OQ 7.6 status in `assistant/specs/OPEN-QUESTIONS.md` (instruction/resource package + discover; not MCP tool-per-skill) without rewriting `base.md` question wording
+- [x] T017 [US1] Add printable SC-001 reviewer checklist subsection to `assistant/docs/skills-catalogue.md` (or linked ADR appendix)
 
 **Checkpoint**: US1 demoable via docs checklist alone
 

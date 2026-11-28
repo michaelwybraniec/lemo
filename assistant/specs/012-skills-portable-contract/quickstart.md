@@ -12,9 +12,10 @@ Prove US1–US6 without inventing framework content. Prefer local pytest + doc c
 
 ## US1 — Contract docs
 
-1. Open `assistant/docs/skills-catalogue.md` + ADR-0008 (after US1 ship).  
-2. Checklist: three modes named; Spec→Skill→Tools; offline first-class; skills ≠ MCP tools; no `run_skill`.  
-3. **Expect**: SC-001 checklist pass.
+1. Open `assistant/docs/skills-catalogue.md` + [`docs/adr/ADR-0008-skills-portable-contract.md`](../../docs/adr/ADR-0008-skills-portable-contract.md).  
+2. SC-001 checklist (five bullets in skills-catalogue): three modes; Spec→Skill→Tools; offline first-class; skills ≠ MCP tools; symbiosis.  
+3. Run: `pytest tests/docs/test_skills_portable_docs_012.py -q --no-cov`  
+4. **Expect**: SC-001 checklist pass; ADR Status Accepted.
 
 ## US2 — Schema validate
 
