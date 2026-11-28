@@ -21,7 +21,7 @@
 | T010–T016 | **9.1** US1 Dim / packaging mapping | **done** |
 | T020–T027 | **9.2** US2 covered vs framework context | **done** |
 | T030–T037 | **9.3** US3 depth-2 allowlist | **done** |
-| T040–T046 | **9.4** US4 version + in-scope concepts | queued |
+| T040–T046 | **9.4** US4 version + in-scope concepts | **done** |
 | T050–T056 | **9.5** US5 local-only applicability | queued |
 | T060–T064 | **9.6** US6 operator docs | queued |
 | T070–T074 | polish / SPECS close | after US6 |
@@ -147,16 +147,16 @@ Clarify locks (2026-11-28): allowlist depth ≤ 2; no new deliverable type; Dock
 
 ### Tests
 
-- [ ] T040 [P] [US4] Test: generate sets `framework_version` from MANIFEST when options omit override in `assistant/tests/deliverables/test_framework_version.py`
-- [ ] T041 [P] [US4] Test: Phase 1 + Dim 12 situation yields non-empty `in_scope_concepts` in `assistant/tests/deliverables/test_in_scope_concepts.py`
-- [ ] T042 [P] [US4] Test: explicit `options.framework_version` overrides MANIFEST in `assistant/tests/deliverables/test_framework_version.py`
+- [x] T040 [P] [US4] Test: generate sets `framework_version` from MANIFEST when options omit override in `assistant/tests/deliverables/test_framework_version.py`
+- [x] T041 [P] [US4] Test: Phase 1 + Dim 12 situation yields non-empty `in_scope_concepts` in `assistant/tests/deliverables/test_in_scope_concepts.py`
+- [x] T042 [P] [US4] Test: explicit `options.framework_version` overrides MANIFEST in `assistant/tests/deliverables/test_framework_version.py`
 
 ### Implementation
 
-- [ ] T043 [US4] Resolve framework version via existing framework reader / `MANIFEST.json` in `assistant/src/lemo/application/deliverables/service.py` (priority: options override → MANIFEST → unknown + grounding note) per research R4
-- [ ] T044 [US4] Derive `in_scope_concepts` from situation keywords + hit paths (Phase/Dimension) in `assistant/src/lemo/application/deliverables/service.py` (or small helper module under `application/deliverables/`) per research R5
-- [ ] T045 [US4] When concepts empty after clear Phase/Dim ask + successful retrieval, record explicit empty/abstain note in validation/grounding notes
-- [ ] T046 [US4] Run `quickstart.md` US4 validation
+- [x] T043 [US4] Resolve framework version via existing framework reader / `MANIFEST.json` in `assistant/src/lemo/application/deliverables/service.py` (priority: options override → MANIFEST → unknown + grounding note) per research R4
+- [x] T044 [US4] Derive `in_scope_concepts` from situation keywords + hit paths (Phase/Dimension) in `assistant/src/lemo/application/deliverables/service.py` (or small helper module under `application/deliverables/`) per research R5
+- [x] T045 [US4] When concepts empty after clear Phase/Dim ask + successful retrieval, record explicit empty/abstain note in validation/grounding notes
+- [x] T046 [US4] Run `quickstart.md` US4 validation
 
 **Checkpoint**: SC-004 demonstrable
 

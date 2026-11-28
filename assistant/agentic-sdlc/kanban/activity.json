@@ -1,6 +1,20 @@
 {
   "events": [
     {
+      "at": "2026-11-28T16:53:25.297Z",
+      "kind": "moved",
+      "taskId": "9.4",
+      "title": "US4 — Framework version + in-scope concepts",
+      "message": "Moved to In Progress · Status → In Progress — US4 — Framework version + in-scope concepts"
+    },
+    {
+      "at": "2026-11-28T16:53:25.297Z",
+      "kind": "moved",
+      "taskId": "9.3",
+      "title": "US3 — Depth-2 allowlisted local evidence",
+      "message": "Moved to Completed · Status → Completed — US3 — Depth-2 allowlisted local evidence"
+    },
+    {
       "at": "2026-11-28T16:52:48.377Z",
       "kind": "moved",
       "taskId": "9.3",

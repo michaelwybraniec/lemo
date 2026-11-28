@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T16:52:48.378Z",
+  "updatedAt": "2026-11-28T16:53:25.297Z",
   "active": {
-    "9.3": {
-      "startedAt": "2026-11-28T16:52:48.378Z",
+    "9.4": {
+      "startedAt": "2026-11-28T16:53:25.297Z",
       "actor": "agent",
-      "title": "US3 — Depth-2 allowlisted local evidence"
+      "title": "US4 — Framework version + in-scope concepts"
     }
   },
   "tasks": {
@@ -812,20 +812,38 @@
           "taskId": "9.3",
           "title": "US3 — Depth-2 allowlisted local evidence",
           "startedAt": "2026-11-28T16:52:48.378Z",
+          "endedAt": "2026-11-28T16:53:25.297Z",
+          "actor": "agent"
+        }
+      ],
+      "totalsMs": {
+        "agent": 36919,
+        "human": 0,
+        "combined": 36919
+      }
+    },
+    "9.4": {
+      "taskId": "9.4",
+      "title": "US4 — Framework version + in-scope concepts",
+      "sessions": [
+        {
+          "taskId": "9.4",
+          "title": "US4 — Framework version + in-scope concepts",
+          "startedAt": "2026-11-28T16:53:25.297Z",
           "endedAt": null,
           "actor": "agent"
         }
       ],
       "totalsMs": {
-        "agent": 1,
+        "agent": 0,
         "human": 0,
-        "combined": 1
+        "combined": 0
       }
     }
   },
   "summary": {
-    "agentMs": 14036305,
+    "agentMs": 14073223,
     "humanMs": 456649,
-    "combinedMs": 14492954
+    "combinedMs": 14529872
   }
 }

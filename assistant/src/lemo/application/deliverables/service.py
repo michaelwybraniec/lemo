@@ -11,6 +11,10 @@ from typing import Any
 from lemo.adapters.outputs_fs.store import OutputsFsStore
 from lemo.application.capabilities.service import CapabilityService
 from lemo.application.repo_evidence.service import RepoEvidenceService
+from lemo.application.deliverables.provenance import (
+    derive_in_scope_concepts,
+    read_framework_version,
+)
 from lemo.application.repo_evidence.gap_synth import synthesize_from_local_evidence
 from lemo.application.repo_evidence.url_detect import (
     detect_remote_repo_url,
@@ -202,9 +206,16 @@ class DeliverableService:
             )
 
         now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        fw_version, fw_ver_note = read_framework_version(
+            override=options.get("framework_version")
+        )
+        if options.get("in_scope_concepts"):
+            in_scope = list(options.get("in_scope_concepts") or [])
+        else:
+            in_scope = derive_in_scope_concepts(situation, hits)
         body: dict[str, Any] = {
             "situation": situation.strip(),
-            "in_scope_concepts": list(options.get("in_scope_concepts") or []),
+            "in_scope_concepts": in_scope,
             "gaps": gaps,
             "covered": covered,
             "framework_context": framework_context,
@@ -219,7 +230,7 @@ class DeliverableService:
             type="gap_analysis",
             title=f"Gap analysis: {situation.strip()[:80] or 'untitled'}",
             created_at=now,
-            framework_version=str(options.get("framework_version") or "unknown"),
+            framework_version=fw_version,
             sensitivity=str(options.get("sensitivity") or "internal"),
             generator_version=GENERATOR_VERSION,
             sources=sources,
@@ -238,6 +249,15 @@ class DeliverableService:
 
         structural = self.validate(json_obj=deliverable.to_dict())
         grounding_notes: list[str] = []
+        if fw_ver_note:
+            grounding_notes.append(fw_ver_note)
+        sit_l = situation.lower()
+        if (
+            not in_scope
+            and hits
+            and ("phase" in sit_l or "dimension" in sit_l)
+        ):
+            grounding_notes.append("in_scope_concepts_empty_after_phase_dim_ask")
         grounding_ok = True
         if self.grounding is not None and situation.strip():
             try:
