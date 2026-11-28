@@ -1,6 +1,6 @@
 # Task ID: 9.5
 # Title: US5 — Local-only applicability (Dim 12 / Phase 5 N/A)
-# Status: [~] In Progress
+# Status: [x] Completed
 # Priority: medium
 # Owner: Dev Team
 # Estimated Effort: 2h
@@ -31,6 +31,8 @@ Heuristic only; production products must not get blanket N/A.
 - specs/009 US5 · research R6
 
 ## Activity
+- 2026-11-28 16:54 — 9.5 done 04e93b5; start 9.6 docs + SPECS close
+- 2026-11-28 16:54 — Status reset — task 9.6 started
 - 2026-11-28 16:53 — 9.4 done 3749b65; start 9.5 local-only applicability
 - 2026-11-28 — Queued
 

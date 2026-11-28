@@ -1,6 +1,6 @@
 # Task ID: 9.6
 # Title: US6 — Operator docs + SPECS close for 009
-# Status: [ ] Pending
+# Status: [x] Completed
 # Priority: medium
 # Owner: Dev Team
 # Estimated Effort: 2h
@@ -32,6 +32,8 @@ Docs only + chronology; no framework writes.
 - specs/009 US6 · polish
 
 ## Activity
+- 2026-11-28 16:55 — 9.6 docs + SPECS close — Phase 8 / Speckit 009 shipped
+- 2026-11-28 16:54 — 9.5 done 04e93b5; start 9.6 docs + SPECS close
 - 2026-11-28 — Queued
 
 ## Completed

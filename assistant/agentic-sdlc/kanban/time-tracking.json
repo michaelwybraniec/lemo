@@ -1,13 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T16:53:56.712Z",
-  "active": {
-    "9.5": {
-      "startedAt": "2026-11-28T16:53:56.712Z",
-      "actor": "agent",
-      "title": "US5 — Local-only applicability (Dim 12 / Phase 5 N/A)"
-    }
-  },
+  "updatedAt": "2026-11-28T16:55:00.526Z",
+  "active": {},
   "tasks": {
     "2.0": {
       "taskId": "2.0",
@@ -848,20 +842,38 @@
           "taskId": "9.5",
           "title": "US5 — Local-only applicability (Dim 12 / Phase 5 N/A)",
           "startedAt": "2026-11-28T16:53:56.712Z",
-          "endedAt": null,
+          "endedAt": "2026-11-28T16:54:27.036Z",
           "actor": "agent"
         }
       ],
       "totalsMs": {
-        "agent": 0,
+        "agent": 30324,
         "human": 0,
-        "combined": 0
+        "combined": 30324
+      }
+    },
+    "9.6": {
+      "taskId": "9.6",
+      "title": "US6 — Operator docs + SPECS close for 009",
+      "sessions": [
+        {
+          "taskId": "9.6",
+          "title": "US6 — Operator docs + SPECS close for 009",
+          "startedAt": "2026-11-28T16:54:27.036Z",
+          "endedAt": "2026-11-28T16:55:00.526Z",
+          "actor": "agent"
+        }
+      ],
+      "totalsMs": {
+        "agent": 33490,
+        "human": 0,
+        "combined": 33490
       }
     }
   },
   "summary": {
-    "agentMs": 14104638,
+    "agentMs": 14168452,
     "humanMs": 456649,
-    "combinedMs": 14561287
+    "combinedMs": 14625101
   }
 }

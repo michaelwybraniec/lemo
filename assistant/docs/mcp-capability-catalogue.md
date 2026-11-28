@@ -59,7 +59,7 @@ Human skills index: [`skills-catalogue.md`](./skills-catalogue.md) (§4.4 v1).
 | `remote_repo_url_without_path` | Gap analysis: remote GitHub/GitLab URL without usable `options.repo_path` (008) |
 | `repo_path_missing` | `options.repo_path` set but missing / not a directory (008) |
 | `repo_path_forbidden` | Symlink escape / path safety refuse (008) |
-| *(009 fidelity)* | Gap export: `covered` = repo-backed; `framework_context` = retrieval orientation; missing Dockerfile/compose ≠ Dimension 12; optional `applicability` for local-only N/A |
+| *(009 fidelity)* | Gap export: `covered` = repo-backed; `framework_context` = retrieval orientation; missing Dockerfile/compose ≠ Dimension 12; `applicability` for local-only N/A; allowlist depth ≤ 2; `framework_version` from MANIFEST |
 
 ## MCP Inspector / stdio smoke (SC-001)
 

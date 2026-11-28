@@ -23,7 +23,7 @@
 | T030–T037 | **9.3** US3 depth-2 allowlist | **done** |
 | T040–T046 | **9.4** US4 version + in-scope concepts | **done** |
 | T050–T056 | **9.5** US5 local-only applicability | **done** |
-| T060–T064 | **9.6** US6 operator docs | queued |
+| T060–T064 | **9.6** US6 operator docs | **done** |
 | T070–T074 | polish / SPECS close | after US6 |
 
 Detailed split:
@@ -192,11 +192,11 @@ Clarify locks (2026-11-28): allowlist depth ≤ 2; no new deliverable type; Dock
 **Independent Test**: `quickstart.md` US6 `rg`; matches US1–US5 behaviour  
 **AWP**: **9.6**
 
-- [ ] T060 [P] [US6] Add fidelity subsection to `assistant/docs/install.md` (evidence depth ≤ 2; covered vs framework context; packaging ≠ Dim 12; local-only N/A)
-- [ ] T061 [P] [US6] Add short pointer in `assistant/README.md` and/or root `README.md` assessment section
-- [ ] T062 [US6] Expand `assistant/docs/mcp-capability-catalogue.md` with 009 export fields / mapping rules
-- [ ] T063 [US6] Unreleased bullet in root `CHANGELOG.md` for gap evidence fidelity
-- [ ] T064 [US6] Run `quickstart.md` US6 docs smoke + confirm SC-006 checklist note
+- [x] T060 [P] [US6] Add fidelity subsection to `assistant/docs/install.md` (evidence depth ≤ 2; covered vs framework context; packaging ≠ Dim 12; local-only N/A)
+- [x] T061 [P] [US6] Add short pointer in `assistant/README.md` and/or root `README.md` assessment section
+- [x] T062 [US6] Expand `assistant/docs/mcp-capability-catalogue.md` with 009 export fields / mapping rules
+- [x] T063 [US6] Unreleased bullet in root `CHANGELOG.md` for gap evidence fidelity
+- [x] T064 [US6] Run `quickstart.md` US6 docs smoke + confirm SC-006 checklist note
 
 **Checkpoint**: SC-006 demonstrable
 
@@ -206,11 +206,11 @@ Clarify locks (2026-11-28): allowlist depth ≤ 2; no new deliverable type; Dock
 
 **Purpose**: Close feature chronology after US1–US6
 
-- [ ] T070 [P] Run focused pytest: `assistant/tests/repo_evidence/` + `assistant/tests/deliverables/` (009-related) + 008 regression refuse/path
-- [ ] T071 Update `assistant/specs/SPECS.md` — queue/ship 009; handoff 008→009; set **Active now**
-- [ ] T072 [P] Tick OPEN-QUESTIONS / BASE-COVERAGE only if new OQs opened (else N/A note)
-- [ ] T073 Verify constitution: no `framework/` or fixture writes in tests
-- [ ] T074 Mark AWP parent rollup when cards `9.1`–`9.6` closed
+- [x] T070 [P] Run focused pytest: `assistant/tests/repo_evidence/` + `assistant/tests/deliverables/` (009-related) + 008 regression refuse/path
+- [x] T071 Update `assistant/specs/SPECS.md` — queue/ship 009; handoff 008→009; set **Active now**
+- [x] T072 [P] Tick OPEN-QUESTIONS / BASE-COVERAGE only if new OQs opened (else N/A note)
+- [x] T073 Verify constitution: no `framework/` or fixture writes in tests
+- [x] T074 Mark AWP parent rollup when cards `9.1`–`9.6` closed
 
 ---
 

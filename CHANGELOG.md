@@ -13,6 +13,7 @@ Assistant/runtime changes that matter to operators are listed under the same hea
 - After rename to the `lemo` repo: point Cursor/Desktop MCP `command` at `assistant/.venv/bin/lemo-mcp` and `LEMO_FRAMEWORK_PATH` at `framework/` under this checkout; recreate `.venv` if shebangs still reference an old path (e.g. `one-front-framework`).
 - Repo-grounded gap analysis (008): refuse bare remote GitHub URLs; optional `options.repo_path` thin local evidence; curated `skill-codebase-current-state`; operator docs in install.md / README.
 - Gap analysis **8.7**: synthesize concrete Phase 1 / Dimensions 8–9–12 gaps from allowlisted local files (not empty gaps + raw retrieval dump).
+- Gap analysis **009** fidelity: depth ≤ 2 allowlist; `covered` vs `framework_context`; no Docker→Dimension 12; MANIFEST framework version + in-scope concepts; local-only Dim 12/Phase 5 applicability.
 
 ## 2.1 — Operability pack
 

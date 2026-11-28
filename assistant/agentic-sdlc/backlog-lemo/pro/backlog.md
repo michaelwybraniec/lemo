@@ -8,19 +8,12 @@
 - **OQ tracker:** [`../../../specs/OPEN-QUESTIONS.md`](../../../specs/OPEN-QUESTIONS.md)
 - Phase mapping: AWP Task 2 → Speckit `002`, … Task 7 → `007` (Task 1 = Phase 0, **completed**)
 - **Ship complete through Phase 6 (2026-11-27):** Parents `1.0`–`7.0` under `tasks/completed/`. Speckit `001`–`007` shipped.
-- **Active (2026-11-28):** Phase 8 / Speckit `009-gap-evidence-fidelity` — AWP `9.0`–`9.6` (awp auto).
+- **Active (2026-11-28):** Speckit `010` define next · Phase 8 / Speckit `009` **shipped** (`9.0`–`9.6`).
 - Phase 7 / Speckit `008` shipped (`8.0`–`8.5`, `8.7`; US6 deferred).
 
 ## Planned Tasks
 
-### Phase 8 — Speckit `009` (cards 9.0–9.6)
-- [ ] [Task 9.0: Foundation — schema / fixtures / mapping stub](tasks/planned/task-9.0.md)
-- [ ] [Task 9.1: US1 — Dim / packaging mapping](tasks/planned/task-9.1.md)
-- [ ] [Task 9.2: US2 — Covered vs framework context](tasks/planned/task-9.2.md)
-- [ ] [Task 9.3: US3 — Depth-2 allowlist](tasks/planned/task-9.3.md)
-- [ ] [Task 9.4: US4 — Framework version + concepts](tasks/planned/task-9.4.md)
-- [ ] [Task 9.5: US5 — Local-only applicability](tasks/planned/task-9.5.md)
-- [ ] [Task 9.6: US6 — Docs + SPECS close](tasks/planned/task-9.6.md)
+*None — Phase 8 / Speckit `009` completed. Next: Speckit `010` (define → plan). `008` US6 remote fetch remains deferred.*
 
 ## Unplanned Tasks
 
@@ -85,6 +78,16 @@
 - [x] [Task 8.4: US4 — Operator docs](tasks/completed/task-8.4.md)
 - [x] [Task 8.5: US5 — Market framing bounds](tasks/completed/task-8.5.md)
 - [x] [Task 8.7: Local-evidence → concrete gaps](tasks/completed/task-8.7.md)
+
+### Phase 8 — Speckit `009` (cards 9.0–9.6)
+- [x] [Task 9.0: Foundation — schema / fixtures / mapping stub](tasks/completed/task-9.0.md)
+- [x] [Task 9.1: US1 — Dim / packaging mapping](tasks/completed/task-9.1.md)
+- [x] [Task 9.2: US2 — Covered vs framework context](tasks/completed/task-9.2.md)
+- [x] [Task 9.3: US3 — Depth-2 allowlist](tasks/completed/task-9.3.md)
+- [x] [Task 9.4: US4 — Framework version + concepts](tasks/completed/task-9.4.md)
+- [x] [Task 9.5: US5 — Local-only applicability](tasks/completed/task-9.5.md)
+- [x] [Task 9.6: US6 — Docs + SPECS close](tasks/completed/task-9.6.md)
+
 
 ---
 

@@ -1,6 +1,27 @@
 {
   "events": [
     {
+      "at": "2026-11-28T16:55:00.525Z",
+      "kind": "moved",
+      "taskId": "9.6",
+      "title": "US6 — Operator docs + SPECS close for 009",
+      "message": "Moved to Completed · Status → Completed — US6 — Operator docs + SPECS close for 009"
+    },
+    {
+      "at": "2026-11-28T16:54:27.036Z",
+      "kind": "moved",
+      "taskId": "9.6",
+      "title": "US6 — Operator docs + SPECS close for 009",
+      "message": "Moved to In Progress · Status → In Progress — US6 — Operator docs + SPECS close for 009"
+    },
+    {
+      "at": "2026-11-28T16:54:27.036Z",
+      "kind": "moved",
+      "taskId": "9.5",
+      "title": "US5 — Local-only applicability (Dim 12 / Phase 5 N/A)",
+      "message": "Moved to Completed · Status → Completed — US5 — Local-only applicability (Dim 12 / Phase 5 N/A)"
+    },
+    {
       "at": "2026-11-28T16:53:56.711Z",
       "kind": "moved",
       "taskId": "9.5",

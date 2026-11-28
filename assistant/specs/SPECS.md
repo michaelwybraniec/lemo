@@ -15,6 +15,8 @@
 | 5 | [`006-capabilities-deliverables`](./006-capabilities-deliverables/) | **Excellent** (evidence-gated) | **shipped** 2026-11-27 (AWP 6.1–6.4; ADR-0005) |
 | 6 | [`007-packaging-ops-qa`](./007-packaging-ops-qa/) | **Excellent** | **shipped** 2026-11-27 (AWP 7.1–7.5; ADR-0006) |
 | 7 | [`008-repo-grounded-assessment`](./008-repo-grounded-assessment/) | **Excellent** (define) | **shipped** 2026-11-28 (AWP **8.0**–**8.5**, **8.7** local-gap synth; US6 deferred) |
+| 8 | [`009-gap-evidence-fidelity`](./009-gap-evidence-fidelity/) | **Excellent** (define) | **shipped** 2026-11-28 (AWP **9.0**–**9.6**) |
+| 9 | [`010-lemo-client-surface`](./010-lemo-client-surface/) | **Excellent** (define + plan) | **plan complete** 2026-11-28 — `assistant/client/` + localhost HTTP; tasks next |
 
 ## How to work
 
@@ -38,4 +40,4 @@
 
 **Handoff 008 complete:** Remote URL refuse; `options.repo_path` thin evidence; curated codebase skill; operator docs; market abstain bounds. US6 authenticated remote fetch remains deferred.
 
-**Active now:** Speckit chronology through `008` · AWP `8.0`–`8.5` **shipped** · US6 deferred.
+**Active now:** Speckit `009` (fidelity) ship track · Speckit `010-lemo-client-surface` **plan complete** (`/speckit-tasks` next; AWP **10.0–10.7**) · `008` US6 remote fetch deferred.

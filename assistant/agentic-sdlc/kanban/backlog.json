@@ -2,7 +2,7 @@
   "meta": {
     "name": "lemo",
     "type": "pro",
-    "generatedAt": "2026-11-28T16:53:56.585Z",
+    "generatedAt": "2026-11-28T16:55:00.397Z",
     "sourcePath": "backlog-lemo/pro"
   },
   "config": {
@@ -55,99 +55,8 @@
   },
   "columns": {
     "unplanned": [],
-    "planned": [
-      {
-        "id": "9.6",
-        "title": "US6 — Operator docs + SPECS close for 009",
-        "status": "pending",
-        "column": "planned",
-        "priority": "medium",
-        "owner": "Dev Team",
-        "description": "Docs for evidence depth, covered vs context, Dim 12 mapping, local-only N/A; CHANGELOG; SPECS.md handoff; focused pytest regression.",
-        "descriptionPeek": "Docs for evidence depth, covered vs context, Dim 12 mapping, local-only N/A; CH…",
-        "dependencies": [
-          "9.5"
-        ],
-        "dependencyCount": 1,
-        "acceptanceCriteria": [
-          "install.md + README fidelity notes",
-          "mcp-capability-catalogue updated",
-          "CHANGELOG Unreleased bullet",
-          "SPECS.md 009 status + Active now",
-          "Focused tests green"
-        ],
-        "notes": "",
-        "risk": "",
-        "activity": [
-          {
-            "at": "",
-            "message": "2026-11-28 — Queued",
-            "kind": "updated"
-          }
-        ],
-        "activityPeek": "2026-11-28 — Queued",
-        "lastUpdated": "2026-11-28T16:50:40.291Z",
-        "sourcePath": "backlog-lemo/pro/tasks/planned/task-9.6.md",
-        "timeSpent": {
-          "agentMs": 0,
-          "humanMs": 0,
-          "combinedMs": 0,
-          "isActive": false
-        }
-      }
-    ],
-    "inProgress": [
-      {
-        "id": "9.5",
-        "title": "US5 — Local-only applicability (Dim 12 / Phase 5 N/A)",
-        "status": "in_progress",
-        "column": "inProgress",
-        "priority": "medium",
-        "owner": "Dev Team",
-        "description": "Applicability marks; local-only → out_of_scope for Dim 12 / Phase 5; suppress false packaging gaps.",
-        "descriptionPeek": "Applicability marks; local-only → out_of_scope for Dim 12 / Phase 5; suppress f…",
-        "dependencies": [
-          "9.1"
-        ],
-        "dependencyCount": 1,
-        "acceptanceCriteria": [
-          "body.applicability with enum statuses",
-          "local_only_tool fixture → out_of_scope",
-          "production-shaped case not blanket N/A",
-          "markdown renders applicability"
-        ],
-        "notes": "",
-        "risk": "",
-        "activity": [
-          {
-            "at": "2026-11-28T16:53:56.711Z",
-            "message": "Moved to In Progress · Status → In Progress — US5 — Local-only applicability (Dim 12 / Phase 5 N/A)",
-            "kind": "updated",
-            "taskId": "9.5",
-            "title": "US5 — Local-only applicability (Dim 12 / Phase 5 N/A)"
-          },
-          {
-            "at": "",
-            "message": "2026-11-28 16:53 — 9.4 done 3749b65; start 9.5 local-only applicability",
-            "kind": "updated"
-          },
-          {
-            "at": "",
-            "message": "2026-11-28 — Queued",
-            "kind": "updated"
-          }
-        ],
-        "activityPeek": "Moved to In Progress · Status → In Progress — US5 — Local-only applicability (Dim 12 / Phase 5 N/A)",
-        "lastUpdated": "2026-11-28T16:53:56.580Z",
-        "sourcePath": "backlog-lemo/pro/tasks/planned/task-9.5.md",
-        "timeSpent": {
-          "agentMs": 0,
-          "humanMs": 0,
-          "combinedMs": 0,
-          "isActive": true
-        }
-      }
-    ],
+    "planned": [],
+    "inProgress": [],
     "completed": [
       {
         "id": "1.0",
@@ -3140,13 +3049,6 @@
         "risk": "",
         "activity": [
           {
-            "at": "2026-11-28T16:53:56.711Z",
-            "message": "Moved to Completed · Status → Completed — US4 — Framework version + in-scope concepts",
-            "kind": "updated",
-            "taskId": "9.4",
-            "title": "US4 — Framework version + in-scope concepts"
-          },
-          {
             "at": "",
             "message": "2026-11-28 16:53 — 9.4 done 3749b65; start 9.5 local-only applicability",
             "kind": "updated"
@@ -3167,7 +3069,7 @@
             "kind": "updated"
           }
         ],
-        "activityPeek": "Moved to Completed · Status → Completed — US4 — Framework version + in-scope concepts",
+        "activityPeek": "2026-11-28 — Queued",
         "lastUpdated": "2026-11-28T16:53:56.580Z",
         "sourcePath": "backlog-lemo/pro/tasks/completed/task-9.4.md",
         "timeSpent": {
@@ -3176,99 +3078,119 @@
           "combinedMs": 31415,
           "isActive": false
         }
+      },
+      {
+        "id": "9.5",
+        "title": "US5 — Local-only applicability (Dim 12 / Phase 5 N/A)",
+        "status": "completed",
+        "column": "completed",
+        "priority": "medium",
+        "owner": "Dev Team",
+        "description": "Applicability marks; local-only → out_of_scope for Dim 12 / Phase 5; suppress false packaging gaps.",
+        "descriptionPeek": "Applicability marks; local-only → out_of_scope for Dim 12 / Phase 5; suppress f…",
+        "dependencies": [
+          "9.1"
+        ],
+        "dependencyCount": 1,
+        "acceptanceCriteria": [
+          "body.applicability with enum statuses",
+          "local_only_tool fixture → out_of_scope",
+          "production-shaped case not blanket N/A",
+          "markdown renders applicability"
+        ],
+        "notes": "",
+        "risk": "",
+        "activity": [
+          {
+            "at": "",
+            "message": "2026-11-28 16:54 — 9.5 done 04e93b5; start 9.6 docs + SPECS close",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 16:54 — Status reset — task 9.6 started",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 16:53 — 9.4 done 3749b65; start 9.5 local-only applicability",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 — Queued",
+            "kind": "updated"
+          }
+        ],
+        "activityPeek": "2026-11-28 — Queued",
+        "lastUpdated": "2026-11-28T16:54:26.836Z",
+        "sourcePath": "backlog-lemo/pro/tasks/completed/task-9.5.md",
+        "timeSpent": {
+          "agentMs": 30324,
+          "humanMs": 0,
+          "combinedMs": 30324,
+          "isActive": false
+        }
+      },
+      {
+        "id": "9.6",
+        "title": "US6 — Operator docs + SPECS close for 009",
+        "status": "completed",
+        "column": "completed",
+        "priority": "medium",
+        "owner": "Dev Team",
+        "description": "Docs for evidence depth, covered vs context, Dim 12 mapping, local-only N/A; CHANGELOG; SPECS.md handoff; focused pytest regression.",
+        "descriptionPeek": "Docs for evidence depth, covered vs context, Dim 12 mapping, local-only N/A; CH…",
+        "dependencies": [
+          "9.5"
+        ],
+        "dependencyCount": 1,
+        "acceptanceCriteria": [
+          "install.md + README fidelity notes",
+          "mcp-capability-catalogue updated",
+          "CHANGELOG Unreleased bullet",
+          "SPECS.md 009 status + Active now",
+          "Focused tests green"
+        ],
+        "notes": "",
+        "risk": "",
+        "activity": [
+          {
+            "at": "2026-11-28T16:55:00.525Z",
+            "message": "Moved to Completed · Status → Completed — US6 — Operator docs + SPECS close for 009",
+            "kind": "updated",
+            "taskId": "9.6",
+            "title": "US6 — Operator docs + SPECS close for 009"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 16:55 — 9.6 docs + SPECS close — Phase 8 / Speckit 009 shipped",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 16:54 — 9.5 done 04e93b5; start 9.6 docs + SPECS close",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 — Queued",
+            "kind": "updated"
+          }
+        ],
+        "activityPeek": "Moved to Completed · Status → Completed — US6 — Operator docs + SPECS close for 009",
+        "lastUpdated": "2026-11-28T16:55:00.391Z",
+        "sourcePath": "backlog-lemo/pro/tasks/completed/task-9.6.md",
+        "timeSpent": {
+          "agentMs": 33490,
+          "humanMs": 0,
+          "combinedMs": 33490,
+          "isActive": false
+        }
       }
     ]
   },
   "tasks": {
-    "9.6": {
-      "id": "9.6",
-      "title": "US6 — Operator docs + SPECS close for 009",
-      "status": "pending",
-      "column": "planned",
-      "priority": "medium",
-      "owner": "Dev Team",
-      "description": "Docs for evidence depth, covered vs context, Dim 12 mapping, local-only N/A; CHANGELOG; SPECS.md handoff; focused pytest regression.",
-      "descriptionPeek": "Docs for evidence depth, covered vs context, Dim 12 mapping, local-only N/A; CH…",
-      "dependencies": [
-        "9.5"
-      ],
-      "dependencyCount": 1,
-      "acceptanceCriteria": [
-        "install.md + README fidelity notes",
-        "mcp-capability-catalogue updated",
-        "CHANGELOG Unreleased bullet",
-        "SPECS.md 009 status + Active now",
-        "Focused tests green"
-      ],
-      "notes": "",
-      "risk": "",
-      "activity": [
-        {
-          "at": "",
-          "message": "2026-11-28 — Queued",
-          "kind": "updated"
-        }
-      ],
-      "activityPeek": "2026-11-28 — Queued",
-      "lastUpdated": "2026-11-28T16:50:40.291Z",
-      "sourcePath": "backlog-lemo/pro/tasks/planned/task-9.6.md",
-      "timeSpent": {
-        "agentMs": 0,
-        "humanMs": 0,
-        "combinedMs": 0,
-        "isActive": false
-      }
-    },
-    "9.5": {
-      "id": "9.5",
-      "title": "US5 — Local-only applicability (Dim 12 / Phase 5 N/A)",
-      "status": "in_progress",
-      "column": "inProgress",
-      "priority": "medium",
-      "owner": "Dev Team",
-      "description": "Applicability marks; local-only → out_of_scope for Dim 12 / Phase 5; suppress false packaging gaps.",
-      "descriptionPeek": "Applicability marks; local-only → out_of_scope for Dim 12 / Phase 5; suppress f…",
-      "dependencies": [
-        "9.1"
-      ],
-      "dependencyCount": 1,
-      "acceptanceCriteria": [
-        "body.applicability with enum statuses",
-        "local_only_tool fixture → out_of_scope",
-        "production-shaped case not blanket N/A",
-        "markdown renders applicability"
-      ],
-      "notes": "",
-      "risk": "",
-      "activity": [
-        {
-          "at": "2026-11-28T16:53:56.711Z",
-          "message": "Moved to In Progress · Status → In Progress — US5 — Local-only applicability (Dim 12 / Phase 5 N/A)",
-          "kind": "updated",
-          "taskId": "9.5",
-          "title": "US5 — Local-only applicability (Dim 12 / Phase 5 N/A)"
-        },
-        {
-          "at": "",
-          "message": "2026-11-28 16:53 — 9.4 done 3749b65; start 9.5 local-only applicability",
-          "kind": "updated"
-        },
-        {
-          "at": "",
-          "message": "2026-11-28 — Queued",
-          "kind": "updated"
-        }
-      ],
-      "activityPeek": "Moved to In Progress · Status → In Progress — US5 — Local-only applicability (Dim 12 / Phase 5 N/A)",
-      "lastUpdated": "2026-11-28T16:53:56.580Z",
-      "sourcePath": "backlog-lemo/pro/tasks/planned/task-9.5.md",
-      "timeSpent": {
-        "agentMs": 0,
-        "humanMs": 0,
-        "combinedMs": 0,
-        "isActive": true
-      }
-    },
     "1.0": {
       "id": "1.0",
       "title": "Phase 0: Speckit + AWP init under assistant/; constitution and boundaries",
@@ -6260,13 +6182,6 @@
       "risk": "",
       "activity": [
         {
-          "at": "2026-11-28T16:53:56.711Z",
-          "message": "Moved to Completed · Status → Completed — US4 — Framework version + in-scope concepts",
-          "kind": "updated",
-          "taskId": "9.4",
-          "title": "US4 — Framework version + in-scope concepts"
-        },
-        {
           "at": "",
           "message": "2026-11-28 16:53 — 9.4 done 3749b65; start 9.5 local-only applicability",
           "kind": "updated"
@@ -6287,7 +6202,7 @@
           "kind": "updated"
         }
       ],
-      "activityPeek": "Moved to Completed · Status → Completed — US4 — Framework version + in-scope concepts",
+      "activityPeek": "2026-11-28 — Queued",
       "lastUpdated": "2026-11-28T16:53:56.580Z",
       "sourcePath": "backlog-lemo/pro/tasks/completed/task-9.4.md",
       "timeSpent": {
@@ -6296,9 +6211,145 @@
         "combinedMs": 31415,
         "isActive": false
       }
+    },
+    "9.5": {
+      "id": "9.5",
+      "title": "US5 — Local-only applicability (Dim 12 / Phase 5 N/A)",
+      "status": "completed",
+      "column": "completed",
+      "priority": "medium",
+      "owner": "Dev Team",
+      "description": "Applicability marks; local-only → out_of_scope for Dim 12 / Phase 5; suppress false packaging gaps.",
+      "descriptionPeek": "Applicability marks; local-only → out_of_scope for Dim 12 / Phase 5; suppress f…",
+      "dependencies": [
+        "9.1"
+      ],
+      "dependencyCount": 1,
+      "acceptanceCriteria": [
+        "body.applicability with enum statuses",
+        "local_only_tool fixture → out_of_scope",
+        "production-shaped case not blanket N/A",
+        "markdown renders applicability"
+      ],
+      "notes": "",
+      "risk": "",
+      "activity": [
+        {
+          "at": "",
+          "message": "2026-11-28 16:54 — 9.5 done 04e93b5; start 9.6 docs + SPECS close",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 16:54 — Status reset — task 9.6 started",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 16:53 — 9.4 done 3749b65; start 9.5 local-only applicability",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 — Queued",
+          "kind": "updated"
+        }
+      ],
+      "activityPeek": "2026-11-28 — Queued",
+      "lastUpdated": "2026-11-28T16:54:26.836Z",
+      "sourcePath": "backlog-lemo/pro/tasks/completed/task-9.5.md",
+      "timeSpent": {
+        "agentMs": 30324,
+        "humanMs": 0,
+        "combinedMs": 30324,
+        "isActive": false
+      }
+    },
+    "9.6": {
+      "id": "9.6",
+      "title": "US6 — Operator docs + SPECS close for 009",
+      "status": "completed",
+      "column": "completed",
+      "priority": "medium",
+      "owner": "Dev Team",
+      "description": "Docs for evidence depth, covered vs context, Dim 12 mapping, local-only N/A; CHANGELOG; SPECS.md handoff; focused pytest regression.",
+      "descriptionPeek": "Docs for evidence depth, covered vs context, Dim 12 mapping, local-only N/A; CH…",
+      "dependencies": [
+        "9.5"
+      ],
+      "dependencyCount": 1,
+      "acceptanceCriteria": [
+        "install.md + README fidelity notes",
+        "mcp-capability-catalogue updated",
+        "CHANGELOG Unreleased bullet",
+        "SPECS.md 009 status + Active now",
+        "Focused tests green"
+      ],
+      "notes": "",
+      "risk": "",
+      "activity": [
+        {
+          "at": "2026-11-28T16:55:00.525Z",
+          "message": "Moved to Completed · Status → Completed — US6 — Operator docs + SPECS close for 009",
+          "kind": "updated",
+          "taskId": "9.6",
+          "title": "US6 — Operator docs + SPECS close for 009"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 16:55 — 9.6 docs + SPECS close — Phase 8 / Speckit 009 shipped",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 16:54 — 9.5 done 04e93b5; start 9.6 docs + SPECS close",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 — Queued",
+          "kind": "updated"
+        }
+      ],
+      "activityPeek": "Moved to Completed · Status → Completed — US6 — Operator docs + SPECS close for 009",
+      "lastUpdated": "2026-11-28T16:55:00.391Z",
+      "sourcePath": "backlog-lemo/pro/tasks/completed/task-9.6.md",
+      "timeSpent": {
+        "agentMs": 33490,
+        "humanMs": 0,
+        "combinedMs": 33490,
+        "isActive": false
+      }
     }
   },
   "recentEvents": [
+    {
+      "at": "2026-11-28T16:55:00.525Z",
+      "taskId": "9.6",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "US6 — Operator docs + SPECS close for 009",
+      "message": "Moved to Completed · Status → Completed — US6 — Operator docs + SPECS close for 009"
+    },
+    {
+      "at": "2026-11-28T16:54:27.036Z",
+      "taskId": "9.6",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "US6 — Operator docs + SPECS close for 009",
+      "message": "Moved to In Progress · Status → In Progress — US6 — Operator docs + SPECS close for 009"
+    },
+    {
+      "at": "2026-11-28T16:54:27.036Z",
+      "taskId": "9.5",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "US5 — Local-only applicability (Dim 12 / Phase 5 N/A)",
+      "message": "Moved to Completed · Status → Completed — US5 — Local-only applicability (Dim 12 / Phase 5 N/A)"
+    },
     {
       "at": "2026-11-28T16:53:56.711Z",
       "taskId": "9.5",
@@ -7171,42 +7222,11 @@
       "kind": "moved",
       "title": "Curated skills + NL discover + MCP",
       "message": "Moved to Completed · Status → Completed — Curated skills + NL discover + MCP"
-    },
-    {
-      "at": "2026-11-27T16:47:42.320Z",
-      "taskId": "5.3",
-      "path": "task-5.3.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Curated skills + NL discover + MCP",
-      "message": "Updated — Curated skills + NL discover + MCP"
-    },
-    {
-      "at": "2026-11-27T16:47:39.333Z",
-      "taskId": "5.3",
-      "path": "task-5.3.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Curated skills + NL discover + MCP",
-      "message": "Updated — Curated skills + NL discover + MCP"
-    },
-    {
-      "at": "2026-11-27T16:45:29.725Z",
-      "taskId": "5.2",
-      "path": "task-5.2.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Browse / related + MCP catalogue tools",
-      "message": "Updated — Browse / related + MCP catalogue tools"
     }
   ],
   "boardHealth": {
-    "inProgressIds": [
-      "9.5"
-    ],
-    "pendingPlannedIds": [
-      "9.6"
-    ],
+    "inProgressIds": [],
+    "pendingPlannedIds": [],
     "completedIds": [
       "1.0",
       "1.1",
@@ -7262,20 +7282,20 @@
       "9.1",
       "9.2",
       "9.3",
-      "9.4"
+      "9.4",
+      "9.5",
+      "9.6"
     ],
     "warnings": []
   },
   "_warnings": [],
   "timeDashboard": {
-    "agentMs": 14104638,
+    "agentMs": 14168452,
     "humanMs": 456649,
-    "combinedMs": 14561287,
-    "updatedAt": "2026-11-28T16:53:56.712Z",
-    "taskCount": 46,
-    "activeTaskIds": [
-      "9.5"
-    ]
+    "combinedMs": 14625101,
+    "updatedAt": "2026-11-28T16:55:00.526Z",
+    "taskCount": 47,
+    "activeTaskIds": []
   },
   "appRun": {
     "hasPackageJson": false,
@@ -7287,9 +7307,9 @@
     "oneLiner": "npm install && npm run dev"
   },
   "boardProgress": {
-    "completed": 55,
+    "completed": 57,
     "total": 57,
-    "remaining": 2,
-    "percent": 96
+    "remaining": 0,
+    "percent": 100
   }
 }

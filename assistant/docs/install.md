@@ -98,7 +98,15 @@ The Lemo mark is advertised by the server itself (`Implementation.icons` from `a
 
 ## Assess a local product repo (008)
 
-`generate_deliverable(type="gap_analysis", …)` accepts optional **`options.repo_path`** — an **absolute** directory to your product checkout. Lemo reads only a small allowlist of root files (README, package manifests, common configs) and cites them under `body.local_evidence`. It never writes into that tree or into `framework/`.
+`generate_deliverable(type="gap_analysis", …)` accepts optional **`options.repo_path`** — an **absolute** directory to your product checkout. Lemo reads a small allowlist of basenames (README, package manifests, common configs, Dockerfile/compose) at **relative depth 0–2** and cites them under `body.local_evidence`. It never writes into that tree or into `framework/`.
+
+### Gap export fidelity (009)
+
+- **`covered`** = repo-backed findings only (with `local_evidence_paths` when available).
+- **`framework_context`** = retrieved framework passages for orientation — not product coverage.
+- **Missing Dockerfile/compose ≠ Dimension 12.** Dim 12 is ownership, monitoring, severity, recover — packaging absence is not a Dim 12 gap.
+- **Local-only / non-production tools** may mark Dim 12 / Phase 5 as `out_of_scope` under `body.applicability`.
+- Framework version comes from `framework/MANIFEST.json` (override via `options.framework_version`).
 
 **Do not** paste only a GitHub URL. Without a usable `repo_path`, Lemo returns `remote_repo_url_without_path` and asks you to clone locally first.
 

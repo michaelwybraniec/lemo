@@ -33,7 +33,7 @@ This root README is the monorepo + framework map; product depth lives in [`assis
 | [`framework/`](./framework/)                               | Canonical framework Markdown (Parts, Dimensions, Phases) — **read-only for the assistant** |
 | [`scripts/check-manifest.py`](./scripts/check-manifest.py) | Validates `framework/MANIFEST.json` paths                                                  |
 
-**Assess a product checkout:** pass an absolute local `options.repo_path` to `generate_deliverable` (`gap_analysis`). Bare GitHub URLs without a local path are refused (`remote_repo_url_without_path`) — see [`assistant/docs/install.md`](./assistant/docs/install.md#assess-a-local-product-repo-008).
+**Assess a product checkout:** pass an absolute local `options.repo_path` to `generate_deliverable` (`gap_analysis`). Bare GitHub URLs without a local path are refused (`remote_repo_url_without_path`). Fidelity rules (depth ≤ 2 allowlist, covered vs framework context, Dim 12 mapping): [`assistant/docs/install.md`](./assistant/docs/install.md#assess-a-local-product-repo-008).
 
 ## Framework
 
