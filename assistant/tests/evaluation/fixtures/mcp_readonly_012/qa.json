@@ -1,0 +1,9 @@
+{
+  "qa_pairs": [
+    {"id": "q1", "question": "Which MCP tool ranks curated skills without inventing ids?", "answer": "skills_discover"},
+    {"id": "q2", "question": "Which MCP tool returns the health report?", "answer": "health"},
+    {"id": "q3", "question": "Which MCP tool lists enabled capabilities from the matrix?", "answer": "capability_list"},
+    {"id": "q4", "question": "Which MCP tool generates a GapAnalysis deliverable?", "answer": "generate_deliverable"},
+    {"id": "q5", "question": "Which MCP tool validates a deliverable against schema?", "answer": "validate_deliverable"}
+  ]
+}

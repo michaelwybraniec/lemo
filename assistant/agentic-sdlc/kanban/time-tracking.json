@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T22:13:51.861Z",
+  "updatedAt": "2026-11-28T22:14:41.352Z",
   "active": {
-    "12.4": {
-      "startedAt": "2026-11-28T22:13:51.861Z",
+    "12.5": {
+      "startedAt": "2026-11-28T22:14:41.352Z",
       "actor": "agent",
-      "title": "US4 — Anthropic SKILL.md dual packaging + drift check"
+      "title": "US5 — Trajectory + MCP Builder–style read-only evals"
     }
   },
   "tasks": {
@@ -992,6 +992,24 @@
           "taskId": "12.4",
           "title": "US4 — Anthropic SKILL.md dual packaging + drift check",
           "startedAt": "2026-11-28T22:13:51.861Z",
+          "endedAt": "2026-11-28T22:14:41.352Z",
+          "actor": "agent"
+        }
+      ],
+      "totalsMs": {
+        "agent": 49491,
+        "human": 0,
+        "combined": 49491
+      }
+    },
+    "12.5": {
+      "taskId": "12.5",
+      "title": "US5 — Trajectory + MCP Builder–style read-only evals",
+      "sessions": [
+        {
+          "taskId": "12.5",
+          "title": "US5 — Trajectory + MCP Builder–style read-only evals",
+          "startedAt": "2026-11-28T22:14:41.352Z",
           "endedAt": null,
           "actor": "agent"
         }
@@ -1004,8 +1022,8 @@
     }
   },
   "summary": {
-    "agentMs": 14533422,
+    "agentMs": 14582913,
     "humanMs": 456649,
-    "combinedMs": 14990071
+    "combinedMs": 15039562
   }
 }

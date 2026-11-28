@@ -11,6 +11,8 @@
 | abstain | OOD / unrelated situations |
 | deliverable | GapAnalysis schema OK + refuse unsupported |
 | security | framework write-deny; confidential MCP redaction |
+| skills_trajectory (012) | discover → expected skill id / tool policy; fabricate negatives |
+| mcp_readonly_012 | ≥5 verifiable Q→tool-name answers; no framework writes |
 
 Run:
 
@@ -18,6 +20,8 @@ Run:
 cd assistant
 source .venv/bin/activate
 pytest tests/evaluation tests/security -q
+# 012 portable skills:
+pytest tests/evaluation/test_skills_trajectory_012.py tests/evaluation/test_mcp_readonly_012.py -q
 # or full gate:
 pytest -q
 ```

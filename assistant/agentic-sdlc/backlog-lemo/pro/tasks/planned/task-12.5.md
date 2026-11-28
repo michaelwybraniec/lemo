@@ -1,6 +1,6 @@
 # Task ID: 12.5
 # Title: US5 — Trajectory + MCP Builder–style read-only evals
-# Status: [ ] Pending
+# Status: [~] In Progress
 # Priority: medium
 # Owner: Dev Team
 # Estimated Effort: 3h
@@ -39,6 +39,7 @@ Skipping contract fields or inventing skills breaks portable Spec→Skill→Tool
 - `assistant/docs/skills-catalogue.md` · ADR-0008 (when present)
 
 ## Activity
+- 2026-11-28 22:14 — 12.4 done; start 12.5 trajectory + MCP read-only evals
 - 2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)
 
 ## Completed

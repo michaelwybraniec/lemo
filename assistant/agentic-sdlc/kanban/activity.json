@@ -1,6 +1,20 @@
 {
   "events": [
     {
+      "at": "2026-11-28T22:14:41.351Z",
+      "kind": "moved",
+      "taskId": "12.5",
+      "title": "US5 — Trajectory + MCP Builder–style read-only evals",
+      "message": "Moved to In Progress · Status → In Progress — US5 — Trajectory + MCP Builder–style read-only evals"
+    },
+    {
+      "at": "2026-11-28T22:14:41.351Z",
+      "kind": "moved",
+      "taskId": "12.4",
+      "title": "US4 — Anthropic SKILL.md dual packaging + drift check",
+      "message": "Moved to Completed · Status → Completed — US4 — Anthropic SKILL.md dual packaging + drift check"
+    },
+    {
       "at": "2026-11-28T22:13:51.859Z",
       "kind": "moved",
       "taskId": "12.4",

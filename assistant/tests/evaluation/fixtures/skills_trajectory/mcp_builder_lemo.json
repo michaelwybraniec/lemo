@@ -1,0 +1,8 @@
+{
+  "id": "traj-mcp-builder",
+  "situation": "add MCP tool to Lemo and write MCP evaluations",
+  "expect_skill_ids": ["skill-mcp-builder-lemo"],
+  "expect_top_skill": "skill-mcp-builder-lemo",
+  "expect_required_tools": [],
+  "negative": false
+}

@@ -1,0 +1,8 @@
+{
+  "id": "traj-codebase",
+  "situation": "assess local product codebase for market readiness",
+  "expect_skill_ids": ["skill-codebase-current-state"],
+  "expect_top_skill": "skill-codebase-current-state",
+  "expect_required_tools": [],
+  "negative": false
+}
