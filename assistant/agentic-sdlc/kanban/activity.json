@@ -1,6 +1,20 @@
 {
   "events": [
     {
+      "at": "2026-11-28T22:13:51.859Z",
+      "kind": "moved",
+      "taskId": "12.4",
+      "title": "US4 — Anthropic SKILL.md dual packaging + drift check",
+      "message": "Moved to In Progress · Status → In Progress — US4 — Anthropic SKILL.md dual packaging + drift check"
+    },
+    {
+      "at": "2026-11-28T22:13:51.859Z",
+      "kind": "moved",
+      "taskId": "12.3",
+      "title": "US3 — Domain ship-set upgrade + spine skills",
+      "message": "Moved to Completed · Status → Completed — US3 — Domain ship-set upgrade + spine skills"
+    },
+    {
       "at": "2026-11-28T22:12:45.935Z",
       "kind": "moved",
       "taskId": "12.3",

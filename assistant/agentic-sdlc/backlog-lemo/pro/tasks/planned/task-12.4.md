@@ -1,6 +1,6 @@
 # Task ID: 12.4
 # Title: US4 — Anthropic SKILL.md dual packaging + drift check
-# Status: [ ] Pending
+# Status: [~] In Progress
 # Priority: high
 # Owner: Dev Team
 # Estimated Effort: 3h
@@ -39,6 +39,7 @@ Skipping contract fields or inventing skills breaks portable Spec→Skill→Tool
 - `assistant/docs/skills-catalogue.md` · ADR-0008 (when present)
 
 ## Activity
+- 2026-11-28 22:13 — 12.3 done; start 12.4 Anthropic SKILL dual packaging
 - 2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)
 
 ## Completed

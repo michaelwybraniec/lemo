@@ -41,13 +41,14 @@ Ids (target): four upgraded + `skill-user-spec-write` + `skill-gap-analysis-comp
 ## US4 — Export package
 
 ```bash
-# After export CLI/use case exists (name TBD in tasks):
-# python -m lemo … export-skills   OR pytest tests/skills/test_export.py
-pytest tests/skills/ -k export -q
+cd assistant
+python -m lemo.application.skills.export
+python -m lemo.application.skills.export --check
+pytest tests/skills/test_export.py -q --no-cov
 ```
 
-- `assistant/data/catalogue/skills/<id>/SKILL.md` exists  
-- Drift check: purpose/steps/tool policy match JSON  
+- `assistant/data/catalogue/skills/<id>/SKILL.md` exists for Domain ship set  
+- Drift check: purpose matches JSON (`export_drift` on mismatch)  
 - Follow `SKILL.md` offline for one skill  
 
 ## US5 — Evals

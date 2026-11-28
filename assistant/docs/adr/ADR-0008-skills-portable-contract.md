@@ -29,6 +29,11 @@ writes to `framework/` or `presentation/`.
 
 Empty `required_tools` ⇒ offline-valid. Discover never invents skill ids.
 
+**Export regenerate policy:** commit compiled folders under
+`assistant/data/catalogue/skills/<id>/`. After editing `skills.json`, run
+`python -m lemo.application.skills.export` and commit the diff (or fail CI on
+`python -m lemo.application.skills.export --check`).
+
 ## Consequences
 
 - SC-001…SC-008 enforceable via docs, validate/ship-set, export drift, trajectory, MCP evals.

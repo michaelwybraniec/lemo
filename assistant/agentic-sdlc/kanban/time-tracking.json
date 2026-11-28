@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T22:12:45.935Z",
+  "updatedAt": "2026-11-28T22:13:51.861Z",
   "active": {
-    "12.3": {
-      "startedAt": "2026-11-28T22:12:45.935Z",
+    "12.4": {
+      "startedAt": "2026-11-28T22:13:51.861Z",
       "actor": "agent",
-      "title": "US3 — Domain ship-set upgrade + spine skills"
+      "title": "US4 — Anthropic SKILL.md dual packaging + drift check"
     }
   },
   "tasks": {
@@ -974,20 +974,38 @@
           "taskId": "12.3",
           "title": "US3 — Domain ship-set upgrade + spine skills",
           "startedAt": "2026-11-28T22:12:45.935Z",
+          "endedAt": "2026-11-28T22:13:51.861Z",
+          "actor": "agent"
+        }
+      ],
+      "totalsMs": {
+        "agent": 65926,
+        "human": 0,
+        "combined": 65926
+      }
+    },
+    "12.4": {
+      "taskId": "12.4",
+      "title": "US4 — Anthropic SKILL.md dual packaging + drift check",
+      "sessions": [
+        {
+          "taskId": "12.4",
+          "title": "US4 — Anthropic SKILL.md dual packaging + drift check",
+          "startedAt": "2026-11-28T22:13:51.861Z",
           "endedAt": null,
           "actor": "agent"
         }
       ],
       "totalsMs": {
-        "agent": 1,
+        "agent": 0,
         "human": 0,
-        "combined": 1
+        "combined": 0
       }
     }
   },
   "summary": {
-    "agentMs": 14467497,
+    "agentMs": 14533422,
     "humanMs": 456649,
-    "combinedMs": 14924146
+    "combinedMs": 14990071
   }
 }

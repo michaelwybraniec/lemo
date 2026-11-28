@@ -2,7 +2,7 @@
   "meta": {
     "name": "lemo",
     "type": "pro",
-    "generatedAt": "2026-11-28T22:12:45.811Z",
+    "generatedAt": "2026-11-28T22:13:51.723Z",
     "sourcePath": "backlog-lemo/pro"
   },
   "config": {
@@ -56,45 +56,6 @@
   "columns": {
     "unplanned": [],
     "planned": [
-      {
-        "id": "12.4",
-        "title": "US4 — Anthropic SKILL.md dual packaging + drift check",
-        "status": "pending",
-        "column": "planned",
-        "priority": "high",
-        "owner": "Dev Team",
-        "description": "Implement export.py (export_skill, export_ship_set, check_drift); render SKILL.md + reference/{tool-policy,framework-refs,run-modes}.md under data/catalogue/skills/<id>/; CLI/module entry; commit exports; export_path on entries; ADR regenerate policy; docs dual packaging.",
-        "descriptionPeek": "Implement export.py (export_skill, export_ship_set, check_drift); render SKILL.…",
-        "dependencies": [
-          "12.3"
-        ],
-        "dependencyCount": 1,
-        "acceptanceCriteria": [
-          "Export folders for all DOMAIN_SHIP_SET_IDS",
-          "Drift check fails on purpose mismatch",
-          "reference docs include tool policy + three run modes",
-          "Exports committed or regenerate policy in ADR-0008",
-          "quickstart US4 documents exact command"
-        ],
-        "notes": "",
-        "risk": "Skipping contract fields or inventing skills breaks portable Spec→Skill→Tools promise and Client `011` US3 handoff.",
-        "activity": [
-          {
-            "at": "",
-            "message": "2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)",
-            "kind": "updated"
-          }
-        ],
-        "activityPeek": "2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)",
-        "lastUpdated": "2026-11-28T21:47:30.964Z",
-        "sourcePath": "backlog-lemo/pro/tasks/planned/task-12.4.md",
-        "timeSpent": {
-          "agentMs": 0,
-          "humanMs": 0,
-          "combinedMs": 0,
-          "isActive": false
-        }
-      },
       {
         "id": "12.5",
         "title": "US5 — Trajectory + MCP Builder–style read-only evals",
@@ -215,38 +176,38 @@
     ],
     "inProgress": [
       {
-        "id": "12.3",
-        "title": "US3 — Domain ship-set upgrade + spine skills",
+        "id": "12.4",
+        "title": "US4 — Anthropic SKILL.md dual packaging + drift check",
         "status": "in_progress",
         "column": "inProgress",
         "priority": "high",
         "owner": "Dev Team",
-        "description": "DOMAIN_SHIP_SET_IDS (7); upgrade four existing skills to full contract; add skill-user-spec-write, skill-gap-analysis-compose, skill-mcp-builder-lemo; all required_tools []; offline walk note; docs table + ship_set tests.",
-        "descriptionPeek": "DOMAIN_SHIP_SET_IDS (7); upgrade four existing skills to full contract; add ski…",
+        "description": "Implement export.py (export_skill, export_ship_set, check_drift); render SKILL.md + reference/{tool-policy,framework-refs,run-modes}.md under data/catalogue/skills/<id>/; CLI/module entry; commit exports; export_path on entries; ADR regenerate policy; docs dual packaging.",
+        "descriptionPeek": "Implement export.py (export_skill, export_ship_set, check_drift); render SKILL.…",
         "dependencies": [
-          "12.2"
+          "12.3"
         ],
         "dependencyCount": 1,
         "acceptanceCriteria": [
-          "Seven ship-set skills in skills.json pass validate + validate_ship_set",
-          "All required_tools == []",
-          "MCP-Builder-Lemo has four phases; no invent doctrine",
-          "skills-catalogue + quickstart US3 updated",
-          "ship_set.py ids match JSON"
+          "Export folders for all DOMAIN_SHIP_SET_IDS",
+          "Drift check fails on purpose mismatch",
+          "reference docs include tool policy + three run modes",
+          "Exports committed or regenerate policy in ADR-0008",
+          "quickstart US4 documents exact command"
         ],
         "notes": "",
         "risk": "Skipping contract fields or inventing skills breaks portable Spec→Skill→Tools promise and Client `011` US3 handoff.",
         "activity": [
           {
-            "at": "2026-11-28T22:12:45.935Z",
-            "message": "Moved to In Progress · Status → In Progress — US3 — Domain ship-set upgrade + spine skills",
+            "at": "2026-11-28T22:13:51.859Z",
+            "message": "Moved to In Progress · Status → In Progress — US4 — Anthropic SKILL.md dual packaging + drift check",
             "kind": "updated",
-            "taskId": "12.3",
-            "title": "US3 — Domain ship-set upgrade + spine skills"
+            "taskId": "12.4",
+            "title": "US4 — Anthropic SKILL.md dual packaging + drift check"
           },
           {
             "at": "",
-            "message": "2026-11-28 22:12 — 12.2 done 229189f; start 12.3 Domain ship-set skills",
+            "message": "2026-11-28 22:13 — 12.3 done; start 12.4 Anthropic SKILL dual packaging",
             "kind": "updated"
           },
           {
@@ -255,9 +216,9 @@
             "kind": "updated"
           }
         ],
-        "activityPeek": "Moved to In Progress · Status → In Progress — US3 — Domain ship-set upgrade + spine skills",
-        "lastUpdated": "2026-11-28T22:12:45.796Z",
-        "sourcePath": "backlog-lemo/pro/tasks/planned/task-12.3.md",
+        "activityPeek": "Moved to In Progress · Status → In Progress — US4 — Anthropic SKILL.md dual packaging + drift check",
+        "lastUpdated": "2026-11-28T22:13:51.707Z",
+        "sourcePath": "backlog-lemo/pro/tasks/planned/task-12.4.md",
         "timeSpent": {
           "agentMs": 1,
           "humanMs": 0,
@@ -818,13 +779,6 @@
         "risk": "Skipping contract fields or inventing skills breaks portable Spec→Skill→Tools promise and Client `011` US3 handoff.",
         "activity": [
           {
-            "at": "2026-11-28T22:12:45.935Z",
-            "message": "Moved to Completed · Status → Completed — US2 — SkillEntry contract fields + validate + discover prompt",
-            "kind": "updated",
-            "taskId": "12.2",
-            "title": "US2 — SkillEntry contract fields + validate + discover prompt"
-          },
-          {
             "at": "",
             "message": "2026-11-28 22:12 — 12.2 done 229189f; start 12.3 Domain ship-set skills",
             "kind": "updated"
@@ -845,13 +799,74 @@
             "kind": "updated"
           }
         ],
-        "activityPeek": "Moved to Completed · Status → Completed — US2 — SkillEntry contract fields + validate + discover prompt",
+        "activityPeek": "2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)",
         "lastUpdated": "2026-11-28T22:12:45.796Z",
         "sourcePath": "backlog-lemo/pro/tasks/completed/task-12.2.md",
         "timeSpent": {
           "agentMs": 46951,
           "humanMs": 0,
           "combinedMs": 46951,
+          "isActive": false
+        }
+      },
+      {
+        "id": "12.3",
+        "title": "US3 — Domain ship-set upgrade + spine skills",
+        "status": "completed",
+        "column": "completed",
+        "priority": "high",
+        "owner": "Dev Team",
+        "description": "DOMAIN_SHIP_SET_IDS (7); upgrade four existing skills to full contract; add skill-user-spec-write, skill-gap-analysis-compose, skill-mcp-builder-lemo; all required_tools []; offline walk note; docs table + ship_set tests.",
+        "descriptionPeek": "DOMAIN_SHIP_SET_IDS (7); upgrade four existing skills to full contract; add ski…",
+        "dependencies": [
+          "12.2"
+        ],
+        "dependencyCount": 1,
+        "acceptanceCriteria": [
+          "Seven ship-set skills in skills.json pass validate + validate_ship_set",
+          "All required_tools == []",
+          "MCP-Builder-Lemo has four phases; no invent doctrine",
+          "skills-catalogue + quickstart US3 updated",
+          "ship_set.py ids match JSON"
+        ],
+        "notes": "",
+        "risk": "Skipping contract fields or inventing skills breaks portable Spec→Skill→Tools promise and Client `011` US3 handoff.",
+        "activity": [
+          {
+            "at": "2026-11-28T22:13:51.859Z",
+            "message": "Moved to Completed · Status → Completed — US3 — Domain ship-set upgrade + spine skills",
+            "kind": "updated",
+            "taskId": "12.3",
+            "title": "US3 — Domain ship-set upgrade + spine skills"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 22:13 — 12.3 done; start 12.4 Anthropic SKILL dual packaging",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 22:13 — Status reset — task 12.4 started",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 22:12 — 12.2 done 229189f; start 12.3 Domain ship-set skills",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)",
+            "kind": "updated"
+          }
+        ],
+        "activityPeek": "Moved to Completed · Status → Completed — US3 — Domain ship-set upgrade + spine skills",
+        "lastUpdated": "2026-11-28T22:13:51.707Z",
+        "sourcePath": "backlog-lemo/pro/tasks/completed/task-12.3.md",
+        "timeSpent": {
+          "agentMs": 65926,
+          "humanMs": 0,
+          "combinedMs": 65926,
           "isActive": false
         }
       },
@@ -3653,45 +3668,6 @@
     ]
   },
   "tasks": {
-    "12.4": {
-      "id": "12.4",
-      "title": "US4 — Anthropic SKILL.md dual packaging + drift check",
-      "status": "pending",
-      "column": "planned",
-      "priority": "high",
-      "owner": "Dev Team",
-      "description": "Implement export.py (export_skill, export_ship_set, check_drift); render SKILL.md + reference/{tool-policy,framework-refs,run-modes}.md under data/catalogue/skills/<id>/; CLI/module entry; commit exports; export_path on entries; ADR regenerate policy; docs dual packaging.",
-      "descriptionPeek": "Implement export.py (export_skill, export_ship_set, check_drift); render SKILL.…",
-      "dependencies": [
-        "12.3"
-      ],
-      "dependencyCount": 1,
-      "acceptanceCriteria": [
-        "Export folders for all DOMAIN_SHIP_SET_IDS",
-        "Drift check fails on purpose mismatch",
-        "reference docs include tool policy + three run modes",
-        "Exports committed or regenerate policy in ADR-0008",
-        "quickstart US4 documents exact command"
-      ],
-      "notes": "",
-      "risk": "Skipping contract fields or inventing skills breaks portable Spec→Skill→Tools promise and Client `011` US3 handoff.",
-      "activity": [
-        {
-          "at": "",
-          "message": "2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)",
-          "kind": "updated"
-        }
-      ],
-      "activityPeek": "2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)",
-      "lastUpdated": "2026-11-28T21:47:30.964Z",
-      "sourcePath": "backlog-lemo/pro/tasks/planned/task-12.4.md",
-      "timeSpent": {
-        "agentMs": 0,
-        "humanMs": 0,
-        "combinedMs": 0,
-        "isActive": false
-      }
-    },
     "12.5": {
       "id": "12.5",
       "title": "US5 — Trajectory + MCP Builder–style read-only evals",
@@ -3809,39 +3785,39 @@
         "isActive": false
       }
     },
-    "12.3": {
-      "id": "12.3",
-      "title": "US3 — Domain ship-set upgrade + spine skills",
+    "12.4": {
+      "id": "12.4",
+      "title": "US4 — Anthropic SKILL.md dual packaging + drift check",
       "status": "in_progress",
       "column": "inProgress",
       "priority": "high",
       "owner": "Dev Team",
-      "description": "DOMAIN_SHIP_SET_IDS (7); upgrade four existing skills to full contract; add skill-user-spec-write, skill-gap-analysis-compose, skill-mcp-builder-lemo; all required_tools []; offline walk note; docs table + ship_set tests.",
-      "descriptionPeek": "DOMAIN_SHIP_SET_IDS (7); upgrade four existing skills to full contract; add ski…",
+      "description": "Implement export.py (export_skill, export_ship_set, check_drift); render SKILL.md + reference/{tool-policy,framework-refs,run-modes}.md under data/catalogue/skills/<id>/; CLI/module entry; commit exports; export_path on entries; ADR regenerate policy; docs dual packaging.",
+      "descriptionPeek": "Implement export.py (export_skill, export_ship_set, check_drift); render SKILL.…",
       "dependencies": [
-        "12.2"
+        "12.3"
       ],
       "dependencyCount": 1,
       "acceptanceCriteria": [
-        "Seven ship-set skills in skills.json pass validate + validate_ship_set",
-        "All required_tools == []",
-        "MCP-Builder-Lemo has four phases; no invent doctrine",
-        "skills-catalogue + quickstart US3 updated",
-        "ship_set.py ids match JSON"
+        "Export folders for all DOMAIN_SHIP_SET_IDS",
+        "Drift check fails on purpose mismatch",
+        "reference docs include tool policy + three run modes",
+        "Exports committed or regenerate policy in ADR-0008",
+        "quickstart US4 documents exact command"
       ],
       "notes": "",
       "risk": "Skipping contract fields or inventing skills breaks portable Spec→Skill→Tools promise and Client `011` US3 handoff.",
       "activity": [
         {
-          "at": "2026-11-28T22:12:45.935Z",
-          "message": "Moved to In Progress · Status → In Progress — US3 — Domain ship-set upgrade + spine skills",
+          "at": "2026-11-28T22:13:51.859Z",
+          "message": "Moved to In Progress · Status → In Progress — US4 — Anthropic SKILL.md dual packaging + drift check",
           "kind": "updated",
-          "taskId": "12.3",
-          "title": "US3 — Domain ship-set upgrade + spine skills"
+          "taskId": "12.4",
+          "title": "US4 — Anthropic SKILL.md dual packaging + drift check"
         },
         {
           "at": "",
-          "message": "2026-11-28 22:12 — 12.2 done 229189f; start 12.3 Domain ship-set skills",
+          "message": "2026-11-28 22:13 — 12.3 done; start 12.4 Anthropic SKILL dual packaging",
           "kind": "updated"
         },
         {
@@ -3850,9 +3826,9 @@
           "kind": "updated"
         }
       ],
-      "activityPeek": "Moved to In Progress · Status → In Progress — US3 — Domain ship-set upgrade + spine skills",
-      "lastUpdated": "2026-11-28T22:12:45.796Z",
-      "sourcePath": "backlog-lemo/pro/tasks/planned/task-12.3.md",
+      "activityPeek": "Moved to In Progress · Status → In Progress — US4 — Anthropic SKILL.md dual packaging + drift check",
+      "lastUpdated": "2026-11-28T22:13:51.707Z",
+      "sourcePath": "backlog-lemo/pro/tasks/planned/task-12.4.md",
       "timeSpent": {
         "agentMs": 1,
         "humanMs": 0,
@@ -4411,13 +4387,6 @@
       "risk": "Skipping contract fields or inventing skills breaks portable Spec→Skill→Tools promise and Client `011` US3 handoff.",
       "activity": [
         {
-          "at": "2026-11-28T22:12:45.935Z",
-          "message": "Moved to Completed · Status → Completed — US2 — SkillEntry contract fields + validate + discover prompt",
-          "kind": "updated",
-          "taskId": "12.2",
-          "title": "US2 — SkillEntry contract fields + validate + discover prompt"
-        },
-        {
           "at": "",
           "message": "2026-11-28 22:12 — 12.2 done 229189f; start 12.3 Domain ship-set skills",
           "kind": "updated"
@@ -4438,13 +4407,74 @@
           "kind": "updated"
         }
       ],
-      "activityPeek": "Moved to Completed · Status → Completed — US2 — SkillEntry contract fields + validate + discover prompt",
+      "activityPeek": "2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)",
       "lastUpdated": "2026-11-28T22:12:45.796Z",
       "sourcePath": "backlog-lemo/pro/tasks/completed/task-12.2.md",
       "timeSpent": {
         "agentMs": 46951,
         "humanMs": 0,
         "combinedMs": 46951,
+        "isActive": false
+      }
+    },
+    "12.3": {
+      "id": "12.3",
+      "title": "US3 — Domain ship-set upgrade + spine skills",
+      "status": "completed",
+      "column": "completed",
+      "priority": "high",
+      "owner": "Dev Team",
+      "description": "DOMAIN_SHIP_SET_IDS (7); upgrade four existing skills to full contract; add skill-user-spec-write, skill-gap-analysis-compose, skill-mcp-builder-lemo; all required_tools []; offline walk note; docs table + ship_set tests.",
+      "descriptionPeek": "DOMAIN_SHIP_SET_IDS (7); upgrade four existing skills to full contract; add ski…",
+      "dependencies": [
+        "12.2"
+      ],
+      "dependencyCount": 1,
+      "acceptanceCriteria": [
+        "Seven ship-set skills in skills.json pass validate + validate_ship_set",
+        "All required_tools == []",
+        "MCP-Builder-Lemo has four phases; no invent doctrine",
+        "skills-catalogue + quickstart US3 updated",
+        "ship_set.py ids match JSON"
+      ],
+      "notes": "",
+      "risk": "Skipping contract fields or inventing skills breaks portable Spec→Skill→Tools promise and Client `011` US3 handoff.",
+      "activity": [
+        {
+          "at": "2026-11-28T22:13:51.859Z",
+          "message": "Moved to Completed · Status → Completed — US3 — Domain ship-set upgrade + spine skills",
+          "kind": "updated",
+          "taskId": "12.3",
+          "title": "US3 — Domain ship-set upgrade + spine skills"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 22:13 — 12.3 done; start 12.4 Anthropic SKILL dual packaging",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 22:13 — Status reset — task 12.4 started",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 22:12 — 12.2 done 229189f; start 12.3 Domain ship-set skills",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 — Task created for Phase 11 / Speckit 012 (skills portable contract)",
+          "kind": "updated"
+        }
+      ],
+      "activityPeek": "Moved to Completed · Status → Completed — US3 — Domain ship-set upgrade + spine skills",
+      "lastUpdated": "2026-11-28T22:13:51.707Z",
+      "sourcePath": "backlog-lemo/pro/tasks/completed/task-12.3.md",
+      "timeSpent": {
+        "agentMs": 65926,
+        "humanMs": 0,
+        "combinedMs": 65926,
         "isActive": false
       }
     },
@@ -7246,6 +7276,24 @@
   },
   "recentEvents": [
     {
+      "at": "2026-11-28T22:13:51.859Z",
+      "taskId": "12.4",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "US4 — Anthropic SKILL.md dual packaging + drift check",
+      "message": "Moved to In Progress · Status → In Progress — US4 — Anthropic SKILL.md dual packaging + drift check"
+    },
+    {
+      "at": "2026-11-28T22:13:51.859Z",
+      "taskId": "12.3",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "US3 — Domain ship-set upgrade + spine skills",
+      "message": "Moved to Completed · Status → Completed — US3 — Domain ship-set upgrade + spine skills"
+    },
+    {
       "at": "2026-11-28T22:12:45.935Z",
       "taskId": "12.3",
       "path": "",
@@ -8126,32 +8174,13 @@
       "kind": "moved",
       "title": "MCP generate/validate/capability_list + registry",
       "message": "Moved to In Progress · Status → In Progress — MCP generate/validate/capability_list + registry"
-    },
-    {
-      "at": "2026-11-27T17:15:34.447Z",
-      "taskId": "6.2",
-      "path": "",
-      "type": "moved",
-      "kind": "moved",
-      "title": "GapAnalysis generate + validate + render",
-      "message": "Moved to Completed · Status → Completed — GapAnalysis generate + validate + render"
-    },
-    {
-      "at": "2026-11-27T17:14:14.960Z",
-      "taskId": "6.1",
-      "path": "task-6.1.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Scaffold + curated matrix + GapAnalysis schema",
-      "message": "Updated — Scaffold + curated matrix + GapAnalysis schema"
     }
   ],
   "boardHealth": {
     "inProgressIds": [
-      "12.3"
+      "12.4"
     ],
     "pendingPlannedIds": [
-      "12.4",
       "12.5",
       "12.6",
       "12.7"
@@ -8169,6 +8198,7 @@
       "12.0",
       "12.1",
       "12.2",
+      "12.3",
       "2.0",
       "2.1",
       "2.2",
@@ -8224,13 +8254,13 @@
   },
   "_warnings": [],
   "timeDashboard": {
-    "agentMs": 14467497,
+    "agentMs": 14533423,
     "humanMs": 456649,
-    "combinedMs": 14924146,
-    "updatedAt": "2026-11-28T22:12:45.935Z",
-    "taskCount": 53,
+    "combinedMs": 14990072,
+    "updatedAt": "2026-11-28T22:13:51.861Z",
+    "taskCount": 54,
     "activeTaskIds": [
-      "12.3"
+      "12.4"
     ]
   },
   "appRun": {
@@ -8243,9 +8273,9 @@
     "oneLiner": "npm install && npm run dev"
   },
   "boardProgress": {
-    "completed": 62,
+    "completed": 63,
     "total": 67,
-    "remaining": 5,
-    "percent": 93
+    "remaining": 4,
+    "percent": 94
   }
 }
