@@ -2,7 +2,7 @@
   "meta": {
     "name": "lemo",
     "type": "pro",
-    "generatedAt": "2026-11-28T17:09:13.528Z",
+    "generatedAt": "2026-11-28T17:21:09.795Z",
     "sourcePath": "backlog-lemo/pro"
   },
   "config": {
@@ -3204,13 +3204,6 @@
         "risk": "",
         "activity": [
           {
-            "at": "2026-11-28T17:09:13.668Z",
-            "message": "Moved to Completed · Status → Completed — Evidence fidelity polish — exclude framework/, credit manifests, concept keywords",
-            "kind": "updated",
-            "taskId": "9.8",
-            "title": "Evidence fidelity polish — exclude framework/, credit manifests, concept keywords"
-          },
-          {
             "at": "",
             "message": "2026-11-28 17:09 — 9.8 evidence fidelity polish shipped",
             "kind": "updated"
@@ -3226,13 +3219,67 @@
             "kind": "updated"
           }
         ],
-        "activityPeek": "Moved to Completed · Status → Completed — Evidence fidelity polish — exclude framework/, credit manifests, concept keywords",
+        "activityPeek": "2026-11-28 — Queued after 009 retest",
         "lastUpdated": "2026-11-28T17:09:13.513Z",
         "sourcePath": "backlog-lemo/pro/tasks/completed/task-9.8.md",
         "timeSpent": {
           "agentMs": 67890,
           "humanMs": 0,
           "combinedMs": 67890,
+          "isActive": false
+        }
+      },
+      {
+        "id": "9.9",
+        "title": "Reconcile in_scope_concepts with applicability out_of_scope",
+        "status": "completed",
+        "column": "completed",
+        "priority": "medium",
+        "owner": "Dev Team",
+        "description": "After applicability is computed, remove (or never emit) in_scope_concepts entries whose scope is marked out_of_scope (e.g. dimension:12, phase:5).",
+        "descriptionPeek": "After applicability is computed, remove (or never emit) in_scope_concepts entri…",
+        "dependencies": [
+          "9.8"
+        ],
+        "dependencyCount": 1,
+        "acceptanceCriteria": [
+          "DeliverableService reconciles concepts vs applicability",
+          "Tests cover Dim 12 dropped when out_of_scope",
+          "CHANGELOG Unreleased bullet"
+        ],
+        "notes": "",
+        "risk": "",
+        "activity": [
+          {
+            "at": "2026-11-28T17:21:09.956Z",
+            "message": "Moved to Completed · Status → Completed — Reconcile in_scope_concepts with applicability out_of_scope",
+            "kind": "updated",
+            "taskId": "9.9",
+            "title": "Reconcile in_scope_concepts with applicability out_of_scope"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 17:21 — 9.9 reconcile concepts vs applicability shipped",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 17:20 — start 9.9 reconcile concepts vs applicability",
+            "kind": "updated"
+          },
+          {
+            "at": "",
+            "message": "2026-11-28 — Queued",
+            "kind": "updated"
+          }
+        ],
+        "activityPeek": "Moved to Completed · Status → Completed — Reconcile in_scope_concepts with applicability out_of_scope",
+        "lastUpdated": "2026-11-28T17:21:09.788Z",
+        "sourcePath": "backlog-lemo/pro/tasks/completed/task-9.9.md",
+        "timeSpent": {
+          "agentMs": 27833,
+          "humanMs": 0,
+          "combinedMs": 27833,
           "isActive": false
         }
       }
@@ -6385,13 +6432,6 @@
       "risk": "",
       "activity": [
         {
-          "at": "2026-11-28T17:09:13.668Z",
-          "message": "Moved to Completed · Status → Completed — Evidence fidelity polish — exclude framework/, credit manifests, concept keywords",
-          "kind": "updated",
-          "taskId": "9.8",
-          "title": "Evidence fidelity polish — exclude framework/, credit manifests, concept keywords"
-        },
-        {
           "at": "",
           "message": "2026-11-28 17:09 — 9.8 evidence fidelity polish shipped",
           "kind": "updated"
@@ -6407,7 +6447,7 @@
           "kind": "updated"
         }
       ],
-      "activityPeek": "Moved to Completed · Status → Completed — Evidence fidelity polish — exclude framework/, credit manifests, concept keywords",
+      "activityPeek": "2026-11-28 — Queued after 009 retest",
       "lastUpdated": "2026-11-28T17:09:13.513Z",
       "sourcePath": "backlog-lemo/pro/tasks/completed/task-9.8.md",
       "timeSpent": {
@@ -6416,9 +6456,81 @@
         "combinedMs": 67890,
         "isActive": false
       }
+    },
+    "9.9": {
+      "id": "9.9",
+      "title": "Reconcile in_scope_concepts with applicability out_of_scope",
+      "status": "completed",
+      "column": "completed",
+      "priority": "medium",
+      "owner": "Dev Team",
+      "description": "After applicability is computed, remove (or never emit) in_scope_concepts entries whose scope is marked out_of_scope (e.g. dimension:12, phase:5).",
+      "descriptionPeek": "After applicability is computed, remove (or never emit) in_scope_concepts entri…",
+      "dependencies": [
+        "9.8"
+      ],
+      "dependencyCount": 1,
+      "acceptanceCriteria": [
+        "DeliverableService reconciles concepts vs applicability",
+        "Tests cover Dim 12 dropped when out_of_scope",
+        "CHANGELOG Unreleased bullet"
+      ],
+      "notes": "",
+      "risk": "",
+      "activity": [
+        {
+          "at": "2026-11-28T17:21:09.956Z",
+          "message": "Moved to Completed · Status → Completed — Reconcile in_scope_concepts with applicability out_of_scope",
+          "kind": "updated",
+          "taskId": "9.9",
+          "title": "Reconcile in_scope_concepts with applicability out_of_scope"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 17:21 — 9.9 reconcile concepts vs applicability shipped",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 17:20 — start 9.9 reconcile concepts vs applicability",
+          "kind": "updated"
+        },
+        {
+          "at": "",
+          "message": "2026-11-28 — Queued",
+          "kind": "updated"
+        }
+      ],
+      "activityPeek": "Moved to Completed · Status → Completed — Reconcile in_scope_concepts with applicability out_of_scope",
+      "lastUpdated": "2026-11-28T17:21:09.788Z",
+      "sourcePath": "backlog-lemo/pro/tasks/completed/task-9.9.md",
+      "timeSpent": {
+        "agentMs": 27833,
+        "humanMs": 0,
+        "combinedMs": 27833,
+        "isActive": false
+      }
     }
   },
   "recentEvents": [
+    {
+      "at": "2026-11-28T17:21:09.956Z",
+      "taskId": "9.9",
+      "path": "",
+      "type": "moved",
+      "kind": "moved",
+      "title": "Reconcile in_scope_concepts with applicability out_of_scope",
+      "message": "Moved to Completed · Status → Completed — Reconcile in_scope_concepts with applicability out_of_scope"
+    },
+    {
+      "at": "2026-11-28T17:20:42.120Z",
+      "taskId": "9.9",
+      "path": "",
+      "type": "added",
+      "kind": "added",
+      "title": "Reconcile in_scope_concepts with applicability out_of_scope",
+      "message": "Added to In Progress · Reconcile in_scope_concepts with applicability out_of_scope"
+    },
     {
       "at": "2026-11-28T17:09:13.668Z",
       "taskId": "9.8",
@@ -7300,24 +7412,6 @@
       "kind": "moved",
       "title": "Phase 4: Knowledge catalogue and skills discovery",
       "message": "Moved to In Progress · Status → In Progress — Phase 4: Knowledge catalogue and skills discovery"
-    },
-    {
-      "at": "2026-11-27T16:50:16.049Z",
-      "taskId": "5.4",
-      "path": "",
-      "type": "moved",
-      "kind": "moved",
-      "title": "Skills docs §4.4 + OQ + verify/handoff",
-      "message": "Moved to Completed · Status → Completed — Skills docs §4.4 + OQ + verify/handoff"
-    },
-    {
-      "at": "2026-11-27T16:50:03.850Z",
-      "taskId": "5.4",
-      "path": "task-5.4.md",
-      "type": "updated",
-      "kind": "updated",
-      "title": "Skills docs §4.4 + OQ + verify/handoff",
-      "message": "Updated — Skills docs §4.4 + OQ + verify/handoff"
     }
   ],
   "boardHealth": {
@@ -7381,17 +7475,18 @@
       "9.4",
       "9.5",
       "9.6",
-      "9.8"
+      "9.8",
+      "9.9"
     ],
     "warnings": []
   },
   "_warnings": [],
   "timeDashboard": {
-    "agentMs": 14236342,
+    "agentMs": 14264175,
     "humanMs": 456649,
-    "combinedMs": 14692991,
-    "updatedAt": "2026-11-28T17:09:13.671Z",
-    "taskCount": 48,
+    "combinedMs": 14720824,
+    "updatedAt": "2026-11-28T17:21:09.957Z",
+    "taskCount": 49,
     "activeTaskIds": []
   },
   "appRun": {
@@ -7404,8 +7499,8 @@
     "oneLiner": "npm install && npm run dev"
   },
   "boardProgress": {
-    "completed": 58,
-    "total": 58,
+    "completed": 59,
+    "total": 59,
     "remaining": 0,
     "percent": 100
   }

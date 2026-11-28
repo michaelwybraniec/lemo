@@ -73,7 +73,8 @@ def test_generate_lemo_root_no_framework_evidence():
     concepts = body.get("in_scope_concepts") or []
     assert "dimension:8" in concepts
     assert "dimension:9" in concepts
-    assert "dimension:12" in concepts
+    # 9.9: Dim 12 keyword may derive, then applicability drops it when out_of_scope
+    assert "dimension:12" not in concepts
     assert "dimension:2" not in concepts
     covered_blob = " ".join(c.get("description") or "" for c in body.get("covered") or []).lower()
     assert "pyproject" in covered_blob or "packaging" in covered_blob or "compose" in covered_blob

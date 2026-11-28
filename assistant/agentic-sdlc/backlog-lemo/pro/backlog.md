@@ -8,12 +8,13 @@
 - **OQ tracker:** [`../../../specs/OPEN-QUESTIONS.md`](../../../specs/OPEN-QUESTIONS.md)
 - Phase mapping: AWP Task 2 → Speckit `002`, … Task 7 → `007` (Task 1 = Phase 0, **completed**)
 - **Ship complete through Phase 6 (2026-11-27):** Parents `1.0`–`7.0` under `tasks/completed/`. Speckit `001`–`007` shipped.
-- **Active (2026-11-28):** Speckit `010` next · Phase 8 / Speckit `009` shipped (`9.0`–`9.6`, **9.8** polish).
+- **Active (2026-11-28):** Speckit `010` next · Phase 8 / Speckit `009` shipped (`9.0`–`9.6`, **9.8**, **9.9**).
 - Phase 7 / Speckit `008` shipped (`8.0`–`8.5`, `8.7`; US6 deferred).
 
 ## Planned Tasks
 
-*None — Phase 8 follow-on **9.8** completed. Next: Speckit `010`. `008` US6 remote fetch remains deferred.*
+*None — Phase 8 follow-on **9.8**/**9.9** completed. Next: Speckit `010`. `008` US6 remote fetch remains deferred.*
+
 
 
 ## Unplanned Tasks
@@ -89,6 +90,7 @@
 - [x] [Task 9.5: US5 — Local-only applicability](tasks/completed/task-9.5.md)
 - [x] [Task 9.6: US6 — Docs + SPECS close](tasks/completed/task-9.6.md)
 - [x] [Task 9.8: Evidence fidelity polish](tasks/completed/task-9.8.md)
+- [x] [Task 9.9: Reconcile concepts vs applicability](tasks/completed/task-9.9.md)
 
 
 ---

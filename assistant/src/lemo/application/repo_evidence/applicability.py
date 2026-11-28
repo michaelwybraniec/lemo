@@ -106,3 +106,27 @@ def dim12_or_phase5_out_of_scope(marks: list[dict[str, Any]]) -> bool:
         )
         for m in marks
     )
+
+
+def reconcile_in_scope_concepts(
+    concepts: list[str],
+    marks: list[dict[str, Any]],
+) -> list[str]:
+    """Drop concept labels whose scope is marked out_of_scope in applicability."""
+    blocked: set[str] = set()
+    for m in marks:
+        if m.get("status") != "out_of_scope":
+            continue
+        scope = str(m.get("scope") or "").strip()
+        if not scope:
+            continue
+        blocked.add(scope)
+        # also block bare aliases if present
+        if scope.startswith("dimension:"):
+            blocked.add(scope)
+        if scope.startswith("phase:"):
+            blocked.add(scope)
+    if not blocked:
+        return list(concepts)
+    return [c for c in concepts if c not in blocked]
+

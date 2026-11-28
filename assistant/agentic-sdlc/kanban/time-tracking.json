@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T17:09:13.671Z",
+  "updatedAt": "2026-11-28T17:21:09.957Z",
   "active": {},
   "tasks": {
     "2.0": {
@@ -887,11 +887,29 @@
         "human": 0,
         "combined": 67890
       }
+    },
+    "9.9": {
+      "taskId": "9.9",
+      "title": "Reconcile in_scope_concepts with applicability out_of_scope",
+      "sessions": [
+        {
+          "taskId": "9.9",
+          "title": "Reconcile in_scope_concepts with applicability out_of_scope",
+          "startedAt": "2026-11-28T17:20:42.124Z",
+          "endedAt": "2026-11-28T17:21:09.957Z",
+          "actor": "agent"
+        }
+      ],
+      "totalsMs": {
+        "agent": 27833,
+        "human": 0,
+        "combined": 27833
+      }
     }
   },
   "summary": {
-    "agentMs": 14236342,
+    "agentMs": 14264175,
     "humanMs": 456649,
-    "combinedMs": 14692991
+    "combinedMs": 14720824
   }
 }

@@ -18,6 +18,7 @@ from lemo.application.deliverables.provenance import (
 from lemo.application.repo_evidence.applicability import (
     assess_applicability,
     dim12_or_phase5_out_of_scope,
+    reconcile_in_scope_concepts,
 )
 from lemo.application.repo_evidence.gap_synth import synthesize_from_local_evidence
 from lemo.application.repo_evidence.url_detect import (
@@ -235,6 +236,7 @@ class DeliverableService:
             in_scope = list(options.get("in_scope_concepts") or [])
         else:
             in_scope = derive_in_scope_concepts(situation, hits)
+        in_scope = reconcile_in_scope_concepts(in_scope, applicability)
         body: dict[str, Any] = {
             "situation": situation.strip(),
             "in_scope_concepts": in_scope,

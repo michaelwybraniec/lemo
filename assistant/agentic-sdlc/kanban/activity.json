@@ -1,6 +1,20 @@
 {
   "events": [
     {
+      "at": "2026-11-28T17:21:09.956Z",
+      "kind": "moved",
+      "taskId": "9.9",
+      "title": "Reconcile in_scope_concepts with applicability out_of_scope",
+      "message": "Moved to Completed · Status → Completed — Reconcile in_scope_concepts with applicability out_of_scope"
+    },
+    {
+      "at": "2026-11-28T17:20:42.120Z",
+      "kind": "added",
+      "taskId": "9.9",
+      "title": "Reconcile in_scope_concepts with applicability out_of_scope",
+      "message": "Added to In Progress · Reconcile in_scope_concepts with applicability out_of_scope"
+    },
+    {
       "at": "2026-11-28T17:09:13.668Z",
       "kind": "moved",
       "taskId": "9.8",
