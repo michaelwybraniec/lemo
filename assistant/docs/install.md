@@ -140,6 +140,17 @@ Exact Docker Desktop / Engine minors: record here only after a real smoke on tha
 - Consumer updates: **GitHub release tags only**; local mods via content-hash inventory (AWP **7.3**)
 - Eval ship gate: pytest seeded suite (AWP **7.4**)
 
+## Lemo Client (010)
+
+Localhost multi-pane UI. After `pip install -e '.[client]'`:
+
+```bash
+source .venv/bin/activate
+lemo-client          # http://127.0.0.1:8787/  ·  /health
+```
+
+Binds **127.0.0.1 only**. **MCP coexistence:** `lemo-mcp` (stdio for Cursor/Claude Desktop) stays the agent-host path. Client Settings → Model / subscriptions supports Cursor handoff + MCP snippet, API BYOK, and local profiles — **no** cookie SSO to spend Cursor allowance inside the Client.
+
 ## Verify after install
 
 ```bash

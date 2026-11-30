@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Lemo Client</title>
+  <link rel="icon" href="/lemo-icon-256.png"/>
+  <link rel="preload" as="image" href="/lemo.png"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/geist@1.3.1/dist/fonts/geist-sans/style.css"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/geist@1.3.1/dist/fonts/geist-mono/style.css"/>
+  <meta http-equiv="Cache-Control" content="no-cache"/>
+  <link rel="stylesheet" href="/tokens.css?v=20261130d"/>
+  <script>
+    /* Saved rail width before paint — prevents column jump */
+    (() => {
+      try {
+        const w = Number(localStorage.getItem("lemo.railWidth"));
+        if (w >= 72 && w <= 192) {
+          document.documentElement.style.setProperty("--lemo-rail-w", w + "px");
+        }
+      } catch (_) {}
+    })();
+  </script>
+</head>
+<body class="lemo-first-paint lemo-awaiting-situation lemo-chat-first">
+  <a class="lemo-skip-link" href="#situation">Skip to situation</a>
+
+  <div id="app" class="lemo-app">
+    <div class="lemo-banners" aria-live="polite">
+      <div id="confidential-banner" class="lemo-banner lemo-banner-confidential" hidden role="status" aria-label="Confidential mode">
+        Confidential marking is on. Exports may require confirmation.
+      </div>
+      <div id="runtime-banner" class="lemo-banner" hidden role="status"></div>
+      <div id="setup-banner" class="lemo-banner" hidden role="status"></div>
+      <div id="draft-banner" class="lemo-banner lemo-banner-draft" hidden role="status">
+        <span id="draft-banner-text">Draft saved locally.</span>
+        <span class="lemo-banner-actions">
+          <button type="button" id="draft-restore" class="lemo-btn lemo-btn-secondary lemo-btn-sm">Restore</button>
+          <button type="button" id="draft-discard" class="lemo-btn lemo-btn-ghost lemo-btn-sm">Discard</button>
+        </span>
+      </div>
+    </div>
+
+    <header id="site-header" class="lemo-header" role="banner">
+      <div class="lemo-header-brand">
+        <img class="lemo-mark lemo-mark-compact" src="/lemo-icon-256.png" alt="" width="40" height="40"/>
+        <img class="lemo-mark lemo-mark-hero" src="/lemo.png" alt="Lemo" width="180" height="180"/>
+        <div class="lemo-header-brand-text">
+          <h1 class="lemo-title">Lemo</h1>
+          <p class="lemo-purpose">Engineering management &amp; operations</p>
+        </div>
+      </div>
+      <div class="lemo-header-actions">
+        <button type="button" id="open-palette" class="lemo-btn lemo-btn-ghost" aria-keyshortcuts="Meta+K Control+K" title="Command palette (⌘K)">
+          <kbd class="lemo-kbd">⌘K</kbd>
+        </button>
+        <button type="button" id="open-settings" class="lemo-btn lemo-btn-ghost" aria-haspopup="dialog">
+          Settings
+        </button>
+        <label class="lemo-switch-wrap lemo-header-advanced" title="Notify when generation completes" hidden>
+          <span class="lemo-sr-only">Generation notifications</span>
+          <input type="checkbox" id="notify-toggle" class="lemo-switch"/>
+          <span aria-hidden="true">Notify</span>
+        </label>
+      </div>
+    </header>
+
+    <section id="memory-strip" class="lemo-memory" role="region" aria-label="Working memory" aria-live="polite">
+      <div class="lemo-memory-grid" id="memory-strip-content">
+        <p class="lemo-memory-empty lemo-muted">Start a situation to populate working memory.</p>
+      </div>
+      <label class="lemo-memory-presentation">
+        <span class="lemo-sr-only">Presentation level</span>
+        <select id="presentation-level" class="lemo-select lemo-select-compact" aria-label="Presentation level">
+          <option value="">Presentation</option>
+          <option value="executive">Executive</option>
+          <option value="practice">Practice</option>
+          <option value="diagram">Diagram</option>
+          <option value="checklist">Checklist</option>
+          <option value="working_document">Working document</option>
+        </select>
+      </label>
+    </section>
+
+    <section id="guide-strip" class="lemo-guide" role="region" aria-label="What to do next" aria-live="polite">
+      <button type="button" id="guide-back" class="lemo-btn lemo-btn-ghost lemo-btn-sm lemo-guide-back" hidden>← Back</button>
+      <span id="guide-step" class="lemo-guide-step" aria-hidden="true" hidden>1</span>
+      <nav id="guide-crumbs" class="lemo-crumbs" aria-label="Progress"></nav>
+      <p id="guide-text" class="lemo-guide-text">
+        Describe a situation below, then press Send.
+      </p>
+      <button type="button" id="guide-forward" class="lemo-btn lemo-btn-ghost lemo-btn-sm" hidden>Continue →</button>
+      <button type="button" id="guide-action" class="lemo-btn lemo-btn-primary lemo-btn-sm" hidden>Focus situation</button>
+    </section>
+
+    <div class="lemo-workspace lemo-motion-workspace lemo-chat-first-workspace">
+      <nav id="lemo-rail" class="lemo-rail lemo-workspace-only" aria-label="Always available tools">
+        <div class="lemo-rail-stack">
+          <button type="button" class="lemo-rail-btn" data-rail="map" title="Orientation map">Map</button>
+          <button type="button" class="lemo-rail-btn" data-rail="unknowns" title="Unknowns">Unknowns</button>
+          <button type="button" class="lemo-rail-btn" data-rail="catalogue" title="Catalogue and skills">Catalogue</button>
+          <button type="button" class="lemo-rail-btn" data-rail="repo" title="Bind local repo">Repo</button>
+          <button type="button" class="lemo-rail-btn" data-rail="journey" title="Phase journeys">Journey</button>
+          <button type="button" class="lemo-rail-btn" data-rail="session" title="Sessions and context">Session</button>
+          <button type="button" class="lemo-rail-btn" data-rail="packet" title="Agent packet">Packet</button>
+          <button type="button" class="lemo-rail-btn" data-rail="drawer" title="Open result drawer" id="rail-open-drawer">Result</button>
+        </div>
+        <button type="button" id="rail-resizer" class="lemo-rail-resizer" aria-label="Drag to resize side panel" aria-orientation="vertical" title="Drag to resize"></button>
+      </nav>
+
+      <aside id="pane-left" class="lemo-pane-column lemo-chat-shell" role="complementary" aria-label="Chat">
+        <section class="lemo-pane lemo-pane-grow lemo-hero-compose" aria-labelledby="chat-heading">
+          <h2 id="chat-heading" class="lemo-pane-title">Chat</h2>
+          <p id="first-paint-hint" class="lemo-first-paint-hint lemo-muted">
+            Describe a situation — Lemo proposes scope, then you generate.
+          </p>
+          <div id="messages" class="lemo-messages lemo-flow-chat" aria-live="polite"></div>
+          <div id="scope-inline" class="lemo-scope-inline" hidden aria-live="polite"></div>
+          <form id="situation-form" class="lemo-compose lemo-flow-compose">
+            <label class="lemo-label lemo-sr-only" for="situation">Situation</label>
+            <p id="situation-hint" class="lemo-muted lemo-pane-hint lemo-sr-only">Describe what you are working on; press Send when ready.</p>
+            <div class="lemo-compose-shell">
+              <textarea id="situation" class="lemo-input" rows="3" placeholder="What are you working on?" required aria-describedby="situation-hint"></textarea>
+              <div class="lemo-compose-actions">
+                <p class="lemo-compose-hint"><kbd>⌘</kbd><kbd>↵</kbd></p>
+                <button type="submit" id="send" class="lemo-btn lemo-btn-primary" title="Send (⌘↵)">
+                  Send
+                  <svg class="lemo-send-icon" width="14" height="14" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                    <path fill="currentColor" d="M2.5 8h9.2L8.2 4.5l.8-.8L14 8l-5 4.3-.8-.8L11.7 8H2.5V8z"/>
+                  </svg>
+                </button>
+                <button type="button" id="open-workspace" class="lemo-btn lemo-btn-secondary lemo-first-paint-only">Open workspace</button>
+              </div>
+            </div>
+          </form>
+        </section>
+
+        <!-- Legacy scope stamp (kept for JS; hidden in chat-first — inline card owns Accept) -->
+        <section id="scope-section" class="lemo-pane lemo-scope-legacy" aria-labelledby="scope-heading" hidden>
+          <h2 id="scope-heading" class="lemo-pane-title">Scope</h2>
+          <div id="scope-card" class="lemo-scope-card"></div>
+          <div class="lemo-inline-actions lemo-scope-actions lemo-flow-scope-actions">
+            <button type="button" data-scope-action="accept" class="lemo-btn lemo-btn-primary lemo-btn-sm" aria-label="Accept proposed scope">Accept</button>
+            <button type="button" data-scope-action="narrow" class="lemo-btn lemo-btn-secondary lemo-btn-sm" aria-label="Narrow scope">Narrow</button>
+            <button type="button" data-scope-action="broaden" class="lemo-btn lemo-btn-secondary lemo-btn-sm" aria-label="Broaden scope">Broaden</button>
+          </div>
+        </section>
+      </aside>
+
+      <main id="pane-centre" class="lemo-pane-column lemo-pane-column-main lemo-workspace-only lemo-artefact-drawer" role="main" aria-label="Artefact drawer" hidden>
+        <header class="lemo-drawer-header">
+          <button type="button" id="artefact-back" class="lemo-btn lemo-btn-ghost lemo-btn-sm">← Back</button>
+          <span id="coverage-badge" class="lemo-badge" aria-label="Coverage status" hidden></span>
+          <span class="lemo-drawer-title" hidden>Result</span>
+          <span class="lemo-toolbar-spacer"></span>
+          <button type="button" id="artefact-export-pdf" class="lemo-btn lemo-btn-ghost lemo-btn-sm">Export</button>
+          <details id="drawer-more" class="lemo-drawer-more-menu">
+            <summary class="lemo-btn lemo-btn-ghost lemo-btn-sm" aria-label="More result actions">⋯</summary>
+            <div class="lemo-drawer-more-panel" role="menu">
+              <button type="button" id="packet-copy" class="lemo-btn lemo-btn-ghost lemo-btn-sm" role="menuitem">Copy packet</button>
+              <button type="button" id="artefact-regenerate" class="lemo-btn lemo-btn-ghost lemo-btn-sm" role="menuitem">Generate again</button>
+              <button type="button" id="artefact-print" class="lemo-btn lemo-btn-ghost lemo-btn-sm" role="menuitem">Print view</button>
+              <button type="button" id="artefact-show-sidebar" class="lemo-btn lemo-btn-ghost lemo-btn-sm" role="menuitem">← Scope</button>
+            </div>
+          </details>
+          <button type="button" id="drawer-close" class="lemo-btn lemo-btn-ghost lemo-btn-sm" aria-label="Close result drawer">Close</button>
+        </header>
+
+        <div class="lemo-centre-bar">
+          <div class="lemo-tabs" role="tablist" aria-label="Drawer panels">
+            <button type="button" role="tab" id="tab-artefact" class="lemo-tab lemo-tab-active" aria-selected="true" aria-controls="panel-artefact">Result</button>
+            <button type="button" role="tab" id="tab-outputs" class="lemo-tab" aria-selected="false" aria-controls="panel-outputs">History</button>
+            <button type="button" role="tab" id="tab-citations" class="lemo-tab lemo-tab-parked" aria-selected="false" aria-controls="panel-citations">Citations</button>
+            <button type="button" role="tab" id="tab-split" class="lemo-tab lemo-tab-parked" aria-selected="false" aria-controls="panel-split">Split</button>
+            <button type="button" role="tab" id="tab-compare" class="lemo-tab lemo-tab-parked" aria-selected="false" aria-controls="panel-compare">Compare</button>
+            <button type="button" role="tab" id="tab-find" class="lemo-tab lemo-tab-parked" aria-selected="false" aria-controls="panel-find">Find</button>
+            <button type="button" role="tab" id="tab-more" class="lemo-tab" aria-selected="false" aria-controls="panel-more">More</button>
+          </div>
+        </div>
+
+        <section id="panel-artefact" class="lemo-pane lemo-tab-panel" role="tabpanel" aria-labelledby="tab-artefact">
+          <article id="artefact-body" class="lemo-artefact prose" tabindex="0">
+            <div class="lemo-empty-state" id="artefact-empty">
+              <p class="lemo-empty-kicker" id="artefact-empty-kicker">Result</p>
+              <p class="lemo-empty-title" id="artefact-empty-title">No Gap analysis yet</p>
+              <p class="lemo-muted" id="artefact-empty-copy">
+                Accept scope in chat, then generate. The report opens here.
+              </p>
+              <div class="lemo-inline-actions">
+                <button type="button" id="artefact-empty-primary" class="lemo-btn lemo-btn-primary">Generate Gap analysis</button>
+                <button type="button" id="artefact-empty-outputs" class="lemo-btn lemo-btn-ghost lemo-btn-sm" hidden>History</button>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <section id="panel-citations" class="lemo-pane lemo-tab-panel" role="tabpanel" aria-labelledby="tab-citations" hidden>
+          <ul id="citations-list" class="lemo-citations"></ul>
+        </section>
+
+        <section id="panel-split" class="lemo-pane lemo-tab-panel" role="tabpanel" aria-labelledby="tab-split" hidden>
+          <div class="lemo-split-grid">
+            <div class="lemo-split-col">
+              <h3 class="lemo-pane-subtitle">Framework</h3>
+              <div id="split-framework" class="lemo-split-body"></div>
+            </div>
+            <div class="lemo-split-col">
+              <h3 class="lemo-pane-subtitle">Product</h3>
+              <div id="split-product" class="lemo-split-body"></div>
+            </div>
+            <div class="lemo-split-col">
+              <h3 class="lemo-pane-subtitle">Unknown</h3>
+              <div id="split-unknown" class="lemo-split-body"></div>
+            </div>
+          </div>
+        </section>
+
+        <section id="panel-outputs" class="lemo-pane lemo-tab-panel" role="tabpanel" aria-labelledby="tab-outputs" hidden>
+          <ul id="outputs-list" class="lemo-list lemo-list-clickable"></ul>
+        </section>
+
+        <section id="panel-compare" class="lemo-pane lemo-tab-panel" role="tabpanel" aria-labelledby="tab-compare" hidden>
+          <div class="lemo-inline-actions">
+            <input id="compare-a" class="lemo-input lemo-input-sm lemo-input-mono" placeholder="Gap artefact id A" aria-label="Compare artefact A"/>
+            <input id="compare-b" class="lemo-input lemo-input-sm lemo-input-mono" placeholder="Gap artefact id B" aria-label="Compare artefact B"/>
+            <button type="button" id="compare-run" class="lemo-btn lemo-btn-secondary lemo-btn-sm">Compare</button>
+          </div>
+          <pre id="compare-result" class="lemo-code-block"></pre>
+        </section>
+
+        <section id="panel-find" class="lemo-pane lemo-tab-panel" role="tabpanel" aria-labelledby="tab-find" hidden>
+          <input id="find-query" class="lemo-input" type="search" placeholder="Find in artefact…" aria-label="Find in artefact"/>
+          <ul id="find-results" class="lemo-list"></ul>
+          <h3 class="lemo-pane-subtitle">Pins</h3>
+          <ul id="pins-list" class="lemo-list"></ul>
+          <input id="pin-concept" class="lemo-input lemo-input-sm" type="text" placeholder="Pin concept" aria-label="Pin concept"/>
+          <button type="button" id="pin-add" class="lemo-btn lemo-btn-secondary lemo-btn-sm">Pin</button>
+        </section>
+
+        <section id="panel-more" class="lemo-pane lemo-tab-panel" role="tabpanel" aria-labelledby="tab-more" hidden>
+          <aside id="pane-right" class="lemo-drawer-more" role="complementary" aria-label="More tools">
+            <nav class="lemo-more-panel-links" aria-label="Advanced panels">
+              <button type="button" class="lemo-text-link" data-open-tab="tab-citations">Citations</button>
+              <button type="button" class="lemo-text-link" data-open-tab="tab-split">Split</button>
+              <button type="button" class="lemo-text-link" data-open-tab="tab-compare">Compare</button>
+              <button type="button" class="lemo-text-link" data-open-tab="tab-find">Find</button>
+            </nav>
+            <details class="lemo-pane lemo-details-secondary" id="sec-generate" open>
+              <summary id="deliverable-heading" class="lemo-pane-title">Generate</summary>
+              <p class="lemo-muted lemo-pane-hint lemo-flow-generate-hint">Creates a Gap analysis in the Result tab.</p>
+              <select id="deliverable-type" class="lemo-select" aria-label="Deliverable type" hidden>
+                <option value="gap_analysis">Gap analysis</option>
+              </select>
+              <button type="button" id="deliverable-generate" class="lemo-btn lemo-btn-primary">Generate Gap analysis</button>
+              <p id="deliverable-status" class="lemo-muted lemo-pane-hint" role="status"></p>
+            </details>
+
+            <details class="lemo-pane lemo-details-secondary" id="sec-sessions" open>
+              <summary class="lemo-pane-title">Sessions &amp; context</summary>
+              <section aria-labelledby="sessions-heading">
+                <h2 id="sessions-heading" class="lemo-pane-title">Sessions</h2>
+                <select id="session-picker" class="lemo-select" aria-label="Prior sessions"></select>
+                <button type="button" id="session-new" class="lemo-btn lemo-btn-secondary lemo-btn-sm">New session</button>
+              </section>
+              <section aria-labelledby="contexts-heading">
+                <h2 id="contexts-heading" class="lemo-pane-title">Working context</h2>
+                <select id="context-picker" class="lemo-select" aria-label="Working contexts"></select>
+                <div class="lemo-inline-actions">
+                  <input id="context-name" class="lemo-input lemo-input-sm" type="text" placeholder="New context name" aria-label="New context name"/>
+                  <button type="button" id="context-create" class="lemo-btn lemo-btn-secondary lemo-btn-sm">Create</button>
+                </div>
+              </section>
+              <p class="lemo-muted lemo-pane-hint">Presentation level is in the memory strip.</p>
+            </details>
+
+            <details class="lemo-pane lemo-details-secondary" id="sec-repo" open>
+              <summary class="lemo-pane-title">Local assessment path</summary>
+              <section aria-labelledby="repo-heading">
+                <h2 id="repo-heading" class="lemo-sr-only">Local assessment path</h2>
+                <input id="repo-path" class="lemo-input lemo-input-sm lemo-input-mono" type="text" placeholder="/absolute/path/to/repo" aria-label="Repository path"/>
+                <button type="button" id="repo-bind" class="lemo-btn lemo-btn-secondary lemo-btn-sm">Bind path</button>
+                <p id="repo-status" class="lemo-muted lemo-pane-hint" role="status"></p>
+              </section>
+              <section aria-labelledby="products-heading">
+                <h2 id="products-heading" class="lemo-pane-title">Product binds</h2>
+                <ul id="products-list" class="lemo-list"></ul>
+                <div class="lemo-inline-actions">
+                  <input id="product-name" class="lemo-input lemo-input-sm" type="text" placeholder="Product label" aria-label="Product label"/>
+                  <button type="button" id="product-add" class="lemo-btn lemo-btn-secondary lemo-btn-sm">Add</button>
+                </div>
+              </section>
+              <section aria-labelledby="attachments-heading">
+                <h2 id="attachments-heading" class="lemo-pane-title">Evidence attachments</h2>
+                <input id="attachment-file" type="file" class="lemo-input" aria-label="Attach evidence file"/>
+                <button type="button" id="attachment-upload" class="lemo-btn lemo-btn-secondary lemo-btn-sm">Attach</button>
+                <ul id="attachments-list" class="lemo-list"></ul>
+              </section>
+              <section aria-labelledby="feedback-heading">
+                <h2 id="feedback-heading" class="lemo-pane-title">Feedback</h2>
+                <div class="lemo-inline-actions">
+                  <button type="button" id="feedback-up" class="lemo-btn lemo-btn-secondary lemo-btn-sm" aria-label="Helpful">Helpful</button>
+                  <button type="button" id="feedback-down" class="lemo-btn lemo-btn-secondary lemo-btn-sm" aria-label="Not helpful">Not helpful</button>
+                </div>
+                <input id="feedback-why" class="lemo-input lemo-input-sm" type="text" placeholder="Why? (optional)" aria-label="Feedback reason"/>
+              </section>
+            </details>
+
+            <details class="lemo-pane lemo-details-secondary" id="sec-more-tools" open>
+              <summary class="lemo-pane-title">Optional tools</summary>
+              <p class="lemo-muted lemo-pane-hint" id="more-tools-hint">
+                Map, unknowns, catalogue, journeys — also via the left rail.
+              </p>
+
+              <details class="lemo-details-nested" id="sec-unknowns">
+                <summary id="unknowns-heading">Unknowns</summary>
+                <ul id="unknowns-list" class="lemo-list lemo-list-dense"></ul>
+              </details>
+
+              <details class="lemo-details-nested" id="sec-map">
+                <summary id="map-heading">Orientation map</summary>
+                <p class="lemo-muted lemo-pane-hint">Dimensions × Phases (highlights only).</p>
+                <div id="orientation-map" class="lemo-map" role="grid" aria-label="Orientation map 12 by 7"></div>
+              </details>
+
+              <details class="lemo-details-nested" id="sec-catalogue">
+                <summary id="catalogue-heading">Catalogue &amp; skills</summary>
+                <p class="lemo-muted lemo-pane-hint">Find a playbook skill for this situation.</p>
+                <button type="button" id="skills-discover" class="lemo-btn lemo-btn-secondary lemo-btn-sm">Discover skills</button>
+                <ul id="skills-list" class="lemo-list lemo-list-dense"></ul>
+                <div id="skill-detail" class="lemo-skill-detail" hidden></div>
+                <input id="catalogue-filter" class="lemo-input lemo-input-sm" type="search" placeholder="Filter catalogue…" aria-label="Catalogue filter"/>
+                <ul id="catalogue-list" class="lemo-list lemo-list-scroll lemo-list-dense"></ul>
+              </details>
+
+              <details class="lemo-details-nested" id="sec-journeys">
+                <summary id="journeys-heading">Phase journey</summary>
+                <p class="lemo-muted lemo-pane-hint">Guided walk through Phases 1–7.</p>
+                <ul id="journeys-list" class="lemo-list lemo-list-dense"></ul>
+                <div class="lemo-inline-actions">
+                  <button type="button" id="journey-phase1" class="lemo-btn lemo-btn-secondary lemo-btn-sm">Start Phase 1</button>
+                  <button type="button" id="journey-advance" class="lemo-btn lemo-btn-ghost lemo-btn-sm">Advance</button>
+                  <button type="button" id="journey-exit" class="lemo-btn lemo-btn-ghost lemo-btn-sm">Exit</button>
+                  <button type="button" id="journey-skip-scope" class="lemo-btn lemo-btn-ghost lemo-btn-sm" hidden>Skip scope</button>
+                </div>
+                <p id="journey-status" class="lemo-muted lemo-pane-hint" role="status"></p>
+              </details>
+
+              <details class="lemo-details-nested" id="sec-templates">
+                <summary id="templates-heading">Templates</summary>
+                <ul id="templates-list" class="lemo-list lemo-list-dense"></ul>
+              </details>
+
+              <details class="lemo-details-nested" id="sec-spine">
+                <summary id="spine-heading">Capability status</summary>
+                <p class="lemo-muted lemo-pane-hint">What this build can generate vs refuse.</p>
+                <ul id="spine-list" class="lemo-list lemo-list-dense"></ul>
+                <p id="skill-microflow-status" class="lemo-muted lemo-pane-hint" role="status"></p>
+              </details>
+            </details>
+
+            <details class="lemo-details-quiet" id="sec-advanced-centre" open>
+              <summary class="lemo-pane-title">Agent packet</summary>
+              <details class="lemo-pane lemo-details-secondary" id="sec-packet" open>
+                <summary id="packet-heading" class="lemo-pane-title">Preview</summary>
+                <pre id="packet-preview" class="lemo-code-block lemo-code-block-sm" tabindex="0"></pre>
+              </details>
+              <details class="lemo-pane lemo-details-secondary" id="sec-packet-import" open>
+                <summary id="import-heading" class="lemo-pane-title">Packet import</summary>
+                <textarea id="packet-import" class="lemo-input" rows="3" aria-label="Paste agent packet JSON"></textarea>
+                <button type="button" id="packet-import-btn" class="lemo-btn lemo-btn-secondary lemo-btn-sm">Import</button>
+              </details>
+            </details>
+          </aside>
+        </section>
+      </main>
+    </div>
+
+    <footer id="trust-strip" class="lemo-trust" role="contentinfo" aria-label="Trust and diagnostics">
+      <span id="trust-health" class="lemo-trust-item">Health: …</span>
+      <span id="trust-disclosure" class="lemo-trust-item lemo-trust-disclosure">Disclosure: …</span>
+      <button type="button" id="trust-refresh" class="lemo-btn lemo-btn-ghost lemo-btn-sm">Refresh</button>
+    </footer>
+  </div>
+
+  <dialog id="settings-drawer" class="lemo-dialog lemo-settings" aria-labelledby="settings-title">
+    <form method="dialog" class="lemo-settings-inner">
+      <header class="lemo-dialog-header">
+        <h2 id="settings-title">Model &amp; subscriptions</h2>
+        <button type="submit" class="lemo-btn lemo-btn-ghost" aria-label="Close settings">Close</button>
+      </header>
+
+      <p class="lemo-muted lemo-settings-note">
+        No cookie-based SSO. Cursor lane uses local MCP handoff only; API/local lanes use named profiles.
+      </p>
+
+      <fieldset class="lemo-fieldset">
+        <legend>Active lane</legend>
+        <label><input type="radio" name="llm-lane" value="cursor_host"/> Cursor host / handoff</label>
+        <label><input type="radio" name="llm-lane" value="api_profile"/> API profile</label>
+        <label><input type="radio" name="llm-lane" value="local_profile"/> Local profile</label>
+        <label><input type="radio" name="llm-lane" value="none" checked/> None</label>
+        <button type="button" id="lane-save" class="lemo-btn lemo-btn-secondary lemo-btn-sm">Save lane</button>
+      </fieldset>
+
+      <section aria-labelledby="notify-settings-heading">
+        <h3 id="notify-settings-heading" class="lemo-pane-subtitle">Notifications</h3>
+        <label class="lemo-switch-wrap">
+          <input type="checkbox" id="notify-toggle-settings" class="lemo-switch" aria-label="Notify when generation completes"/>
+          <span>Notify when generation completes</span>
+        </label>
+      </section>
+
+      <section aria-labelledby="profiles-heading">
+        <h3 id="profiles-heading" class="lemo-pane-subtitle">Profiles</h3>
+        <ul id="profiles-list" class="lemo-list"></ul>
+        <input id="profile-name" class="lemo-input lemo-input-sm" placeholder="New profile name" aria-label="Profile name"/>
+        <button type="button" id="profile-create" class="lemo-btn lemo-btn-secondary lemo-btn-sm">Create profile</button>
+      </section>
+
+      <section aria-labelledby="paste-heading">
+        <h3 id="paste-heading" class="lemo-pane-subtitle">Paste configuration</h3>
+        <textarea id="llm-paste" class="lemo-input lemo-input-mono" rows="5" aria-label="Paste LLM config document"></textarea>
+        <button type="button" id="llm-paste-submit" class="lemo-btn lemo-btn-secondary lemo-btn-sm">Apply paste</button>
+      </section>
+
+      <section aria-labelledby="cursor-heading">
+        <h3 id="cursor-heading" class="lemo-pane-subtitle">Continue in Cursor</h3>
+        <button type="button" id="cursor-handoff" class="lemo-btn lemo-btn-primary lemo-btn-sm">Build handoff packet</button>
+        <pre id="cursor-snippet" class="lemo-code-block lemo-code-block-sm"></pre>
+      </section>
+
+      <section aria-labelledby="egress-heading">
+        <h3 id="egress-heading" class="lemo-pane-subtitle">Egress audit</h3>
+        <pre id="egress-log" class="lemo-code-block lemo-code-block-sm"></pre>
+      </section>
+
+      <section aria-labelledby="backup-heading">
+        <h3 id="backup-heading" class="lemo-pane-subtitle">Backup &amp; restore</h3>
+        <button type="button" id="backup-create" class="lemo-btn lemo-btn-secondary lemo-btn-sm">Create backup</button>
+        <input id="backup-file" type="file" class="lemo-input" accept=".zip,.tar,.json" aria-label="Restore backup file"/>
+        <button type="button" id="backup-restore" class="lemo-btn lemo-btn-danger lemo-btn-sm">Restore (confirm)</button>
+      </section>
+
+      <section aria-labelledby="ops-heading">
+        <h3 id="ops-heading" class="lemo-pane-subtitle">Operations</h3>
+        <button type="button" id="ops-reindex" class="lemo-btn lemo-btn-secondary lemo-btn-sm">Reindex</button>
+        <button type="button" id="ops-update-check" class="lemo-btn lemo-btn-secondary lemo-btn-sm">Update check</button>
+        <p id="ops-status" class="lemo-muted lemo-pane-hint" role="status"></p>
+      </section>
+
+      <section aria-labelledby="confidential-settings-heading">
+        <h3 id="confidential-settings-heading" class="lemo-pane-subtitle">Confidential</h3>
+        <label class="lemo-switch-wrap">
+          <input type="checkbox" id="confidential-toggle" class="lemo-switch" aria-label="Mark outputs confidential"/>
+          <span>Mark outputs confidential</span>
+        </label>
+      </section>
+    </form>
+  </dialog>
+
+  <dialog id="passage-modal" class="lemo-dialog" aria-labelledby="passage-title">
+    <form method="dialog">
+      <header class="lemo-dialog-header">
+        <h2 id="passage-title">Framework passage</h2>
+        <button type="submit" class="lemo-btn lemo-btn-ghost" aria-label="Close passage viewer">Close</button>
+      </header>
+      <article id="passage-body" class="lemo-artefact prose"></article>
+    </form>
+  </dialog>
+
+  <dialog id="command-palette" class="lemo-dialog lemo-palette" aria-label="Command palette" role="dialog">
+    <input id="palette-input" class="lemo-input" type="search" placeholder="Type a command…" aria-label="Command search" autocomplete="off"/>
+    <ul id="palette-results" class="lemo-list lemo-palette-list" role="listbox"></ul>
+  </dialog>
+
+  <div id="glossary-tip" class="lemo-glossary-tip" role="tooltip" hidden></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js" defer></script>
+  <script type="module" src="/js/main.js?v=20261130d"></script>
+</body>
+</html>

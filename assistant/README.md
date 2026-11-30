@@ -14,6 +14,15 @@ lemo-mcp
 
 Point your MCP client at that command (stdio). Snippet: [`docs/install.md`](./docs/install.md).
 
+**Lemo Client** (localhost workspace UI — Speckit `010`):
+
+```bash
+pip install -e '.[client]'
+lemo-client   # http://127.0.0.1:8787/
+```
+
+Client and MCP coexist. Cursor allowance is spent in Cursor via MCP / Continue-in-Cursor — not via Client cookie login. Details: [`docs/architecture/client.md`](./docs/architecture/client.md), [`client/README.md`](./client/README.md).
+
 Brand mark: [`assets/lemo.png`](./assets/lemo.png) — swap that file to update README + (after regenerating the 256px icon) MCP; see [`assets/README.md`](./assets/README.md).
 
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](./LICENSE)
@@ -115,6 +124,7 @@ flowchart LR
 |--------|--------|
 | Retrieval & grounding | [`docs/architecture/retrieval.md`](./docs/architecture/retrieval.md) |
 | MCP surface | [`docs/architecture/mcp.md`](./docs/architecture/mcp.md) |
+| Client surface | [`docs/architecture/client.md`](./docs/architecture/client.md) |
 | Catalogue & skills | [`docs/architecture/catalogue-skills.md`](./docs/architecture/catalogue-skills.md) |
 | Capabilities & deliverables | [`docs/architecture/capabilities-deliverables.md`](./docs/architecture/capabilities-deliverables.md) |
 | Persistence & paths | [`docs/architecture/persistence.md`](./docs/architecture/persistence.md) |

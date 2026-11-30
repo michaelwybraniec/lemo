@@ -15,3 +15,7 @@ data/lemo-app.sqlite-*
 # Deliverable exports (006) — keep INDEX template optional; ignore generated files
 outputs/**
 !outputs/.gitkeep
+
+# Client runtime (attachments / local backups — not source)
+data/attachments/
+data/backups/

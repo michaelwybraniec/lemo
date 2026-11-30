@@ -32,10 +32,11 @@ flowchart LR
 flowchart TB
   subgraph inbound [Inbound adapters]
     MCP[mcp_stdio]
+    HTTP[http_local Client]
     CLI[cli]
   end
   subgraph app [Application use cases]
-    UC[retrieval · grounding · catalogue · skills<br/>capabilities · deliverables · health · diagnostics · updates]
+    UC[retrieval · grounding · catalogue · skills<br/>capabilities · deliverables · health · diagnostics · updates<br/>conversation]
   end
   subgraph domain [Domain]
     DOM[concepts · policies · models]
@@ -94,6 +95,7 @@ flowchart LR
 |--------|-----|------------|
 | Retrieval & grounding | [`retrieval.md`](./retrieval.md) | ADR-0001 · eval |
 | MCP surface | [`mcp.md`](./mcp.md) | ADR-0003 · catalogue |
+| Client surface | [`client.md`](./client.md) | ADR-0007 · Speckit 010 |
 | Catalogue & skills | [`catalogue-skills.md`](./catalogue-skills.md) | ADR-0004 |
 | Capabilities & deliverables | [`capabilities-deliverables.md`](./capabilities-deliverables.md) | ADR-0005 |
 | Persistence & paths | [`persistence.md`](./persistence.md) | ADR-0002 |

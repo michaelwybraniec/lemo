@@ -39,10 +39,34 @@ _STOP = {
 }
 
 
+_META_CONSTRAINT = re.compile(
+    r"^\s*(no|don'?t|do not|without|avoid|skip|use the|using the)\b",
+    re.I,
+)
+# Split compound questions on "and how/what/…" — not bare "and"
+# (keeps titles like "Engineering Excellence and Delivery" intact).
+_ASPECT_SPLIT = re.compile(
+    r"[?;\n]|(?<=\.)\s+|\band(?=\s+(?:how|what|why|when|where|does|is|are|can)\b)",
+    re.I,
+)
+
+
 def material_aspects(query: str) -> list[str]:
-    """Split query into material aspects (heuristic)."""
-    parts = re.split(r"\?|\band\b|;|\n|,", query, flags=re.I)
-    aspects = [p.strip(" .") for p in parts if p.strip() and len(_keywords(p)) >= 2]
+    """Split query into material aspects (heuristic).
+
+    Sentence / clause boundaries, plus ``and`` only when it introduces another
+    question-like clause. Meta constraints (``No market…``, ``Use the … template``)
+    are ignored as aspects.
+    """
+    parts = _ASPECT_SPLIT.split(query)
+    aspects: list[str] = []
+    for p in parts:
+        cleaned = p.strip(" .")
+        if not cleaned or len(_keywords(cleaned)) < 2:
+            continue
+        if _META_CONSTRAINT.search(cleaned):
+            continue
+        aspects.append(cleaned)
     return aspects or [query.strip()]
 
 

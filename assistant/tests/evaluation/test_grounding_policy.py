@@ -24,6 +24,16 @@ def test_material_aspects_split() -> None:
     assert len(parts) >= 2
 
 
+def test_dimension_title_not_split_on_and() -> None:
+    parts = material_aspects(
+        "Phase 1 for Dimension 8 Engineering Excellence and Delivery. "
+        "Use the current-state assessment template. No market or competitor claims."
+    )
+    assert len(parts) == 1
+    assert "Engineering Excellence and Delivery" in parts[0]
+    assert "market" not in parts[0].lower()
+
+
 def test_covered_when_all_aspects_hit() -> None:
     hits = [
         RetrievalHit(

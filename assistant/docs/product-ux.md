@@ -19,7 +19,7 @@
 | 2.1 First interaction | Interpret situation → map to framework domains/practices (retrieval) → propose scope + why → ask confirm/refine. |
 | 2.2 Scope confirm | Prefer **one soft confirm**; avoid interrogation. Offer “narrow / broaden / accept”. |
 | 2.3 Depth | Infer from ask (executive vs detailed); allow “more detail / simpler”. |
-| 2.4 Saved contexts | **Deferred:** optional local SQLite profiles after hex core (`004`); v1 may be session-only. |
+| 2.4 Saved contexts | **In scope (`010`)**: durable local **Working Context** profiles (org/product, default `repo_path`, presentation level, scope hints) plus session history — not session-only. |
 | 2.5 Multi-domain | Return union of relevant areas with per-claim sources; do not collapse into one invented narrative. |
 
 ## Presentation levels (not `presentation/` repo)

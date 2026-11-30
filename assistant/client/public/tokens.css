@@ -1,0 +1,3883 @@
+/* Lemo Client design tokens — contracts/design-system.md (US41) */
+:root {
+  --color-bg: #ffffff;
+  --color-bg-subtle: #f5f5f7;
+  --color-text: #1d1d1f;
+  --color-text-secondary: #6e6e73;
+  --color-text-inverse: #ffffff;
+  --color-border: #d2d2d7;
+  --color-border-strong: #1d1d1f;
+  --color-accent: #1d1d1f;
+  --color-danger: #c41e3a;
+  --color-success: #2d6a4f;
+  --color-coverage-covered: #e8f0ec;
+  --color-coverage-partial: #f5f0e6;
+  --color-coverage-abstain: #f5f5f7;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --font-sans: "Geist Sans", "GeistSans", ui-sans-serif, sans-serif;
+  --font-mono: "Geist Mono", "GeistMono", ui-monospace, monospace;
+  --layout-header-h: 72px;
+  --layout-memory-h: auto;
+  --layout-trust-h: 44px;
+  --motion-fast: 150ms ease-out;
+  /* Side rail — wide enough for "Catalogue"; user-resizable */
+  --lemo-rail-w: 5.25rem;
+  --lemo-rail-w-min: 4.5rem;
+  --lemo-rail-w-max: 12rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.45;
+}
+
+.lemo-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.lemo-skip-link {
+  position: absolute;
+  left: var(--space-4);
+  top: var(--space-2);
+  z-index: 1000;
+  padding: var(--space-2) var(--space-3);
+  background: var(--color-bg);
+  border: 1px solid var(--color-border-strong);
+  transform: translateY(-120%);
+  transition: transform var(--motion-fast);
+}
+
+.lemo-skip-link:focus {
+  transform: translateY(0);
+}
+
+.lemo-app {
+  min-height: 100vh;
+  display: grid;
+  /* banners · header · memory · guide · workspace · footer */
+  grid-template-rows: auto auto auto auto 1fr auto;
+  max-width: 100%;
+}
+
+.lemo-banners {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-4) 0;
+}
+
+.lemo-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding: var(--space-3) var(--space-4);
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-bg);
+}
+
+.lemo-header-brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.lemo-mark {
+  display: block;
+  flex: 0 0 auto;
+  border-radius: var(--radius-sm);
+}
+
+.lemo-mark-hero {
+  display: none;
+}
+
+.lemo-header-brand-text {
+  min-width: 0;
+}
+
+.lemo-title {
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin: 0;
+  letter-spacing: -0.02em;
+}
+
+.lemo-purpose {
+  color: var(--color-text-secondary);
+  font-size: 0.8125rem;
+  margin: var(--space-1) 0 0;
+  line-height: 1.35;
+}
+
+.lemo-header-actions {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: var(--space-2);
+  flex-shrink: 0;
+}
+
+.lemo-kbd {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 500;
+  padding: 0.1em 0.35em;
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  background: var(--color-bg);
+  color: var(--color-text-secondary);
+}
+
+.lemo-banner-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-left: auto;
+}
+
+.lemo-memory {
+  border-bottom: 1px solid var(--color-border);
+  padding: var(--space-2) var(--space-4);
+  background: var(--color-bg-subtle);
+}
+
+.lemo-memory-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3) var(--space-6);
+  margin: 0;
+  font-size: 0.8125rem;
+}
+
+.lemo-memory-label {
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  font-size: 0.75rem;
+}
+
+.lemo-memory-value {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+}
+
+.lemo-memory-pair {
+  display: inline-flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.lemo-memory-empty {
+  font-size: 0.875rem;
+}
+
+.lemo-pane-column {
+  max-height: calc(100vh - 12rem);
+  overflow-y: auto;
+}
+
+.lemo-pane-grow .lemo-compose {
+  position: sticky;
+  bottom: 0;
+  background: var(--color-bg);
+  padding-top: var(--space-2);
+  border-top: 1px solid var(--color-border);
+  z-index: 2;
+}
+
+.lemo-details-secondary {
+  padding: var(--space-3);
+}
+
+.lemo-details-secondary > summary {
+  cursor: pointer;
+  list-style: none;
+}
+
+.lemo-workspace {
+  display: grid;
+  grid-template-columns: minmax(260px, 1fr) minmax(360px, 1.5fr) minmax(280px, 1fr);
+  gap: 0;
+  min-height: 0;
+  border-bottom: 1px solid var(--color-border);
+  overflow-x: auto;
+}
+
+/* 011 US1 — artefact-primary mid-workspace after open */
+body.lemo-workspace-open .lemo-workspace {
+  grid-template-columns: minmax(280px, 0.9fr) minmax(420px, 1.5fr) minmax(300px, 1fr);
+}
+
+body.lemo-workspace-open .lemo-pane-column-main {
+  min-height: 28rem;
+}
+
+body.lemo-workspace-open #pane-right {
+  min-width: 280px;
+}
+
+.lemo-skill-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-3) 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.lemo-skill-card-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.lemo-skill-purpose,
+.lemo-skill-tools,
+.lemo-skill-outcome {
+  margin: 0;
+  font-size: 0.8125rem;
+}
+
+.lemo-skill-detail {
+  margin: var(--space-3) 0;
+  padding: var(--space-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-bg-subtle);
+}
+
+.lemo-skill-detail .lemo-skill-playbook {
+  margin: var(--space-2) 0 var(--space-3);
+  padding-left: var(--space-4);
+}
+
+.lemo-skill-refuse {
+  margin: 0;
+  color: var(--color-danger);
+}
+
+.lemo-guide {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  border-bottom: 1px solid var(--color-border-strong);
+  background: var(--color-bg);
+}
+
+.lemo-guide-back {
+  flex: 0 0 auto;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+}
+
+.lemo-crumbs {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 0.35rem;
+  font-size: 0.75rem;
+  color: #86868b;
+}
+
+.lemo-crumb {
+  border: none;
+  background: transparent;
+  font: inherit;
+  color: inherit;
+  padding: 0.15rem 0.25rem;
+  border-radius: 6px;
+}
+
+.lemo-crumb-link {
+  cursor: pointer;
+  color: var(--color-text);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  text-decoration-color: rgba(0, 0, 0, 0.2);
+}
+
+.lemo-crumb-link:hover,
+.lemo-crumb-link:focus-visible {
+  text-decoration-color: var(--color-text);
+  outline: none;
+}
+
+.lemo-crumb-current {
+  color: var(--color-text);
+  font-weight: 650;
+}
+
+.lemo-crumb-locked {
+  opacity: 0.45;
+}
+
+.lemo-crumb-sep {
+  opacity: 0.4;
+  user-select: none;
+}
+
+.lemo-toolbar-spacer {
+  flex: 1 1 auto;
+}
+
+.lemo-guide-step {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  font-weight: 600;
+  flex: 0 0 auto;
+}
+
+.lemo-guide-text {
+  margin: 0;
+  flex: 1 1 16rem;
+  font-size: 0.9375rem;
+  line-height: 1.4;
+  color: var(--color-text);
+}
+
+.lemo-rail-intro {
+  margin: 0 0 var(--space-2);
+  font-size: 0.8125rem;
+}
+
+.lemo-details-quiet {
+  margin-top: var(--space-4);
+  padding: var(--space-2) 0 0;
+  border-top: 1px solid var(--color-border);
+}
+
+.lemo-details-quiet > summary {
+  cursor: pointer;
+  list-style: none;
+  color: var(--color-text-secondary);
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
+.lemo-empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--space-3);
+  max-width: 26rem;
+  padding: clamp(2.5rem, 8vh, 4.5rem) var(--space-4);
+  margin: auto;
+}
+
+.lemo-empty-kicker {
+  margin: 0;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: #86868b;
+  letter-spacing: -0.01em;
+}
+
+.lemo-empty-title {
+  margin: 0;
+  font-size: 1.375rem;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+  color: var(--color-text);
+}
+
+.lemo-empty-state .lemo-muted {
+  margin: 0;
+  line-height: 1.45;
+  font-size: 0.9375rem;
+  color: #6e6e73;
+  max-width: 22rem;
+}
+
+.lemo-empty-state .lemo-inline-actions {
+  margin-top: var(--space-3);
+  justify-content: center;
+  gap: var(--space-2);
+}
+
+/* Before first Send: white canvas, logo wordmark, Apple-2027 almost borderless */
+body.lemo-awaiting-situation {
+  background: #ffffff;
+}
+
+body.lemo-awaiting-situation .lemo-app {
+  grid-template-rows: auto auto auto auto auto auto;
+  width: min(32rem, calc(100% - 2.5rem));
+  margin-inline: auto;
+  /* Dead-center the hero in the viewport (not top-weighted) */
+  min-height: 100vh;
+  min-height: 100dvh;
+  padding-block: 0;
+  padding-inline: 1.25rem;
+  box-sizing: border-box;
+  align-content: center;
+  justify-items: stretch;
+  position: relative;
+}
+
+body.lemo-awaiting-situation .lemo-banners {
+  position: fixed;
+  top: 1.125rem;
+  left: 1.25rem;
+  right: auto;
+  z-index: 20;
+  padding: 0;
+  width: auto;
+  max-width: min(18rem, calc(100vw - 10rem));
+  pointer-events: none;
+}
+
+body.lemo-awaiting-situation .lemo-banner-draft {
+  margin: 0;
+  padding: 0;
+  border: none;
+  background: transparent;
+  font-size: 0.6875rem;
+  letter-spacing: 0.01em;
+  justify-content: flex-start;
+  flex-wrap: nowrap;
+  gap: var(--space-2);
+  color: #86868b;
+  pointer-events: auto;
+}
+
+body.lemo-awaiting-situation .lemo-banner-draft .lemo-btn {
+  border: none;
+  background: transparent;
+  color: var(--color-text);
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.6875rem;
+  padding-inline: var(--space-1);
+}
+
+body.lemo-awaiting-situation .lemo-banner-draft .lemo-btn:hover:not(:disabled) {
+  opacity: 0.55;
+  background: transparent;
+  border-color: transparent;
+}
+
+body.lemo-awaiting-situation .lemo-header {
+  border: none;
+  background: transparent;
+  padding: 0 0 var(--space-4);
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0;
+}
+
+body.lemo-awaiting-situation .lemo-header-brand {
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+  text-align: center;
+  animation: lemo-rise 280ms ease-out both;
+}
+
+body.lemo-awaiting-situation .lemo-header-brand-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+body.lemo-awaiting-situation .lemo-mark-compact {
+  display: none;
+}
+
+body.lemo-awaiting-situation .lemo-mark-hero {
+  display: block;
+  width: auto;
+  height: clamp(4.75rem, 12vw, 6.25rem);
+  border-radius: 0;
+}
+
+/* Logo image already carries the wordmark — keep h1 for a11y only */
+body.lemo-awaiting-situation .lemo-title {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+body.lemo-awaiting-situation .lemo-purpose {
+  font-size: 0.8125rem;
+  max-width: 18rem;
+  margin: 0;
+  color: #86868b;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  line-height: 1.35;
+}
+
+/* Utilities: quiet icons off the brand axis */
+body.lemo-awaiting-situation .lemo-header-actions {
+  position: fixed;
+  top: 0.875rem;
+  right: 0.875rem;
+  z-index: 20;
+  justify-content: flex-end;
+  gap: 0.125rem;
+}
+
+body.lemo-awaiting-situation .lemo-header-actions .lemo-btn {
+  border: none;
+  background: transparent;
+  color: #86868b;
+  border-radius: var(--radius-md);
+  padding: 0.5rem 0.65rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+body.lemo-awaiting-situation .lemo-header-actions .lemo-btn:hover:not(:disabled) {
+  color: var(--color-text);
+  background: rgba(0, 0, 0, 0.04);
+  border-color: transparent;
+}
+
+body.lemo-awaiting-situation .lemo-kbd {
+  border: none;
+  background: transparent;
+  color: inherit;
+  padding: 0;
+  font-size: 0.75rem;
+}
+
+/* First paint: ⌘K only — drop the “Commands” label */
+body.lemo-awaiting-situation #open-palette span:not(.lemo-kbd) {
+  display: none;
+}
+
+body.lemo-awaiting-situation .lemo-switch-wrap {
+  display: none;
+}
+
+body.lemo-awaiting-situation .lemo-workspace-only,
+body.lemo-awaiting-situation .lemo-memory,
+body.lemo-awaiting-situation .lemo-guide {
+  display: none !important;
+}
+
+body.lemo-awaiting-situation .lemo-workspace {
+  grid-template-columns: minmax(0, 1fr);
+  margin: 0;
+  border: none;
+  min-height: 0;
+  width: 100%;
+  max-width: none;
+  overflow: visible;
+}
+
+body.lemo-awaiting-situation .lemo-pane-column {
+  border: none;
+  padding: 0;
+  max-height: none;
+  overflow: visible;
+  gap: 0;
+}
+
+body.lemo-awaiting-situation .lemo-messages {
+  display: none;
+}
+
+body.lemo-awaiting-situation .lemo-pane-grow .lemo-compose {
+  position: static;
+  border-top: none;
+  background: transparent;
+  padding-top: 0;
+}
+
+body.lemo-awaiting-situation .lemo-hero-compose {
+  border: none;
+  border-radius: 0;
+  padding: 0;
+  background: transparent;
+  animation: lemo-rise 320ms ease-out 50ms both;
+  text-align: center;
+}
+
+@keyframes lemo-rise {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+body.lemo-awaiting-situation #chat-heading {
+  font-size: clamp(1.375rem, 3.5vw, 1.625rem);
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  margin: 0 0 var(--space-3);
+  line-height: 1.2;
+  text-align: center;
+  color: var(--color-text);
+}
+
+body.lemo-awaiting-situation .lemo-compose .lemo-label {
+  display: none;
+}
+
+body.lemo-awaiting-situation #situation-hint {
+  display: none;
+}
+
+.lemo-compose-shell {
+  display: contents;
+}
+
+/* One composed field: text + Send share a single surface */
+body.lemo-awaiting-situation .lemo-compose-shell {
+  display: grid;
+  grid-template-rows: 1fr auto;
+  gap: 0.35rem;
+  padding: 0.9rem 0.9rem 0.65rem;
+  background: #f5f5f7;
+  border-radius: 16px;
+  transition: box-shadow var(--motion-fast), background var(--motion-fast);
+}
+
+body.lemo-awaiting-situation .lemo-compose-shell:focus-within {
+  background: #f5f5f7;
+  box-shadow: 0 0 0 3px rgba(29, 29, 31, 0.1);
+}
+
+body.lemo-awaiting-situation #situation {
+  min-height: 5.75rem;
+  font-size: 1.0625rem;
+  line-height: 1.45;
+  padding: 0.15rem 0.25rem 0.35rem;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  resize: none;
+  text-align: left;
+  color: var(--color-text);
+  box-shadow: none;
+}
+
+body.lemo-awaiting-situation #situation::placeholder {
+  color: #aeaeb2;
+}
+
+body.lemo-awaiting-situation #situation:focus-visible {
+  background: transparent;
+  border: none;
+  outline: none;
+  box-shadow: none;
+}
+
+body.lemo-awaiting-situation .lemo-compose-actions {
+  margin: 0;
+  justify-content: flex-end;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: 2rem;
+}
+
+body.lemo-awaiting-situation #send {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  min-width: 0;
+  min-height: 2rem;
+  padding: 0.4rem 0.95rem 0.4rem 1.05rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  border: none;
+  border-radius: var(--radius-md);
+  letter-spacing: -0.015em;
+  box-shadow: none;
+  transition: opacity var(--motion-fast), transform var(--motion-fast);
+}
+
+body.lemo-awaiting-situation #send:hover:not(:disabled) {
+  opacity: 0.88;
+}
+
+body.lemo-awaiting-situation #send:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+.lemo-send-icon {
+  display: none;
+}
+
+body.lemo-awaiting-situation .lemo-send-icon {
+  display: block;
+  flex: 0 0 auto;
+  opacity: 0.9;
+}
+
+.lemo-compose-hint {
+  display: none;
+}
+
+body.lemo-awaiting-situation .lemo-compose-hint {
+  display: flex;
+  align-items: center;
+  gap: 0.2rem;
+  margin: 0 auto 0 0;
+  padding: 0;
+  font-size: 0.6875rem;
+  line-height: 1;
+  color: #aeaeb2;
+}
+
+body.lemo-awaiting-situation .lemo-compose-hint kbd {
+  font-family: var(--font-sans);
+  font-size: 0.6875rem;
+  font-weight: 500;
+  border: none;
+  background: transparent;
+  color: inherit;
+  padding: 0;
+}
+
+body.lemo-awaiting-situation .lemo-first-paint-only {
+  display: none !important;
+}
+
+body.lemo-awaiting-situation .lemo-trust {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 1.25rem;
+  border: none;
+  padding: 0;
+  gap: 0.35rem;
+  font-size: 0.6875rem;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #aeaeb2;
+  background: transparent;
+  z-index: 10;
+}
+
+body.lemo-awaiting-situation .lemo-trust-disclosure {
+  display: none;
+}
+
+body.lemo-awaiting-situation #trust-refresh {
+  margin-left: 0;
+  border: none;
+  color: inherit;
+  text-decoration: none;
+  padding: 0;
+  font-size: inherit;
+  opacity: 0;
+  transition: opacity var(--motion-fast);
+}
+
+body.lemo-awaiting-situation .lemo-trust:hover #trust-refresh,
+body.lemo-awaiting-situation .lemo-trust:focus-within #trust-refresh {
+  opacity: 1;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.lemo-md-link {
+  display: inline;
+  margin: 0;
+  padding: 0;
+  border: none;
+  border-bottom: 1px solid var(--color-border-strong);
+  background: transparent;
+  color: var(--color-text);
+  font: inherit;
+  cursor: pointer;
+  text-align: left;
+}
+
+.lemo-md-link:hover,
+.lemo-md-link:focus-visible {
+  border-bottom-width: 2px;
+  outline: none;
+}
+
+.lemo-md-path code {
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+}
+
+.lemo-md-ext {
+  color: var(--color-text);
+  text-underline-offset: 2px;
+}
+
+.lemo-md-list {
+  margin: var(--space-2) 0;
+  padding-left: var(--space-5);
+}
+
+.lemo-mermaid-note {
+  margin: var(--space-2) 0 var(--space-3);
+  color: var(--color-text-secondary);
+  font-size: 0.8125rem;
+}
+
+.lemo-pane.lemo-workspace-secondary,
+.lemo-workspace-secondary {
+  border: none;
+  background: transparent;
+  padding: var(--space-1) 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.lemo-pane.lemo-workspace-secondary[open],
+.lemo-workspace-secondary[open] {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-3);
+  background: var(--color-bg);
+}
+
+.lemo-workspace-secondary > summary,
+.lemo-details-secondary > summary,
+.lemo-details-quiet > summary {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  cursor: pointer;
+  list-style: none;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  margin: 0;
+  padding: var(--space-2) 0;
+}
+
+.lemo-workspace-secondary > summary::before,
+.lemo-details-secondary > summary::before,
+.lemo-details-quiet > summary::before {
+  content: "";
+  width: 0.4rem;
+  height: 0.4rem;
+  border-right: 1.5px solid var(--color-text-secondary);
+  border-bottom: 1.5px solid var(--color-text-secondary);
+  transform: rotate(-45deg);
+  transition: transform var(--motion-fast);
+  flex: 0 0 auto;
+}
+
+.lemo-workspace-secondary[open] > summary::before,
+.lemo-details-secondary[open] > summary::before,
+.lemo-details-quiet[open] > summary::before {
+  transform: rotate(45deg);
+}
+
+.lemo-workspace-secondary > summary::-webkit-details-marker,
+.lemo-details-secondary > summary::-webkit-details-marker,
+.lemo-details-quiet > summary::-webkit-details-marker {
+  display: none;
+}
+
+.lemo-pulse-focus {
+  outline: 2px solid var(--color-border-strong);
+  outline-offset: 3px;
+}
+
+.lemo-unknown-row {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  align-items: stretch;
+}
+
+.lemo-unknown-row-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  align-items: center;
+}
+
+.lemo-motion-workspace {
+  transition: opacity 0.35s ease, transform 0.35s ease;
+}
+
+body.lemo-workspace-open .lemo-motion-workspace {
+  animation: lemo-workspace-reveal 0.4s ease both;
+}
+
+.lemo-scope-card.lemo-motion-scope {
+  animation: lemo-scope-appear 0.3s ease both;
+}
+
+#artefact-body.lemo-motion-artefact {
+  animation: lemo-artefact-open 0.35s ease both;
+}
+
+@keyframes lemo-workspace-reveal {
+  from {
+    opacity: 0.55;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes lemo-scope-appear {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes lemo-artefact-open {
+  from {
+    opacity: 0.4;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lemo-motion-workspace,
+  body.lemo-workspace-open .lemo-motion-workspace,
+  .lemo-scope-card.lemo-motion-scope,
+  #artefact-body.lemo-motion-artefact {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+@media (max-width: 1280px) {
+  body.lemo-workspace-open .lemo-workspace,
+  .lemo-workspace {
+    grid-template-columns: 1fr;
+  }
+
+  body.lemo-workspace-open #pane-right {
+    min-width: 0;
+  }
+}
+
+.lemo-pane-column {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-3);
+  border-right: 1px solid var(--color-border);
+  overflow-y: auto;
+  max-height: calc(100vh - 200px);
+}
+
+.lemo-pane-column:last-child {
+  border-right: none;
+}
+
+.lemo-pane-column-main {
+  background: var(--color-bg);
+}
+
+.lemo-trust {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-4);
+  border-top: 1px solid var(--color-border);
+  font-size: 0.8125rem;
+  color: var(--color-text-secondary);
+}
+
+.lemo-trust-disclosure {
+  flex: 1;
+  min-width: 200px;
+}
+
+.lemo-muted {
+  color: var(--color-text-secondary);
+  font-size: 0.875rem;
+}
+
+.lemo-label {
+  display: block;
+  font-size: 0.8125rem;
+  margin-bottom: var(--space-2);
+}
+
+.lemo-input,
+.lemo-select,
+.lemo-textarea {
+  width: 100%;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-3);
+  font: inherit;
+  background: var(--color-bg);
+  color: var(--color-text);
+  box-shadow: none;
+}
+
+.lemo-select {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  padding-right: 2.25rem;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='none' stroke='%231d1d1f' stroke-width='1.5' d='M1 1.5 6 6.5 11 1.5'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.75rem center;
+  background-color: var(--color-bg);
+  cursor: pointer;
+}
+
+.lemo-select::-ms-expand {
+  display: none;
+}
+
+.lemo-input-sm {
+  padding: var(--space-2);
+  font-size: 0.875rem;
+}
+
+.lemo-input-mono {
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+}
+
+.lemo-input:focus-visible,
+.lemo-select:focus-visible,
+.lemo-textarea:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.lemo-btn {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: var(--space-2) var(--space-4);
+  background: var(--color-bg);
+  color: var(--color-text);
+  font: inherit;
+  cursor: pointer;
+  box-shadow: none;
+  transition: border-color var(--motion-fast), background var(--motion-fast);
+}
+
+.lemo-btn:hover:not(:disabled) {
+  border-color: var(--color-border-strong);
+}
+
+.lemo-btn:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.lemo-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.lemo-btn-sm {
+  padding: var(--space-1) var(--space-3);
+  font-size: 0.8125rem;
+}
+
+.lemo-btn-primary {
+  background: var(--color-accent);
+  color: var(--color-text-inverse);
+  border-color: var(--color-accent);
+}
+
+.lemo-btn-secondary {
+  background: var(--color-bg);
+}
+
+.lemo-btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  background: transparent;
+  border-color: transparent;
+}
+
+.lemo-btn-danger {
+  background: var(--color-danger);
+  color: var(--color-text-inverse);
+  border-color: var(--color-danger);
+}
+
+.lemo-pane {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-3);
+  background: var(--color-bg);
+  box-shadow: none;
+}
+
+.lemo-pane-grow {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 200px;
+}
+
+.lemo-pane-title {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  margin: 0 0 var(--space-3);
+}
+
+.lemo-pane-subtitle {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  margin: var(--space-2) 0;
+  color: var(--color-text-secondary);
+}
+
+.lemo-pane-hint {
+  margin: var(--space-2) 0 0;
+  font-size: 0.8125rem;
+}
+
+.lemo-pane-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+  margin-bottom: var(--space-3);
+}
+
+.lemo-banner {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: var(--space-3);
+  background: var(--color-bg-subtle);
+  color: var(--color-text);
+  font-size: 0.875rem;
+}
+
+.lemo-banner-confidential {
+  border-color: var(--color-border-strong);
+  background: var(--color-bg);
+}
+
+.lemo-banner-draft {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 2.5rem;
+  gap: var(--space-2);
+}
+
+.lemo-messages {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin-bottom: var(--space-3);
+  flex: 1;
+  overflow-y: auto;
+  min-height: 120px;
+  max-height: 36vh;
+}
+
+.lemo-msg {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-3);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.lemo-msg-user {
+  background: var(--color-bg-subtle);
+}
+
+.lemo-msg-body {
+  font-size: 0.9375rem;
+  line-height: 1.45;
+}
+
+/* User text keeps newlines; assistant HTML must not (pre-wrap + <br> = huge gaps). */
+.lemo-msg-user .lemo-msg-body {
+  white-space: pre-wrap;
+}
+
+.lemo-msg-body > p {
+  margin: 0 0 0.35rem;
+}
+
+.lemo-msg-body > p:last-child {
+  margin-bottom: 0;
+}
+
+.lemo-msg-body > .lemo-md-gap {
+  margin: 0;
+  height: 0.35rem;
+  padding: 0;
+  border: 0;
+}
+
+.lemo-msg-body > h3,
+.lemo-msg-body > h4,
+.lemo-msg-body > h5 {
+  margin: 0.5rem 0 0.25rem;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.lemo-msg-body > .lemo-md-list {
+  margin: 0.25rem 0 0.5rem;
+  padding-left: 1.15rem;
+}
+
+.lemo-msg-body > .lemo-code-block,
+.lemo-msg-body > .lemo-mermaid-live {
+  margin: 0.4rem 0 0.25rem;
+  padding: 0.55rem 0.7rem;
+}
+
+.lemo-msg-body > .lemo-mermaid-live svg {
+  max-width: 100%;
+  height: auto;
+  max-height: 14rem;
+}
+
+.lemo-badge {
+  display: inline-block;
+  font-size: 0.6875rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: 2px 8px;
+  color: var(--color-text-secondary);
+  font-weight: 600;
+}
+
+.lemo-badge-covered {
+  background: var(--color-coverage-covered);
+  border-color: var(--color-success);
+}
+
+.lemo-badge-partial {
+  background: var(--color-coverage-partial);
+}
+
+.lemo-badge-abstain {
+  background: var(--color-coverage-abstain);
+}
+
+.lemo-badge-inferred {
+  font-style: italic;
+}
+
+.lemo-compose-actions {
+  margin-top: var(--space-3);
+  display: flex;
+  justify-content: flex-end;
+}
+
+.lemo-inline-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  align-items: center;
+  margin-top: var(--space-2);
+}
+
+.lemo-scope-actions {
+  margin-top: var(--space-3);
+}
+
+.lemo-scope-title {
+  margin: 0 0 0.5rem;
+  font-size: 0.9375rem;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+}
+
+.lemo-scope-areas {
+  margin: 0;
+  padding-left: 1.1rem;
+  font-size: 0.9375rem;
+  line-height: 1.45;
+}
+
+.lemo-scope-areas li {
+  margin: 0.2rem 0;
+}
+
+.lemo-scope-note {
+  margin: 0.5rem 0 0;
+  font-size: 0.8125rem;
+}
+
+.lemo-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 0.875rem;
+}
+
+.lemo-list li {
+  border-bottom: 1px solid var(--color-border);
+  padding: var(--space-2) 0;
+}
+
+.lemo-list-dense li {
+  padding: 0.3rem 0;
+  font-size: 0.8125rem;
+  line-height: 1.35;
+}
+
+.lemo-details-nested {
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+  padding: 0.35rem 0;
+}
+
+.lemo-details-nested > summary {
+  cursor: pointer;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  list-style: none;
+  padding: 0.35rem 0;
+}
+
+.lemo-details-nested > summary::-webkit-details-marker {
+  display: none;
+}
+
+.lemo-details-nested[open] > summary {
+  color: var(--color-text);
+}
+
+#sec-more-tools > .lemo-pane-hint {
+  margin: 0 0 0.5rem;
+}
+
+.lemo-list li:last-child {
+  border-bottom: none;
+}
+
+.lemo-list-clickable li {
+  cursor: pointer;
+}
+
+.lemo-list-clickable li:hover {
+  background: var(--color-bg-subtle);
+}
+
+.lemo-list-scroll {
+  max-height: 160px;
+  overflow-y: auto;
+}
+
+.lemo-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  border-bottom: 1px solid var(--color-border);
+  margin-bottom: var(--space-3);
+}
+
+.lemo-tab {
+  border: 1px solid transparent;
+  border-bottom: 2px solid transparent;
+  border-radius: var(--radius-sm) var(--radius-sm) 0 0;
+  padding: var(--space-2) var(--space-3);
+  background: transparent;
+  color: var(--color-text-secondary);
+  font: inherit;
+  font-size: 0.8125rem;
+  cursor: pointer;
+}
+
+.lemo-tab:hover {
+  color: var(--color-text);
+}
+
+.lemo-tab:focus-visible {
+  color: var(--color-text);
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.lemo-tab-active {
+  border-color: var(--color-border);
+  border-bottom-color: var(--color-border-strong);
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+.lemo-tab-panel[hidden] {
+  display: none !important;
+}
+
+.lemo-split-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-3);
+}
+
+@media (max-width: 800px) {
+  .lemo-split-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.lemo-split-col {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: var(--space-2);
+  min-height: 80px;
+}
+
+.lemo-split-body {
+  font-size: 0.8125rem;
+  white-space: pre-wrap;
+}
+
+.lemo-citations {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.lemo-citation {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: var(--space-3);
+  margin-bottom: var(--space-2);
+  font-size: 0.8125rem;
+}
+
+.lemo-citation-path {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--color-text-secondary);
+}
+
+.lemo-citation-chip {
+  display: inline-block;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: 2px 6px;
+  font-size: 0.6875rem;
+  margin-right: var(--space-1);
+}
+
+.lemo-artefact.prose {
+  max-width: 75ch;
+  font-size: 0.9375rem;
+  line-height: 1.45;
+}
+
+/* Dense document rhythm — blank markdown lines must not inflate the pane. */
+.lemo-artefact.prose > h3,
+.lemo-artefact.prose > h4,
+.lemo-artefact.prose > h5 {
+  margin: 1rem 0 0.35rem;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  line-height: 1.25;
+}
+
+.lemo-artefact.prose > h3:first-child,
+.lemo-artefact.prose > h4:first-child,
+.lemo-artefact.prose > h5:first-child {
+  margin-top: 0;
+}
+
+.lemo-artefact.prose > h3 {
+  font-size: 1.2rem;
+}
+
+.lemo-artefact.prose > h4 {
+  font-size: 1rem;
+}
+
+.lemo-artefact.prose > h5 {
+  font-size: 0.9375rem;
+}
+
+.lemo-artefact.prose > p {
+  margin: 0 0 0.4rem;
+}
+
+.lemo-artefact.prose > .lemo-md-gap {
+  margin: 0;
+  height: 0.3rem;
+  padding: 0;
+  border: 0;
+}
+
+.lemo-artefact.prose > .lemo-md-list {
+  margin: 0.15rem 0 0.55rem;
+  padding-left: 1.2rem;
+}
+
+.lemo-artefact.prose > .lemo-md-list > li {
+  margin: 0.15rem 0;
+}
+
+.lemo-artefact.prose > .lemo-code-block {
+  margin: 0.4rem 0 0.6rem;
+  padding: 0.65rem 0.75rem;
+}
+
+.lemo-artefact pre,
+.lemo-code-block {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  background: var(--color-bg-subtle);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: var(--space-3);
+  overflow-x: auto;
+  white-space: pre-wrap;
+}
+
+.lemo-code-block-sm {
+  max-height: 160px;
+  overflow-y: auto;
+}
+
+.lemo-mermaid-note {
+  font-size: 0.8125rem;
+  color: var(--color-text-secondary);
+  border: 1px dashed var(--color-border);
+  padding: var(--space-2);
+  margin: var(--space-2) 0;
+}
+
+.lemo-empty {
+  color: var(--color-text-secondary);
+  font-size: 0.875rem;
+}
+
+.lemo-map {
+  display: grid;
+  grid-template-columns: repeat(13, 1fr);
+  gap: 1px;
+  border: 1px solid var(--color-border);
+  font-size: 0.625rem;
+  overflow-x: auto;
+}
+
+.lemo-map-cell {
+  aspect-ratio: 1;
+  border: 1px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-bg);
+  min-width: 22px;
+  padding: 0;
+  cursor: default;
+}
+
+.lemo-map-cell-header {
+  background: var(--color-bg-subtle);
+  font-weight: 600;
+  cursor: default;
+}
+
+.lemo-map-cell-on {
+  background: var(--color-coverage-covered);
+  border-color: var(--color-border-strong);
+}
+
+.lemo-map-cell-btn:not(:disabled):hover {
+  border-color: var(--color-border-strong);
+}
+
+.lemo-dialog {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 0;
+  max-width: min(560px, 92vw);
+  max-height: 90vh;
+  box-shadow: none;
+}
+
+.lemo-dialog::backdrop {
+  background: rgba(255, 255, 255, 0.85);
+}
+
+.lemo-settings {
+  max-width: min(640px, 96vw);
+}
+
+.lemo-settings-inner {
+  padding: var(--space-4);
+  max-height: 85vh;
+  overflow-y: auto;
+}
+
+.lemo-dialog-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--space-4);
+}
+
+.lemo-settings-note {
+  font-size: 0.8125rem;
+  margin: 0 0 var(--space-4);
+}
+
+.lemo-fieldset {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: var(--space-3);
+  margin-bottom: var(--space-4);
+}
+
+.lemo-fieldset label {
+  display: block;
+  font-size: 0.875rem;
+  margin: var(--space-2) 0;
+}
+
+.lemo-palette {
+  width: min(480px, 92vw);
+}
+
+.lemo-palette-list {
+  max-height: 240px;
+  overflow-y: auto;
+}
+
+.lemo-palette-list li button {
+  width: 100%;
+  text-align: left;
+  border: none;
+  background: transparent;
+  padding: var(--space-2);
+  font: inherit;
+  cursor: pointer;
+}
+
+.lemo-palette-list li button:focus-visible {
+  outline: 2px solid var(--color-accent);
+}
+
+.lemo-switch-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: 0.8125rem;
+  cursor: pointer;
+}
+
+.lemo-switch {
+  accent-color: var(--color-accent);
+}
+
+.lemo-glossary-tip {
+  position: fixed;
+  z-index: 900;
+  max-width: 280px;
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-bg);
+  font-size: 0.8125rem;
+  box-shadow: none;
+}
+
+.lemo-scope-card {
+  font-size: 0.875rem;
+}
+
+.lemo-scope-card.lemo-motion-scope {
+  outline: none;
+}
+
+/* First paint: brand + situation only (FR-018 / SC-007 / US17) */
+body.lemo-first-paint:not(.lemo-workspace-open) .lemo-workspace {
+  grid-template-columns: minmax(0, 1fr);
+  max-width: 42rem;
+  margin-inline: auto;
+}
+
+body.lemo-first-paint:not(.lemo-workspace-open) .lemo-workspace-only {
+  display: none !important;
+}
+
+body.lemo-first-paint:not(.lemo-workspace-open) .lemo-memory {
+  display: none;
+}
+
+body.lemo-workspace-open .lemo-first-paint-only {
+  display: none !important;
+}
+
+/* Workspace: same Apple-2027 language as first paint — soft planes, almost borderless */
+body.lemo-workspace-open {
+  background: #ffffff;
+}
+
+body.lemo-workspace-open .lemo-app {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  grid-template-rows: auto auto auto auto 1fr auto;
+  align-content: stretch;
+}
+
+body.lemo-workspace-open .lemo-header {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  padding: 0.65rem 1.25rem;
+  background: #ffffff;
+}
+
+body.lemo-workspace-open .lemo-purpose {
+  display: none;
+}
+
+body.lemo-workspace-open .lemo-title {
+  font-size: 1rem;
+}
+
+body.lemo-workspace-open .lemo-mark-compact {
+  width: 28px;
+  height: 28px;
+}
+
+body.lemo-workspace-open .lemo-header-actions .lemo-btn {
+  border: none;
+  background: transparent;
+  color: #86868b;
+  border-radius: var(--radius-md);
+  padding: 0.45rem 0.7rem;
+  font-size: 0.8125rem;
+}
+
+body.lemo-workspace-open .lemo-header-actions .lemo-btn:hover:not(:disabled) {
+  color: var(--color-text);
+  background: rgba(0, 0, 0, 0.04);
+  border-color: transparent;
+}
+
+body.lemo-workspace-open .lemo-kbd {
+  border: none;
+  background: transparent;
+  color: inherit;
+  padding: 0;
+}
+
+body.lemo-workspace-open .lemo-switch-wrap {
+  border: none;
+  color: #86868b;
+  padding: 0.45rem 0.7rem;
+  border-radius: var(--radius-md);
+}
+
+body.lemo-workspace-open .lemo-banners {
+  padding: 0.35rem 1.25rem 0;
+}
+
+body.lemo-workspace-open .lemo-banner,
+body.lemo-workspace-open .lemo-banner-draft {
+  border: none;
+  background: transparent;
+  font-size: 0.75rem;
+  color: #86868b;
+}
+
+body.lemo-workspace-open .lemo-banner-draft .lemo-btn {
+  border: none;
+  background: transparent;
+  color: var(--color-text);
+  font-size: 0.75rem;
+  padding-inline: 0.35rem;
+}
+
+body.lemo-workspace-open .lemo-memory {
+  border: none;
+  background: #fbfbfd;
+  padding: 0.65rem 1.25rem;
+}
+
+body.lemo-workspace-open .lemo-guide {
+  border: none;
+  background: #f5f5f7;
+  padding: 0.75rem 1.25rem;
+  gap: var(--space-3);
+}
+
+body.lemo-workspace-open .lemo-guide-step {
+  border: none;
+  background: #1d1d1f;
+  color: #ffffff;
+  border-radius: 980px;
+  width: 1.5rem;
+  height: 1.5rem;
+  font-size: 0.75rem;
+}
+
+body.lemo-workspace-open .lemo-guide .lemo-btn {
+  border: none;
+  border-radius: var(--radius-md);
+}
+
+body.lemo-workspace-open .lemo-workspace {
+  border: none;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem 1rem;
+  background: #f5f5f7;
+  overflow-x: auto;
+}
+
+body.lemo-workspace-open .lemo-pane-column {
+  border: none;
+  border-right: none;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 0.85rem 0.9rem;
+  gap: 0.65rem;
+  max-height: calc(100vh - 11rem);
+}
+
+body.lemo-workspace-open .lemo-pane {
+  border: none;
+  border-radius: 0;
+  padding: 0.35rem 0.15rem 0.75rem;
+  background: transparent;
+}
+
+body.lemo-workspace-open .lemo-pane + .lemo-pane {
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+  padding-top: 0.85rem;
+}
+
+body.lemo-workspace-open .lemo-pane.lemo-workspace-secondary,
+body.lemo-workspace-open .lemo-details-secondary,
+body.lemo-workspace-open .lemo-details-quiet {
+  border: none;
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+  border-radius: 0;
+  background: transparent;
+  padding: 0.65rem 0.15rem;
+}
+
+body.lemo-workspace-open .lemo-pane.lemo-workspace-secondary[open],
+body.lemo-workspace-open .lemo-details-secondary[open] {
+  border: none;
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+  background: transparent;
+}
+
+body.lemo-workspace-open .lemo-pane-grow .lemo-compose {
+  border-top: none;
+  background: transparent;
+  padding-top: 0.5rem;
+}
+
+body.lemo-workspace-open .lemo-compose-shell {
+  display: grid;
+  grid-template-rows: 1fr auto;
+  gap: 0.35rem;
+  padding: 0.75rem 0.75rem 0.55rem;
+  background: #f5f5f7;
+  border-radius: 14px;
+}
+
+body.lemo-workspace-open .lemo-compose-shell:focus-within {
+  box-shadow: 0 0 0 3px rgba(29, 29, 31, 0.1);
+}
+
+body.lemo-workspace-open #situation {
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  padding: 0.15rem 0.2rem;
+  min-height: 4.5rem;
+  resize: none;
+}
+
+body.lemo-workspace-open #situation:focus-visible {
+  outline: none;
+  box-shadow: none;
+}
+
+body.lemo-workspace-open .lemo-compose-actions {
+  margin: 0;
+  justify-content: flex-end;
+  gap: var(--space-2);
+}
+
+body.lemo-workspace-open .lemo-compose-hint {
+  display: flex;
+  margin-right: auto;
+  color: #aeaeb2;
+  font-size: 0.6875rem;
+}
+
+body.lemo-workspace-open .lemo-compose-hint kbd {
+  border: none;
+  background: transparent;
+  color: inherit;
+  padding: 0;
+  font-family: var(--font-sans);
+  font-size: inherit;
+}
+
+body.lemo-workspace-open #send {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  border: none;
+  border-radius: var(--radius-md);
+  min-height: 2rem;
+  padding: 0.4rem 0.95rem 0.4rem 1.05rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
+body.lemo-workspace-open .lemo-send-icon {
+  display: block;
+}
+
+body.lemo-workspace-open .lemo-input,
+body.lemo-workspace-open .lemo-select,
+body.lemo-workspace-open .lemo-textarea {
+  border: none;
+  background: #f5f5f7;
+  border-radius: 10px;
+  box-shadow: none;
+}
+
+body.lemo-workspace-open .lemo-input:focus-visible,
+body.lemo-workspace-open .lemo-select:focus-visible,
+body.lemo-workspace-open .lemo-textarea:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(29, 29, 31, 0.1);
+}
+
+body.lemo-workspace-open .lemo-btn {
+  border-radius: var(--radius-md);
+}
+
+body.lemo-workspace-open .lemo-btn-secondary,
+body.lemo-workspace-open .lemo-btn-ghost {
+  border: none;
+  background: #f5f5f7;
+}
+
+body.lemo-workspace-open .lemo-btn-primary {
+  border: none;
+}
+
+body.lemo-workspace-open .lemo-trust {
+  border: none;
+  color: #aeaeb2;
+  font-size: 0.6875rem;
+  padding: 0.5rem 1.25rem 0.85rem;
+  background: #ffffff;
+}
+
+body.lemo-workspace-open .lemo-trust-disclosure {
+  display: none;
+}
+
+body.lemo-workspace-open .lemo-code-block {
+  border: none;
+  background: #f5f5f7;
+  border-radius: 12px;
+  padding: 0.85rem 1rem;
+}
+
+body.lemo-workspace-open .lemo-mermaid-live {
+  margin: 0.5rem 0 0.75rem;
+  padding: 0.65rem 0.75rem;
+  background: #fbfbfd;
+  border-radius: 12px;
+  overflow-x: auto;
+}
+
+body.lemo-workspace-open .lemo-mermaid-live svg {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Chat replies stay dense; artefact pane can breathe a little more. */
+body.lemo-workspace-open .lemo-artefact .lemo-mermaid-live {
+  margin: 0.75rem 0 1rem;
+  padding: 0.85rem 1rem;
+}
+
+body.lemo-workspace-open .lemo-mermaid-note {
+  border: none;
+  color: #86868b;
+  font-size: 0.75rem;
+}
+
+body.lemo-workspace-open .lemo-message {
+  border: none;
+  background: #fbfbfd;
+  border-radius: 12px;
+}
+
+body.lemo-workspace-open .lemo-skill-card,
+body.lemo-workspace-open .lemo-skill-detail {
+  border-color: rgba(0, 0, 0, 0.06);
+}
+
+/* ——— Flow stages: show only what the operator needs now ——— */
+/* scope: conversation + scope + calm centre (no tool zoo) */
+body.lemo-workspace-open[data-flow="scope"] .lemo-workspace {
+  grid-template-columns: minmax(260px, 0.75fr) minmax(420px, 1.6fr);
+}
+
+body.lemo-workspace-open[data-flow="scope"] #pane-right {
+  display: none !important;
+}
+
+body.lemo-workspace-open[data-flow="scope"] .lemo-flow-advanced,
+body.lemo-workspace-open[data-flow="scope"] .lemo-flow-review {
+  display: none !important;
+}
+
+/* Scope: centre owns the decision — hide compose + left Accept duplicates */
+body.lemo-workspace-open[data-flow="scope"] .lemo-flow-compose {
+  display: none !important;
+}
+
+body.lemo-workspace-open[data-flow="scope"] .lemo-flow-scope-actions {
+  display: none !important;
+}
+
+body.lemo-workspace-open[data-flow="scope"] .lemo-flow-chat {
+  max-height: 11rem;
+}
+
+body.lemo-workspace-open[data-flow="scope"] .lemo-flow-chat .lemo-mermaid-live,
+body.lemo-workspace-open[data-flow="scope"] .lemo-flow-chat .lemo-mermaid,
+body.lemo-workspace-open[data-flow="scope"] .lemo-flow-chat .lemo-code-block {
+  display: none !important;
+}
+
+body.lemo-workspace-open[data-flow="scope"] .lemo-flow-chat .lemo-msg-assistant .lemo-msg-body {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  font-size: 0.8125rem;
+  color: var(--color-text-secondary);
+}
+
+body.lemo-workspace-open[data-flow="scope"] .lemo-centre-bar,
+body.lemo-workspace-open[data-flow="scope"] .lemo-tabs {
+  display: none !important;
+}
+
+body.lemo-workspace-open[data-flow="scope"] .lemo-trust-disclosure {
+  display: none;
+}
+
+body.lemo-workspace-open[data-flow="scope"] #draft-banner {
+  display: none !important;
+}
+
+body.lemo-workspace-open[data-flow="scope"] .lemo-guide-text {
+  flex: 1 1 auto;
+}
+
+body.lemo-workspace-open[data-flow="scope"] .lemo-empty-state {
+  max-width: 26rem;
+  margin: 3rem auto;
+  text-align: center;
+  padding: 1.75rem 1.5rem;
+  background: #fbfbfd;
+  border-radius: 16px;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+body.lemo-workspace-open[data-flow="scope"] .lemo-empty-title {
+  font-size: 1.35rem;
+  letter-spacing: -0.03em;
+  margin: 0.35rem 0 0.75rem;
+}
+
+body.lemo-workspace-open[data-flow="scope"] #artefact-empty-primary {
+  min-width: 12rem;
+  min-height: 2.85rem;
+  border-radius: var(--radius-md);
+  font-size: 1rem;
+  margin-top: 0.35rem;
+}
+
+.lemo-scope-confirm-chips {
+  list-style: none;
+  margin: 0 0 1rem;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.4rem;
+}
+
+.lemo-scope-confirm-chips li {
+  font-size: 0.875rem;
+  font-weight: 600;
+  padding: 0.35rem 0.75rem;
+  border-radius: 980px;
+  background: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  color: var(--color-text);
+}
+
+.lemo-scope-confirm-adjust {
+  justify-content: center;
+  margin-top: 0.85rem;
+}
+
+body.lemo-workspace-open[data-flow="scope"] #scope-section .lemo-pane-title {
+  font-size: 0.6875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #86868b;
+}
+
+body.lemo-workspace-open[data-flow="scope"] .lemo-guide {
+  padding: 0.55rem 1.25rem;
+}
+
+/* generate: scope stamp + big centre CTA — no right-rail zoo */
+body.lemo-workspace-open[data-flow="generate"] .lemo-workspace {
+  grid-template-columns: minmax(220px, 0.7fr) minmax(420px, 1.8fr);
+}
+
+body.lemo-workspace-open[data-flow="generate"] #pane-right {
+  display: none !important;
+}
+
+body.lemo-workspace-open[data-flow="generate"] .lemo-flow-advanced,
+body.lemo-workspace-open[data-flow="generate"] .lemo-flow-review {
+  display: none !important;
+}
+
+body.lemo-workspace-open[data-flow="generate"] .lemo-memory {
+  display: none !important;
+}
+
+body.lemo-workspace-open[data-flow="generate"] .lemo-tabs,
+body.lemo-workspace-open[data-flow="generate"] .lemo-centre-bar {
+  display: none !important;
+}
+
+body.lemo-workspace-open[data-flow="generate"] .lemo-empty-state {
+  max-width: 28rem;
+  margin: 3rem auto;
+  text-align: center;
+  padding: 2rem 1.25rem;
+}
+
+body.lemo-workspace-open[data-flow="generate"] .lemo-empty-title {
+  font-size: 1.5rem;
+  letter-spacing: -0.03em;
+}
+
+body.lemo-workspace-open[data-flow="generate"] #artefact-empty-primary {
+  min-width: 14rem;
+  min-height: 3rem;
+  font-size: 1.05rem;
+  border-radius: var(--radius-md);
+  margin-top: 0.75rem;
+}
+
+body.lemo-workspace-open[data-flow="generate"] .lemo-flow-compose {
+  display: none !important;
+}
+
+body.lemo-workspace-open[data-flow="generate"] .lemo-flow-scope-actions {
+  display: none !important;
+}
+
+body.lemo-workspace-open[data-flow="generate"] .lemo-flow-chat {
+  max-height: 7.5rem;
+  margin-bottom: 0;
+}
+
+body.lemo-workspace-open[data-flow="generate"] .lemo-flow-chat .lemo-mermaid-live,
+body.lemo-workspace-open[data-flow="generate"] .lemo-flow-chat .lemo-mermaid,
+body.lemo-workspace-open[data-flow="generate"] .lemo-flow-chat .lemo-code-block {
+  display: none !important;
+}
+
+body.lemo-workspace-open[data-flow="generate"] .lemo-flow-chat .lemo-msg-assistant .lemo-msg-body > p:nth-of-type(n + 3) {
+  display: none;
+}
+
+body.lemo-workspace-open[data-flow="generate"] #scope-section {
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+  padding-top: var(--space-3);
+}
+
+body.lemo-workspace-open[data-flow="generate"] .lemo-flow-primary-generate {
+  display: block !important;
+  border: none;
+  padding: 0.75rem 0.25rem;
+}
+
+body.lemo-workspace-open[data-flow="generate"] .lemo-flow-primary-generate > summary {
+  pointer-events: none;
+  list-style: none;
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin-bottom: var(--space-3);
+}
+
+body.lemo-workspace-open[data-flow="generate"] .lemo-flow-primary-generate > summary::-webkit-details-marker {
+  display: none;
+}
+
+body.lemo-workspace-open[data-flow="generate"] #deliverable-type {
+  display: none;
+}
+
+body.lemo-workspace-open[data-flow="generate"] #deliverable-generate {
+  width: 100%;
+  min-height: 2.75rem;
+  margin-top: var(--space-2);
+  border-radius: var(--radius-md);
+  font-size: 1rem;
+}
+
+body.lemo-workspace-open[data-flow="generate"] .lemo-trust-disclosure {
+  display: none;
+}
+
+body.lemo-workspace-open[data-flow="generate"] .lemo-flow-generate-hint {
+  display: block;
+  margin: 0 0 var(--space-3);
+}
+
+body.lemo-workspace-open[data-flow="generate"] #artefact-empty-primary {
+  min-width: 10rem;
+  min-height: 2.5rem;
+  border-radius: var(--radius-md);
+}
+
+.lemo-flow-generate-hint {
+  display: none;
+}
+
+/* review: document-only — chat/tools off-stage until asked */
+body.lemo-workspace-open[data-flow="review"] .lemo-workspace {
+  grid-template-columns: 1fr;
+  max-width: 52rem;
+  margin: 0 auto;
+  width: 100%;
+  padding: 0 1.25rem 2rem;
+}
+
+body.lemo-workspace-open[data-flow="review"]:not(.lemo-review-sidebar) #pane-left,
+body.lemo-workspace-open[data-flow="review"]:not(.lemo-review-sidebar) #pane-right {
+  display: none !important;
+}
+
+body.lemo-workspace-open[data-flow="review"].lemo-review-sidebar .lemo-workspace {
+  max-width: none;
+  grid-template-columns: minmax(240px, 0.7fr) minmax(420px, 1.8fr);
+  padding: 0;
+}
+
+body.lemo-workspace-open[data-flow="review"].lemo-review-sidebar #pane-right {
+  display: none !important;
+}
+
+body.lemo-workspace-open[data-flow="review"] .lemo-memory {
+  display: none !important;
+}
+
+body.lemo-workspace-open[data-flow="scope"] .lemo-memory,
+body.lemo-workspace-open[data-flow="await"] .lemo-memory {
+  display: none !important;
+}
+
+body.lemo-workspace-open[data-flow="review"] .lemo-guide {
+  padding: 0.55rem 1.25rem;
+  background: #1d1d1f;
+  color: #f5f5f7;
+}
+
+body.lemo-workspace-open[data-flow="review"] .lemo-guide-text {
+  font-size: 0.8125rem;
+  font-weight: 500;
+}
+
+body.lemo-workspace-open[data-flow="review"] .lemo-guide-step {
+  width: 1.4rem;
+  height: 1.4rem;
+  font-size: 0.7rem;
+}
+
+body.lemo-workspace-open[data-flow="review"] .lemo-centre-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+body.lemo-workspace-open[data-flow="review"] .lemo-tabs {
+  gap: 0;
+  margin-bottom: 0;
+  border-bottom: none;
+}
+
+body.lemo-workspace-open[data-flow="review"] .lemo-tab {
+  font-size: 0.8125rem;
+  padding: 0.55rem 0.15rem;
+  margin-right: 1rem;
+  color: #86868b;
+  border: none;
+  border-bottom: 2px solid transparent;
+  border-radius: 0;
+  background: transparent;
+}
+
+body.lemo-workspace-open[data-flow="review"] .lemo-tab-active {
+  color: var(--color-text);
+  border-bottom-color: var(--color-border-strong);
+  font-weight: 600;
+  background: transparent;
+}
+
+body.lemo-workspace-open[data-flow="review"] .lemo-tab-secondary {
+  font-weight: 500;
+}
+
+body.lemo-more-panels {
+  position: relative;
+}
+
+body.lemo-more-panels > summary {
+  list-style: none;
+  cursor: pointer;
+  font-size: 0.75rem;
+  color: #86868b;
+  padding: 0.35rem 0.5rem;
+  border-radius: 8px;
+}
+
+body.lemo-more-panels > summary::-webkit-details-marker {
+  display: none;
+}
+
+body.lemo-more-panels[open] > summary {
+  background: #f5f5f7;
+  color: var(--color-text);
+}
+
+body.lemo-more-panels-list {
+  position: absolute;
+  right: 0;
+  top: 100%;
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  min-width: 9rem;
+  padding: 0.35rem;
+  background: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+body.lemo-more-panels-list .lemo-tab {
+  display: block !important;
+  width: 100%;
+  text-align: left;
+  margin: 0;
+  border: none !important;
+  border-radius: 6px;
+  padding: 0.45rem 0.55rem;
+}
+
+body.lemo-workspace-open[data-flow="review"] .lemo-pane-toolbar {
+  margin-bottom: 1rem;
+  gap: 0.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+body.lemo-workspace-open[data-flow="review"] .lemo-pane-toolbar .lemo-btn {
+  font-size: 0.8125rem;
+  border-radius: var(--radius-md);
+}
+
+body.lemo-workspace-open[data-flow="review"] #artefact-back {
+  font-weight: 650;
+  color: var(--color-text);
+}
+
+/* Do not force guide-back visible — respect [hidden] (chat-first owns Back in drawer). */
+
+body.lemo-workspace-open .lemo-guide {
+  border-bottom-color: rgba(0, 0, 0, 0.08);
+}
+
+body.lemo-flow-return .lemo-guide-text {
+  font-weight: 500;
+}
+
+/* After an artefact exists, stop re-prompting for a situation. */
+body.lemo-workspace-open[data-flow="review"] .lemo-flow-compose {
+  display: none !important;
+}
+
+body.lemo-workspace-open[data-flow="review"] .lemo-flow-scope-actions {
+  display: none !important;
+}
+
+body.lemo-workspace-open[data-flow="review"] .lemo-flow-chat {
+  max-height: 6.5rem;
+}
+
+body.lemo-workspace-open[data-flow="review"] .lemo-flow-chat .lemo-msg {
+  border: none;
+  background: transparent;
+  padding: 0.35rem 0;
+}
+
+body.lemo-workspace-open[data-flow="review"] .lemo-flow-chat .lemo-msg-body {
+  font-size: 0.8125rem;
+  color: var(--color-text-secondary);
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+body.lemo-workspace-open[data-flow="review"] .lemo-flow-chat .lemo-badge {
+  transform: scale(0.9);
+  transform-origin: left center;
+}
+
+body.lemo-workspace-open[data-flow="review"] .lemo-flow-chat .lemo-mermaid-live,
+body.lemo-workspace-open[data-flow="review"] .lemo-flow-chat .lemo-mermaid,
+body.lemo-workspace-open[data-flow="review"] .lemo-flow-chat .lemo-code-block {
+  display: none !important;
+}
+
+body.lemo-workspace-open[data-flow="review"] #scope-section {
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+  padding-top: 0.75rem;
+}
+
+body.lemo-workspace-open[data-flow="review"] #scope-section .lemo-pane-title {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--color-text-secondary);
+}
+
+body.lemo-workspace-open[data-flow="review"] #draft-banner,
+body.lemo-workspace-open[data-flow="generate"] #draft-banner {
+  display: none !important;
+}
+
+/* ——— Artefact document (SF scanability) ——— */
+.lemo-artefact-title {
+  font-size: 1.35rem !important;
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+  margin: 0 0 0.75rem !important;
+}
+
+.lemo-artefact-meta {
+  margin: 0 0 1.25rem;
+  border: none;
+  background: #f5f5f7;
+  border-radius: 10px;
+  padding: 0.35rem 0.75rem;
+}
+
+.lemo-artefact-meta > summary {
+  cursor: pointer;
+  list-style: none;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #86868b;
+  padding: 0.35rem 0;
+}
+
+.lemo-artefact-meta > summary::-webkit-details-marker {
+  display: none;
+}
+
+.lemo-artefact-meta .lemo-meta-list {
+  margin: 0.25rem 0 0.5rem;
+  padding-left: 0;
+  list-style: none;
+  font-size: 0.75rem;
+  color: #6e6e73;
+  font-family: var(--font-mono);
+}
+
+.lemo-artefact-meta .lemo-meta-list li {
+  margin: 0.15rem 0;
+  padding: 0;
+}
+
+.lemo-artefact-fold {
+  border: none;
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+  margin: 0;
+  padding: 0;
+}
+
+.lemo-artefact-fold:first-of-type {
+  border-top: none;
+}
+
+.lemo-fold-summary {
+  cursor: pointer;
+  list-style: none;
+  font-size: 0.8125rem;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+  color: var(--color-text);
+  padding: 0.85rem 0 0.55rem;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.lemo-fold-summary::-webkit-details-marker {
+  display: none;
+}
+
+.lemo-fold-summary::before {
+  content: "";
+  width: 0.35rem;
+  height: 0.35rem;
+  border-right: 1.5px solid #86868b;
+  border-bottom: 1.5px solid #86868b;
+  transform: rotate(-45deg);
+  transition: transform var(--motion-fast);
+  flex: 0 0 auto;
+}
+
+.lemo-artefact-fold[open] > .lemo-fold-summary::before {
+  transform: rotate(45deg);
+}
+
+.lemo-fold-gaps > .lemo-fold-summary {
+  font-size: 1rem;
+  color: var(--color-text);
+}
+
+.lemo-fold-framework-context > .lemo-fold-summary,
+.lemo-fold-diagram > .lemo-fold-summary {
+  color: #6e6e73;
+  font-weight: 600;
+  font-size: 0.8125rem;
+  text-transform: none;
+  letter-spacing: -0.01em;
+}
+
+.lemo-fold-body {
+  padding: 0 0 0.85rem;
+}
+
+.lemo-ref-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-top: 0.45rem;
+}
+
+.lemo-ref-chip {
+  appearance: none;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  background: #f5f5f7;
+  color: #6e6e73;
+  font: inherit;
+  font-size: 0.6875rem;
+  font-family: var(--font-mono);
+  padding: 0.15rem 0.45rem;
+  border-radius: 6px;
+  cursor: pointer;
+  max-width: 16rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.lemo-ref-chip:hover,
+.lemo-ref-chip:focus-visible {
+  color: var(--color-text);
+  border-color: rgba(0, 0, 0, 0.18);
+  outline: none;
+}
+
+.lemo-gap-list {
+  list-style: none !important;
+  padding-left: 0 !important;
+  margin: 0.25rem 0 0 !important;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.lemo-gap-item {
+  margin: 0 !important;
+  padding: 0.75rem 0.85rem !important;
+  border-radius: 10px;
+  background: #fbfbfd;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  border-left: 3px solid #1d1d1f;
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.lemo-rec-list {
+  list-style: none !important;
+  padding-left: 0 !important;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.lemo-rec-item {
+  margin: 0 !important;
+  padding: 0.65rem 0.85rem !important;
+  border-radius: 10px;
+  background: #f5f5f7;
+  border: none;
+  font-size: 0.875rem;
+  line-height: 1.45;
+}
+
+.lemo-md-list-secondary {
+  font-size: 0.8125rem;
+  color: #6e6e73;
+  line-height: 1.4;
+}
+
+.lemo-md-list-secondary > li {
+  margin: 0.4rem 0 !important;
+}
+
+.lemo-callout,
+.lemo-callout-item {
+  color: #6e6e73 !important;
+  font-size: 0.8125rem !important;
+  font-style: normal !important;
+  background: #f5f5f7;
+  border-radius: 8px;
+  padding: 0.55rem 0.75rem !important;
+  list-style: none;
+  margin: 0.25rem 0 !important;
+}
+
+.lemo-md-list-callout {
+  list-style: none !important;
+  padding-left: 0 !important;
+}
+
+body.lemo-workspace-open .lemo-artefact.prose {
+  max-width: 68ch;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+
+body.lemo-workspace-open .lemo-artefact.prose > h3.lemo-artefact-title {
+  max-width: 42rem;
+}
+
+body.lemo-workspace-open .lemo-msg {
+  border: none;
+  background: #f5f5f7;
+  border-radius: 12px;
+}
+
+body.lemo-workspace-open .lemo-msg-user {
+  background: #f5f5f7;
+}
+
+body.lemo-workspace-open .lemo-badge {
+  letter-spacing: 0.02em;
+  font-size: 0.625rem;
+  border-radius: 980px;
+  padding: 3px 8px;
+}
+
+body.lemo-first-paint:not(.lemo-workspace-open):not(.lemo-awaiting-situation) .lemo-hero-compose {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-6);
+  background: var(--color-bg);
+}
+
+body.lemo-first-paint:not(.lemo-workspace-open) #situation {
+  min-height: 7rem;
+}
+
+@media print {
+  .lemo-header-actions,
+  .lemo-pane-column:not(.lemo-pane-column-main),
+  .lemo-trust,
+  .lemo-banners {
+    display: none !important;
+  }
+
+  .lemo-workspace {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ——— Chat-first composition (010 parity + centered packed chat) ———
+   Kill legacy flow grids (scope 0.75/1.6, generate 0.7/1.8, review 52rem). */
+body.lemo-chat-first.lemo-workspace-open .lemo-workspace,
+body.lemo-chat-first.lemo-workspace-open .lemo-workspace.lemo-chat-first-workspace,
+body.lemo-chat-first.lemo-workspace-open[data-flow="scope"] .lemo-workspace,
+body.lemo-chat-first.lemo-workspace-open[data-flow="scope"] .lemo-workspace.lemo-chat-first-workspace,
+body.lemo-chat-first.lemo-workspace-open[data-flow="generate"] .lemo-workspace,
+body.lemo-chat-first.lemo-workspace-open[data-flow="generate"] .lemo-workspace.lemo-chat-first-workspace,
+body.lemo-chat-first.lemo-workspace-open[data-flow="review"] .lemo-workspace,
+body.lemo-chat-first.lemo-workspace-open[data-flow="review"] .lemo-workspace.lemo-chat-first-workspace,
+body.lemo-chat-first.lemo-workspace-open[data-flow="review"].lemo-review-sidebar .lemo-workspace {
+  display: grid !important;
+  grid-template-columns: var(--lemo-rail-w) minmax(0, 1fr) !important;
+  max-width: none !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  gap: 0 !important;
+  align-items: stretch;
+  min-height: 0;
+  flex: 1;
+  background: #fff;
+  border-bottom: none;
+}
+
+/* Drawer closed during scope/generate — never leave a ghost centre column */
+body.lemo-chat-first:not(.lemo-drawer-open) #pane-centre,
+body.lemo-chat-first:not(.lemo-drawer-open) .lemo-artefact-drawer {
+  display: none !important;
+}
+
+/* Legacy review hid #pane-left — chat-first keeps it until drawer opens */
+body.lemo-chat-first.lemo-workspace-open[data-flow="review"]:not(.lemo-drawer-open) #pane-left {
+  display: flex !important;
+}
+
+/* Memory stays on in chat-first */
+body.lemo-chat-first.lemo-workspace-open[data-flow="scope"] .lemo-memory,
+body.lemo-chat-first.lemo-workspace-open[data-flow="generate"] .lemo-memory,
+body.lemo-chat-first.lemo-workspace-open[data-flow="review"] .lemo-memory {
+  display: flex !important;
+}
+
+/* No dual Continue while card owns CTA */
+body.lemo-chat-first[data-flow="scope"] #guide-forward,
+body.lemo-chat-first[data-flow="generate"] #guide-forward,
+body.lemo-chat-first[data-flow="scope"] #guide-action,
+body.lemo-chat-first[data-flow="generate"] #guide-action {
+  display: none !important;
+}
+
+/* Quiet guide — no black bar */
+body.lemo-chat-first.lemo-workspace-open .lemo-guide,
+body.lemo-chat-first.lemo-workspace-open[data-flow="review"] .lemo-guide {
+  background: #fff !important;
+  color: inherit !important;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  padding: 0.45rem 1.25rem;
+}
+
+body.lemo-chat-first .lemo-rail {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  width: 100%;
+  padding: 0.65rem 0.45rem 0.65rem 0.4rem;
+  border-right: 1px solid rgba(0, 0, 0, 0.08);
+  background: #fff;
+  z-index: 2;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+body.lemo-chat-first .lemo-rail-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+/* Grab strip on the rail edge */
+.lemo-rail-resizer {
+  appearance: none;
+  position: absolute;
+  top: 0;
+  right: -3px;
+  width: 7px;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  background: transparent;
+  cursor: col-resize;
+  z-index: 6;
+  touch-action: none;
+}
+
+.lemo-rail-resizer::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 2px;
+  height: 2.25rem;
+  transform: translate(-50%, -50%);
+  border-radius: 1px;
+  background: rgba(0, 0, 0, 0.14);
+  opacity: 0;
+  transition: opacity var(--motion-fast), background var(--motion-fast);
+}
+
+.lemo-rail-resizer:hover::after,
+.lemo-rail-resizer:focus-visible::after,
+body.lemo-rail-resizing .lemo-rail-resizer::after {
+  opacity: 1;
+  background: rgba(29, 29, 31, 0.35);
+}
+
+.lemo-rail-resizer:focus-visible {
+  outline: none;
+}
+
+body.lemo-rail-resizing {
+  cursor: col-resize !important;
+  user-select: none !important;
+}
+
+body.lemo-rail-resizing iframe {
+  pointer-events: none;
+}
+
+body.lemo-chat-first.lemo-awaiting-situation .lemo-rail,
+body.lemo-chat-first:not(.lemo-workspace-open) .lemo-rail {
+  display: none;
+}
+
+/* Never use a 1-col grid + grid-column:2 on the shell — that creates an
+   implicit empty first track and parks the prompt on the right. */
+body.lemo-chat-first.lemo-awaiting-situation .lemo-chat-first-workspace,
+body.lemo-chat-first:not(.lemo-workspace-open) .lemo-chat-first-workspace {
+  display: flex !important;
+  grid-template-columns: none !important;
+  align-items: center;
+  justify-content: center;
+}
+
+body.lemo-chat-first.lemo-awaiting-situation .lemo-chat-shell,
+body.lemo-chat-first.lemo-awaiting-situation #pane-left.lemo-chat-shell,
+body.lemo-chat-first:not(.lemo-workspace-open) .lemo-chat-shell,
+body.lemo-chat-first:not(.lemo-workspace-open) #pane-left.lemo-chat-shell {
+  grid-column: auto !important;
+}
+
+.lemo-rail-btn {
+  appearance: none;
+  border: none;
+  background: transparent;
+  color: var(--color-text-secondary);
+  font: inherit;
+  font-size: 0.6875rem;
+  font-weight: 500;
+  letter-spacing: 0;
+  text-transform: none;
+  padding: 0.45rem 0.35rem;
+  border-radius: 8px;
+  cursor: pointer;
+  writing-mode: horizontal-tb;
+  line-height: 1.2;
+  width: 100%;
+  box-sizing: border-box;
+  text-align: center;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.lemo-rail-btn:hover {
+  background: transparent;
+  color: var(--color-text);
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.08);
+}
+
+.lemo-rail-btn:focus-visible {
+  background: transparent;
+  color: var(--color-text);
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+  box-shadow: none;
+}
+
+.lemo-rail-btn.lemo-rail-active {
+  background: #f5f5f7;
+  color: var(--color-text);
+  font-weight: 600;
+  box-shadow: none;
+}
+
+/* Centered chat shell — one packed thread, optically centered */
+body.lemo-chat-first .lemo-chat-shell,
+body.lemo-chat-first #pane-left.lemo-chat-shell {
+  min-width: 0;
+  display: flex !important;
+  flex-direction: column;
+  align-items: center;
+  /* Pack to top — vertical center left a huge void above the thread */
+  justify-content: flex-start !important;
+  border: none !important;
+  background: #fff;
+  max-height: none !important;
+  height: auto !important;
+  min-height: 0 !important;
+  overflow-y: auto;
+  padding: 0.75rem 1rem 2rem;
+  grid-column: 2;
+}
+
+body.lemo-chat-first .lemo-chat-shell .lemo-pane-grow,
+body.lemo-chat-first #pane-left .lemo-pane-grow {
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: flex-start !important;
+  width: 100%;
+  max-width: 36rem;
+  /* Pack — never stretch (flex:1 parked the card at the bottom) */
+  min-height: 0 !important;
+  height: auto !important;
+  flex: 0 0 auto !important;
+  border: none !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  padding: 0 !important;
+  margin: 0 auto !important;
+  gap: 0.65rem !important;
+}
+
+/* Result owns the stage — rail + result only */
+body.lemo-chat-first.lemo-drawer-open .lemo-workspace,
+body.lemo-chat-first.lemo-drawer-open .lemo-workspace.lemo-chat-first-workspace,
+body.lemo-chat-first.lemo-drawer-open[data-flow="review"] .lemo-workspace {
+  grid-template-columns: var(--lemo-rail-w) minmax(0, 1fr) !important;
+}
+
+body.lemo-chat-first.lemo-drawer-open .lemo-chat-shell,
+body.lemo-chat-first.lemo-drawer-open #pane-left {
+  display: none !important;
+}
+
+body.lemo-chat-first.lemo-drawer-open .lemo-artefact-drawer,
+body.lemo-chat-first.lemo-drawer-open #pane-centre {
+  display: flex !important;
+  grid-column: 2;
+  min-width: 0;
+  width: 100%;
+}
+
+body.lemo-chat-first .lemo-messages,
+body.lemo-chat-first .lemo-flow-chat,
+body.lemo-chat-first[data-flow="scope"] .lemo-flow-chat,
+body.lemo-chat-first[data-flow="generate"] .lemo-flow-chat,
+body.lemo-chat-first[data-flow="review"] .lemo-flow-chat {
+  flex: 0 0 auto !important;
+  max-height: none !important;
+  min-height: 0 !important;
+  margin-bottom: 0 !important;
+  overflow-y: visible !important;
+  gap: 0.5rem !important;
+}
+
+body.lemo-chat-first .lemo-scope-inline {
+  flex: 0 0 auto !important;
+  margin: 0.15rem 0 0 !important;
+  order: 0 !important;
+}
+
+body.lemo-chat-first .lemo-compose,
+body.lemo-chat-first .lemo-pane-grow .lemo-compose {
+  flex: 0 0 auto !important;
+  position: static !important;
+  margin-top: 0.35rem !important;
+  border-top: none !important;
+  background: transparent !important;
+  padding-top: 0 !important;
+}
+
+body.lemo-chat-first[data-flow="scope"] #chat-heading,
+body.lemo-chat-first[data-flow="generate"] #chat-heading,
+body.lemo-chat-first[data-flow="review"] #chat-heading {
+  display: none !important;
+}
+
+body.lemo-chat-first .lemo-scope-legacy {
+  display: none !important;
+}
+
+body.lemo-chat-first .lemo-artefact-drawer {
+  min-width: 0;
+  width: 100%;
+  max-width: none !important;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border-left: 1px solid rgba(0, 0, 0, 0.06);
+  max-height: none !important;
+  overflow: hidden;
+}
+
+body.lemo-chat-first .lemo-artefact-drawer[hidden] {
+  display: none !important;
+}
+
+body.lemo-chat-first.lemo-drawer-open #panel-artefact,
+body.lemo-chat-first.lemo-drawer-open .lemo-artefact {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+}
+
+/* Wide readable result — not 52rem phone column */
+body.lemo-chat-first.lemo-drawer-open .lemo-artefact.prose {
+  max-width: min(56rem, 100%) !important;
+  width: 100%;
+  margin-inline: auto;
+  padding: 1rem 1.5rem 2.5rem;
+}
+
+body.lemo-chat-first .lemo-tabs {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 0.35rem;
+  overflow-x: visible;
+}
+
+body.lemo-chat-first .lemo-tab {
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+
+/* Park advanced panels — open via More links or ⌘K */
+body.lemo-chat-first .lemo-tab-parked {
+  display: none !important;
+}
+
+/* Author CSS must not defeat the HTML hidden attribute */
+body.lemo-chat-first #guide-step[hidden],
+body.lemo-chat-first #guide-back[hidden],
+body.lemo-chat-first #guide-forward[hidden],
+body.lemo-chat-first #guide-action[hidden],
+body.lemo-chat-first #draft-banner[hidden],
+body.lemo-chat-first .lemo-header-advanced[hidden],
+body.lemo-chat-first .lemo-drawer-title[hidden] {
+  display: none !important;
+}
+
+/* Drawer open: guide quiet but space reserved — no memory/workspace jump */
+body.lemo-chat-first.lemo-drawer-open .lemo-guide {
+  display: flex !important;
+  visibility: hidden;
+  pointer-events: none;
+  min-height: 2.625rem;
+  opacity: 0;
+}
+
+body.lemo-chat-first .lemo-memory {
+  flex-wrap: nowrap;
+  row-gap: 0.25rem;
+  overflow: hidden;
+  height: 2.75rem;
+  min-height: 2.75rem;
+  max-height: 2.75rem;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+body.lemo-chat-first .lemo-guide,
+body.lemo-chat-first.lemo-workspace-open .lemo-guide {
+  height: 2.75rem;
+  min-height: 2.75rem;
+  max-height: 2.75rem;
+  box-sizing: border-box;
+  overflow: hidden;
+  flex-wrap: nowrap;
+}
+
+body.lemo-chat-first .lemo-guide-text {
+  flex: 1 1 auto;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 0.8125rem;
+  line-height: 1.3;
+}
+
+/* Quiet trust line stays after start — no footer CLS */
+body.lemo-chat-first.lemo-workspace-open .lemo-trust {
+  display: flex !important;
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0.55rem;
+  z-index: 8;
+  justify-content: center;
+  align-items: center;
+  gap: 0.35rem;
+  margin: 0;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: #aeaeb2;
+  font-size: 0.6875rem;
+  line-height: 1.3;
+  pointer-events: none;
+}
+
+body.lemo-chat-first.lemo-workspace-open .lemo-trust #trust-refresh {
+  pointer-events: auto;
+  opacity: 0.7;
+}
+
+body.lemo-chat-first.lemo-workspace-open .lemo-trust-disclosure {
+  display: none !important;
+}
+
+/*
+ * Chat-first await: SAME top chrome as workspace.
+ * Only the prompt block is centered — header never remorphs (kills the big CLS).
+ */
+/*
+ * Chat-first app grid: banners + trust are position:fixed and must NOT get
+ * their own template rows — otherwise workspace lands in auto and 1fr is empty.
+ * In-flow: header · memory · guide · workspace
+ */
+body.lemo-chat-first .lemo-app,
+body.lemo-chat-first.lemo-awaiting-situation .lemo-app,
+body.lemo-chat-first.lemo-workspace-open .lemo-app {
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  min-height: 100vh;
+  min-height: 100dvh;
+  grid-template-rows: auto auto auto minmax(0, 1fr) !important;
+  align-content: stretch;
+  justify-items: stretch;
+  box-sizing: border-box;
+}
+
+/* Kill first-paint 42rem column — it left the prompt stuck left of centre */
+body.lemo-chat-first.lemo-first-paint:not(.lemo-workspace-open) .lemo-workspace,
+body.lemo-chat-first.lemo-awaiting-situation .lemo-workspace,
+body.lemo-chat-first.lemo-awaiting-situation .lemo-workspace.lemo-chat-first-workspace {
+  max-width: none !important;
+  width: 100% !important;
+  margin-inline: 0 !important;
+  align-self: stretch;
+  flex: 1 1 auto;
+  min-height: 0;
+}
+
+/* Reserve memory + guide height on await so Send does not shove the thread down */
+body.lemo-chat-first.lemo-awaiting-situation .lemo-memory,
+body.lemo-chat-first.lemo-awaiting-situation .lemo-memory[hidden],
+body.lemo-chat-first.lemo-awaiting-situation .lemo-guide,
+body.lemo-chat-first.lemo-awaiting-situation .lemo-guide[hidden] {
+  display: flex !important;
+  visibility: hidden;
+  pointer-events: none;
+  opacity: 0;
+  min-height: 2.75rem;
+  height: 2.75rem;
+  padding: 0.4rem 1.25rem;
+  margin: 0;
+  border-bottom: 1px solid transparent;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+body.lemo-chat-first.lemo-awaiting-situation .lemo-header {
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  text-align: left;
+  gap: var(--space-4);
+  padding: 0.65rem 1.25rem;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  background: #fff;
+  min-height: 3.4rem;
+  box-sizing: border-box;
+}
+
+body.lemo-chat-first.lemo-awaiting-situation .lemo-header-brand {
+  flex-direction: row;
+  align-items: center;
+  gap: 0.65rem;
+  text-align: left;
+  animation: none;
+}
+
+body.lemo-chat-first.lemo-awaiting-situation .lemo-header-brand-text {
+  align-items: flex-start;
+}
+
+body.lemo-chat-first.lemo-awaiting-situation .lemo-mark-compact {
+  display: block;
+  width: 28px;
+  height: 28px;
+}
+
+body.lemo-chat-first.lemo-awaiting-situation .lemo-mark-hero {
+  display: none !important;
+}
+
+body.lemo-chat-first.lemo-awaiting-situation .lemo-title {
+  position: static;
+  width: auto;
+  height: auto;
+  margin: 0;
+  padding: 0;
+  overflow: visible;
+  clip: auto;
+  white-space: normal;
+  border: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+body.lemo-chat-first.lemo-awaiting-situation .lemo-purpose {
+  display: none;
+}
+
+body.lemo-chat-first.lemo-awaiting-situation .lemo-header-actions {
+  position: static;
+  top: auto;
+  right: auto;
+  z-index: auto;
+}
+
+body.lemo-chat-first.lemo-awaiting-situation .lemo-banners {
+  position: fixed;
+  top: 0.85rem;
+  left: 50%;
+  transform: translateX(-50%);
+  max-width: min(28rem, calc(100vw - 12rem));
+}
+
+body.lemo-chat-first.lemo-awaiting-situation .lemo-workspace,
+body.lemo-chat-first.lemo-awaiting-situation .lemo-workspace.lemo-chat-first-workspace {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  grid-template-columns: none !important;
+  width: 100% !important;
+  max-width: none !important;
+  min-height: 0;
+  margin: 0 !important;
+  border: none;
+  padding: 1.25rem 1.25rem 3.5rem;
+  overflow: visible;
+}
+
+body.lemo-chat-first.lemo-awaiting-situation .lemo-chat-shell,
+body.lemo-chat-first.lemo-awaiting-situation #pane-left,
+body.lemo-chat-first.lemo-awaiting-situation #pane-left.lemo-chat-shell {
+  display: flex !important;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: center !important;
+  width: min(32rem, 100%) !important;
+  max-width: 32rem !important;
+  margin: 0 auto !important;
+  padding: 0 !important;
+  grid-column: auto !important;
+  height: auto !important;
+  max-height: none !important;
+  overflow: visible !important;
+}
+
+body.lemo-chat-first.lemo-awaiting-situation .lemo-hero-compose {
+  animation: none;
+  width: 100%;
+}
+
+body.lemo-chat-first.lemo-awaiting-situation #chat-heading {
+  font-size: clamp(1.25rem, 2.8vw, 1.5rem);
+  margin: 0 0 0.5rem;
+}
+
+body.lemo-chat-first.lemo-awaiting-situation .lemo-first-paint-hint {
+  margin: 0 0 1rem;
+  font-size: 0.875rem;
+  color: #6e6e73;
+}
+
+body.lemo-chat-first.lemo-awaiting-situation .lemo-trust {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0.55rem;
+  display: flex;
+  justify-content: center;
+}
+
+/* Workspace header matches await — shared geometry */
+body.lemo-chat-first.lemo-workspace-open .lemo-header {
+  min-height: 3.4rem;
+  box-sizing: border-box;
+  padding: 0.65rem 1.25rem;
+}
+
+body.lemo-chat-first.lemo-workspace-open .lemo-title {
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+/* Banners never steal a flow row under the header */
+body.lemo-chat-first .lemo-banners {
+  position: fixed;
+  top: 0.85rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 20;
+  width: auto;
+  max-width: min(28rem, calc(100vw - 12rem));
+  padding: 0;
+  pointer-events: none;
+}
+
+body.lemo-chat-first .lemo-banners > * {
+  pointer-events: auto;
+}
+
+/* Quiet, fixed-height guide — same box open or reserved */
+body.lemo-chat-first.lemo-workspace-open .lemo-guide {
+  padding: 0.4rem 1.25rem;
+  gap: 0.5rem 0.75rem;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+body.lemo-chat-first.lemo-workspace-open .lemo-memory {
+  padding: 0.4rem 1.25rem;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+body.lemo-chat-first .lemo-memory-grid {
+  gap: 0.35rem 1.25rem;
+  font-size: 0.75rem;
+}
+
+body.lemo-chat-first .lemo-memory-label {
+  font-size: 0.6875rem;
+}
+
+body.lemo-chat-first .lemo-memory-value {
+  font-size: 0.6875rem;
+}
+
+body.lemo-chat-first.lemo-chrome-entering .lemo-memory,
+body.lemo-chat-first.lemo-chrome-entering .lemo-guide,
+body.lemo-chat-first.lemo-chrome-entering .lemo-rail {
+  animation: lemo-chrome-enter 280ms ease-out both;
+}
+
+@keyframes lemo-chrome-enter {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+body.lemo-chat-first .lemo-text-link:disabled,
+body.lemo-chat-first .lemo-text-link[aria-disabled="true"] {
+  opacity: 0.4;
+  cursor: not-allowed;
+  text-decoration: none;
+}
+
+/* Presentation: only on generate/review, compact, never clip the memory pairs */
+body.lemo-chat-first .lemo-memory-presentation {
+  display: none;
+}
+
+body.lemo-chat-first[data-flow="generate"] .lemo-memory-presentation,
+body.lemo-chat-first[data-flow="review"] .lemo-memory-presentation {
+  display: block;
+  flex: 0 0 auto;
+  max-width: 7.5rem;
+  min-width: 0;
+}
+
+body.lemo-chat-first .lemo-memory-presentation .lemo-select {
+  max-width: 100%;
+  font-size: 0.6875rem;
+  padding: 0.2rem 0.35rem;
+}
+
+body.lemo-chat-first .lemo-more-panel-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem 1rem;
+  padding: 0.35rem 0.25rem 0.85rem;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  margin-bottom: 0.5rem;
+}
+
+body.lemo-chat-first.lemo-drawer-open .lemo-artefact.prose > :is(h1, h2):first-child {
+  font-size: clamp(1.05rem, 2.4vw, 1.35rem);
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+
+.lemo-drawer-header {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 2.75rem;
+  padding: 0.4rem 0.85rem;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  box-sizing: border-box;
+}
+
+.lemo-drawer-title {
+  font-size: 0.8125rem;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+}
+
+.lemo-drawer-more-menu {
+  position: relative;
+}
+
+.lemo-drawer-more-menu > summary {
+  list-style: none;
+  cursor: pointer;
+}
+
+.lemo-drawer-more-menu > summary::-webkit-details-marker {
+  display: none;
+}
+
+.lemo-drawer-more-panel {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 0.25rem);
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  min-width: 10rem;
+  padding: 0.35rem;
+  background: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.lemo-text-link {
+  appearance: none;
+  border: none;
+  background: none;
+  padding: 0.25rem 0.15rem;
+  margin: 0;
+  font: inherit;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: #6e6e73;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  cursor: pointer;
+}
+
+.lemo-text-link:hover {
+  color: #1d1d1f;
+}
+
+.lemo-text-link:focus-visible {
+  color: #1d1d1f;
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.lemo-first-paint-hint {
+  margin: 0 0 0.75rem;
+  font-size: 0.875rem;
+  text-align: center;
+  line-height: 1.4;
+}
+
+body.lemo-chat-first:not(.lemo-awaiting-situation) .lemo-first-paint-hint,
+.lemo-first-paint-hint[hidden] {
+  display: none !important;
+}
+
+body.lemo-chat-first .lemo-chat-heading-quiet {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #8e8e93;
+  letter-spacing: 0;
+  margin-bottom: 0.35rem;
+}
+
+
+body.lemo-chat-first .lemo-msg {
+  max-width: 100%;
+}
+
+body.lemo-chat-first .lemo-msg {
+  max-width: 100%;
+}
+
+body.lemo-chat-first .lemo-msg-user .lemo-msg-body {
+  background: #f5f5f7;
+  border-radius: 12px;
+  padding: 0.55rem 0.8rem;
+  font-size: 0.9375rem;
+}
+
+/* Scope / generate cards — denser, less “floating form” */
+body.lemo-chat-first .lemo-scope-card,
+body.lemo-chat-first #scope-inline,
+body.lemo-chat-first #generate-inline {
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 12px;
+  background: #fff;
+  padding: 0.85rem 1rem;
+  box-shadow: none;
+}
+
+body.lemo-chat-first .lemo-scope-card .lemo-fold-summary,
+body.lemo-chat-first #scope-inline .lemo-fold-summary {
+  margin: 0 0 0.5rem;
+}
+
+body.lemo-chat-first .lemo-thread-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 0.75rem;
+  align-items: center;
+  margin-top: 0.75rem;
+}
+
+body.lemo-chat-first .lemo-fold-gaps > .lemo-fold-summary {
+  font-size: 1.05rem;
+  font-weight: 650;
+}
+
+body.lemo-chat-first .lemo-fold-framework_context > .lemo-fold-summary,
+body.lemo-chat-first .lemo-fold-framework > .lemo-fold-summary,
+body.lemo-chat-first [class*="lemo-fold-framework"] > .lemo-fold-summary {
+  font-size: 0.8125rem;
+  font-weight: 550;
+  color: #6e6e73;
+}
+
+body.lemo-chat-first .lemo-covered-unbound {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem;
+  font-size: 0.8125rem;
+  color: #6e6e73;
+}
+
+body.lemo-chat-first .lemo-memory {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.4rem 1.25rem;
+}
+
+body.lemo-chat-first .lemo-memory-grid {
+  flex: 1;
+  min-width: 0;
+}
+
+/* presentation visibility owned by data-flow rules above */
+
+.lemo-select-compact {
+  font-size: 0.75rem;
+  padding: 0.25rem 0.45rem;
+  min-height: 1.75rem;
+}
+
+.lemo-scope-inline {
+  margin: 0.5rem 0 0.75rem;
+}
+
+.lemo-thread-card {
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  background: #fff;
+  padding: 0.85rem 1rem;
+}
+
+.lemo-thread-card-title {
+  margin: 0 0 0.25rem;
+  font-size: 0.9375rem;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+}
+
+.lemo-thread-card-why {
+  margin: 0 0 0.55rem;
+  font-size: 0.8125rem;
+  color: #6e6e73;
+  line-height: 1.4;
+}
+
+.lemo-thread-card-chips {
+  list-style: none;
+  margin: 0 0 0.65rem;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+
+.lemo-thread-card-chips li {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.25rem 0.55rem;
+  border-radius: 6px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  background: #f5f5f7;
+}
+
+.lemo-thread-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  align-items: center;
+}
+
+.lemo-thread-card-actions .lemo-btn-primary {
+  border-radius: var(--radius-md);
+  min-height: 2.15rem;
+  padding: 0.4rem 0.9rem;
+  font-size: 0.875rem;
+}
+
+body.lemo-chat-first[data-flow="scope"] .lemo-flow-chat .lemo-mermaid-live,
+body.lemo-chat-first[data-flow="scope"] .lemo-flow-chat .lemo-mermaid,
+body.lemo-chat-first[data-flow="scope"] .lemo-flow-chat .lemo-code-block,
+body.lemo-chat-first[data-flow="generate"] .lemo-flow-chat .lemo-mermaid-live,
+body.lemo-chat-first[data-flow="generate"] .lemo-flow-chat .lemo-mermaid,
+body.lemo-chat-first[data-flow="generate"] .lemo-flow-chat .lemo-code-block,
+body.lemo-chat-first[data-flow="review"] .lemo-flow-chat .lemo-mermaid-live,
+body.lemo-chat-first[data-flow="review"] .lemo-flow-chat .lemo-mermaid,
+body.lemo-chat-first[data-flow="review"] .lemo-flow-chat .lemo-code-block {
+  display: none !important;
+}
+
+
+body.lemo-chat-first .lemo-drawer-more {
+  padding: 0.5rem 0.25rem 1.5rem;
+  max-height: calc(100vh - 12rem);
+  overflow-y: auto;
+}
+
+body.lemo-chat-first[data-flow="scope"] #draft-banner,
+body.lemo-chat-first[data-flow="generate"] #draft-banner,
+body.lemo-chat-first[data-flow="review"] #draft-banner {
+  display: none !important;
+}
+
+body.lemo-chat-first.lemo-drawer-open .lemo-artefact.prose {
+  max-width: min(56rem, 100%) !important;
+  margin-inline: auto;
+}
+
+/* Primary CTAs: soft radius, never pill */
+body.lemo-chat-first .lemo-btn,
+body.lemo-chat-first .lemo-btn-primary,
+body.lemo-chat-first .lemo-thread-card-actions .lemo-btn-primary,
+body.lemo-chat-first #send,
+body.lemo-chat-first #deliverable-generate,
+body.lemo-chat-first [data-inline-action="accept"],
+body.lemo-chat-first [data-inline-action="generate"] {
+  border-radius: var(--radius-md);
+}
+
+body.lemo-chat-first .lemo-btn:focus-visible,
+body.lemo-chat-first .lemo-tab:focus-visible,
+body.lemo-chat-first .lemo-text-link:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+body.lemo-chat-first .lemo-tab {
+  color: var(--color-text-secondary);
+}
+
+/* Narrow: bottom rail + tighter guide so chat/result keep width */
+@media (max-width: 640px) {
+  body.lemo-chat-first.lemo-workspace-open .lemo-workspace.lemo-chat-first-workspace,
+  body.lemo-chat-first.lemo-workspace-open[data-flow="scope"] .lemo-workspace.lemo-chat-first-workspace,
+  body.lemo-chat-first.lemo-workspace-open[data-flow="generate"] .lemo-workspace.lemo-chat-first-workspace,
+  body.lemo-chat-first.lemo-workspace-open[data-flow="review"] .lemo-workspace.lemo-chat-first-workspace,
+  body.lemo-chat-first.lemo-drawer-open .lemo-workspace,
+  body.lemo-chat-first.lemo-drawer-open .lemo-workspace.lemo-chat-first-workspace,
+  body.lemo-chat-first.lemo-drawer-open[data-flow="review"] .lemo-workspace {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  body.lemo-chat-first .lemo-rail {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    top: auto;
+    width: 100%;
+    height: auto;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 0;
+    padding: 0.4rem 0.5rem calc(0.4rem + env(safe-area-inset-bottom, 0px));
+    border-right: none;
+    border-top: 1px solid rgba(0, 0, 0, 0.08);
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    background: #fff;
+    z-index: 30;
+  }
+
+  body.lemo-chat-first .lemo-rail-stack {
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 0.15rem;
+    overflow-x: auto;
+    overflow-y: hidden;
+  }
+
+  body.lemo-chat-first .lemo-rail-resizer {
+    display: none !important;
+  }
+
+  body.lemo-chat-first .lemo-rail-btn {
+    flex: 0 0 auto;
+    width: auto;
+    font-size: 0.6875rem;
+    padding: 0.45rem 0.55rem;
+  }
+
+  body.lemo-chat-first .lemo-chat-shell,
+  body.lemo-chat-first #pane-left.lemo-chat-shell {
+    grid-column: 1;
+    padding: 1rem 0.75rem 4.75rem;
+  }
+
+  body.lemo-chat-first.lemo-drawer-open .lemo-artefact-drawer,
+  body.lemo-chat-first.lemo-drawer-open #pane-centre {
+    grid-column: 1;
+    padding-bottom: 4.5rem;
+  }
+
+  body.lemo-chat-first.lemo-workspace-open .lemo-guide,
+  body.lemo-chat-first.lemo-workspace-open[data-flow="review"] .lemo-guide {
+    padding: 0.35rem 0.75rem;
+    gap: 0.5rem;
+  }
+
+  body.lemo-chat-first .lemo-guide-text {
+    font-size: 0.8125rem;
+    line-height: 1.3;
+  }
+
+  body.lemo-chat-first.lemo-drawer-open .lemo-artefact.prose {
+    padding: 0.75rem 0.85rem 2rem;
+  }
+}

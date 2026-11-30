@@ -1,4 +1,5 @@
-"""Synthesize Phase 1 / Dimensions gaps from thin local evidence (008 / 8.7)."""
+"""Synthesize Phase 1 / Dimensions gaps from thin local evidence (008 / 8.7)
+and from framework scope when no repo is bound (Phase 1 assessment spine)."""
 
 from __future__ import annotations
 
@@ -16,14 +17,208 @@ REF_DIM_08 = (
 REF_DIM_09 = (
     "part-02-organizational-and-management/dimensions/09-business-alignment.md"
 )
+REF_SCORECARD = "overview/maturity-scorecard.md"
 # Dimension 12 refs: use mapping.is_dim12_ref / ownership-ops signals only (009 US1).
 # Do not map missing Dockerfile/compose to Dim 12.
 REF_TPL = "templates/current-state-assessment.md"
+
+_PHASE_RE = re.compile(r"\bphase\s*([0-9]+)\b", re.I)
+_DIM_RE = re.compile(r"\b(?:dimension|dim)\s*([0-9]+)\b", re.I)
 
 
 
 def _is_framework_path(path: str) -> bool:
     return "framework" in Path(path).parts
+
+
+def _hit_paths(hits: list[Any]) -> list[str]:
+    paths: list[str] = []
+    for h in hits:
+        path = getattr(h, "path", None) or (h.get("path") if isinstance(h, dict) else "") or ""
+        if path and path not in paths:
+            paths.append(path)
+    return paths
+
+
+def _refs_prefer(*preferred: str, available: list[str]) -> list[str]:
+    """Keep preferred refs that appear in retrieval (or fall back to preferred)."""
+    avail_l = {p.replace("\\", "/").lower(): p for p in available}
+    out: list[str] = []
+    for pref in preferred:
+        key = pref.replace("\\", "/").lower()
+        match = avail_l.get(key)
+        if match:
+            out.append(match)
+        elif any(key.split("/")[-1] in a.lower() for a in available):
+            for a in available:
+                if key.split("/")[-1] in a.replace("\\", "/").lower():
+                    out.append(a)
+                    break
+        else:
+            out.append(pref)
+    # de-dupe preserve order
+    seen: set[str] = set()
+    uniq: list[str] = []
+    for r in out:
+        if r not in seen:
+            seen.add(r)
+            uniq.append(r)
+    return uniq[:4]
+
+
+def synthesize_from_framework_scope(
+    situation: str,
+    hits: list[Any],
+    *,
+    in_scope: list[str] | None = None,
+) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+    """Assessment gaps + recommendations when no repo evidence is bound.
+
+    Does **not** invent product maturity scores. It turns Phase 1 / Dimension
+    checklist obligations into explicit open gaps the operator must evidence.
+    """
+    gaps: list[dict[str, Any]] = []
+    recommendations: list[dict[str, Any]] = []
+    if not hits:
+        return gaps, recommendations
+
+    available = _hit_paths(hits)
+    scope = {s.lower() for s in (in_scope or [])}
+    low = situation or ""
+    phases = {int(m.group(1)) for m in _PHASE_RE.finditer(low)}
+    dims = {int(m.group(1)) for m in _DIM_RE.finditer(low)}
+    if "phase:1" in scope or re.search(r"current[\s-]*state", low, re.I):
+        phases.add(1)
+    if "dimension:8" in scope or re.search(r"engineering\s+excellence", low, re.I):
+        dims.add(8)
+    for s in scope:
+        if s.startswith("phase:"):
+            try:
+                phases.add(int(s.split(":", 1)[1]))
+            except ValueError:
+                pass
+        if s.startswith("dimension:"):
+            try:
+                dims.add(int(s.split(":", 1)[1]))
+            except ValueError:
+                pass
+
+    wants_p1 = 1 in phases or not phases  # default Phase 1 spine when scoped vaguely
+    wants_d8 = 8 in dims
+
+    if wants_p1:
+        p1_refs = _refs_prefer(REF_PHASE_01, REF_TPL, available=available)
+        gaps.append(
+            {
+                "description": (
+                    "Current-state assessment artifact not started — Phase 1 requires "
+                    "a written baseline (template), not only retrieved framework passages"
+                ),
+                "framework_refs": p1_refs,
+                "severity": "high",
+            }
+        )
+        gaps.append(
+            {
+                "description": (
+                    "Named assessment owner not confirmed — Phase 1 entry criteria call "
+                    "for an EM/platform lead accountable for interviews and the write-up"
+                ),
+                "framework_refs": _refs_prefer(REF_PHASE_01, available=available),
+                "severity": "high",
+            }
+        )
+        gaps.append(
+            {
+                "description": (
+                    "Practices inventory missing — Phase 1 checklist expects branching, "
+                    "review, testing, and release practices captured per major team"
+                ),
+                "framework_refs": _refs_prefer(REF_PHASE_01, REF_DIM_08, available=available),
+                "severity": "high",
+            }
+        )
+        gaps.append(
+            {
+                "description": (
+                    "No local repo bound — Phase 1 cannot cite product evidence "
+                    "(README, manifests, CI) until an absolute assessment path is attached"
+                ),
+                "framework_refs": _refs_prefer(REF_PHASE_01, REF_TPL, available=available),
+                "severity": "medium",
+            }
+        )
+
+    if wants_d8:
+        d8_refs = _refs_prefer(REF_DIM_08, REF_PHASE_03, REF_SCORECARD, available=available)
+        gaps.append(
+            {
+                "description": (
+                    "Dimension 8 baseline not evidenced — testing expectations, code review "
+                    "requirements, and Definition of Done are not yet recorded with one "
+                    "concrete example each (maturity scorecard rule)"
+                ),
+                "framework_refs": d8_refs,
+                "severity": "high",
+            }
+        )
+        gaps.append(
+            {
+                "description": (
+                    "AI-generated code verification posture unknown — Dimension 8 requires "
+                    "explicit verification expectations when AI increases implementation speed"
+                ),
+                "framework_refs": _refs_prefer(REF_DIM_08, available=available),
+                "severity": "medium",
+            }
+        )
+        gaps.append(
+            {
+                "description": (
+                    "Quality / delivery outcomes not monitored — Dimension 8 asks teams to "
+                    "track quality and delivery signals, not only local coding preferences"
+                ),
+                "framework_refs": _refs_prefer(REF_DIM_08, REF_SCORECARD, available=available),
+                "severity": "medium",
+            }
+        )
+
+    if gaps:
+        recommendations.append(
+            {
+                "text": (
+                    "Open the current-state assessment template and fill owner, date, and "
+                    "Dimension 8 evidence rows before Phase 2 alignment"
+                ),
+                "kind": "framework_recommendation",
+                "framework_refs": _refs_prefer(REF_TPL, REF_PHASE_01, available=available),
+            }
+        )
+        recommendations.append(
+            {
+                "text": (
+                    "Bind a local product repo path, then re-generate so Covered (repo) "
+                    "and gaps can cite allowlisted manifests and configs"
+                ),
+                "kind": "framework_recommendation",
+                "framework_refs": _refs_prefer(REF_PHASE_01, available=available),
+            }
+        )
+        if wants_d8:
+            recommendations.append(
+                {
+                    "text": (
+                        "For each Dimension 8 claim, demand one concrete evidence example; "
+                        "if evidence is only a plan or slide, score at most level 1"
+                    ),
+                    "kind": "framework_recommendation",
+                    "framework_refs": _refs_prefer(
+                        REF_SCORECARD, REF_DIM_08, available=available
+                    ),
+                }
+            )
+
+    return gaps, recommendations
 
 
 def _by_basename(by_path: dict[str, dict[str, Any]], basename: str) -> dict[str, Any] | None:

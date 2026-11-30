@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import re
 import uuid
 from datetime import datetime, timezone
 from pathlib import Path
@@ -20,7 +21,10 @@ from lemo.application.repo_evidence.applicability import (
     dim12_or_phase5_out_of_scope,
     reconcile_in_scope_concepts,
 )
-from lemo.application.repo_evidence.gap_synth import synthesize_from_local_evidence
+from lemo.application.repo_evidence.gap_synth import (
+    synthesize_from_framework_scope,
+    synthesize_from_local_evidence,
+)
 from lemo.application.repo_evidence.url_detect import (
     detect_remote_repo_url,
     has_usable_repo_path,
@@ -37,6 +41,50 @@ from lemo.domain.grounding.policy import GroundingService
 GENERATOR_VERSION = "deliverables-v0"
 SCHEMA_GAP = "assistant/schemas/deliverables/gap_analysis.schema.json"
 
+_FENCE_RE = re.compile(r"```[\w-]*\n.*?```", re.DOTALL)
+_OPEN_FENCE_RE = re.compile(r"```[\w-]*\n.*", re.DOTALL)
+
+
+_TEMPLATE_PLACEHOLDER_RE = re.compile(r"\{\{[^{}]+\}\}")
+
+
+def excerpt_for_context(text: str, limit: int = 240) -> str:
+    """Plain excerpt for gap bullets — never leak fenced Mermaid/code into Markdown."""
+    t = text or ""
+    t = _FENCE_RE.sub(" ", t)
+    t = _OPEN_FENCE_RE.sub(" ", t)
+    # Drop leading markdown headings / list markers so bullets stay one line.
+    t = re.sub(r"(?m)^\s{0,3}#{1,6}\s+", "", t)
+    t = re.sub(r"(?m)^\s*[-*]\s+", "", t)
+    # Templates ship {{org}}, {{name}}, {{YYYY-MM-DD}} — never show raw Mustache.
+    t = _TEMPLATE_PLACEHOLDER_RE.sub("", t)
+    # Drop labels that only pointed at removed placeholders (Owner:/Date:…).
+    t = re.sub(r"\*\*[^*]+:\*\*\s*", "", t)
+    t = re.sub(r"(?i)\b(owner|date|org|product area)\s*:\s*", "", t)
+    t = re.sub(r"\s+[—–-]\s*(?=\*\*|\bPhase\b|$)", " — ", t)
+    t = re.sub(r"\s+", " ", t).strip(" :;—–-")
+    if len(t) <= limit:
+        return t
+    cut = t[: limit - 1]
+    if " " in cut:
+        cut = cut.rsplit(" ", 1)[0]
+    return cut.rstrip(".,;:") + "…"
+
+
+def _title_from_situation(situation: str, *, limit: int = 72) -> str:
+    """Readable Gap analysis title — truncate on a word boundary."""
+    sit = re.sub(r"\s+", " ", (situation or "").strip())
+    if not sit:
+        return "Gap analysis: untitled"
+    prefix = "Gap analysis: "
+    budget = max(24, limit)
+    if len(sit) <= budget:
+        return prefix + sit
+    cut = sit[:budget]
+    if " " in cut:
+        cut = cut.rsplit(" ", 1)[0]
+    return prefix + cut.rstrip(".,;:") + "…"
+
 _MARKET_MARKERS = (
     "market",
     "markets",
@@ -52,8 +100,26 @@ _MARKET_MARKERS = (
 
 
 def _situation_is_market_heavy(situation: str) -> bool:
+    """True when the user asks for market/competitor analysis — not when they disclaim it."""
     low = situation.lower()
-    return any(m in low for m in _MARKET_MARKERS)
+    # Strip explicit abstain / disclaimer phrases so "No market or competitor claims"
+    # does not trigger the market-heavy path.
+    scrubbed = re.sub(
+        r"\bno\s+(?:market|markets|competitor|competitive|gtm)\b[^.;\n]*",
+        " ",
+        low,
+    )
+    scrubbed = re.sub(
+        r"\bwithout\s+(?:market|markets|competitor|competitive)\b[^.;\n]*",
+        " ",
+        scrubbed,
+    )
+    scrubbed = re.sub(
+        r"\b(?:abstain|avoid)\s+from\s+(?:market|competitor)[^.;\n]*",
+        " ",
+        scrubbed,
+    )
+    return any(m in scrubbed for m in _MARKET_MARKERS)
 
 
 class DeliverableService:
@@ -162,15 +228,29 @@ class DeliverableService:
             ]
 
         # 009 US2: covered = repo-backed only; retrieval → framework_context
+        # Prefer Phase / Dimension hits over templates / miscellaneous.
         covered = list(local_covered)
+
+        def _fw_rank(h: Any) -> int:
+            p = (getattr(h, "path", "") or "").replace("\\", "/").lower()
+            if "/phases/" in p:
+                return 0
+            if "/dimensions/" in p:
+                return 1
+            if "maturity-scorecard" in p:
+                return 2
+            if p.startswith("templates/"):
+                return 3
+            return 4
+
         framework_context: list[dict[str, Any]] = []
-        for h in hits:
+        for h in sorted(hits, key=_fw_rank):
             path = getattr(h, "path", "") or ""
             if "glossary" in path:
                 continue
             framework_context.append(
                 {
-                    "description": (h.text or "")[:240],
+                    "description": excerpt_for_context(h.text or ""),
                     "framework_refs": [path],
                 }
             )
@@ -178,6 +258,19 @@ class DeliverableService:
                 break
 
         gaps: list[dict[str, Any]] = list(local_gaps)
+        # Scope for framework synthesis (pre-reconcile is fine for Phase/Dim hints)
+        if options.get("in_scope_concepts"):
+            early_scope = list(options.get("in_scope_concepts") or [])
+        else:
+            early_scope = derive_in_scope_concepts(situation, hits)
+
+        if not gaps and hits and not local_evidence:
+            fw_gaps, fw_recs = synthesize_from_framework_scope(
+                situation, hits, in_scope=early_scope
+            )
+            gaps.extend(fw_gaps)
+            local_recs = list(local_recs) + list(fw_recs)
+
         if not gaps and not hits:
             if market_heavy:
                 gaps.append(
@@ -200,14 +293,18 @@ class DeliverableService:
                 )
 
         recommendations: list[dict[str, Any]] = list(local_recs)
-        if hits and not local_recs:
+        if hits and not recommendations:
             recommendations.append(
                 {
-                    "text": f"Review framework coverage for: {situation.strip()[:120]}",
-                    "kind": "synthesis",
+                    "text": (
+                        "Use retrieved Phase / Dimension passages as a checklist; "
+                        "bind a repo path before claiming Covered (repo) items"
+                    ),
+                    "kind": "framework_recommendation",
                     "framework_refs": [hits[0].path],
                 }
             )
+        # Only add market abstain when the situation actually asks for market claims
         if market_heavy:
             recommendations.append(
                 {
@@ -253,7 +350,7 @@ class DeliverableService:
         deliverable = Deliverable(
             id=str(uuid.uuid4()),
             type="gap_analysis",
-            title=f"Gap analysis: {situation.strip()[:80] or 'untitled'}",
+            title=_title_from_situation(situation),
             created_at=now,
             framework_version=fw_version,
             sensitivity=str(options.get("sensitivity") or "internal"),
@@ -365,6 +462,12 @@ class DeliverableService:
 
     def _render_gap_md(self, d: Deliverable) -> str:
         body = d.body
+        covered = body.get("covered") or []
+        framework_context = body.get("framework_context") or []
+        applicability = body.get("applicability") or []
+        gaps = body.get("gaps") or []
+        recommendations = body.get("recommendations") or []
+
         lines = [
             f"# {d.title}",
             "",
@@ -374,52 +477,74 @@ class DeliverableService:
             f"- created: `{d.created_at}`",
             "",
             "## Situation",
-            "",
-            body.get("situation") or "",
-            "",
-            "## Covered (repo)",
-            "",
+            body.get("situation") or "_(none)_",
         ]
-        for item in body.get("covered") or []:
-            refs = ", ".join(item.get("framework_refs") or [])
-            lep = item.get("local_evidence_paths") or []
-            lep_s = f" _(evidence: {', '.join(lep)})_" if lep else ""
-            lines.append(f"- {item.get('description')} _(refs: {refs})_{lep_s}")
-        lines.extend(["", "## Framework context", ""])
-        for item in body.get("framework_context") or []:
-            refs = ", ".join(item.get("framework_refs") or [])
-            lines.append(f"- {item.get('description')} _(refs: {refs})_")
-        if body.get("applicability"):
-            lines.extend(["", "## Applicability", ""])
-            for item in body.get("applicability") or []:
+
+        lines.append("")
+        lines.append("## Covered (repo)")
+        if covered:
+            for item in covered:
+                refs = ", ".join(item.get("framework_refs") or [])
+                lep = item.get("local_evidence_paths") or []
+                lep_s = f" _(evidence: {', '.join(lep)})_" if lep else ""
+                lines.append(f"- {item.get('description')} _(refs: {refs})_{lep_s}")
+        else:
+            lines.append("_No local repo evidence bound yet._")
+
+        lines.append("")
+        lines.append("## Framework context")
+        if framework_context:
+            for item in framework_context:
+                refs = ", ".join(item.get("framework_refs") or [])
+                lines.append(f"- {item.get('description')} _(refs: {refs})_")
+        else:
+            lines.append("_No framework passages retrieved._")
+
+        if applicability:
+            lines.append("")
+            lines.append("## Applicability")
+            for item in applicability:
                 refs = ", ".join(item.get("framework_refs") or [])
                 ref_s = f" _(refs: {refs})_" if refs else ""
                 lines.append(
                     f"- **{item.get('scope')}** — `{item.get('status')}`: "
                     f"{item.get('reason')}{ref_s}"
                 )
-        lines.extend(["", "## Gaps", ""])
-        for item in body.get("gaps") or []:
-            refs = ", ".join(item.get("framework_refs") or [])
-            lines.append(f"- {item.get('description')} _(refs: {refs})_")
-        lines.extend(["", "## Recommendations", ""])
-        for item in body.get("recommendations") or []:
+
+        lines.append("")
+        lines.append("## Gaps")
+        if gaps:
+            for item in gaps:
+                refs = ", ".join(item.get("framework_refs") or [])
+                lines.append(f"- {item.get('description')} _(refs: {refs})_")
+        else:
             lines.append(
-                f"- **{item.get('kind')}**: {item.get('text')} "
-                f"(refs: {', '.join(item.get('framework_refs') or [])})"
+                "_No gaps yet — bind a repo path for product evidence, or name a "
+                "Phase / Dimension so assessment checklist gaps can be synthesized._"
             )
-        if body.get("covered") or body.get("gaps"):
-            lines.extend(
-                [
-                    "",
-                    "```mermaid",
-                    "flowchart LR",
-                    "  S[Situation] --> C[Covered]",
-                    "  S --> G[Gaps]",
-                    "  C --> R[Recommendations]",
-                    "  G --> R",
-                    "```",
-                    "",
-                ]
-            )
+
+        lines.append("")
+        lines.append("## Recommendations")
+        if recommendations:
+            for item in recommendations:
+                lines.append(
+                    f"- **{item.get('kind')}**: {item.get('text')} "
+                    f"(refs: {', '.join(item.get('framework_refs') or [])})"
+                )
+        else:
+            lines.append("_None yet._")
+
+        lines.extend(
+            [
+                "",
+                "```mermaid",
+                "flowchart LR",
+                "  S[Situation] --> C[Covered]",
+                "  S --> G[Gaps]",
+                "  C --> R[Recommendations]",
+                "  G --> R",
+                "```",
+                "",
+            ]
+        )
         return "\n".join(lines) + "\n"

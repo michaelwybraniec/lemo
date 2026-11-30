@@ -6,7 +6,7 @@
   <img src="./assistant/assets/lemo.png" alt="Lemo logo" width="200" />
 </p>
 
-A comprehensive local **Engineering Management and Operations Assistant** for Human-Agentic teams in 2027.
+A comprehensive **L-ocal E-ngineering M-anagement and O-perations** Assistant for Human-Agentic teams in 2027.
 
 Lemo is a **local MCP server** that searches and explains the Lemo framework, browses a knowledge catalogue, discovers skills, lists capabilities, and generates validated GapAnalysis deliverables — without inventing framework content.
 
