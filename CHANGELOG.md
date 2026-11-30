@@ -1,16 +1,21 @@
 # Changelog
 
-Framework versions below track the Markdown under `framework/` and monorepo docs that describe it.  
-Assistant/runtime changes that matter to operators are listed under the same headings when they ship with a framework cut; deep product history lives in Speckit/AWP under `assistant/`.
+Two version tracks:
+- **Framework** — `framework/MANIFEST.json` (headings like `## 2.1 — …`).
+- **Assistant (MCP)** — `assistant/pyproject.toml` (headings like `## Assistant X.Y.Z — YYYY-MM-DD`).
+
+Ship with: `python assistant/scripts/release.py --bump minor` (add `--push` to publish tag + GitHub Release).
+Deep product history lives in Speckit/AWP under `assistant/`.
 
 ## Unreleased
+
+## Assistant 0.2.0 — 2026-11-30 (framework 2.1)
 
 ### Added
 - Speckit `010-lemo-client-surface` **partial ship / MVP+** (ADR-0007): `lemo-client` + multi-pane Client; hardened stubs (SSE, compare, print HTML, skill invoke, journeys 1–7, LlmPort polish, drafts, backup); UI/API bugfixes; SC-002 smoke tests. Full SC human gates still open.
 - Chat-first Client chrome: stable await→scope header (no hero remorph), reserved memory/guide rows, packed centered thread, resizable rail, result drawer.
 - Speckit `011-client-workspace-depth` design pack + verification notes (workspace depth follow-on).
 - Portable skills contract (Phase 11 / Speckit 012 lane): curated ship-set, Anthropic `SKILL.md` dual packaging, MCP read-only evals.
-
 - Root README rewritten as **Lemo** monorepo map (Quick start, Shape Mermaid, Dimensions / Phases / Parts tables, credits, dual-license note).
 - Credits table: Category → What we use → Names; SBI (CCL / Weitzel / Dorn) vs SBIN (David Daupeyroux); David Pereira; Ravi Mehta.
 - JointJS / `presentation/` hierarchy viewer removed; shape lives in root README only.
